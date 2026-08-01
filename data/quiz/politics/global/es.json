@@ -1,0 +1,81 @@
+{
+  "title": "Demo Multimedia — Imagen, Video y Audio",
+  "description": "Quiz de ejemplo que pone en práctica el soporte multimedia por pregunta: imágenes, video, audio, enlaces de YouTube (video y modo podcast) y el array media[] con recursos remotos y locales.",
+  "category": "Test",
+  "image": "https://picsum.photos/seed/media-showcase/800/400",
+  "timeless": true,
+  "questions": [
+    {
+      "id": "1",
+      "text": "Esta pregunta incluye una IMAGEN remota. ¿Qué campo se usa para adjuntar una imagen a la pregunta?",
+      "type": "single",
+      "image": "https://picsum.photos/seed/question-image/600/360",
+      "topics": ["media", "image"],
+      "explanation": "<p>El campo <strong>image</strong> acepta una ruta local (<code>rsc/…</code>) o una URL remota. Aquí se usa una imagen remota que el backend deja pasar sin reescribir.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "El campo image", "value": 1, "feedback": "Correcto: el campo image adjunta la imagen." },
+        { "id": "b", "type": "text", "content": "El campo picture", "value": 0, "feedback": "Incorrecto: no existe un campo picture." },
+        { "id": "c", "type": "text", "content": "El campo photo", "value": 0, "feedback": "Incorrecto: no existe un campo photo." }
+      ]
+    },
+    {
+      "id": "2",
+      "text": "Esta pregunta incrusta un VIDEO de YouTube. ¿Cómo se referencia un video de YouTube?",
+      "type": "multiple",
+      "video": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
+      "topics": ["media", "video", "youtube"],
+      "references": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
+      "explanation": "<p>El campo <strong>video</strong> acepta un archivo (local/remoto) o un enlace de YouTube (<code>watch</code>, <code>youtu.be</code> o <code>embed</code>), que se renderiza como reproductor incrustado.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Con una URL https://www.youtube.com/watch?v=…", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Con una URL https://youtu.be/…", "value": 1, "feedback": "Correcto: el formato corto también es válido." },
+        { "id": "c", "type": "text", "content": "Solo subiendo el .mp4 al servidor", "value": 0, "feedback": "Incorrecto: también se admiten enlaces remotos y de YouTube." }
+      ]
+    },
+    {
+      "id": "3",
+      "text": "Esta pregunta usa AUDIO en modo podcast a partir de un enlace de YouTube. ¿Cómo se comporta?",
+      "type": "single",
+      "audio": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
+      "topics": ["media", "audio", "podcast"],
+      "explanation": "<p>Cuando un enlace de YouTube se usa en el campo <strong>audio</strong>, se muestra un reproductor compacto (barra con auriculares y un botón para reproducir) en lugar del video a pantalla completa.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Se muestra un reproductor compacto tipo podcast", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Se descarga el audio automáticamente", "value": 0, "feedback": "Incorrecto: no hay descarga automática." },
+        { "id": "c", "type": "text", "content": "No se muestra nada", "value": 0, "feedback": "Incorrecto." }
+      ]
+    },
+    {
+      "id": "4",
+      "text": "Esta pregunta combina VARIOS recursos con el array media[]. Marca TODas las afirmaciones correctas sobre media[].",
+      "type": "all",
+      "topics": ["media", "media-array"],
+      "media": [
+        { "type": "image", "url": "https://picsum.photos/seed/media-array/600/300", "label": "Imagen del array media[]" },
+        { "type": "audio", "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", "label": "Audio remoto (mp3)" },
+        { "type": "video", "url": "https://www.youtube.com/watch?v=QpcUf7Jgxgw", "audioOnly": true, "label": "Escuchar (podcast)" }
+      ],
+      "explanation": "<p>El array <strong>media[]</strong> permite adjuntar varios recursos ordenados, cada uno con <code>type</code>, <code>url</code>, un <code>label</code> opcional y <code>audioOnly</code> para el modo podcast de YouTube.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Permite varios recursos por pregunta", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Admite recursos locales y remotos", "value": 1, "feedback": "Correcto." },
+        { "id": "c", "type": "text", "content": "Cada item puede llevar un label", "value": 1, "feedback": "Correcto." },
+        { "id": "d", "type": "text", "content": "Solo admite imágenes", "value": 0, "feedback": "Incorrecto: admite image, video y audio." }
+      ]
+    },
+    {
+      "id": "5",
+      "text": "Esta pregunta usa un ARCHIVO de AUDIO remoto (mp3) y demuestra que todo lo anterior sigue funcionando. ¿Qué se conserva?",
+      "type": "single",
+      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
+      "topics": ["media", "audio", "compatibilidad"],
+      "references": "https://www.soundhelix.com",
+      "explanation": "<p>Un archivo de audio remoto se renderiza con un reproductor <code>&lt;audio&gt;</code> nativo. Toda la funcionalidad previa (explicaciones, referencias, feedback, topics) sigue disponible.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Toda la funcionalidad previa del quiz", "value": 1, "feedback": "Correcto: el soporte multimedia es aditivo y retrocompatible." },
+        { "id": "b", "type": "text", "content": "Nada, reemplaza al resto", "value": 0, "feedback": "Incorrecto." },
+        { "id": "c", "type": "text", "content": "Solo el texto de la pregunta", "value": 0, "feedback": "Incorrecto." }
+      ]
+    }
+  ]
+}

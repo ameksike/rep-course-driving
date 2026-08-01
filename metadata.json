@@ -1,0 +1,8 @@
+{
+    "name": "My Project",
+    "version": "1.0.0",
+    "description": "This is a sample project metadata file.",
+    "author": "Your Name",
+    "license": "MIT",
+    "source": "data"
+}

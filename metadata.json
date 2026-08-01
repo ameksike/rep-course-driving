@@ -5,6 +5,7 @@
     "author": "Your Name",
     "repository": {
         "type": "git",
+        "branch": "main",
         "url": "https://github.com/ameksike/rep-course-driving.git"
     },
     "license": "MIT",

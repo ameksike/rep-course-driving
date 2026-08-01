@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "id": "ameksike.driving",
+  "name": "Driving & Politics content pack",
+  "description": "Reference content pack for Open Coach: a geopolitics quiz, a twelve-unit driving course and a dark theme. Used as the canonical fixture for remote repository install, update and rollback.",
+  "version": "1.3.0",
+  "publisher": {
+    "ns": "ameksike",
+    "displayName": "Antonio Membrides",
+    "url": "https://github.com/ameksike"
+  },
+  "maintainers": [
+    {
+      "name": "Antonio Membrides",
+      "role": "content"
+    }
+  ],
+  "license": "MIT",
+  "homepage": "https://github.com/ameksike/rep-course-driving",
+  "readme": "README.md",
+  "keywords": [
+    "driving",
+    "politics",
+    "geopolitics",
+    "reference-pack"
+  ],
+  "audience": {
+    "minAge": 16,
+    "contentRating": "general",
+    "sensitiveTopics": [
+      "politics"
+    ]
+  },
+  "features": [
+    "quiz.explanation.html",
+    "course.units.markdown",
+    "course.units.video"
+  ],
+  "monetization": {
+    "model": "free"
+  },
+  "telemetry": {
+    "shareAggregates": false
+  },
+  "dependencies": {},
+  "repositories": [],
+  "changelog": "CHANGELOG.md",
+  "deprecated": false,
+  "publishedAt": "2026-08-01T00:00:00Z",
+  "engines": {
+    "openCoach": ">=1.2.0",
+    "manifest": "1"
+  },
+  "repository": {
+    "type": "github",
+    "url": "https://github.com/ameksike/rep-course-driving.git",
+    "defaultRef": "main",
+    "refs": {
+      "stable": "main",
+      "next": "develop"
+    },
+    "private": false,
+    "subdir": ""
+  },
+  "i18n": {
+    "defaultLocale": "en",
+    "locales": [
+      "en",
+      "es"
+    ]
+  },
+  "packages": [
+    {
+      "kind": "quiz",
+      "name": "politics-global",
+      "title": {
+        "en": "Global Geopolitics",
+        "es": "Geopolítica global"
+      },
+      "description": {
+        "en": "International organisations, treaties, strategic chokepoints and the core concepts of contemporary geopolitics.",
+        "es": "Organizaciones internacionales, tratados, puntos de estrangulamiento estratégicos y conceptos fundamentales de la geopolítica contemporánea."
+      },
+      "version": "1.1.0",
+      "path": "data/quiz/politics/global",
+      "category": "politics",
+      "locales": [
+        "en",
+        "es"
+      ],
+      "tags": [
+        "geopolitics",
+        "world",
+        "institutions"
+      ],
+      "license": "CC-BY-4.0",
+      "authors": [
+        "Antonio Membrides"
+      ],
+      "include": [
+        "**/*.json",
+        "rsc/**"
+      ],
+      "exclude": [
+        "**/*.psd",
+        "src/**"
+      ],
+      "requires": [
+        "@ameksike/theme/dark-driving"
+      ],
+      "provides": [
+        "quiz:politics/global"
+      ],
+      "conflicts": [],
+      "replaces": [],
+      "recommended": true,
+      "audience": {
+        "minAge": 16
+      },
+      "preview": {
+        "questions": [
+          {
+            "text": "How many permanent members does the United Nations Security Council have?",
+            "answers": [
+              "Five",
+              "Ten",
+              "Fifteen",
+              "Seven"
+            ]
+          },
+          {
+            "text": "Which article of the North Atlantic Treaty establishes collective defence?",
+            "answers": [
+              "Article 5",
+              "Article 4",
+              "Article 1",
+              "Article 10"
+            ]
+          }
+        ]
+      },
+      "changelog": [
+        {
+          "version": "1.1.0",
+          "date": "2026-08-01",
+          "notes": "Replaced the multimedia demo placeholder with 22 real geopolitics questions, EN/ES parity."
+        },
+        {
+          "version": "1.0.0",
+          "date": "2026-07-01",
+          "notes": "Initial release."
+        }
+      ],
+      "publishedAt": "2026-08-01T00:00:00Z",
+      "visibility": "public",
+      "deprecated": false,
+      "yanked": false,
+      "replacedBy": null,
+      "integrity": "sha256-zHzQbPfajnoDMoVmkOmnIuzcDwrrXNiFJNe7eyplauE=",
+      "size": {
+        "questions": 22,
+        "bytes": 46069,
+        "files": 3
+      }
+    },
+    {
+      "kind": "course",
+      "name": "driving-b",
+      "title": {
+        "en": "Driving Licence B — Full Course",
+        "es": "Permiso de conducir B — Curso completo"
+      },
+      "description": {
+        "en": "Twelve units covering signage, priority rules, safety and the geopolitical context of road regulation.",
+        "es": "Doce unidades sobre señalización, prioridad, seguridad y el contexto geopolítico de la regulación vial."
+      },
+      "version": "2.0.1",
+      "path": "data/course/driving",
+      "category": "driving",
+      "locales": [
+        "en",
+        "es"
+      ],
+      "tags": [
+        "driving",
+        "licence-b"
+      ],
+      "license": "CC-BY-4.0",
+      "authors": [
+        "Antonio Membrides"
+      ],
+      "units": 12,
+      "include": [
+        "**/*.json",
+        "rsc/**"
+      ],
+      "requires": [
+        "@ameksike/quiz/politics-global"
+      ],
+      "provides": [
+        "course:driving/driving-b"
+      ],
+      "recommended": true,
+      "audience": {
+        "minAge": 16
+      },
+      "publishedAt": "2026-08-01T00:00:00Z",
+      "visibility": "public",
+      "deprecated": false,
+      "yanked": false,
+      "integrity": "sha256-OkitI8pSAgG0Jhka1XVYv3Qmo7AtulZQikIm/Sv8TRk=",
+      "size": {
+        "bytes": 6872,
+        "files": 1
+      }
+    },
+    {
+      "kind": "theme",
+      "name": "dark-driving",
+      "title": {
+        "en": "Dark Driving",
+        "es": "Conducción Oscura"
+      },
+      "description": {
+        "en": "Low-glare dark theme with high-visibility amber accents.",
+        "es": "Tema oscuro de bajo deslumbramiento con acentos ámbar de alta visibilidad."
+      },
+      "version": "1.0.0",
+      "path": "data/theme/dark-driving",
+      "license": "MIT",
+      "authors": [
+        "Antonio Membrides"
+      ],
+      "include": [
+        "**/*.json",
+        "**/*.css"
+      ],
+      "provides": [
+        "theme:dark-driving"
+      ],
+      "recommended": false,
+      "publishedAt": "2026-08-01T00:00:00Z",
+      "visibility": "public",
+      "deprecated": false,
+      "yanked": false,
+      "integrity": "sha256-Keu1c9c81olQQMwOSePEE0m/6xYZ1c1WRmuvQljFXPY=",
+      "size": {
+        "bytes": 1276,
+        "files": 2
+      }
+    }
+  ],
+  "assets": {
+    "maxBytes": 52428800
+  },
+  "generatedAt": "2026-08-01T16:31:59.875Z",
+  "generatedBy": "coach-pack-cli/0.1.0"
+}

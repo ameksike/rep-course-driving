@@ -3,6 +3,10 @@
     "version": "1.0.0",
     "description": "This is a sample project metadata file.",
     "author": "Your Name",
+    "repository": {
+        "type": "git",
+        "url": "https://github.com/ameksike/rep-course-driving.git"
+    },
     "license": "MIT",
     "source": "data"
 }

@@ -1,0 +1,12 @@
+{
+  "specVersion": 1,
+  "id": "dark-driving",
+  "base": "dark",
+  "name": { "en": "Dark Driving", "es": "Conducción Oscura" },
+  "description": {
+    "en": "Low-glare dark theme with high-visibility amber accents, tuned for long study sessions on road-signage material.",
+    "es": "Tema oscuro de bajo deslumbramiento con acentos ámbar de alta visibilidad, pensado para sesiones largas de estudio de señalización."
+  },
+  "preview": { "bg": "#101418", "primary": "#f0a500", "accent": "#2b2213" },
+  "stylesheet": "dark-driving.css"
+}

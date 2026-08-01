@@ -1,0 +1,133 @@
+{
+  "specVersion": 1,
+  "id": "driving-b",
+  "title": {
+    "en": "Driving Licence B — Full Course",
+    "es": "Permiso de conducir B — Curso completo"
+  },
+  "description": {
+    "en": "Twelve units covering signage, priority rules, safety and the geopolitical context of road regulation, mixing readings and assessed quizzes.",
+    "es": "Doce unidades sobre señalización, prioridad, seguridad y el contexto geopolítico de la regulación vial, combinando lecturas y cuestionarios evaluados."
+  },
+  "category": "driving",
+  "image": "rsc/cover.jpg",
+  "tags": ["driving", "licence-b", "road-safety"],
+  "i18n": { "defaultLocale": "en", "locales": ["en", "es"] },
+  "monetization": { "model": "free" },
+  "units": [
+    {
+      "id": "u01",
+      "type": "text",
+      "order": 1,
+      "title": { "en": "How to use this course", "es": "Cómo usar este curso" },
+      "content": {
+        "en": "# Welcome\n\nEach unit alternates a short reading with a quiz. Complete the units in order: later units assume the vocabulary introduced earlier.",
+        "es": "# Bienvenido\n\nCada unidad alterna una lectura breve con un cuestionario. Complétalas en orden: las últimas dan por conocido el vocabulario de las primeras."
+      }
+    },
+    {
+      "id": "u02",
+      "type": "text",
+      "order": 2,
+      "title": { "en": "Signage families", "es": "Familias de señales" },
+      "content": {
+        "en": "# Signage families\n\nSigns fall into three families: **warning** (triangular), **prohibition/obligation** (circular) and **information** (rectangular). Shape carries meaning before colour does.",
+        "es": "# Familias de señales\n\nLas señales se agrupan en tres familias: **advertencia** (triangular), **prohibición/obligación** (circular) e **información** (rectangular). La forma comunica antes que el color."
+      }
+    },
+    {
+      "id": "u03",
+      "type": "text",
+      "order": 3,
+      "title": { "en": "Priority at intersections", "es": "Prioridad en intersecciones" },
+      "content": {
+        "en": "# Priority\n\nWhen no sign or marking applies, priority goes to the vehicle coming from the right. Signs and traffic officers always override the general rule.",
+        "es": "# Prioridad\n\nSi no hay señal ni marca vial aplicable, la prioridad es del vehículo que llega por la derecha. Las señales y los agentes prevalecen siempre sobre la regla general."
+      }
+    },
+    {
+      "id": "u04",
+      "type": "video",
+      "order": 4,
+      "title": { "en": "Roundabouts in practice", "es": "Rotondas en la práctica" },
+      "videoUrl": "https://www.youtube.com/watch?v=QpcUf7Jgxgw"
+    },
+    {
+      "id": "u05",
+      "type": "text",
+      "order": 5,
+      "title": { "en": "Speed and stopping distance", "es": "Velocidad y distancia de frenado" },
+      "content": {
+        "en": "# Stopping distance\n\nStopping distance is reaction distance plus braking distance. Braking distance grows with the **square** of speed: doubling speed roughly quadruples it.",
+        "es": "# Distancia de frenado\n\nLa distancia de detención es la de reacción más la de frenado. Esta última crece con el **cuadrado** de la velocidad: al doblar la velocidad se cuadruplica aproximadamente."
+      }
+    },
+    {
+      "id": "u06",
+      "type": "text",
+      "order": 6,
+      "title": { "en": "Alcohol, drugs and fatigue", "es": "Alcohol, drogas y fatiga" },
+      "content": {
+        "en": "# Impairment\n\nAlcohol degrades judgement before it degrades coordination, which is why self-assessment is unreliable. Fatigue produces comparable reaction delays.",
+        "es": "# Deterioro de la capacidad\n\nEl alcohol degrada el juicio antes que la coordinación, por eso la autoevaluación no es fiable. La fatiga produce retrasos de reacción comparables."
+      }
+    },
+    {
+      "id": "u07",
+      "type": "text",
+      "order": 7,
+      "title": { "en": "Vulnerable road users", "es": "Usuarios vulnerables de la vía" },
+      "content": {
+        "en": "# Vulnerable users\n\nPedestrians, cyclists and riders lack a protective shell. Overtaking a cyclist requires a lateral clearance of at least 1.5 m and, where needed, crossing a solid line is permitted.",
+        "es": "# Usuarios vulnerables\n\nPeatones, ciclistas y motoristas carecen de carrocería protectora. Adelantar a un ciclista exige una separación lateral mínima de 1,5 m y, si es necesario, se permite pisar la línea continua."
+      }
+    },
+    {
+      "id": "u08",
+      "type": "text",
+      "order": 8,
+      "title": { "en": "Documentation and insurance", "es": "Documentación y seguro" },
+      "content": {
+        "en": "# Documentation\n\nDriving licence, vehicle registration, roadworthiness certificate and compulsory third-party insurance must all be valid and available on request.",
+        "es": "# Documentación\n\nPermiso de conducir, permiso de circulación, ficha técnica/ITV y seguro obligatorio deben estar vigentes y disponibles si se requieren."
+      }
+    },
+    {
+      "id": "u09",
+      "type": "text",
+      "order": 9,
+      "title": { "en": "Accidents: what to do first", "es": "Accidentes: qué hacer primero" },
+      "content": {
+        "en": "# PAS protocol\n\n**Protect** the scene, **Alert** the emergency services, **Save** — assist the injured without moving them unless there is imminent danger.",
+        "es": "# Protocolo PAS\n\n**Proteger** el lugar, **Avisar** a los servicios de emergencia y **Socorrer**: asistir a los heridos sin moverlos salvo peligro inminente."
+      }
+    },
+    {
+      "id": "u10",
+      "type": "text",
+      "order": 10,
+      "title": { "en": "Cross-border driving", "es": "Conducción transfronteriza" },
+      "content": {
+        "en": "# Driving abroad\n\nLicence recognition, insurance validity and speed limits change at the border. Inside Schengen the absence of border checks does not harmonise traffic law.",
+        "es": "# Conducir en el extranjero\n\nEl reconocimiento del permiso, la validez del seguro y los límites de velocidad cambian al cruzar la frontera. Dentro de Schengen, la ausencia de controles no armoniza la normativa de tráfico."
+      }
+    },
+    {
+      "id": "u11",
+      "type": "quiz",
+      "order": 11,
+      "title": { "en": "Assessment: global context", "es": "Evaluación: contexto global" },
+      "quizId": "@ameksike/global"
+    },
+    {
+      "id": "u12",
+      "type": "text",
+      "order": 12,
+      "title": { "en": "Next steps", "es": "Próximos pasos" },
+      "content": {
+        "en": "# Next steps\n\nRe-run the assessment in exam mode until you consistently clear the pass mark, then review your weak areas by topic.",
+        "es": "# Próximos pasos\n\nRepite la evaluación en modo examen hasta superar la nota de corte con regularidad y revisa después tus áreas débiles por tema."
+      }
+    }
+  ]
+}

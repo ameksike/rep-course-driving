@@ -1,80 +1,292 @@
 {
-  "title": "Demo Multimedia — Imagen, Video y Audio",
-  "description": "Quiz de ejemplo que pone en práctica el soporte multimedia por pregunta: imágenes, video, audio, enlaces de YouTube (video y modo podcast) y el array media[] con recursos remotos y locales.",
-  "category": "Test",
-  "image": "https://picsum.photos/seed/media-showcase/800/400",
-  "timeless": true,
+  "title": "Geopolítica global",
+  "description": "Organizaciones internacionales, tratados, puntos de estrangulamiento estratégicos y conceptos fundamentales de la geopolítica contemporánea.",
+  "category": "politics",
   "questions": [
     {
-      "id": "1",
-      "text": "Esta pregunta incluye una IMAGEN remota. ¿Qué campo se usa para adjuntar una imagen a la pregunta?",
+      "id": "q01",
+      "text": "¿Cuántos miembros permanentes tiene el Consejo de Seguridad de las Naciones Unidas?",
       "type": "single",
-      "image": "https://picsum.photos/seed/question-image/600/360",
-      "topics": ["media", "image"],
-      "explanation": "<p>El campo <strong>image</strong> acepta una ruta local (<code>rsc/…</code>) o una URL remota. Aquí se usa una imagen remota que el backend deja pasar sin reescribir.</p>",
+      "topics": ["united-nations", "institutions"],
+      "explanation": "<p>El Consejo de Seguridad tiene <strong>cinco miembros permanentes</strong> (China, Francia, Rusia, el Reino Unido y Estados Unidos), cada uno con derecho de veto, más diez miembros no permanentes elegidos por dos años.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "El campo image", "value": 1, "feedback": "Correcto: el campo image adjunta la imagen." },
-        { "id": "b", "type": "text", "content": "El campo picture", "value": 0, "feedback": "Incorrecto: no existe un campo picture." },
-        { "id": "c", "type": "text", "content": "El campo photo", "value": 0, "feedback": "Incorrecto: no existe un campo photo." }
+        { "id": "a", "type": "text", "content": "Cinco", "value": 1, "feedback": "Correcto: los P5 — China, Francia, Rusia, Reino Unido y Estados Unidos." },
+        { "id": "b", "type": "text", "content": "Diez", "value": 0, "feedback": "Incorrecto: diez es el número de miembros no permanentes." },
+        { "id": "c", "type": "text", "content": "Quince", "value": 0, "feedback": "Incorrecto: quince es el total de miembros del Consejo." },
+        { "id": "d", "type": "text", "content": "Siete", "value": 0, "feedback": "Incorrecto." }
       ]
     },
     {
-      "id": "2",
-      "text": "Esta pregunta incrusta un VIDEO de YouTube. ¿Cómo se referencia un video de YouTube?",
+      "id": "q02",
+      "text": "¿Qué artículo del Tratado del Atlántico Norte establece la defensa colectiva?",
+      "type": "single",
+      "topics": ["nato", "security", "treaties"],
+      "explanation": "<p>El <strong>artículo 5</strong> establece que un ataque armado contra un miembro se considera un ataque contra todos. Se ha invocado una sola vez, tras los atentados del 11 de septiembre de 2001.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "El artículo 5", "value": 1, "feedback": "Correcto: defensa colectiva." },
+        { "id": "b", "type": "text", "content": "El artículo 4", "value": 0, "feedback": "Incorrecto: el artículo 4 prevé consultas cuando un miembro se siente amenazado." },
+        { "id": "c", "type": "text", "content": "El artículo 1", "value": 0, "feedback": "Incorrecto: el artículo 1 trata de la solución pacífica de controversias." },
+        { "id": "d", "type": "text", "content": "El artículo 10", "value": 0, "feedback": "Incorrecto: el artículo 10 regula la ampliación." }
+      ]
+    },
+    {
+      "id": "q03",
+      "text": "¿Cuáles de los siguientes son miembros fundadores del grupo BRICS?",
       "type": "multiple",
-      "video": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
-      "topics": ["media", "video", "youtube"],
-      "references": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
-      "explanation": "<p>El campo <strong>video</strong> acepta un archivo (local/remoto) o un enlace de YouTube (<code>watch</code>, <code>youtu.be</code> o <code>embed</code>), que se renderiza como reproductor incrustado.</p>",
+      "topics": ["brics", "emerging-powers"],
+      "explanation": "<p>BRIC se formó con <strong>Brasil, Rusia, India y China</strong> en 2009; Sudáfrica se incorporó en 2010 y convirtió el acrónimo en BRICS. Ampliaciones posteriores sumaron más miembros.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Con una URL https://www.youtube.com/watch?v=…", "value": 1, "feedback": "Correcto." },
-        { "id": "b", "type": "text", "content": "Con una URL https://youtu.be/…", "value": 1, "feedback": "Correcto: el formato corto también es válido." },
-        { "id": "c", "type": "text", "content": "Solo subiendo el .mp4 al servidor", "value": 0, "feedback": "Incorrecto: también se admiten enlaces remotos y de YouTube." }
+        { "id": "a", "type": "text", "content": "Brasil", "value": 1, "feedback": "Correcto: la B de BRIC." },
+        { "id": "b", "type": "text", "content": "India", "value": 1, "feedback": "Correcto: la I de BRIC." },
+        { "id": "c", "type": "text", "content": "México", "value": 0, "feedback": "Incorrecto: México nunca ha sido miembro de los BRICS." },
+        { "id": "d", "type": "text", "content": "China", "value": 1, "feedback": "Correcto: la C de BRIC." }
       ]
     },
     {
-      "id": "3",
-      "text": "Esta pregunta usa AUDIO en modo podcast a partir de un enlace de YouTube. ¿Cómo se comporta?",
+      "id": "q04",
+      "text": "¿Por qué es geopolíticamente relevante el estrecho de Ormuz?",
       "type": "single",
-      "audio": "https://www.youtube.com/watch?v=QpcUf7Jgxgw",
-      "topics": ["media", "audio", "podcast"],
-      "explanation": "<p>Cuando un enlace de YouTube se usa en el campo <strong>audio</strong>, se muestra un reproductor compacto (barra con auriculares y un botón para reproducir) en lugar del video a pantalla completa.</p>",
+      "topics": ["chokepoints", "energy"],
+      "explanation": "<p>Es el <strong>punto de estrangulamiento petrolero</strong> más importante del mundo: por él transita en torno a una quinta parte del consumo mundial de petróleo, de modo que cualquier interrupción se traduce de inmediato en precios globales.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Se muestra un reproductor compacto tipo podcast", "value": 1, "feedback": "Correcto." },
-        { "id": "b", "type": "text", "content": "Se descarga el audio automáticamente", "value": 0, "feedback": "Incorrecto: no hay descarga automática." },
-        { "id": "c", "type": "text", "content": "No se muestra nada", "value": 0, "feedback": "Incorrecto." }
+        { "id": "a", "type": "text", "content": "Es el principal paso marítimo de las exportaciones de petróleo del Golfo Pérsico", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Conecta el Atlántico con el Pacífico", "value": 0, "feedback": "Incorrecto: eso describe el canal de Panamá." },
+        { "id": "c", "type": "text", "content": "Es la ruta de contenedores más transitada del mundo", "value": 0, "feedback": "Incorrecto: eso se acerca más al estrecho de Malaca." },
+        { "id": "d", "type": "text", "content": "Es una vía interior de un solo Estado", "value": 0, "feedback": "Incorrecto: limita con Irán, Omán y los Emiratos Árabes Unidos." }
       ]
     },
     {
-      "id": "4",
-      "text": "Esta pregunta combina VARIOS recursos con el array media[]. Marca TODas las afirmaciones correctas sobre media[].",
-      "type": "all",
-      "topics": ["media", "media-array"],
-      "media": [
-        { "type": "image", "url": "https://picsum.photos/seed/media-array/600/300", "label": "Imagen del array media[]" },
-        { "type": "audio", "url": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-2.mp3", "label": "Audio remoto (mp3)" },
-        { "type": "video", "url": "https://www.youtube.com/watch?v=QpcUf7Jgxgw", "audioOnly": true, "label": "Escuchar (podcast)" }
-      ],
-      "explanation": "<p>El array <strong>media[]</strong> permite adjuntar varios recursos ordenados, cada uno con <code>type</code>, <code>url</code>, un <code>label</code> opcional y <code>audioOnly</code> para el modo podcast de YouTube.</p>",
-      "answers": [
-        { "id": "a", "type": "text", "content": "Permite varios recursos por pregunta", "value": 1, "feedback": "Correcto." },
-        { "id": "b", "type": "text", "content": "Admite recursos locales y remotos", "value": 1, "feedback": "Correcto." },
-        { "id": "c", "type": "text", "content": "Cada item puede llevar un label", "value": 1, "feedback": "Correcto." },
-        { "id": "d", "type": "text", "content": "Solo admite imágenes", "value": 0, "feedback": "Incorrecto: admite image, video y audio." }
-      ]
-    },
-    {
-      "id": "5",
-      "text": "Esta pregunta usa un ARCHIVO de AUDIO remoto (mp3) y demuestra que todo lo anterior sigue funcionando. ¿Qué se conserva?",
+      "id": "q05",
+      "text": "¿Qué institución actúa como prestamista de última instancia para Estados con crisis de balanza de pagos?",
       "type": "single",
-      "audio": "https://www.soundhelix.com/examples/mp3/SoundHelix-Song-1.mp3",
-      "topics": ["media", "audio", "compatibilidad"],
-      "references": "https://www.soundhelix.com",
-      "explanation": "<p>Un archivo de audio remoto se renderiza con un reproductor <code>&lt;audio&gt;</code> nativo. Toda la funcionalidad previa (explicaciones, referencias, feedback, topics) sigue disponible.</p>",
+      "topics": ["institutions", "economy"],
+      "explanation": "<p>El <strong>Fondo Monetario Internacional</strong> otorga financiación condicionada a los miembros con problemas de balanza de pagos. El Banco Mundial, en cambio, financia proyectos de desarrollo.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Toda la funcionalidad previa del quiz", "value": 1, "feedback": "Correcto: el soporte multimedia es aditivo y retrocompatible." },
-        { "id": "b", "type": "text", "content": "Nada, reemplaza al resto", "value": 0, "feedback": "Incorrecto." },
-        { "id": "c", "type": "text", "content": "Solo el texto de la pregunta", "value": 0, "feedback": "Incorrecto." }
+        { "id": "a", "type": "text", "content": "El Fondo Monetario Internacional (FMI)", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La Organización Mundial del Comercio (OMC)", "value": 0, "feedback": "Incorrecto: la OMC regula el comercio, no presta dinero." },
+        { "id": "c", "type": "text", "content": "El Banco Mundial", "value": 0, "feedback": "Incorrecto: el Banco Mundial financia desarrollo, no crisis de liquidez." },
+        { "id": "d", "type": "text", "content": "La OCDE", "value": 0, "feedback": "Incorrecto: la OCDE es un foro de políticas, no un prestamista." }
+      ]
+    },
+    {
+      "id": "q06",
+      "text": "En geopolítica, ¿qué significa «poder blando» (soft power)?",
+      "type": "single",
+      "topics": ["concepts", "theory"],
+      "explanation": "<p>Acuñado por Joseph Nye, el <strong>poder blando</strong> es la capacidad de obtener los resultados deseados mediante la atracción y la persuasión —cultura, valores, diplomacia— en lugar de la coerción o el pago.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La capacidad de influir mediante la atracción y la persuasión en vez de la coerción", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "El uso de sanciones económicas", "value": 0, "feedback": "Incorrecto: las sanciones son un instrumento coercitivo, de poder duro." },
+        { "id": "c", "type": "text", "content": "El tamaño de las fuerzas armadas convencionales de un Estado", "value": 0, "feedback": "Incorrecto: eso es poder duro." },
+        { "id": "d", "type": "text", "content": "El control de recursos naturales estratégicos", "value": 0, "feedback": "Incorrecto: es una forma de poder estructural o duro." }
+      ]
+    },
+    {
+      "id": "q07",
+      "text": "¿Qué tratado se considera el origen del sistema moderno de Estados soberanos?",
+      "type": "single",
+      "topics": ["history", "sovereignty", "treaties"],
+      "explanation": "<p>La <strong>Paz de Westfalia (1648)</strong> puso fin a la Guerra de los Treinta Años y consolidó los principios de soberanía territorial y no injerencia; de ahí la expresión «sistema westfaliano».</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La Paz de Westfalia (1648)", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "El Tratado de Versalles (1919)", "value": 0, "feedback": "Incorrecto: Versalles cerró la Primera Guerra Mundial." },
+        { "id": "c", "type": "text", "content": "El Congreso de Viena (1815)", "value": 0, "feedback": "Incorrecto: Viena reorganizó Europa tras Napoleón." },
+        { "id": "d", "type": "text", "content": "La Carta de la ONU (1945)", "value": 0, "feedback": "Incorrecto: la Carta codificó un sistema de Estados que ya existía." }
+      ]
+    },
+    {
+      "id": "q08",
+      "text": "¿Qué países integran el G7?",
+      "type": "multiple",
+      "topics": ["g7", "institutions"],
+      "explanation": "<p>El G7 lo forman Alemania, Canadá, Estados Unidos, Francia, Italia, Japón y el Reino Unido. La Unión Europea participa pero no cuenta como miembro.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Japón", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Canadá", "value": 1, "feedback": "Correcto." },
+        { "id": "c", "type": "text", "content": "Rusia", "value": 0, "feedback": "Incorrecto: Rusia fue suspendida del entonces G8 en 2014." },
+        { "id": "d", "type": "text", "content": "Italia", "value": 1, "feedback": "Correcto." }
+      ]
+    },
+    {
+      "id": "q09",
+      "text": "¿Cuál es la función principal de la Organización Mundial del Comercio?",
+      "type": "single",
+      "topics": ["trade", "institutions"],
+      "explanation": "<p>La OMC administra los acuerdos comerciales multilaterales y ofrece un mecanismo de <strong>solución de diferencias</strong> entre sus miembros. No fija aranceles de forma unilateral.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Administrar las reglas del comercio y resolver las diferencias entre miembros", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Fijar un arancel exterior común para todos los países", "value": 0, "feedback": "Incorrecto: eso es propio de una unión aduanera, no una competencia de la OMC." },
+        { "id": "c", "type": "text", "content": "Prestar dinero a los países en déficit", "value": 0, "feedback": "Incorrecto: eso corresponde al FMI." },
+        { "id": "d", "type": "text", "content": "Fijar los precios mundiales de las materias primas", "value": 0, "feedback": "Incorrecto: ningún órgano de la OMC fija precios." }
+      ]
+    },
+    {
+      "id": "q10",
+      "text": "¿Qué describe la «trampa de Tucídides»?",
+      "type": "single",
+      "topics": ["theory", "concepts"],
+      "explanation": "<p>Popularizada por Graham Allison, describe el <strong>riesgo estructural de guerra</strong> cuando una potencia emergente amenaza con desplazar a una establecida, como Atenas respecto de Esparta.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La tendencia al conflicto cuando una potencia emergente desafía a una establecida", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La parálisis de una organización internacional por el veto", "value": 0, "feedback": "Incorrecto." },
+        { "id": "c", "type": "text", "content": "La dependencia de una economía de una sola materia prima de exportación", "value": 0, "feedback": "Incorrecto: eso se acerca a la «maldición de los recursos»." },
+        { "id": "d", "type": "text", "content": "La imposibilidad de hacer cumplir el derecho internacional sin un gobierno mundial", "value": 0, "feedback": "Incorrecto: eso es el problema de la anarquía del sistema internacional." }
+      ]
+    },
+    {
+      "id": "q11",
+      "text": "¿Cuáles de los siguientes son puntos de estrangulamiento marítimos estratégicos?",
+      "type": "multiple",
+      "topics": ["chokepoints", "geography"],
+      "explanation": "<p>Malaca, Bab el-Mandeb y el Bósforo concentran volúmenes enormes de comercio o energía en pasos estrechos, lo que los convierte en chokepoints clásicos.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "El estrecho de Malaca", "value": 1, "feedback": "Correcto: la principal ruta de contenedores y energía entre Asia y Europa." },
+        { "id": "b", "type": "text", "content": "Bab el-Mandeb", "value": 1, "feedback": "Correcto: la puerta del mar Rojo y del canal de Suez." },
+        { "id": "c", "type": "text", "content": "El lago Baikal", "value": 0, "feedback": "Incorrecto: es un lago interior, no una ruta de tránsito." },
+        { "id": "d", "type": "text", "content": "El Bósforo", "value": 1, "feedback": "Correcto: la única salida del mar Negro." }
+      ]
+    },
+    {
+      "id": "q12",
+      "text": "¿Qué distingue una zona de libre comercio de una unión aduanera?",
+      "type": "single",
+      "topics": ["trade", "integration"],
+      "explanation": "<p>Una zona de libre comercio elimina los aranceles internos, pero cada miembro conserva su arancel exterior. La <strong>unión aduanera</strong> añade un <strong>arancel exterior común</strong>.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La unión aduanera aplica un arancel exterior común; la zona de libre comercio no", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La zona de libre comercio exige una moneda única", "value": 0, "feedback": "Incorrecto: la moneda única corresponde a una unión monetaria." },
+        { "id": "c", "type": "text", "content": "La unión aduanera permite la libre circulación de trabajadores", "value": 0, "feedback": "Incorrecto: eso es un mercado común." },
+        { "id": "d", "type": "text", "content": "No hay diferencia práctica", "value": 0, "feedback": "Incorrecto: la diferencia es el arancel exterior." }
+      ]
+    },
+    {
+      "id": "q13",
+      "text": "¿Cuánto dura el mandato de un miembro no permanente del Consejo de Seguridad de la ONU?",
+      "type": "single",
+      "topics": ["united-nations", "institutions"],
+      "explanation": "<p>Los elige la Asamblea General por <strong>dos años</strong>, sin reelección inmediata y siguiendo una distribución regional.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Dos años", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Un año", "value": 0, "feedback": "Incorrecto." },
+        { "id": "c", "type": "text", "content": "Cinco años", "value": 0, "feedback": "Incorrecto." },
+        { "id": "d", "type": "text", "content": "Indefinido", "value": 0, "feedback": "Incorrecto: solo los P5 tienen asiento permanente." }
+      ]
+    },
+    {
+      "id": "q14",
+      "text": "En la geopolítica clásica, ¿a qué llamaba Halford Mackinder el «Heartland»?",
+      "type": "single",
+      "topics": ["theory", "history"],
+      "explanation": "<p>Mackinder identificó el interior de Eurasia como el <strong>pivote de la historia mundial</strong>: quien controla el Heartland domina la Isla Mundial y, con ella, el mundo.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La masa continental central de Eurasia, inaccesible al poder marítimo", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La franja costera de Asia", "value": 0, "feedback": "Incorrecto: eso es el «Rimland» de Spykman." },
+        { "id": "c", "type": "text", "content": "El Atlántico Norte", "value": 0, "feedback": "Incorrecto." },
+        { "id": "d", "type": "text", "content": "El África subsahariana", "value": 0, "feedback": "Incorrecto." }
+      ]
+    },
+    {
+      "id": "q15",
+      "text": "¿Cuáles de estos son órganos principales de las Naciones Unidas?",
+      "type": "multiple",
+      "topics": ["united-nations", "institutions"],
+      "explanation": "<p>La Carta establece seis órganos principales, entre ellos la Asamblea General, el Consejo de Seguridad y la Corte Internacional de Justicia. La OTAN es una alianza completamente aparte.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "La Asamblea General", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La Corte Internacional de Justicia", "value": 1, "feedback": "Correcto: es el órgano judicial principal de la ONU." },
+        { "id": "c", "type": "text", "content": "La OTAN", "value": 0, "feedback": "Incorrecto: la OTAN es una alianza militar ajena al sistema de la ONU." },
+        { "id": "d", "type": "text", "content": "La Secretaría", "value": 1, "feedback": "Correcto." }
+      ]
+    },
+    {
+      "id": "q16",
+      "text": "¿Cuál es la finalidad del espacio Schengen?",
+      "type": "single",
+      "topics": ["europe", "integration"],
+      "explanation": "<p>Schengen suprime los <strong>controles en las fronteras interiores</strong> entre los Estados participantes y traslada los controles a la frontera exterior común. No equivale ni a la zona euro ni a la propia UE.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Suprimir los controles en las fronteras interiores entre los Estados participantes", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Establecer una moneda única", "value": 0, "feedback": "Incorrecto: eso es la zona euro." },
+        { "id": "c", "type": "text", "content": "Coordinar la defensa de la Unión Europea", "value": 0, "feedback": "Incorrecto: la defensa se gestiona por otros marcos." },
+        { "id": "d", "type": "text", "content": "Armonizar el impuesto sobre la renta", "value": 0, "feedback": "Incorrecto: la fiscalidad directa sigue siendo nacional." }
+      ]
+    },
+    {
+      "id": "q17",
+      "text": "¿Qué es un «Estado fallido»?",
+      "type": "single",
+      "topics": ["concepts", "security"],
+      "explanation": "<p>Un Estado cuyas instituciones han perdido el monopolio efectivo de la fuerza legítima y la capacidad de prestar bienes públicos básicos en su territorio.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Un Estado que ha perdido el control efectivo de su territorio y la capacidad de prestar servicios básicos", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Un Estado que ha impagado su deuda soberana", "value": 0, "feedback": "Incorrecto: el impago es un hecho económico, no una pérdida de estatalidad." },
+        { "id": "c", "type": "text", "content": "Un Estado no reconocido por las Naciones Unidas", "value": 0, "feedback": "Incorrecto: eso describe el reconocimiento limitado, un problema distinto." },
+        { "id": "d", "type": "text", "content": "Un Estado sin fuerzas armadas", "value": 0, "feedback": "Incorrecto: varios Estados estables carecen de ejército." }
+      ]
+    },
+    {
+      "id": "q18",
+      "text": "¿Qué protege el principio de «no devolución» (non-refoulement)?",
+      "type": "single",
+      "topics": ["international-law", "human-rights"],
+      "explanation": "<p>Recogido en la Convención sobre el Estatuto de los Refugiados de 1951, prohíbe devolver a una persona a un territorio donde su vida o su libertad corran peligro.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Prohíbe devolver a una persona a un país donde sufriría persecución", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Garantiza el derecho a adquirir cualquier nacionalidad", "value": 0, "feedback": "Incorrecto." },
+        { "id": "c", "type": "text", "content": "Protege la inmunidad diplomática", "value": 0, "feedback": "Incorrecto: eso proviene de la Convención de Viena." },
+        { "id": "d", "type": "text", "content": "Prohíbe la expulsión de inversores extranjeros", "value": 0, "feedback": "Incorrecto." }
+      ]
+    },
+    {
+      "id": "q19",
+      "text": "¿Qué afirmaciones sobre el veto del Consejo de Seguridad son correctas?",
+      "type": "multiple",
+      "topics": ["united-nations", "institutions"],
+      "explanation": "<p>Solo lo tienen los cinco miembros permanentes y se aplica a las resoluciones sustantivas, no a las de procedimiento. Una abstención no equivale a un veto.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Solo lo tienen los cinco miembros permanentes", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "La abstención de un miembro permanente bloquea la resolución", "value": 0, "feedback": "Incorrecto: en la práctica la abstención no impide la adopción." },
+        { "id": "c", "type": "text", "content": "No se aplica a las cuestiones de procedimiento", "value": 1, "feedback": "Correcto." },
+        { "id": "d", "type": "text", "content": "La Asamblea General puede anularlo directamente", "value": 0, "feedback": "Incorrecto: la Asamblea solo puede emitir recomendaciones no vinculantes." }
+      ]
+    },
+    {
+      "id": "q20",
+      "text": "¿Qué es una Zona Económica Exclusiva (ZEE) según el Derecho del Mar?",
+      "type": "single",
+      "topics": ["international-law", "maritime"],
+      "explanation": "<p>La CONVEMAR reconoce al Estado ribereño derechos soberanos sobre los recursos de la columna de agua y del lecho marino hasta <strong>200 millas náuticas</strong>, sin otorgarle soberanía territorial plena.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Una franja de hasta 200 millas náuticas donde el Estado ribereño tiene derechos soberanos sobre los recursos", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Una franja de 12 millas de soberanía territorial plena", "value": 0, "feedback": "Incorrecto: ese es el mar territorial." },
+        { "id": "c", "type": "text", "content": "Aguas internacionales abiertas a todos", "value": 0, "feedback": "Incorrecto: eso es alta mar." },
+        { "id": "d", "type": "text", "content": "Una zona marítima desmilitarizada", "value": 0, "feedback": "Incorrecto: una ZEE no es desmilitarizada por definición." }
+      ]
+    },
+    {
+      "id": "q21",
+      "text": "¿Qué significa «multipolaridad» en el sistema internacional?",
+      "type": "single",
+      "topics": ["theory", "concepts"],
+      "explanation": "<p>Una distribución de poder en la que <strong>tres o más</strong> centros tienen capacidades comparables, frente a la bipolaridad (dos) o la unipolaridad (uno).</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Tres o más centros de poder con capacidades comparables", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "El dominio de una única superpotencia", "value": 0, "feedback": "Incorrecto: eso es unipolaridad." },
+        { "id": "c", "type": "text", "content": "La ausencia de Estados en el sistema", "value": 0, "feedback": "Incorrecto." },
+        { "id": "d", "type": "text", "content": "La división del mundo en dos bloques", "value": 0, "feedback": "Incorrecto: eso es bipolaridad." }
+      ]
+    },
+    {
+      "id": "q22",
+      "text": "¿Qué medidas se consideran habitualmente instrumentos de poder económico exterior?",
+      "type": "multiple",
+      "topics": ["economy", "security"],
+      "explanation": "<p>Las sanciones, los controles a la exportación y los aranceles son instrumentos económicos al servicio de objetivos de política exterior. Invocar la defensa colectiva es un instrumento político-militar.</p>",
+      "answers": [
+        { "id": "a", "type": "text", "content": "Las sanciones financieras", "value": 1, "feedback": "Correcto." },
+        { "id": "b", "type": "text", "content": "Los controles a la exportación de tecnología sensible", "value": 1, "feedback": "Correcto." },
+        { "id": "c", "type": "text", "content": "Invocar la defensa colectiva", "value": 0, "feedback": "Incorrecto: es un instrumento político-militar." },
+        { "id": "d", "type": "text", "content": "Los aranceles punitivos", "value": 1, "feedback": "Correcto." }
       ]
     }
   ]

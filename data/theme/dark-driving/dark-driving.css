@@ -1,0 +1,26 @@
+[data-theme="dark-driving"] {
+  --background: 210 20% 8%;
+  --foreground: 40 18% 92%;
+  --card: 210 18% 12%;
+  --card-foreground: 40 18% 92%;
+  --popover: 210 16% 18%;
+  --popover-foreground: 40 18% 95%;
+  --primary: 40 100% 47%;
+  --primary-foreground: 210 30% 10%;
+  --secondary: 210 16% 18%;
+  --secondary-foreground: 40 16% 85%;
+  --muted: 210 14% 15%;
+  --muted-foreground: 210 10% 60%;
+  --accent: 36 42% 18%;
+  --accent-foreground: 40 90% 70%;
+  --destructive: 0 65% 50%;
+  --destructive-foreground: 0 0% 100%;
+  --success: 142 55% 42%;
+  --success-foreground: 0 0% 100%;
+  --warning: 38 80% 50%;
+  --warning-foreground: 210 30% 10%;
+  --border: 210 16% 20%;
+  --input: 210 16% 18%;
+  --ring: 40 100% 47%;
+  --radius: 0.625rem;
+}

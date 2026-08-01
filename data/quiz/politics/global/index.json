@@ -1,15 +1,15 @@
 {
-  "limit": 5,
-  "quota": 3,
-  "time": 0,
-  "timeless": true,
+  "limit": 10,
+  "quota": 7,
+  "time": 15,
+  "timeless": false,
   "mode": [
     "exam",
     "practice",
     "training"
   ],
   "language": [
-    "es",
-    "en"
+    "en",
+    "es"
   ]
 }

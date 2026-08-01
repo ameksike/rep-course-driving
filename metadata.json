@@ -1,13 +1,29 @@
 {
     "name": "My Project",
-    "version": "1.0.0",
     "description": "This is a sample project metadata file.",
-    "author": "Your Name",
     "repository": {
         "type": "git",
         "branch": "main",
         "url": "https://github.com/ameksike/rep-course-driving.git"
     },
-    "license": "MIT",
-    "source": "data"
+    "quizzes": [
+        {
+            "title": "Global Geopolitics",
+            "path": "data/quiz/politics/global",
+            "version": "1.0.0",
+            "description": "A quiz on global geopolitics.",
+            "author": "Quiz Author",
+            "license": "MIT"
+        }
+    ],
+    "courses": [
+        {
+            "title": "Driving Course",
+            "path": "data/course/driving",
+            "version": "1.0.0",
+            "description": "A comprehensive driving course.",
+            "author": "Course Author",
+            "license": "MIT"
+        }
+    ]
 }

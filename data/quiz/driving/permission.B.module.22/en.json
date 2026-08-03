@@ -1,5 +1,5 @@
 {
-  "title": "Driving Licence A - Module 22",
+  "title": "Driving Licence B - Module 22",
   "description": "Covers the effects of narcotic analgesics on driving, braking on snow-covered roads, emergency services (112), parking rules at urban intersections, and reversible lane signs.",
   "category": "Driving",
   "image": "rsc/01.png",
@@ -471,7 +471,7 @@
         {
           "id": "a",
           "type": "text",
-          "content": "The driving licence and the driving permit.",
+          "content": "The Driving Licence Bnd the driving permit.",
           "value": 0,
           "feedback": ""
         },

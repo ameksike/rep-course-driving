@@ -1,5 +1,5 @@
 {
-  "title": "Driving Licence A - Module 10",
+  "title": "Driving Licence B - Module 10",
   "description": "Covers special road markings (yellow zigzag), the effects of poor damping on bends, driver hand signals, tractor use of the hard shoulder, reversible lanes, and the vehicle classification by driving licence category.",
   "category": "Driving",
   "image": "rsc/01.png",
@@ -321,7 +321,7 @@
     },
     {
       "id": "10",
-      "text": "Does a category A1 driving licence authorise the holder to ride motorcycles with a sidecar?",
+      "text": "Does a category A1 Driving Licence Buthorise the holder to ride motorcycles with a sidecar?",
       "type": "single",
       "explanation": "<div><div><p><strong>A1</strong></p> <p>Minimum age 16.</p> <p>Authorises riding motorcycles (including with sidecar) with:</p> <ul> <li>A maximum cylinder capacity of 125 cc.</li> </ul> <ul> <li>A maximum power output of 11 kW = 14.96 bhp.</li> </ul> <ul> <li>A maximum power-to-weight ratio of 0.1 kW/kg.</li> </ul> <p>Also authorises riding:</p> <ul> <li>Motor tricycles whose maximum power output does not exceed 15 kW (20.4 bhp).</li> </ul> <ul> <li>Those vehicles authorised by the AM licence and the LCM licence.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.2 (6-1.2)</div><p></p></div>",
       "topics": [

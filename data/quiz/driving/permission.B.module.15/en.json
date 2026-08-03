@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 15",
+  "description": "Covers the principles of defensive driving, mandatory safety distances as indicated by signs, the effects of medicines before driving, returning to the lane after overtaking, and the most common accident types on interurban roads.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "The principles of defensive driving are...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Defensive driving</strong> is an <strong>attitude</strong> towards driving whose purpose is to allow the driver to travel in a safer way, gathering all the necessary <strong>information</strong> from the environment and thus <strong>being prepared to react</strong> quickly to any unforeseen event.</p> <p>These techniques are based on these <strong>three principles...</strong></p> <ul> <li><strong>Vision;</strong><strong>&nbsp;</strong>by directing your gaze you can obtain the information you need.<strong> </strong></li> </ul> <ul> <li><strong>Anticipation;</strong><strong>&nbsp;</strong>this way you will have enough time to react. <strong> </strong></li> </ul> <ul> <li><strong>Space;</strong><strong>&nbsp;</strong>appropriate safety distances must be maintained both in front, behind and to the sides. <strong> </strong></li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1 (10-1)</div><p></p></div>",
+      "topics": [
+        "TC 10-1 (10-1) CP:320098"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "speed, distrust and space.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "vision, anticipation and space.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "acceleration, anticipation and distrust.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1"
+    },
+    {
+      "id": "02",
+      "text": "From the sign in the photograph, what is the minimum safety distance that must be maintained with a motorcycle?",
+      "type": "single",
+      "explanation": "<div><div><p>It will be sufficient to maintain a <strong>distance to avoid a collision</strong>:</p> <ul> <li>In <strong>built-up areas</strong>.</li> <li>Where <strong>overtaking is prohibited</strong>.</li> <li>Where there are <strong>more than one lane in the same direction</strong>.</li> <li>When <strong>traffic is congested</strong>.</li> <li>When you <strong>intend to overtake</strong>.</li> </ul> <p>The <strong>minimum</strong> separation to be maintained can be indicated with the sign (R-300) Minimum separation. This separation <strong>must not be less</strong> than that indicated by the sign, <strong>except for overtaking</strong>. If it appears without an indication of metres, remember that you must maintain the safety distance.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7) CP:100055992"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The distance that allows the vehicle behind to overtake safely.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "50 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The distance that, in the event of sudden braking, allows stopping without colliding with it.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    },
+    {
+      "id": "03",
+      "text": "After taking a medication, what should be considered before driving?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Some medications can impair</strong>&nbsp;the abilities necessary for driving, so it is very important to know which ones and how they may affect us.</p> <p><strong><em>Medications without a prescription and the use of alternative or natural medicines can also have negative effects on driving.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.2 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.2 (7-2.3) CP:824317"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Nothing, if it has been prescribed by a doctor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That it is not more than 6 months past its expiry date, primarily.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That it can alter physical or mental state, and it is advisable to check its effects with the doctor.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "04",
+      "text": "On a road with two lanes in the same direction, if after completing an overtaking manoeuvre you are going to overtake again, can you continue travelling in the left lane?",
+      "type": "single",
+      "explanation": "<div><div><p>On carriageways with <strong>at least two lanes</strong> in the <strong>direction of travel</strong>, the driver who is going to perform a new overtaking manoeuvre <strong>may remain in the lane</strong> used for the previous one, on condition of ensuring they can do so <strong>without unduly inconveniencing the drivers travelling behind</strong> their vehicle at a faster speed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:100058098"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, you must return to the right lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if you do not unduly inconvenience vehicles travelling behind at a higher speed.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in any case.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "05",
+      "text": "On interurban roads, what is the most common type of accident with casualties involving vans?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Type of accident and concurrent factors</strong></p> <p>On interurban roads, the most common type of van accident is...</p> <ul> <li>rear-end (shunt) and multiple collision;</li> </ul> <ul> <li>followed by side and front-side collision;</li> </ul> <ul> <li>and road departure.</li> </ul> <p>On urban roads, the most common is...</p> <ul> <li>side and front-side collision;</li> </ul> <ul> <li>followed by rear-end (shunt) and multiple collision;</li> </ul> <ul> <li>and pedestrian run-over.</li> </ul> <p>The concurrent factors in accidents with casualties on interurban roads involving at least one van are in this order:</p> <ul> <li>distractions;</li> </ul> <ul> <li>failure to maintain safety distance;</li> </ul> <ul> <li>failure to comply with right of way;</li> </ul> <ul> <li>and inappropriate speed.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-5 (7-1.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-5 (7-1.5) CP:8510049"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Head-on collision.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Road departure.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Rear-end and multiple collision.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.5"
+    },
+    {
+      "id": "06",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>P-11<br> <strong>LOCATION OF A LEVEL CROSSING WITHOUT BARRIERS </strong><br> <br> Danger due to the immediate presence of a level crossing without barriers.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:320838"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Level crossing without barriers.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A road closed to traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Level crossing with barriers.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "07",
+      "text": "At a pedestrian crossing marked only with road markings, when must you stop?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Pedestrian crossing marking</strong></p> <p>A series of lines arranged in bands parallel to the axis of the carriageway, forming a set transversal to it, indicates a pedestrian crossing at which drivers of vehicles or animals must give way. The central part of a line per traffic lane may be omitted. At pedestrian crossings controlled by traffic lights, the marking consisting of two transversal discontinuous and parallel lines may be used. Lines of other colours alternating with white may not be used.</p> <p><br>The \"cyclist crossing\" marking may be used at pedestrian crossings controlled by traffic lights.</p> <p><br>It is considered essential that drivers approaching the pedestrian crossing have sufficient visibility to anticipate whether any pedestrian is about to cross the carriageway and must therefore stop. For this purpose, parking of motor vehicles will not be permitted in at least the 6 m before the pedestrian crossing if the pavement is aligned with the outer limit of the parking strip (i.e., the limit furthest from the traffic lanes), or in the 3 m before if the pavement is aligned with the inner limit of the parking strip (i.e., the traffic lane limit). In any case, visibility of pedestrians by drivers must be guaranteed, especially the most vulnerable, bearing in mind that these are precisely those of the shortest stature (girls and boys, older people and people with reduced mobility).</p> <p><br>Likewise, in order to increase the safety and comfort of pedestrians, when a transversal stop marking is placed before a pedestrian crossing, it shall be situated as far from the crossing as the road geometry allows, up to a maximum of 4 m and in no case less than 0.5 m.</p> <p>When the pedestrian crossing is raised, a triangle shall be used as an extension of each of the strips.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:321429"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Whenever a pedestrian is crossing it or shows their intention to do so.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When the pedestrian is already crossing it, but not when they only show their intention to do so.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when indicated by an Officer.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "08",
+      "text": "Regarding abnormally reduced speed, at what minimum speed, unless justified, must a motorhome with a GVW of 3,000 kg travel on a motorway?",
+      "type": "single",
+      "explanation": "<div><div><p>Although the Traffic Law determines speed limits and the cases in which speed must be moderated, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, it may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper</strong> speed limit permitted for travelling on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower</strong> speed limit permitted for travelling on a road.</li> </ul> <p>The <strong>road owners will set, by means of appropriate signs, the specific speed limits</strong> that correspond according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall apply.</p> <p>Furthermore, on <strong>conventional roads with physical separation</strong> of the two directions of traffic, <strong>the road owner may set</strong> (by sign) <strong>a maximum limit of 100 km/h</strong> for cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:85210821"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "80 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "60 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "50 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "09",
+      "text": "Due to a breakdown, a vehicle is obstructing traffic on a dual carriageway; what should its driver do?",
+      "type": "single",
+      "explanation": "<div><div><p>If, due to an <strong>accident or breakdown, the vehicle or its load obstructs the carriageway</strong>, <strong>the driver</strong>, <strong>after suitably signalling the vehicle or the obstacle created,</strong>&nbsp;shall take the necessary measures for it to be removed in the shortest possible time. They must <strong>place it off the carriageway</strong> and position it <strong>in compliance with</strong> the <strong>parking rules</strong> wherever possible.</p> <p>Those vehicles that <strong>can continue on their way</strong> shall do so <strong>immediately</strong>, ensuring they travel safely. If they need a breakdown service, they must leave the traffic lanes as soon as possible and head towards the first available exit, using the right-hand hard shoulder. If this is not possible, they must stop on that hard shoulder or in the place where it causes the least obstruction to traffic, such as a lay-by, if one exists.</p> <p><strong>In the event of an accident or breakdown</strong>, as a general rule, if the vehicle is immobilised with no possibility of resuming its journey, <strong>the occupants must leave the vehicle</strong> safely, provided there is a safe place outside the traffic platform and, in any case, they must exit on the side opposite to the traffic flow <strong>without walking or remaining</strong> in the lanes and hard shoulders forming that platform. <strong>If traffic conditions do not allow it, they shall remain in the vehicle with their seat belt fastened.</strong></p> <p><strong>The driver must</strong> use a high-visibility <strong>reflective vest</strong> <strong>when leaving the vehicle</strong> and occupying the <strong>carriageway or hard shoulder of an interurban road.</strong>&nbsp;However, it is advisable to have as many vests as there are seats in the vehicle, so that, in case of need, all occupants can use one.</p> <p>Completing the accident report on the road is prohibited; it must be done in a safe place away from it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100058336"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Remove it from the carriageway, complying with parking rules wherever possible.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Leave it on the central reservation, as it is always the safest place.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Tow it with any other vehicle to a safe place.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "10",
+      "text": "When overtaking a car, what lateral clearance must you respect?",
+      "type": "single",
+      "explanation": "<div><div><p>When overtaking <strong>any other vehicle</strong> or when the manoeuvre is performed <strong>within a built-up area</strong>, a <strong>lateral safety margin</strong> <strong>proportional</strong> to the speed at which you are travelling, the width and characteristics of the carriageway shall be left.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:321196"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A minimum distance of 1.5 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A distance proportional to the speed and type of carriageway.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A distance proportional to the width of the car.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "11",
+      "text": "Should the condition of brake pads and discs be checked periodically?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Check the <strong>brake fluid level</strong> (it must be between the <strong>maximum and minimum marks</strong> on the reservoir).</li> </ul> <ul> <li>The <strong>brake hoses</strong> must be clean, free of cracks and free of leaks.</li> </ul> <ul> <li><strong>Replace</strong> the brake <strong>fluid</strong>, <strong>pads</strong>, <strong>discs</strong>, etc., <strong>as specified by</strong> the <strong>manufacturer</strong>.</li> </ul> <p>Furthermore, to ensure correct system functioning and avoid premature wear, they must be used while avoiding excessive heating, as this could cause, among other faults:</p> <ul> <li><strong>Loss of efficiency</strong> when their components and the brake fluid heat up.</li> </ul> <ul> <li>Hardening of the pads or shoes (they <strong>crystallise</strong>).</li> </ul> <ul> <li><strong>Deformation of the drums</strong> if the parking brake is used when the brakes are very hot.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:320270"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The condition of the pads yes, the discs do not wear out.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "12",
+      "text": "You are driving your car on a motorway within a built-up area, which lane will you normally use?",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>motorways</strong> or <strong>dual carriageways</strong> that pass through <strong>urban areas</strong>, you may <strong>not</strong> travel in the <strong>lane most convenient</strong> for your destination even if the lanes are delineated, as you must <strong>comply</strong> with the <strong>rules</strong> applicable to roads situated <strong>outside</strong> <strong>built-up areas</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.3 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.3 (1-2.3) CP:320773"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The lane with the fewest vehicles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The right-hand lane, being able to use the others when traffic conditions advise it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The right-hand lane, being able to use the others only for overtaking.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "13",
+      "text": "At what time of day do vans have the most accidents?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Place of accident, timing and severity</strong></p> <p>More accidents with casualties involving vans occur on urban roads; however, on interurban roads there are more van occupant fatalities, most of them on conventional roads, more than double that on motorways and dual carriageways. However, it should be noted that the majority of those killed or injured in van accidents are third parties involved, such as occupants of vehicles other than the van and pedestrians. More than half of accidents on interurban roads occur on straight stretches.</p> <p>On interurban roads, 3 out of 4 van accidents occur on weekdays, between 7:00 and 23:59, especially on Fridays. However, the time of day with the highest concentration of accidents is between 15:00 and 16:00 hours. On urban roads, Mondays and Tuesdays are the days of the week with the most van accidents, 4 out of 5, between 7:00 and 23:59.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-5 (7-1.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-5 (7-1.5) CP:100086697"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "From 15:00 to 16:00 hours.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At 7:00 hours or at nightfall.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On public holidays.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.5"
+    },
+    {
+      "id": "14",
+      "text": "If a driver encounters this sign, they should know that at the next intersection...",
+      "type": "single",
+      "explanation": "<div><div><p>P-2<br><strong>INTERSECTION WITH RIGHT-OF-WAY FROM THE RIGHT</strong><br><br>Danger due to the proximity of an intersection where the general right-of-way rule applies.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:8509564"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "they have priority over vehicles approaching from both the right and the left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the general right-of-way rule applies.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "they must give way to vehicles approaching from both the right and the left.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "15",
+      "text": "Can you dazzle vehicles travelling ahead in the same lane with full beam?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When overtaking</strong>, to avoid dazzling through rear-view mirrors, <strong>the</strong> driver of the overtaking vehicle <strong>may not switch on the full beam until both vehicles are in a parallel position</strong>. At this moment, the driver of the overtaken vehicle shall switch to dipped beam.</p> <p><strong>On bends</strong>, it should be <strong>noted</strong> that the beam of the vehicle <strong>approaching the bend to the right illuminates the drivers</strong> <strong>travelling in the opposite direction</strong>, <strong>so they will be the first to switch</strong> from full beam to dipped beam. The beam of the vehicle <strong>approaching the bend to the left</strong> illuminates the outside of the road, so it <strong>can delay the change of lights</strong>.</p> <p>Furthermore, <strong>to avoid dazzling, the vehicle's headlights must be kept properly aligned</strong> and the <strong>load being transported must be correctly positioned</strong>, as otherwise you could dazzle even with dipped beam.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.5.1 (4-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.5.1 (4-2.5) CP:90003064"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, you can only dazzle those coming head-on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, through reflection off the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, through the rear-view mirrors, so you must switch to dipped beam.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.5"
+    },
+    {
+      "id": "16",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>P-1 c<br><strong>INTERSECTION WITH PRIORITY OVER RIGHT-HAND MERGE</strong><br><br>Danger due to the proximity of a right-hand merge onto the road, whose users must give way.</p> <p>However, those who encounter the sign from the front <strong>should facilitate the merge</strong> as much as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:321386"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Junction with right-of-way from the right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Intersection with priority over right-hand merge.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Intersection where you must give way.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "17",
+      "text": "Due to the psychophysical deterioration caused by ageing, what traffic situations present the most difficulties for elderly people?",
+      "type": "single",
+      "explanation": "<div><div><p>For all these reasons, elderly people have more accidents in <strong>complex situations</strong> that demand a <strong>quick response</strong>, especially at <strong>intersections</strong> and when <strong>merging onto and exiting</strong> roads where traffic travels at high speed.<br><br><strong><em>We should be respectful and tolerant towards elderly people, especially in complex situations.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.2 (7-1.4) CP:8509351"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Left turns, especially on urban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parking, especially when done on the right side of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Complex situations, such as merging onto a road where traffic travels at high speed.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "18",
+      "text": "In a vehicle with a front airbag, if a minor exceptionally travels in the passenger seat with a child restraint system, it is mandatory that...",
+      "type": "single",
+      "explanation": "<div><div><p>In vehicles of <strong>up to nine seats</strong>, including the driver, <strong>minors</strong> with a <strong>height equal to or less than 135 cm</strong> must use <strong>approved child restraint systems</strong> properly adapted to their height and weight, and <strong>must be seated in the rear seats</strong>.</p> <p><strong>Exceptionally</strong> they may occupy the <strong>front seat</strong>, provided they use approved child restraint systems properly adapted to their height and weight, in the following cases:</p> <ul> <li>When the vehicle <strong>has no</strong> rear seats.</li> </ul> <ul> <li>When <strong>all</strong> rear seats are already <strong>occupied</strong> by minors of a height equal to or less than 135 cm.</li> </ul> <ul> <li>When it is <strong>not possible to install</strong> all child restraint systems in those seats.</li> </ul> <p>If they occupy the front seats and the vehicle has a front airbag, they may <strong>only use rearward-facing restraint systems</strong> if the airbag has been deactivated.</p> <p>Child restraint systems shall always be installed in the vehicle in accordance with the instructions provided by the manufacturer.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:100115259"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the restraint system is rearward-facing and the airbag is deactivated.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the restraint system is forward-facing and the airbag is deactivated.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the restraint system is rearward-facing and the airbag is active.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    },
+    {
+      "id": "19",
+      "text": "To pay at a toll booth, you must pass through...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A green light in the shape of a downward-pointing arrow</strong>: Indicates that travel through the lane is permitted. However, this does not exempt the obligation to stop at a round red light or to obey any sign or road marking requiring stopping or giving way, or, in its absence, compliance with the general rules on right of way.<br><br><strong>A white or amber light in the shape of a fixed or intermittent arrow pointing diagonally downward</strong> indicates the need to safely merge into the lane towards which the arrow points, as the lane in which you are travelling will be closed shortly ahead.<br><br><strong>A red light in the shape of a cross</strong> determines the prohibition of occupying the indicated lane. Drivers of vehicles travelling in this lane must vacate it as quickly as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-3 (3-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-3 (3-4.3) CP:90007328"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the lane indicated by the green arrow.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "any lane, indistinctly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the lane indicated by the red cross.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.3"
+    },
+    {
+      "id": "20",
+      "text": "According to the World Health Organisation, depression affects more than 300 million people. If we suffer from a depressive disorder we should know that with this condition...",
+      "type": "single",
+      "explanation": "<div><div><p>Depression is a very <strong></strong> common illness in our society, which can be <strong>very dangerous for safe driving</strong>, and can cause effects such as:</p> <ul> <li><strong>Distractions increase</strong>. <ul> <li>The driver focuses all their attention on their thoughts and neglects the traffic environment.</li> </ul> </li> </ul> <ul> <li><strong>Environmental information is lost</strong>. <ul> <li>The search for important information is less active, so detection of important events may be delayed.</li> </ul> </li> </ul> <ul> <li><strong>Greater insecurity</strong>. <ul> <li>Decision-making is more uncertain, so the driver may <strong>make mistakes or behave unexpectedly</strong> to others.</li> </ul> </li> </ul> <ul> <li><strong>Greater sensitivity to drowsiness and fatigue</strong>. <ul> <li>It is advisable <strong>not to drive at night</strong>, in monotonous environments or for many hours.</li> </ul> </li> </ul> <ul> <li><strong>Greater irritability and anxiety occur</strong>. <ul> <li>Events can upset the driver and trigger impulsive or disproportionate reactions towards others.</li> </ul> </li> </ul> <p><strong><em>When suffering from depression, a specialist must be consulted before getting behind the wheel.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:113923"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the class B driving licence cannot be obtained under any circumstances.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the ability to drive safely is not altered.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "distractions increase, as the driver is focused on their thoughts.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "21",
+      "text": "The rear fog light must always be used when...",
+      "type": "single",
+      "explanation": "<div><div><p>The rear fog light <strong>may only be switched on when</strong> the <strong>dipped beam, full beam or front fog light</strong> is on.</p> <p>It shall be used when <strong>especially unfavourable meteorological</strong> or environmental <strong>conditions</strong> exist, such as:</p> <ul> <li><strong>thick</strong> fog,</li> </ul> <ul> <li><strong>very heavy</strong> rain,</li> </ul> <ul> <li><strong>heavy</strong> snowfall, or</li> </ul> <ul> <li><strong>dense</strong> clouds of dust or smoke.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.3.2 (4-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.3.2 (4-2.3) CP:100058107"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "travelling through a tunnel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "travelling over a mountain pass.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "travelling in heavy snowfall.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "22",
+      "text": "When is it advisable to change tyres?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When the tyre's</strong> rubber <strong>hardens</strong> due to ageing, it is dangerous because the vehicle <strong>may</strong> skid due to lack of <strong>grip</strong>.</p> <p>New tyres must be <strong>identical on all wheels</strong>. If it is necessary to mix them, they must at least be <strong>identical on each axle</strong>.</p> <p>If you want to fit tyres with different dimensions, you must take into account any instructions that may appear on the ITV card and the manufacturer's equivalents. In no case may you fit tyres with a load or speed index lower than that indicated by the manufacturer.</p> <p>If you fit wider tyres, more fuel is consumed and safety decreases (they are detrimental to brakes, suspension and steering).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:852116974"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Five years after the date of manufacture.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Every 5,000 kilometres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When the tread depth is less than 2.6 millimetres.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "23",
+      "text": "If fitted, where should the environmental badge be placed on a car?",
+      "type": "single",
+      "explanation": "<div><div><p>Environmental badges can be purchased through: Post Offices, the network of workshops of the Spanish Confederation of Workshops (CETRAA) and other authorised workshop networks, Administrative Managers or the Institute for Automotive Studies (IDEAUTO) by presenting the original vehicle registration document.</p> <p>Placement is <strong>voluntary</strong>; however, cities that have a mobility ordinance may restrict vehicle circulation in the established LEZs depending on the badge they have, prohibiting circulation of those without one. If you decide to place it, it must be located in the <strong>lower right corner</strong> of the front windscreen, viewed from inside the vehicle. On vehicles without a windscreen it shall be placed in a clearly visible location. This way, local authorities can <strong>easily identify the category</strong> to which the vehicle belongs and, where applicable, allow it to enjoy the advantages or incentives provided at any given time.</p> <p>Environmental badges are circular and have a <strong>maximum diameter of 97 mm</strong> for vehicles with a windscreen and a maximum of 87 mm for other vehicles.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-3.2 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 10-3.2 (5-4) CP:85209278"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In the upper left corner of the windscreen.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "In the lower right corner of the windscreen.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "In the upper right corner of the windscreen.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "24",
+      "text": "At a level crossing it is permitted to pass when...",
+      "type": "single",
+      "explanation": "<div><div><p>It is <strong>prohibited</strong> to <strong>enter</strong> a <strong>level crossing or movable bridge</strong> whose barriers or half-barriers are <strong>across the road or in motion</strong>, <strong>or</strong> when the indications of its <strong>traffic lights prevent</strong> passage. In these cases vehicles <strong>must stop one behind another</strong> in the corresponding lane until they have free passage.<br><br><strong>If</strong> a level crossing <strong>has no barriers, half-barriers or traffic lights</strong>, no road user should <strong>enter</strong> it without first having made sure that <strong>no vehicle travelling on rails is approaching</strong>.<br><br><strong>The crossing</strong> of the railway track <strong>must be made without delay and</strong> after making sure that, due to the traffic situation or other reasons, <strong>there is no risk of becoming immobilised inside</strong> the crossing.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.1 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.1 (1-5.2) CP:100010888"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the barrier is in motion.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the traffic light controlling passage is red and the barrier is raised.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the barrier is completely raised.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "25",
+      "text": "When travelling at a speed not exceeding 40 km/h, drivers of special vehicles required to use the V-2 luminous signal shall switch it on...",
+      "type": "single",
+      "explanation": "<div><div><p>Their purpose is to <strong>inform</strong> users of certain <strong>circumstances or characteristics</strong> of the <strong>vehicle</strong>, the <strong>service it provides</strong>, the <strong>load it carries or</strong> its own <strong>driver</strong>, so that they can take the necessary precautions and adopt the required behaviour.</p> <p><strong>V-1 Priority vehicle.</strong></p> <p>Consists of a luminous device with one or more blue lights.</p> <p><strong>V-2 Obstacle vehicle on the road.</strong></p> <p>Consists of a luminous device, with one or more amber auto lights, indicating the position on the road or in its vicinity of a vehicle performing a service, activity or work operation, when stopped or parked, or at a speed not exceeding 40 km/h. Vehicles in the special transport regime and their pilot or escort vehicles, as well as escort vehicles for sporting events, cycling rides and other events and military columns must also use it. Vehicles required to use the V-2 signal may also have retroreflective badges with alternating red and white stripes around the vehicle. In the event of breakdown, the vehicle must travel with dipped beam and hazard lights on.</p> <p><strong>V-3 Police vehicle</strong> <strong>in non-urgent service.</strong></p> <p>Identification text on the sides with the Force's name. Additionally, they may carry reflective outline lines, position or dipped lighting of the same colour as the V-1 signal, located in the priority signalling, and a sign with the same lighting and Force name.</p> <p><strong>V-4 Speed limit.</strong></p> <p>Indicates that the vehicle must not travel at a speed, in km/h, higher than the figure shown on the sign. Certain drivers must carry it at the rear of the vehicle due to their personal circumstances; special vehicles and their combinations and vehicles requiring special authorisation.</p> <p><strong>V-5 Slow vehicle.</strong></p> <p>A motor vehicle or vehicle combination that, by design, cannot exceed 40 km/h.</p> <p><strong>V-6 Long vehicle.</strong></p> <p>Indicates that the vehicle or vehicle combination has a length exceeding 12 metres.</p> <p><strong>V-7 Spanish nationality badge.</strong></p> <p>Indicates that the vehicle is registered in Spain. Those carrying licence plates with the European flag and the letter E do not have to carry it when travelling in other EU member states.</p> <p><strong>V-8 Foreign nationality badge.</strong></p> <p>Indicates that the vehicle is registered in the country corresponding to the letters (mandatory for travel in Spain, unless their licence plates carry the letters of the EU state to which they belong and the symbol of that state's flag).</p> <p><strong>V-9 Public service.</strong></p> <p>Placed at the front and rear of the vehicle and indicates that it is dedicated to providing public services. The use of this sign shall only be required when the regulations governing the public service in question so provide.</p> <p><strong>V-10 School transport.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p> <p><strong>V-11 Transport of dangerous goods.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p> <p><strong>V-12 Test or research plate.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-4 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 5-4 (5-4) CP:8510042"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "both day and night.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only during the day.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only at night.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "26",
+      "text": "When it is raining it is important to...",
+      "type": "single",
+      "explanation": "<div><div><p>Special <strong>attention must be paid to speed bumps</strong> and areas where puddles may form, as when crossing one, the tyres have to evacuate the water on the road surface. <strong>If speed is excessive, the water can slow the vehicle</strong> and cause you to lose control, so whenever possible, puddles should be avoided.</p> <p>However, <strong>if you are forced</strong> to cross one, it is recommended to:</p> <ul> <li><strong>Reduce speed even further</strong>.</li> </ul> <ul> <li><strong>Drive over it with all four wheels,</strong> as driving over it with only one side's wheels may cause loss of vehicle control.</li> </ul> <p>Furthermore, if you need to pass through a <strong>flooded section</strong>, you should:</p> <ul> <li>Travel <strong>in first gear slowly and at a sustained speed and throttle;</strong> if you stop accelerating or accelerate too much, water may enter the engine and destroy it immediately.</li> </ul> <ul> <li><strong>Test</strong> the <strong>effectiveness</strong> of the <strong>brakes</strong> after passing through the flooded section; remember that if they get wet you must <strong>brake several times to dry them</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:90001993"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "increase tyre pressure.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "check the brakes from time to time.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "not press the clutch pedal.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "27",
+      "text": "Regarding advanced driver assistance systems (ADAS), what is the function of the event data recorder or EDR?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>EDR - Event Data Recorder</strong></p> <p>(Also known as a \"black box\").<em>&nbsp;</em>Designed exclusively to record and store critical parameters and information related to a collision, shortly before, during and immediately after it.&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.4 (7-3.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.4 (7-3.4) CP:100086711"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Evaluate whether the driver is in a condition to drive an automated vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Record and store information to enable the causes of an accident to be determined.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Analyse vehicle systems to assess the driver's state of alertness.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "28",
+      "text": "Do variable factors such as the quantity and quality of sleep, the use of sedative medication or monotony in driving affect all drivers equally?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>The time of day</strong>. <ul> <li>The <strong>most likely hours</strong> for drowsiness to appear are the <strong>early morning hours</strong> (especially between 3:00 and 5:00) and the <strong>early afternoon hours</strong> (between 14:00 and 16:00).</li> </ul> </li> </ul> <ul> <li><strong>Sleeping fewer hours than usual</strong>. <ul> <li>Sleeping little one night can make us feel very drowsy the following day. Furthermore, if we reduce rest by one or two hours each night, within a few days we will experience intense drowsiness.</li> </ul> </li> </ul> <ul> <li><strong>Altering usual sleeping hours</strong>. <ul> <li>Avoid driving during the hours when you are usually asleep and be extra cautious if you work rotating shifts.</li> </ul> </li> </ul> <ul> <li><strong>Quality of sleep</strong>. <ul> <li>Drowsiness may be felt if the quality of rest has not been good even though you have slept the necessary hours, for example, if sleep is constantly interrupted or you do not reach the deepest phases.</li> </ul> </li> </ul> <ul> <li><strong>Monotonous traffic situations</strong>. <ul> <li>For example, driving at night on a <strong>motorway or dual carriageway</strong> with little traffic favours the onset of drowsiness.</li> </ul> </li> </ul> <ul> <li><strong>Sedative and stimulant substances</strong>. <ul> <li><strong>Alcohol and some medications</strong> can promote the onset of sleep. It is also important to <strong>avoid heavy meals</strong>, as they can have a sedative effect.</li> <li>Regarding the consumption of <strong>stimulant substances</strong> to prevent sleep, such as coffee, tea or energy drinks, we must bear in mind that they <strong>can be useful in the short term</strong>, but <strong>when their effects wear off</strong>, a <strong>rebound effect</strong> can occur in which sleep appears suddenly.</li> </ul> </li> </ul> <ul> <li><strong>Individual differences</strong>. <ul> <li>The quantity and quality of sleep, the use of medication or monotony at the wheel, <strong>do not affect all drivers equally</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Sleep disorders</strong>. <ul> <li>Some very common sleep disorders, such as <strong>insomnia</strong>, can cause strong daytime drowsiness. Furthermore, there are diseases, such as <strong>narcolepsy</strong>, that legally prevent obtaining a driving permit or licence.</li> </ul> </li> </ul> <p><br>&nbsp;</p> <p><strong><em>If there are sleep problems, it should be borne in mind that you are not in perfect condition to drive.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.2 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.2 (7-2.2) CP:100010374"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only drivers who mainly drive at night.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, the same factor can affect two people differently.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "29",
+      "text": "On Monday at 9 in the morning, from the location of this sign...",
+      "type": "single",
+      "explanation": "<div><div><p>R-308<br><strong>PARKING PROHIBITED</strong><br><br>Prohibition of parking on the side of the carriageway where the sign is located. Unless otherwise indicated, the prohibition begins at the sign's vertical position and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.<br><br></p> <p>R-308c</p> <p><strong>PARKING PROHIBITED DURING THE FIRST FORTNIGHT</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, from 09:00 on the 1st until 09:00 on the 16th of the month. Unless otherwise indicated, the prohibition begins at the sign's vertical position and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308d</p> <p><strong>PARKING PROHIBITED DURING THE SECOND FORTNIGHT</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, from 09:00 on the 16th until 09:00 on the 1st of the month. Unless otherwise indicated, the prohibition begins at the sign's vertical position and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308f</p> <p><strong>PARKING PROHIBITED ON BOTH SIDES OF THE SIGN</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the nearest intersections or R-308g and R-308h signs on both sides of the sign. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308g</p> <p><strong>PARKING PROHIBITED ON THE SIDE OF THE ROAD INDICATED BY THE ARROW</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the sign and the nearest intersection or R-308h sign in the direction indicated by the arrow. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308h</p> <p><strong>PARKING PROHIBITED ON THE SIDE OF THE ROAD INDICATED BY THE ARROW</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the sign and the nearest intersection or R-308g sign in the direction indicated by the arrow. It does not prohibit stopping.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:320686"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "both stopping and parking are prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "you can stop, but not park.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "you can only park to drop off a parcel.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "30",
+      "text": "Pedestrians who have priority over vehicles are those who...",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers have priority of passage for their vehicles over pedestrians, except in the following cases where they must <strong>give way to pedestrians</strong>:</p> <ol> <li>At <strong>pedestrian crossings</strong>, on <strong>pavements</strong> and in other <strong>pedestrian areas</strong>.</li> <li>When turning their vehicle to <strong>enter another road</strong> and pedestrians are crossing it, even if there is <strong>no crossing</strong> for them.</li> <li>When the vehicle <strong>crosses a hard shoulder</strong> being used by pedestrians who have no pedestrian zone.</li> <li>When <strong>crossing pedestrian zones</strong> through the access points provided for that purpose.</li> <li>When they are about to board or have alighted from a public passenger transport vehicle, at a signposted stop, and are between the vehicle and the nearest pedestrian zone or refuge.</li> <li>When pedestrians form <strong>a troop in formation</strong>, a school line or an organised procession.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.2 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.2 (1-5.2) CP:100010801"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "are travelling on the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "alight from a bus at a signposted stop and are between the bus and the nearest pedestrian zone.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "are travelling on a road within a built-up area.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    }
+  ]
+}

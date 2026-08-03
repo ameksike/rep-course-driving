@@ -1,0 +1,1058 @@
+{
+  "title": "Permiso de Conducción A - Modulo 36",
+  "description": "Aborda la obligación del chaleco reflectante para motoristas, el adelantamiento en curvas de visibilidad reducida, las señales azules informativas, la relación entre marcha y fuerza del motor, los riesgos del móvil encendido y la circulación de ciclomotores en calzada.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "¿Están obligados los conductores de motocicletas a llevar un chaleco reflectante de alta visibilidad?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Los vehículos a&nbsp;motor y los conjuntos de vehículos en circulación deben llevar los siguientes accesorios, repuestos y herramientas</strong></p> <p>Los <strong> turismos</strong>, vehículos <strong> mixtos y</strong> los <strong> automóviles</strong> destinados al <strong> transporte de mercancías</strong>, estos dos últimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los vehículos de tres ruedas y cuatriciclos, llevarán la siguiente dotación:</p> <ul> <li><strong>El dispositivo&nbsp;luminoso de preseñalización de peligro</strong>. <ul> <li><em><strong>Características</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un mínimo de ± 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados ±8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendrá durante al menos 30 minutos; <strong>Grado de protección IP: </strong>al menos será IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentación autónoma</strong> a través de pila o batería recargable en el propio vehículo, que garantice su uso al cabo de 18 meses; Deberá comunicar, en todo caso, su activación, desactivación y geoposicionamiento, al punto de acceso nacional en materia de tráfico y movilidad cada 100 segundos.&nbsp;</em></li> </ul> </li> </ul> <ul> <li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li> </ul> <ul> <li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garantías para la movilidad del vehículo. En estos casos se circulará respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:852115347"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo cuando circulen por vías interurbanas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "02",
+      "text": "En esta curva de visibilidad reducida, situada en una carretera de doble sentido, al conductor de una motocicleta, ¿le está permitido adelantar a otro vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque no exista señal, está prohibido adelantar <strong> cuando no exista visibilidad suficiente</strong> para realizar la maniobra con seguridad o desistir de ella una vez iniciada, como:</p> <ol> <li>En <strong> curvas y cambios de rasante de visibilidad reducida</strong>.</li> <li>Cuando existan <strong> condiciones meteorológicas o ambientales</strong> que disminuyan la visibilidad.</li> <li><strong>Detrás de otro vehículo</strong> si éste impide la visibilidad de la parte delantera de la vía.</li> </ol> <p>En estos casos, <strong>se podrá adelantar si los dos sentidos están</strong> claramente&nbsp;<strong>delimitados y no</strong>&nbsp;se necesita <strong>invadir el sentido contrario</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:85212188"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, ya que no están delimitados los carriles ni hay señales que prohíban adelantar.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, siempre que deje 1,5 metros de separación lateral con el vehículo adelantado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, ya que no existe visibilidad y no están delimitados los carriles.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "03",
+      "text": "Si inmoviliza el vehículo junto al borde de esta calzada, ¿incumple alguna norma de circulación?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marca en zigzag</strong></p> <p>Indica el lugar de la calzada en que el estacionamiento está prohibido a los vehículos en general, por estar reservado para algún uso especial que no implique larga permanencia de ningún vehículo. Generalmente se utilizará en zonas de parada (no estacionamiento) de autobuses o destinadas a la carga o descarga de vehículos. También podrá disponerse adosada a marcas de estacionamiento 7.3 o 7.4, en los casos en que la línea en zigzag solo aplique en determinados periodos (los cuales deberán especificarse mediante señal vertical).</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-2.1 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-2.1 (3-6.5) CP:90007274"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, porque es una zona de carga y descarga y está prohibido cualquier tipo de inmovilización.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, ya que esta marca vial no prohíbe parar ni estacionar.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, si es para efectuar una parada.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "04",
+      "text": "Las señales azules, ¿qué indican?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cuando se circula por una autopista o autovía...</strong></p> <p>Los <strong>carteles de confirmación de itinerario SIEMPRE</strong> tienen el <strong>color de la vía</strong> por la que se circula.</p> <p>El <strong>cartel de preseñalización</strong>, en todos los casos <strong>mantiene el color de la vía</strong> por la que se circula.</p> <p>Por ello, sirve para <strong>indicar una salida hacia cualquier carretera</strong>.</p> <p>El <strong>cartel de salida inmediata</strong>, tendrán el <strong>color de la</strong> clase de <strong>carretera hacia la que se dirija</strong> la salida. Los carteles colocados en autopista o autovía, sí llevan pictograma.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-4 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4 (3-5.3.4) CP:320625"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que la autopista se termina.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que la autopista es de peaje.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Los carriles para ir a otras carreteras o poblaciones.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "05",
+      "text": "¿Qué velocidades o marchas dan más fuerza al vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>El uso adecuado de las marchas del vehículo es uno de los aspectos claves para ahorrar combustible y reducir la emisión de gases contaminantes.</p> <p>Para conducir de forma eficiente se debe utilizar la <strong> marcha más larga posible</strong> (4ª ó 5ª) <strong> incluso en ciudad</strong><strong>,</strong> y hacer que el <strong> motor</strong> funcione a <strong> bajas revoluciones</strong>.</p> <p><strong>Para conseguirlo debe...</strong></p> <ul> <li><strong>Utilizar la 1ª lo mínimo posible.</strong>&nbsp;Normalmente se debe cambiar a 2ª a los 2 segundos o 6 metros.</li> </ul> <ul> <li><strong>Cambiar</strong><strong> </strong> de marcha<strong> </strong> tan<strong> pronto </strong> como sea posible, después se&nbsp;acelerará&nbsp;suave y progresivamente.</li> </ul> <ul> <li>Evitar <strong> cambios de marcha innecesarios. </strong>Se recomienda <strong> subir</strong><strong> </strong> a<strong> marchas </strong> superiores <strong> sin pasar por todas</strong><strong>,</strong> ya que en cada cambio se desperdicia combustible (no es necesario subir de una en una).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 10-2.2 (10-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.2 (10-2.2) CP:85209494"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La 3ª y la 4ª.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La 1ª y la 2ª.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La 4ª y la 5ª.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.2"
+    },
+    {
+      "id": "06",
+      "text": "Llevar encendido el teléfono móvil mientras se conduce, ¿puede resultar peligroso?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Extremar la precaución </strong> si llevas el<strong> móvil encendido</strong>, ya que<strong> el sonido </strong> del teléfono, al igual que otros ruidos,<strong> puede sorprender&nbsp;</strong>al conductor.</li> </ul> <ul> <li>Si necesitas hacer una llamada, <strong> busca un lugar seguro </strong> donde parar el vehículo sin molestar al resto de usuarios.</li> </ul> <ul> <li>Si el&nbsp;vehículo dispone de un dispositivo de <strong> manos libres</strong>, indicar al interlocutor que estás conduciendo<strong> </strong> y <strong> evita mantener conversaciones de más de un minuto</strong>.</li> </ul> <ul> <li><strong>No llamar</strong>&nbsp;a una persona <strong> si sabes que está conduciendo</strong> y no lleva manos libres.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:852116687"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, en ningún caso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, el sonido de una llamada entrante puede sorprender al conductor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sólo si no se lleva el teléfono al alcance de la mano.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "07",
+      "text": "Este turismo circula por una autovía a 100 km/h, ¿circula a una velocidad adecuada?",
+      "type": "single",
+      "explanation": "<div><div><p>Para que la <strong>velocidad </strong>sea <strong>adecuada</strong><strong> </strong>en todas las circunstancias, además de respetar los límites de velocidad establecidos, el conductor deberá tener en cuenta:</p> <ul> <li>Sus condiciones físicas y psíquicas.</li> <li>Las características y estado de la vía, del vehículo y de su carga.</li> <li>Las condiciones meteorológicas, ambientales y de circulación.</li> <li>En general, las circunstancias que se den en cada momento, a fin de <strong>adaptar la velocidad</strong><strong> </strong>de su vehículo a ellas, y así poder detenerlo dentro de los límites de su campo de visión y ante cualquier obstáculo que se presente.</li> </ul> <p><em>Para que puedas controlar el vehículo ante cualquier imprevisto, debes adaptar la velocidad a las circunstancias del momento.</em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-3 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3 (1-4.3) CP:822875"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, porque lo aconsejado es circular a 120 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, siempre que lo permitan las circunstancias del tráfico y de la vía.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, siempre que no entorpezca la circulación.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "08",
+      "text": "Los ciclomotores, ¿pueden circular por el arcén en columna de a dos?",
+      "type": "single",
+      "explanation": "<div><div><p>Los vehículos obligados a circular por el arcén tienen <strong> prohibido</strong> hacerlo<strong> en posición paralela</strong>, salvo los siguientes que podrán marchar en columna de dos:<br>&nbsp;</p> <ul> <li><strong>Bicicletas, arrimándose al extremo derecho</strong> de la vía. <ul> <li>No obstante, en tramos sin visibilidad o cuando formen aglomeraciones, deberán colocarse en hilera.</li> <li>En las <strong> autovías, sólo </strong> podrán circular<strong> por el arcén</strong>, sin invadir la calzada en ningún caso.</li> </ul> </li> </ul> <ul> <li>Los <strong> ciclomotores</strong>, cuando el arcén sea transitable y suficiente, <strong> sin invadir la calzada en ningún caso</strong>.<strong> </strong><br>&nbsp;</li> </ul> <p>Los conductores de vehículos obligados a circular por el arcén, <strong>excepto </strong>las <strong>bicicletas</strong>, tienen <strong> prohibido adelantar</strong> a otro <strong> si</strong> la duración de la marcha<strong> en paralelo supera los 15 segundos o el recorrido de 200 m</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:85209545"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, de forma excepcional cuando el arcén sea transitable y suficiente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, siempre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, nunca.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "09",
+      "text": "Un vehículo va a incorporarse a la circulación. ¿Cuándo debe ceder el paso?",
+      "type": "single",
+      "explanation": "<div><div><p>1°&nbsp;<strong>Observar&nbsp;</strong>incluso siguiendo las indicaciones de otra persona, si la <strong>posición</strong>, <strong>distancia</strong>,&nbsp;<strong>trayectoria </strong>y <strong>velocidad </strong>de los <strong>usuarios </strong>que circulan por la vía a la que pretende incorporarse, permiten <strong>realizar la maniobra sin entorpecerles ni ponerles en peligro</strong>. En caso contrario, no se podrá iniciar la incorporación, ya que <strong>tienen prioridad</strong> y se les <strong>debe ceder el paso</strong>.</p> <p><br>2°&nbsp;<strong>Señalizar&nbsp;</strong>después de comprobar que se puede realizar la maniobra.&nbsp;<strong>Aunque </strong>la incorporación se realice <strong>sin desplazamiento lateral</strong> (en línea recta), se utilizará momentáneamente el <strong>intermitente </strong>o el <strong>brazo </strong>en la posición correspondiente.</p> <p><em>Si la densidad del tráfico no le permite incorporarse, podrá señalizar para que los demás le faciliten la maniobra.</em></p> <p><br>3°&nbsp;<strong>Realizar&nbsp;</strong>la maniobra sin entorpecer la marcha de otros usuarios, poniendo especial atención en <strong>no modificar</strong> bruscamente <strong>ni su posición ni su velocidad</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:90007670"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cuando entre en el carril de circulación desde el lado izquierdo, solamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Siempre.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cuando entre en el carril de circulación desde el lado derecho, solamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "10",
+      "text": "El conductor de un vehículo podrá adelantar en un túnel cuando...",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque no exista señal, está <strong> prohibido</strong> adelantar en <strong> túneles, pasos inferiores y tramos con la señal túnel</strong>, si <strong> sólo</strong> tienen <strong> un carril</strong> para <strong> su sentido</strong> de circulación. &nbsp; &nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:90007996"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "exista más de un carril en el sentido contrario de su marcha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "exista más de un carril en su sentido de circulación.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "exista un carril para cada sentido, siempre que el túnel esté bien iluminado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "11",
+      "text": "En las intersecciones señalizadas, ¿cuál es la norma general que prevalece?",
+      "type": "single",
+      "explanation": "<div><div><p>La preferencia de paso en las intersecciones se ajustará a la señalización que la regule (agentes, semáforos, señales verticales y marcas viales).</p> <p><em>Si nos encontramos la señal P-2 debemos ceder el paso a los vehículos que se aproximen por nuestra derecha.</em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-2.1 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.1 (1-5.1) CP:90003060"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cumplir lo que la señal indica.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Ceder el paso siempre a la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Abstenerse del cumplimiento de la señalización.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "12",
+      "text": "Si aún no ha salido el sol pero existe buena visibilidad, ¿qué alumbrado debe utilizar si circula por una vía interurbana?",
+      "type": "single",
+      "explanation": "<div><div><p>Todo <strong>vehículo a&nbsp;motor y ciclomotor</strong> debe llevar encendida la luz de corto alcance o cruce, junto con la luz de posición, cuando circule...</p> <p><strong>Entre el ocaso y la salida del sol:</strong></p> <ul> <li>En todas las vías situadas dentro de poblado (vías urbanas, travesías, túneles, etc.), independientemente de su iluminación.</li> </ul> <ul> <li>En las vías situadas fuera de poblado (interurbanas) que estén suficientemente iluminadas.</li> </ul> <p><em><strong>Ante la duda encenderemos las luces.</strong></em></p> <p><strong>A cualquier hora del día:</strong></p> <ul> <li>En túneles, pasos inferiores y tramos afectados por la señal túnel, que estén suficientemente iluminados.</li> </ul> <ul> <li>Cuando existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad.</li> </ul> <ul> <li>Las motocicletas que circulen por las vías públicas.</li> </ul> <ul> <li>También es recomendable utilizarla cuando nuestro vehículo no disponga de luz diurna.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:826071"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El alumbrado de posición y el de corto alcance.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Ninguno.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El alumbrado de posición, únicamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "13",
+      "text": "Esta señal indica la situación de...",
+      "type": "single",
+      "explanation": "<div><div><p>S-970 <br><strong>TELÉFONO DE EMERGENCIA Y EXTINTOR DE INCENDIOS<br><br></strong>Indica la situación de un extintor de incendios y teléfono de&nbsp;emergencia.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-6 (3-5.3.6)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-6 (3-5.3.6) CP:85209438"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "un extintor de incendios y un teléfono de emergencia en un apartadero.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "una salida de emergencia.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "un puesto de socorro.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.6"
+    },
+    {
+      "id": "14",
+      "text": "Cuando viaje con su mascota, ¿en qué lugar del vehículo podrá situarla para evitar que interfiera en la conducción?",
+      "type": "single",
+      "explanation": "<div><div><p>Mantener su propia <strong> libertad de movimientos</strong>, el campo necesario de <strong> visión </strong>(180º con el parabrisas seco y limpio) y la <strong> atención permanente a la conducción</strong>, que garanticen su propia seguridad, la del resto de los ocupantes del vehículo y la de los demás usuarios de la vía. A estos efectos, deberá cuidar especialmente de <strong> mantener la posición adecuada</strong><strong> </strong> y que la mantengan el resto de los <strong> pasajeros</strong>, y la adecuada <strong> colocación de los objetos o animales</strong><strong> </strong> transportados para que <strong> no haya interferencia</strong><strong> </strong> entre el conductor y cualquiera de ellos.<br><br>Se considera <strong> incompatible con la obligatoria atención permanente a la conducción</strong> el uso por el conductor con el vehículo en movimiento de dispositivos tales como <strong> pantallas con acceso a internet, monitores de televisión y reproductores de vídeo o DVD</strong>. Se exceptúan, a estos efectos, el uso de monitores que estén a la vista del conductor y cuya utilización sea necesaria para la visión de acceso o bajada de peatones o para la visión en vehículos con cámara de maniobras traseras, así como el dispositivo GPS (el conductor <strong> no podrá manipular el GPS</strong> mientras el vehículo esté en <strong> movimiento</strong>).</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:885173"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "En el asiento delantero ya que si dispone de airbag frontal estará doblemente protegida.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Donde no comprometa su seguridad ni la del resto de pasajeros, además de ir sujeta con el dispositivo adecuado.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "En los asientos traseros sujeta con el cinturón de seguridad como un pasajero más.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "15",
+      "text": "El casco de protección de un motorista, ¿es un elemento de seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Este elemento <strong>protege la cara y la cabeza</strong>, ya que, además de <strong> absorber parte de la energía de un impacto</strong><strong> </strong> y distribuirla por su estructura, <strong> evita los golpes directos, que penetren objetos </strong> y <strong> la abrasión</strong><strong> </strong> que sufrirían al arrastrar sin casco por el pavimento.&nbsp;En caso de sufrir un golpe debe ser sustituido, ya que puede haberse dañado.</p> <p><strong>Para que ofrezca una protección adecuada</strong>, se debe tener en cuenta:</p> <ul> <li>La <strong>homologación,</strong>&nbsp;es una garantía de que ha superado las pruebas de seguridad, ya que, sabremos que se ha comprobado su resistencia ante un impacto, su estructura y los materiales con que está fabricado.</li> </ul> <ul> <li><strong>Tipo </strong>de casco,&nbsp;recomendable el integral.</li> </ul> <ul> <li><strong>Material,</strong>&nbsp;los de policarbonato caducan y no se pueden pintar ni colocar adhesivos.</li> </ul> <ul> <li>La <strong>talla,</strong>&nbsp;debe quedar bien ajustado (si utiliza gafas pruébeselo con ellas).</li> </ul> <ul> <li>Cierres de las <strong>correas,</strong>&nbsp;deben impedir que salga despedido en caso de accidente.</li> </ul> <ul> <li>El <strong>color;</strong>&nbsp;los <strong>colores claros</strong>, brillantes y reflectantes son más seguros.</li> </ul> <ul> <li>La <strong>pantalla,</strong>&nbsp;recomendable que sea <strong>antivaho</strong>.</li> </ul> <ul> <li>La <strong>ventilación,</strong>&nbsp;si es buena será más cómodo y seguro.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.7 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.7 (7-3.3.2) CP:6671"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, es un elemento de seguridad pasiva.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, es un elemento de seguridad activa.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "16",
+      "text": "Los ocupantes de un vehículo, ¿pueden caminar por una autopista?",
+      "type": "single",
+      "explanation": "<div><div><p>En <strong>autopista y autovía</strong>, <strong>podrá pedir auxilio</strong> utilizando <strong>el poste de socorro</strong> más próximo; y si la vía no estuviese dotada de este servicio, podrá requerirse el auxilio&nbsp;a otros usuarios, sin que&nbsp;<strong>ninguno de los ocupantes del vehículo pueda transitar por la calzada</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:838652"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sólo de forma excepcional, como en caso de avería, aunque no podrán transitar por la calzada.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, en ningún caso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, como norma general.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "17",
+      "text": "Si circula con una furgoneta por una vía en la que sopla viento lateral fuerte, ¿debe tener mayores precauciones que si circula con un turismo?",
+      "type": "single",
+      "explanation": "<div><div><p>El viento supone un <strong> peligro cuando sopla de costado</strong> al vehículo, ya que <strong> puede variar su trayectoria e incluso volcarlo.</strong></p> <p>Puede detectarlo fijándose en los árboles de la vía. No obstante, los lugares en los que sopla frecuentemente se señalizan con la señal de peligro (P-29), e incluso con una <strong> manga</strong> que <strong> indica el lado de donde sopla el viento</strong> <strong> y la intensidad</strong> con la que lo hace.</p> <p><strong>Para reducir los efectos del viento lateral</strong> se debe:</p> <ul> <li><strong>Reducir la velocidad</strong> y circular con marchas cortas para que las desviaciones sean menos violentas.</li> </ul> <ul> <li><strong>Sujetar el volante con firmeza</strong><strong> </strong> pero sin rigidez<strong>, y tirar de él contra el viento</strong> para corregir las desviaciones y mantener la trayectoria.</li> </ul> <p>El <strong> peligro aumenta</strong> cuando el viento sopla de forma <strong> racheada o a ráfagas</strong>. También aumenta <strong> cuando</strong> el vehículo <strong> pasa por</strong> algún <strong> obstáculo que hace de pantalla</strong> al viento (edificios, vehículos voluminosos, montañas, barrancos, túneles, etc), ya que <strong> puede variar su trayectoria repentinamente</strong> debido a que <strong> el conductor venía girando el volante</strong> para contrarrestar la acción del viento.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.2 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.2 (7-4.4) CP:6227"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sólo durante los adelantamientos a vehículos de grandes dimensiones.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No; una furgoneta tiene la misma estabilidad que un turismo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, porque es más inestable al estar su centro de gravedad más alto.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "18",
+      "text": "En esta vía con un carril para cada sentido, al conductor de un turismo, ¿le está permitido ocupar parte o la totalidad del carril contiguo para adelantar al ciclomotor?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando adelante <strong> fuera de poblado a los usuarios más frágiles</strong> (peatones, animales, vehículos de dos ruedas o de tracción animal), <strong>a vehículos inmovilizados en la vía o a los vehículos de auxilio cuando estén realizando operaciones de auxilio y rescate,</strong>&nbsp;se deberá realizar la maniobra <strong> ocupando parte o la totalidad del carril contiguo </strong> de la calzada, siempre y cuando se den las condiciones necesarias para realizarla; en todo caso, <strong> la separación lateral no será inferior a 1,50 metros. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Adelantamiento a ciclos o ciclomotores)</em></p> <p><em>El conductor de un vehículo que pretenda realizar un <strong>adelantamiento (dentro o fuera de poblado) a un ciclo o ciclomotor</strong>, o conjunto de ellos, <strong>debe realizarlo ocupando parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y <strong>guardando una anchura de seguridad de, al menos, 1,5 metros</strong>, <strong>salvo cuando la calzada cuente con más de un carril por sentido, en cuyo caso será obligatorio el cambio completo de carril</strong>. Queda <strong>prohibido adelantar poniendo en peligro o entorpeciendo a ciclistas que circulen en sentido contrario</strong>, incluso si estos ciclistas circulan por el arcén.</em></p> <p><strong>Los</strong> conductores de <strong> vehículos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo harán de forma que entre aquél y la parte más saliente del vehículo al que adelantan, quede una <strong> separación </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:6297"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, debe adelantar sin ocupar el carril del sentido contrario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, y debe dejar una distancia lateral con el ciclomotor igual o superior a 1 metro.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, tras comprobar que no circula ningún vehículo en sentido contrario.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "19",
+      "text": "La depresión es una grave enfermedad que se sufre cada vez con más frecuencia. Si se padece debemos saber que...",
+      "type": "single",
+      "explanation": "<div><div><p>La depresión es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p> <ul> <li><strong>Aumentan las distracciones</strong>. <ul> <li>El conductor centra toda su atención en sus pensamientos y desatiende el entorno del tráfico.</li> </ul> </li> </ul> <ul> <li><strong>Se pierde información del entorno</strong>. <ul> <li>La búsqueda de información importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li> </ul> </li> </ul> <ul> <li><strong>Se tiene más inseguridad</strong>. <ul> <li>La toma de decisiones es más incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los demás.</li> </ul> </li> </ul> <ul> <li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>. <ul> <li>Es aconsejable <strong> no conducir de noche</strong>, por entornos monótonos o durante muchas horas.</li> </ul> </li> </ul> <ul> <li><strong>Se produce más irritabilidad y ansiedad</strong>. <ul> <li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los demás.</li> </ul> </li> </ul> <p><strong><em>Cuando se padece una depresión, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:320013"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "no debemos conducir hasta pasada al menos una hora de habernos medicado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "los medicamentos para su tratamiento pueden producir alteraciones que afectan a la conducción.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "si no nos medicamos no tiene efectos sobre la conducción.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "20",
+      "text": "De noche, ¿cómo se debe señalizar la carga que sobresale por delante y por detrás?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Entre la puesta y la salida del sol</strong> (de noche) o bajo <strong>condiciones</strong> meteorológicas o ambientales que <strong>disminuyan </strong>sensiblemente la <strong>visibilidad</strong>...</p> <ul> <li>Por la parte <strong>delantera</strong>: con una <strong>luz blanca</strong>.</li> </ul> <ul> <li>Por la parte <strong>trasera</strong>: con una <strong>luz roja</strong> además del panel o paneles.</li> </ul> <ul> <li>Las <strong>cargas</strong> que <strong>sobresalgan lateralmente del gálibo del vehículo</strong>, de tal manera que <strong>su extremidad lateral se encuentre a más de 0,40 metros del borde exterior de la luz delantera o trasera de posición</strong> del vehículo, <strong>deberán estar señalizadas en cada una de sus extremidades laterales</strong> con: <ul> <li>una <strong>luz blanca y un dispositivo reflectante de color blanco hacia delante</strong> y,</li> <li>una <strong>luz roja y de un dispositivo reflectante de color rojo hacia atrás</strong>.</li> </ul> </li> </ul> <p>En los <strong>vehículos de anchura inferior a 1 metro</strong>, <strong>no es necesario señalizar la carga que sobresalga por la parte trasera</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.5.1 (5-2.5.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.5.1 (5-2.5.1) CP:85209501"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Con una luz blanca por delante, una luz roja por detrás y el panel de franjas oblicuas rojas y blancas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Con un catadióptrico blanco por delante y uno rojo por detrás.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Solamente con el panel de franjas oblicuas rojas y blancas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.5.1"
+    },
+    {
+      "id": "21",
+      "text": "Cuando un conductor circula a velocidad adecuada...",
+      "type": "single",
+      "explanation": "<div><div><p>Para disponer de <strong> tiempo suficiente</strong><strong> </strong> para evitar riesgos, y <strong> reducir la distancia</strong><strong> </strong> que se recorre antes de reaccionar ante posibles imprevistos, se recomienda...</p> <ul> <li><strong>Desconfiar de los demás y prepararse para actuar.</strong>&nbsp;Se <strong> puede reducir</strong><strong> </strong> sensiblemente<strong> el tiempo de reacción</strong> si imaginamos qué sería lo peor<strong> </strong> que podría ocurrir y nos preparamos para ello (por ejemplo, colocando el pie sobre el pedal de freno, sin llegar a presionar).</li> </ul> <ul> <li><strong>Adaptar la velocidad a las circunstancias.</strong><strong>&nbsp;</strong>Para anticiparse a los riesgos y detener el vehículo con seguridad, es necesario circular siempre a una velocidad adecuada a las circunstancias.</li> </ul> <ul> <li><strong>Hacerse ver y entender.</strong><strong>&nbsp;</strong>Los demás conductores también deben poder anticiparse a nuestro comportamiento. Por ello, debe <strong> señalizar</strong><strong> </strong> con antelación <strong> las maniobras</strong><strong> </strong> que quiera realizar y mantener la señalización hasta terminarla. También debe hacer un uso adecuado del sistema de <strong> iluminación</strong>, sobre todo cuando las condiciones de luminosidad son desfavorables. Además, se <strong> debe</strong> <strong> evitar</strong> <strong> caer en los ángulos muertos</strong><strong> </strong> de los retrovisores de otros vehículos, especialmente si son vehículos pesados.</li> </ul> <p><em><strong>Un conductor preventivo es consciente de que todos cometemos errores y se anticipa al riesgo.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 10-1.2 (10-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.2 (10-1.2) CP:321281"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "hace que la circulación sea lenta y peligrosa.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "puede detectar las intenciones de otros usuarios y reaccionar a tiempo para evitar un accidente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "estorba a otros conductores y puede causar un accidente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.2"
+    },
+    {
+      "id": "22",
+      "text": "¿Qué velocidades o marchas sirven para conseguir más velocidad?",
+      "type": "single",
+      "explanation": "<div><div><p>El uso adecuado de las marchas del vehículo es uno de los aspectos claves para ahorrar combustible y reducir la emisión de gases contaminantes.</p> <p>Para conducir de forma eficiente se debe utilizar la <strong> marcha más larga posible</strong> (4ª ó 5ª) <strong> incluso en ciudad</strong><strong>,</strong> y hacer que el <strong> motor</strong> funcione a <strong> bajas revoluciones</strong>.</p> <p><strong>Para conseguirlo debe...</strong></p> <ul> <li><strong>Utilizar la 1ª lo mínimo posible.</strong>&nbsp;Normalmente se debe cambiar a 2ª a los 2 segundos o 6 metros.</li> </ul> <ul> <li><strong>Cambiar</strong><strong> </strong> de marcha<strong> </strong> tan<strong> pronto </strong> como sea posible, después se&nbsp;acelerará&nbsp;suave y progresivamente.</li> </ul> <ul> <li>Evitar <strong> cambios de marcha innecesarios. </strong>Se recomienda <strong> subir</strong><strong> </strong> a<strong> marchas </strong> superiores <strong> sin pasar por todas</strong><strong>,</strong> ya que en cada cambio se desperdicia combustible (no es necesario subir de una en una).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 10-2.2 (10-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.2 (10-2.2) CP:320141"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La 3ª y la 4ª.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La 1ª y la 2ª.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La 4ª y la 5ª.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.2"
+    },
+    {
+      "id": "23",
+      "text": "¿Cuál es una de las infracciones que cometen los conductores con mayor riesgo para los peatones?",
+      "type": "single",
+      "explanation": "<div><div><p>Las <strong> infracciones</strong> y conductas de riesgo más habituales de los <strong> peatones</strong> son:</p> <ul> <li>Irrumpir<strong> </strong> o <strong> cruzar</strong> de manera antirreglamentaria la vía.</li> </ul> <ul> <li><strong>No situarse correctamente</strong> en las calzadas o en los arcenes.</li> </ul> <ul> <li><strong>No utilizar los</strong> <strong> pasos para peatones </strong> o no respetar los <strong> semáforos.</strong></li> </ul> <ul> <li><strong>Bajar del vehículo sin comprobar si viene otro.</strong></li> </ul> <p>Las <strong> infracciones</strong> de los <strong> conductores</strong> que con más frecuencia ponen en peligro a los peatones son:</p> <ul> <li>Incumplir las indicaciones de los<strong> semáforos </strong> en amarillo o en rojo.</li> </ul> <ul> <li><strong>No respetar la</strong> <strong> prioridad de paso </strong> de los peatones.</li> </ul> <ul> <li><strong>Estacionar </strong> sobre la<strong> acera </strong> o en los<strong> pasos para peatones</strong>.</li> </ul> <ul> <li><strong>No moderar la velocidad</strong> en los pasos para peatones.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:100058459"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No mantener la distancia de seguridad con el vehículo que circula delante.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No respetar la prioridad en los pasos para peatones.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Circular por una autovía en sentido contrario al establecido.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "24",
+      "text": "¿Cuál es la postura correcta que debe adoptar en el asiento para conducir con seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Para poder manejar el vehículo con seguridad y comodidad se debe mantener una postura adecuada en el puesto de conducción. Sólo así podrá acceder bien a los mandos del vehículo y accionarlos con la precisión que requieren, para reaccionar correctamente ante las situaciones que se le presenten. Para ello se debe:</p> <ul> <li><strong>Regular el asiento</strong> para poder <strong> pisar a fondo</strong><strong> </strong> los<strong> pedales, sin desplazar </strong> el<strong> cuerpo</strong> hacia delante y quedando las <strong> piernas ligeramente flexionadas</strong>.</li> </ul> <ul> <li><strong>Regular el respaldo</strong> <strong> y</strong> la posición del <strong> volante</strong> <strong> para</strong> que pueda <strong> llegar</strong> a su parte superior <strong> con ambas manos sin separar la espalda</strong><strong> </strong> del respaldo. Cuando lo coja en su posición normal los <strong> brazos</strong> deben quedar <strong> ligeramente flexionados</strong>.</li> </ul> <ul> <li><strong>Regular</strong> la altura del <strong> asiento</strong> <strong> y</strong> del <strong> volante</strong> para <strong> ver la vía por encima de él</strong>.</li> </ul> <p>Después de regularse asiento, respaldo y apoyacabezas, el conductor debe regular los espejos retrovisores y colocarse adecuadamente el cinturón de seguridad.</p> <p>La postura del conductor de una motocicleta, ha de ser suelta y no forzada, sin encorvar el cuerpo más de lo necesario.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-1 (7-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-1 (7-3.1) CP:100011017"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Las piernas un poco dobladas y el cuerpo recto.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Las piernas rectas y el cuerpo inclinado hacia atrás.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Las piernas dobladas y el cuerpo inclinado hacia delante.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.1"
+    },
+    {
+      "id": "25",
+      "text": "Si se encuentra con un ciclista circulando en sentido contrario, ¿qué debe hacer?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando adelante <strong> fuera de poblado a los usuarios más frágiles</strong> (peatones, animales, vehículos de dos ruedas o de tracción animal), <strong>a vehículos inmovilizados en la vía o a los vehículos de auxilio cuando estén realizando operaciones de auxilio y rescate,</strong>&nbsp;se deberá realizar la maniobra <strong> ocupando parte o la totalidad del carril contiguo </strong> de la calzada, siempre y cuando se den las condiciones necesarias para realizarla; en todo caso, <strong> la separación lateral no será inferior a 1,50 metros. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Adelantamiento a ciclos o ciclomotores)</em></p> <p><em>El conductor de un vehículo que pretenda realizar un <strong>adelantamiento (dentro o fuera de poblado) a un ciclo o ciclomotor</strong>, o conjunto de ellos, <strong>debe realizarlo ocupando parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y <strong>guardando una anchura de seguridad de, al menos, 1,5 metros</strong>, <strong>salvo cuando la calzada cuente con más de un carril por sentido, en cuyo caso será obligatorio el cambio completo de carril</strong>. Queda <strong>prohibido adelantar poniendo en peligro o entorpeciendo a ciclistas que circulen en sentido contrario</strong>, incluso si estos ciclistas circulan por el arcén.</em></p> <p><strong>Los</strong> conductores de <strong> vehículos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo harán de forma que entre aquél y la parte más saliente del vehículo al que adelantan, quede una <strong> separación </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:85209054"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Avisar al ciclista con el claxon para que se aparte al arcén.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No iniciar ni continuar un adelantamiento.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Hacer destellos con la luz de largo alcance para avisarle de su presencia.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "26",
+      "text": "¿Puede producirse un accidente por un fallo en el sistema de frenado?",
+      "type": "single",
+      "explanation": "<div><div><p>Por lo tanto, la clave para reducir la probabilidad de sufrir un accidente, es evitar los factores de riesgo, especialmente los que dependen del propio conductor, como por ejemplo, la velocidad inadecuada, las distracciones, la fatiga, el sueño, las enfermedades, los fármacos, el alcohol y las drogas.</p> <p><em><strong>Los excesos de velocidad junto con las distracciones, son responsables de la mayoría de los accidentes en todo tipo de vías</strong></em>.</p> <p>Pero <strong>además</strong>, también es necesario que el conductor haga todo lo que esté en su mano para <strong>evitar los factores de riesgo que dependen del vehículo o de la vía y su entorno</strong>:</p> <ul> <li>Se pueden evitar la mayor parte de los <strong>accidentes producidos por fallo mecánico</strong>, con una revisión y un mantenimiento preventivo adecuado del vehículo, <strong>invirtiendo en su seguridad</strong> y siguiendo el plan establecido por el fabricante.</li> </ul> <p><em><strong>Los vehículos con más de diez años de antigüedad suelen sufrir más accidentes.</strong></em></p> <ul> <li>Los <strong>accidentes debidos al factor vía</strong>, se pueden evitar adaptando la conducción a las condiciones del medio (<strong>adecuando la velocidad y aumentando la distancia de seguridad</strong>, teniendo en cuenta las condiciones meteorológicas, obras).</li> </ul> <p><em><strong>Podemos evitar los accidentes conduciendo con la máxima seguridad en todo momento, lo que depende del conductor y del buen estado del vehículo.</strong></em></p> <p>Para reducir las elevadas cifras de muertos y heridos en siniestros viales es necesaria la colaboración de todos los agentes sociales. <strong>Podemos colaborar haciendo que la prevención de la accidentalidad sea una de nuestras mayores preocupaciones</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:8509491"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, es imposible que suceda.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, aunque puede evitarse con un correcto mantenimiento.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, y es inevitable.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "27",
+      "text": "El vehículo rojo va a girar a la izquierda en la próxima intersección. ¿Puedo circular por el arcén para adelantarlo por la derecha?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando <strong> no exista una vía o parte</strong><strong> </strong> de ella que les esté especialmente <strong> destinada</strong>, deberán circular <strong> por el arcén de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p> <ul> <li><strong>Ciclos </strong> y <strong> ciclomotores</strong>.</li> <li>Vehículos de <strong> tracción animal</strong>.</li> <li><strong>Vehículos especiales </strong> con MMA <strong> hasta 3.500 kg</strong>.</li> <li>Vehículos para personas de <strong> movilidad reducida</strong>.</li> <li>Vehículos en <strong> seguimiento de ciclistas</strong>.<br>&nbsp;</li> </ul> <p>No obstante, en los descensos prolongados con curvas, cuando las razones de seguridad lo permitan, los conductores de bicicletas podrán abandonar el arcén y circular por la parte derecha de la calzada que necesiten.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:100058386"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, porque está prohibido circular por el arcén.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque el camión no me deja ver.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, porque es una intersección con prioridad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "28",
+      "text": "En la conducción de vehículos, lo normal es que a medida que aumenta la fatiga en el conductor...",
+      "type": "single",
+      "explanation": "<div><div><p>El <strong> tiempo de reacción, y</strong>&nbsp;por tanto&nbsp;la <strong> distancia de reacción</strong>, <strong> aumentan</strong> por...</p> <ul> <li>El <strong> mal estado del conductor</strong>: <ul> <li>La <strong> edad avanzada</strong>.</li> <li>La <strong> fatiga</strong>, el <strong> sueño </strong> y algunas <strong> enfermedades</strong>.</li> <li>El consumo de <strong> alcohol</strong>, <strong> drogas</strong> y determinados<strong> medicamentos </strong> (tranquilizantes entre otros).</li> <li>El estado de <strong>ánimo</strong>, por ejemplo después de una fuerte discusión.</li> </ul> </li> </ul> <ul> <li>Las <strong> temperaturas</strong> elevadas en el interior del vehículo.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:90006623"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "disminuye la distancia de frenado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "aumenta también el tiempo de reacción.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "disminuye el tiempo de reacción.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "29",
+      "text": "Un vehículo de movilidad personal, ¿puede circular por vías interurbanas?",
+      "type": "single",
+      "explanation": "<div><div><p>Se han convertido en los <strong>vehículos de movilidad</strong> urbana de moda, sobre todo en las grandes ciudades, donde comparten en la mayoría de los casos el espacio urbano con el resto de usuarios. Es un vehículo especialmente vulnerable en caso de accidente por lo que <strong>el uso del casco es obligatorio</strong>. <strong>Le afectan todas las normas o prohibiciones comunes al resto de vehículos</strong> (móvil, auriculares, alcohol, drogas, etc.); cabe recordar que <strong>la tasa máxima de alcoholemia permitida para menores de edad es 0,0</strong>.</p> <p>Como regla general, su <strong>velocidad máxima</strong> no debe superar los <strong>25 km/h </strong>y tienen <strong>prohibida la circulación por aceras</strong>, túneles urbanos, travesías, vías interurbanas y autopistas y autovías que transcurren dentro de poblado. <strong>Dicha prohibición de circular no se aplicará</strong> en carriles-bici segregados, aceras-bici, pistas-bici y sendas-ciclables.</p> <p><strong>Otras normas</strong> como las zonas de circulación permitidas o la edad mínima para conducirlos <strong>quedarán reguladas en las ordenanzas municipales</strong> de movilidad, aunque <strong>la mayoría de ellas prohíbe su utilización a menores de 16 años</strong> y establece que se circulará por el carril bici así como por calles con la velocidad limitada a 30 o 20 km/h.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.6 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.6 (7-1.4) CP:100086698"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, siempre que tengan arcén suficiente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, solo pueden circular por vías urbanas y travesías.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "30",
+      "text": "Un ciclomotor es un vehículo de dos o tres ruedas con una velocidad máxima no superior a 45 kilómetros por hora y un motor de combustión interna de cilindrada...",
+      "type": "single",
+      "explanation": "<div><div><p>Tienen la consideración de ciclomotores los siguientes vehículos...</p> <ul> <li><strong>Ciclomotor de dos o tres ruedas.</strong><br>Vehículo provisto de un motor de <strong> cilindrada</strong> <strong>no superior</strong> a <strong>50 cm³</strong>&nbsp;(centímetros cúbicos), si es de combustión interna, y con una <strong> velocidad</strong> máxima por construcción <strong> no superior a 45 km/h.</strong></li> </ul> <ul> <li><strong>Ciclomotor de 4 ruedas (Cuadriciclo ligero).</strong><br> <p>Vehículo con un<strong> máximo de 2 plazas</strong>, incluido el conducor y un motor de<strong> cilindrada no superior a 50 cm3</strong>, si es de explosión (chispa positiva), o inferior o igual a 500 cm3 para los demás motores de combustión interna y que por construcción, no puede superar la velocidad de <strong>45 km/h</strong>.</p> <p>Su masa en orden de marcha será inferior o igual a 425 kg sin incluir la masa de las baterías de los vehículos eléctricos, y su potencia máxima será inferior o igual a 4 kW, o a 6 kW, dependiendo de su categoría de homologación.</p> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC Def-2.2 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.2 (Def-2) CP:852116675"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "superior a 50 e inferior a 125 centímetros cúbicos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "no superior a 50 centímetros cúbicos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "superior a 50 centímetros cúbicos.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 41",
+  "description": "Covers the vulnerability of children aged 6-10 as pedestrians, the maximum speed of vans on motorways, early symptoms of fatigue, pre-overtaking checks, driving in rain with cyclists nearby, and vehicles for people with reduced mobility.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "As pedestrians, children between 6 and 10 years old are especially vulnerable because in the event of being run over, the greatest damage usually occurs to...",
+      "type": "single",
+      "explanation": "<div><div><p>Children face a road environment that is not designed for them, where they also tend to encounter quite a few problems. Furthermore, <strong> they are especially vulnerable</strong> in the event of being run over, since <strong> due to their short stature</strong>, the greatest <strong> impact</strong> usually occurs <strong> on the head or vital parts of the body</strong>. <br>&#x1F4D6;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.2 (7-1.4) CP:852116082"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the knees.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the lower extremities.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the head or vital parts of the body.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "02",
+      "text": "What is the maximum speed of a van of up to 3,500 kg on a motorway?",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper </strong>speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower </strong>speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:100041175"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "100 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "90 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "80 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "03",
+      "text": "Some of the characteristic symptoms that announce the onset of fatigue in the driver are:",
+      "type": "single",
+      "explanation": "<div><div><p>If we drive many hours without resting, sooner or later our performance will start to decrease and, almost without noticing it, driving will become increasingly more dangerous. For this reason, it is vital that we know the <strong> effects</strong> that fatigue has on the driver and that we know how to recognise the onset of its <strong> symptoms</strong> in time.</p> <p>Among the <strong> effects of fatigue</strong>, we can highlight the following alterations:</p> <ul> <li><strong>Vision</strong> may become <strong>blurred</strong> and <strong>auditory sensitivity</strong> may decrease.</li> </ul> <ul> <li>The feeling of heaviness and <strong>muscle stiffness</strong> increases, as well as <strong>neck and back pain</strong>, migraines, cramps and other unpleasant sensations.</li> </ul> <ul> <li><strong>The driver's ability to concentrate decreases</strong>, so they <strong>become distracted more easily</strong> and on more occasions.</li> </ul> <ul> <li><strong>The number of trajectory corrections decreases</strong> and <strong>movements</strong> are <strong>slower and less precise</strong>, so manoeuvres will be less effective with a considerable increase in errors.</li> </ul> <ul> <li>Movements indicating fatigue appear, such as <strong>frequent changes of posture</strong> to <strong>get comfortable</strong>, <strong>stretching</strong>, <strong>yawning</strong>, <strong>blinking</strong>, etc.</li> </ul> <ul> <li>Driving becomes <strong>much more passive</strong> (automated).</li> </ul> <ul> <li><strong>More risks are taken</strong> and hostile or aggressive behaviour towards other users increases.</li> </ul> <ul> <li>The quantity and quality of information gathered from the environment decreases.</li> </ul> <ul> <li>Errors in decision-making increase.</li> </ul> <ul> <li><strong>Reaction capacity decreases</strong>, so <strong>reaction time is longer</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Fatigue alters perception, attention, mobility, behaviour and decision-making.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:100010618"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Anxiety, depression and concentration problems.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yawning, constant changes of posture and neck discomfort.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cramps in the arms, spasms in the legs and epileptic seizures.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "04",
+      "text": "Which of the three risk factors is least involved in the causes of traffic accidents?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>main factors</strong> involved in an accident are the <strong>human</strong> factor, the <strong>road and its environment</strong> factor and the <strong>vehicle</strong> factor. However, not all of them have the same relevance as a cause of an accident, since <strong>most</strong> are due to the <strong>human factor</strong> and the least frequent are those due solely to the vehicle factor:&nbsp;<br>&nbsp;</p> <ul> <li>The <strong>human factor</strong> is <strong>the main factor responsible for</strong> <strong>between 70% and 90%</strong> of accidents. This means that <strong>most</strong> accidents occur <strong>due to inappropriate behaviour</strong> by the driver.</li> </ul> <ul> <li>The <strong>road factor</strong> and its <strong>environment</strong> appear as factors involved in <strong>between 10 and 35%</strong> of accidents.</li> </ul> <ul> <li>The <strong>vehicle factor</strong> is involved in between <strong>4 and 13%</strong> of accidents. It appears to a lesser degree than the other two factors due to the significant technical improvements introduced in its design and construction.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90008145"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The road and its environment factor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The human factor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The vehicle factor.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "05",
+      "text": "Before starting an overtaking manoeuvre, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>3rd. <strong>Check</strong> that:</p> <ul> <li>The driver of the vehicle <strong>you intend to&nbsp;</strong><strong>overtake has not indicated their intention to move</strong>&nbsp;<strong>to the same side</strong>, as if they have they will have priority. However, if after a prudent period of time this driver has not started the move, they may be overtaken by first warning them with acoustic or optical signals.</li> </ul> <ul> <li>The drivers of the <strong>vehicles following</strong>&nbsp;you in the same lane, <strong>have not started the manoeuvre</strong>&nbsp;of overtaking your vehicle.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.1 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.1 (2-4.1) CP:85208991"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Check that the vehicles behind do not have their indicators on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Check that the vehicles behind are maintaining the safety distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Check that the vehicles travelling behind in the same lane have not started overtaking.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "06",
+      "text": "In a situation of rain and cyclists travelling on the road, we must...",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles, to avoid accidents, must...</p> <ul> <li>When <strong>overtaking</strong>... <ul> <li><strong>not start</strong> or continue an <strong>overtaking manoeuvre if cyclists are coming</strong> travelling <strong>in the opposite direction</strong>.</li> <li>always leave a <strong>lateral safety gap of at least one and a half metres</strong>.</li> </ul> </li> </ul> <ul> <li>Take extreme <strong>care if it is raining</strong>, <strong>there is wind or poor visibility</strong>, as they are <strong>more likely to fall</strong> or move abruptly.</li> </ul> <ul> <li><strong>Avoid acoustic signals</strong> near them, and if necessary do so at a sufficient distance <strong>so as not to startle them</strong>.</li> </ul> <ul> <li><strong>Take extreme care in</strong> residential areas, leisure zones and other <strong>places frequented by cyclists</strong>, especially in summer and on public holidays, or when there are parked vehicles or obstacles they need to avoid.</li> </ul> <ul> <li><strong>Avoid distractions</strong>, as they are directly related to accidents involving them.</li> </ul> <p>The <strong>most serious injuries</strong> in <strong>cyclists</strong>, when they are victims of a <strong>collision</strong>, are located in the <strong>head</strong>. The use of a helmet considerably reduces the probability of suffering this type of injury, on any type of road.</p> <p>You should never overtake a cyclist without leaving a good lateral gap, as they may move laterally involuntarily, especially when pedalling uphill, and when overtaking them, they may receive a gust of air that easily destabilises them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.4 (7-1.4) CP:320011"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "when near them, use acoustic signals to indicate our presence.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "maintain speed and pay attention to compliance with vertical signage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "take extreme care because there is a greater probability of falls.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "07",
+      "text": "Vehicles for people with reduced mobility, if there is no road or part of it specially designated for them...",
+      "type": "single",
+      "explanation": "<div><div><p>When <strong>there is no road or part</strong><strong> </strong>of it specially <strong>designated</strong> for them, the following must travel <strong>on the right-hand hard shoulder</strong>, if it is passable and sufficient, and if it is not, using the indispensable part of the carriageway:</p> <ul> <li><strong>Cycles </strong>and <strong>mopeds</strong>.</li> <li>Vehicles with <strong>animal traction</strong>.</li> <li><strong>Special vehicles</strong> with MAM <strong>up to 3,500 kg</strong>.</li> <li>Vehicles for people with <strong>reduced mobility</strong>.</li> <li>Vehicles <strong>following cyclists</strong>.<br>&nbsp;</li> </ul> <p>However, on prolonged downhill stretches with bends, when safety reasons allow, cyclists may leave the hard shoulder and travel on the right-hand part of the carriageway they need.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:85209520"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "they may travel on a dual carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "they may travel on a motorway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "they must travel on the hard shoulder, as long as it is passable and sufficient.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "08",
+      "text": "In what case are you not permitted to overtake behind another vehicle that is already overtaking?",
+      "type": "single",
+      "explanation": "<div><div><p>Furthermore, even if there is no sign, it is <strong>prohibited</strong> to overtake <strong>vehicles</strong> that are <strong>already overtaking</strong> another, if it is necessary to invade the part of the carriageway reserved for traffic in the opposite direction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:90002093"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It is never permitted to overtake when another vehicle is already overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When travelling on a roundabout.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When you do not have sufficient visibility of the front of the road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "09",
+      "text": "From the point of view of passive safety, the bodywork's function is to...",
+      "type": "single",
+      "explanation": "<div><div><p>During an accident, the chassis and bodywork fulfil these two <strong>functions</strong>:<br>&nbsp;</p> <ul> <li><strong>Absorb the maximum amount of energy</strong><strong> </strong>released in the accident, since <strong>the energy not absorbed</strong> by the vehicle <strong>may be absorbed by the occupants, causing them serious injuries</strong> as a consequence.</li> </ul> <ul> <li><strong>Protect the occupants</strong>, preventing the deformations that occur from causing them any injury or trapping them inside.<br>&nbsp;</li> </ul> <p>To fulfil these two functions, vehicles have <strong>programmed deformation structures</strong><strong> </strong>that allow energy to be absorbed, keeping an intact safety cell for the occupants (easily deformable front and rear parts and an almost non-deformable passenger cell).</p> <p><em><strong>We must not modify the bodywork, as in the event of a collision the pedestrian could suffer more serious injuries.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.1 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.1 (7-3.3.2) CP:85209354"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "improve aerodynamics by promoting economical driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "absorb the maximum amount of energy produced in an accident.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "keep the wheels in contact with the carriageway.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "10",
+      "text": "Can you cross the central continuous longitudinal line?",
+      "type": "single",
+      "explanation": "<div><div><p>Continuous longitudinal line</p> <p>A continuous longitudinal line means that no driver with their vehicle or animal must cross it or travel with their vehicle over it, or travel to the left of it when the line separates the two directions of travel (except in the cases established in the General Traffic Regulations). Edge-of-carriageway continuous lines are excluded from this meaning, since being located on the hard shoulder they may occasionally be crossed when it is necessary to invade it for emergency reasons.&nbsp;</p> <p><br>A longitudinal line consisting of two continuous parallel lines has the same meaning as one formed by a single continuous line.</p> <p><br>Certain continuous longitudinal lines may also have the following functions:</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:85209400"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, to make a change of direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, if it is a one-way carriageway.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "11",
+      "text": "What type of engine must personal mobility vehicles have?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Personal Mobility Vehicle (PMV)</strong>: A vehicle with one or more wheels equipped with a single seat and powered exclusively by electric motors that can provide the vehicle with a maximum design speed of between 6 and 25 km/h. They may only be equipped with a seat or saddle if they have a self-balancing system. Excluded from this definition are vehicles without a self-balancing system and with a saddle, vehicles designed for competition, vehicles for people with reduced mobility, vehicles with a working voltage greater than 100 VDC or 240 VAC, and mopeds.</p> <p><strong>Light personal vehicle</strong>: A personal mobility vehicle with a maximum manufacturing speed of between 6 and 25 km/h, if its weight is less than 25 kg, or a maximum manufacturing speed of between 6 and 14 km/h, if its weight is more than 25 kg. Excluded from this definition are vehicles designed and manufactured to be used exclusively by the Armed Forces, motorised vehicles or mobility and personal autonomy support elements that are intended exclusively for use by people with disabilities or reduced mobility, and pedal-assisted cycles or bicycles.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-2.2 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.2 (Def-2) CP:847514"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Electric or hybrid.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Electric only.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Electric, hybrid or combustion, interchangeably.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "12",
+      "text": "Of the following, which is a personal mobility vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Personal Mobility Vehicle (PMV)</strong>: A vehicle with one or more wheels equipped with a single seat and powered exclusively by electric motors that can provide the vehicle with a maximum design speed of between 6 and 25 km/h. They may only be equipped with a seat or saddle if they have a self-balancing system. Excluded from this definition are vehicles without a self-balancing system and with a saddle, vehicles designed for competition, vehicles for people with reduced mobility, vehicles with a working voltage greater than 100 VDC or 240 VAC, and mopeds.</p> <p><strong>Light personal vehicle</strong>: A personal mobility vehicle with a maximum manufacturing speed of between 6 and 25 km/h, if its weight is less than 25 kg, or a maximum manufacturing speed of between 6 and 14 km/h, if its weight is more than 25 kg. Excluded from this definition are vehicles designed and manufactured to be used exclusively by the Armed Forces, motorised vehicles or mobility and personal autonomy support elements that are intended exclusively for use by people with disabilities or reduced mobility, and pedal-assisted cycles or bicycles.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-2.2 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.2 (Def-2) CP:6077"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A pedal-assisted bicycle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A vehicle for people with reduced mobility.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "An electric scooter.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "13",
+      "text": "The square traffic light for each lane obliges...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A green light in the shape of a downward-pointing arrow</strong>: Indicates that it is permitted to travel in that lane. However, it does not exempt from the obligation to stop at a circular red light or to obey any sign or road marking that requires stopping or giving way, or, in its absence, from compliance with the general rules on priority of passage.<br><br><strong>A white or yellow light in the shape of a fixed or flashing arrow</strong> <strong>pointing downward diagonally</strong>, indicates the need to safely merge into the lane towards which the arrow points, as the lane you are travelling in will be closed in a short distance.<br><br><strong>A red light in the shape of a cross</strong> prohibits occupying the indicated lane. Drivers of vehicles travelling in this lane must leave it as quickly as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-3 (3-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-3 (3-4.3) CP:85209407"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "all vehicles travelling on the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "vehicles with three and four wheels only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "vehicles travelling in the lane where the traffic light is located.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.3"
+    },
+    {
+      "id": "14",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>S-200 <br><strong> ROUNDABOUT PRE-SIGN </strong><strong><br></strong> <br>Indicates the directions of the various exits at the next roundabout. If any inscription appears on a blue background, it indicates that the exit leads to a motorway or dual carriageway.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-4.1 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4.1 (3-5.3.4) CP:85209425"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The point from which motorway rules apply.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The directions of the various exits at the next roundabout.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That there is a road with four routes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "15",
+      "text": "Are you permitted to travel in a private car at more than 90 km/h on this conventional road?",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper </strong>speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower </strong>speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:895335"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, except to overtake, in which case you may reach 110 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, when traffic is flowing freely.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "16",
+      "text": "Can fog cause a loss of tyre grip?",
+      "type": "single",
+      "explanation": "<div><div><p>Fog <strong>reduces visibility and</strong> <strong>grip,</strong> so you should:</p> <ul> <li>Take extreme <strong>care</strong>...&nbsp; <ul> <li>when travelling <strong>near rivers or humid areas</strong>, as it tends to appear frequently.</li> <li>when there is a <strong>presence of cyclists</strong> on the road.</li> </ul> </li> </ul> <ul> <li>Turn on the <strong>lights</strong> to see and be seen and pay attention to road markings.</li> </ul> <ul> <li><strong>Remove</strong> the small <strong>droplets</strong> from the windscreen and keep the passenger compartment ventilated to <strong>prevent</strong> the <strong>windows from misting up</strong>.</li> </ul> <ul> <li>Increase the <strong>safety distance</strong> <strong>and adapt speed</strong> to the field of vision and grip.</li> </ul> <ul> <li><strong>Do not overtake</strong> if you do not have good visibility.</li> </ul> <ul> <li><strong>Stop driving</strong> when <strong>visibility</strong> is practically <strong>nil</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.4 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.4 (7-4.4) CP:6631"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, never, fog only causes reduced visibility.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, when the road surface gets wet.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the fog is very dense.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "17",
+      "text": "Does alcohol consumption affect the driver's visual capacity?",
+      "type": "single",
+      "explanation": "<div><div><p>Alcohol <strong>is an important risk factor</strong> when driving, <strong>responsible for many deaths and injuries</strong> each year around the world. It <strong>seriously impairs the ability</strong> to drive safely, <strong>even when consuming small amounts</strong>.</p> <p><strong>Effects and alterations it produces in the driver</strong>...</p> <p><strong>Behaviour:</strong></p> <ul> <li>They have a <strong>false sense of self-confidence</strong>, so they <strong>take more risks</strong>.</li> </ul> <ul> <li>They tend to be <strong>less cautious</strong> and <strong>commit</strong> more <strong>traffic violations</strong>.</li> </ul> <ul> <li>They may respond in an <strong>impulsive, aggressive or discourteous manner</strong> towards others.</li> </ul> <p><strong>Perception of the environment:</strong></p> <ul> <li><strong>Distances and </strong>the<strong> speeds</strong> at which other drivers are travelling are <strong>perceived</strong> <strong>incorrectly</strong>.</li> </ul> <ul> <li>The <strong>visual field is reduced</strong> (<strong>tunnel vision</strong>).</li> </ul> <ul> <li>Signs and the lights of traffic lights or other vehicles are <strong>perceived more poorly</strong>.</li> </ul> <ul> <li>They are <strong>more</strong> sensitive to <strong>glare</strong>.</li> </ul> <p><strong>Attention:</strong></p> <ul> <li><strong>Distractions while driving increase</strong>, especially in complex situations.</li> </ul> <p><strong>Psychomotor skills:</strong></p> <ul> <li><strong>Precision is reduced</strong> and it is <strong>harder to correctly coordinate</strong> their <strong>movements</strong>.</li> </ul> <p><strong>Decision-making process:</strong></p> <ul> <li><strong>Reaction time increases</strong>.</li> </ul> <ul> <li>More errors are made.</li> </ul> <p><strong><em>Drivers who frequently drive under the influence of alcohol are more likely to end up suffering or causing an accident.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100041396"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, it increases visual capacity.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, it decreases visual capacity.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, visual capacity is not affected.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "18",
+      "text": "On a one-way road there is an island in the centre, which side should you travel on?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When</strong> there are refuges, islands or guide devices that <strong>separate</strong> two <strong>directions</strong> of travel, <strong>you must travel</strong> <strong>on</strong> the part of the carriageway that is <strong>to the right</strong> of them, <strong>leaving them to the left. </strong><br><br>When these elements are <strong>on</strong> a <strong>one-way road or within</strong> the part corresponding to <strong>one direction</strong>, you may travel <strong>either to the right or to the left</strong> (they can be left on either side).<br><br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-4 (1-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-4 (1-2.4) CP:100086779"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On the right side of the island only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the left side of the island only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Either on the right or left side of the island.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.4"
+    },
+    {
+      "id": "19",
+      "text": "When joining a motorway with your car, what should you take into account?",
+      "type": "single",
+      "explanation": "<div><div><p>When <strong>joining</strong> using an <strong>acceleration lane</strong>, the driver must:<br>&nbsp;</p> <ol> <li><strong>Make sure</strong> at the beginning of the lane that they can do so safely.</li> <li><strong>Give way</strong> to those travelling on the road they intend to join, <strong>stopping</strong>, if necessary, <strong>at the beginning of the lane</strong>.</li> <li><strong>Accelerate</strong> until reaching the appropriate speed at the end of the lane to join the road safely.</li> </ol> <p><em>It is important to make the decision at the beginning of the lane, since the further you advance, the less space there will be to accelerate and match the speed of the other vehicles.</em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:85209610"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The position, trajectory and speed of approaching vehicles.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That you must always stop at the end of the joining lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That it is not compulsory to give way to vehicles travelling on the motorway.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "20",
+      "text": "What is the maximum speed permitted on this road for a truck with a MAM of 3,500 kg?",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper </strong>speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower </strong>speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:85209556"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "90 kilometres per hour.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "80 kilometres per hour.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "70 kilometres per hour.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "21",
+      "text": "A newly registered private-use car, when must it undergo its first periodic technical inspection (MOT)?",
+      "type": "single",
+      "explanation": "<div><div><p>Registered vehicles must undergo the periodic technical inspection before the validity indicated on their MOT card expires, being able to take said inspection <strong>up to 30 calendar days before</strong> that date. However, the new validity period will start counting when the previous validity expires.</p> <p><strong>Frequency of periodic technical inspections:</strong></p> <ul> <li>Two-wheeled mopeds: <ul> <li>Up to three years, they do not take it (Exempt).</li> <li>More than three years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Three-wheeled mopeds, light quadricycles, motorcycles, three-wheeled vehicles, quadricycles and quads: <ul> <li>Up to four years, they do not take it (Exempt).</li> <li>More than four years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Motor vehicles for transporting persons with up to 9 seats including the driver (private-use cars and motorhomes): <ul> <li>Up to four years, they do not take it (Exempt).</li> <li>From four to ten years, every 2 years (Biennial).</li> <li>More than ten years, every year (Annual).</li> </ul> </li> </ul> <ul> <li>Motor vehicles designed and manufactured primarily for the transport of goods and mixed vehicles whose MAM does not exceed 3.5 tonnes: <ul> <li>Up to two years, they do not take it (Exempt).</li> <li>From two to six years, every 2 years (Biennial).</li> <li>From six to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Trailers with MAM exceeding 750 kg: <ul> <li>Up to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Towed caravans over 750 kg up to 3.5 tonnes MAM: <ul> <li>Up to six years, they do not take it (Exempt).</li> <li>More than six years, every 2 years (Biennial).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.2.1 (6-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.2.1 (6-2.2.1) CP:100058018"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "After 3 years from the date of issue of the technical inspection card.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "After 5 years from the date of registration.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "After 4 years from the date of registration.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.2.1"
+    },
+    {
+      "id": "22",
+      "text": "Any driver who leaves their post to unload goods from a vehicle must always leave...",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, <strong>loading or unloading</strong> operations must be carried out <strong>off the road</strong>. Exceptionally, when it is essential to carry them out on the road, the following rules <strong>must be observed</strong>:</p> <ul> <li>If possible, <strong>they shall be carried out on the side</strong> of the vehicle <strong>closest to the edge of the carriageway</strong>.</li> </ul> <ul> <li><strong>The rules</strong> on stopping and parking shall be observed, <strong>and</strong> in built-up areas also <strong>those dictated by the municipal authority</strong> on times and locations.</li> </ul> <ul> <li><strong>Immobilise</strong> the vehicle properly.</li> </ul> <ul> <li>It is <strong>prohibited to deposit goods on the carriageway, hard shoulder and pedestrian areas</strong>.</li> </ul> <ul> <li>The necessary means must be used to do so quickly, avoiding unnecessary dangers, noise and inconvenience to other users.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.1 (5-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.1 (5-2.1) CP:100057335"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the engine running and the hazard lights on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the engine off and the vehicle properly chocked.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the engine off and the ignition system disconnected.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.1"
+    },
+    {
+      "id": "23",
+      "text": "An officer signals from their vehicle that you must stop on the right side, how do they signal this?",
+      "type": "single",
+      "explanation": "<div><div><p>Officers may give orders or instructions to users while using the luminous signal (V-1), through the public address system or by any other means, among which is&nbsp;the&nbsp;following:</p> <ul> <li><strong>Arm extended downward at an angle and held still</strong>.</li> </ul> <p>The officer <strong>from a vehicle indicates the obligation to stop on the right side</strong>, to the users to whom the signal is directed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-3 (3-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-3 (3-2.3) CP:100121651"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "With a red flag.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "With a yellow flag.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "With the arm extended downward at an angle and held still.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-3-2.pdf",
+      "manualSection": "3-2.3"
+    },
+    {
+      "id": "24",
+      "text": "On a motorcycle, can the load protrude from the side?",
+      "type": "single",
+      "explanation": "<div><div><p>On vehicles <strong>less than one metre wide</strong> (motorcycles, mopeds, etc.), the load may protrude:</p> <ul> <li><strong>0.25</strong> metres at the <strong>rear</strong>.</li> </ul> <ul> <li><strong>0.50</strong> metres on <strong>each side</strong> of the longitudinal axis.</li> </ul> <p>On these vehicles <strong>the load may not protrude at the front</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.4 (5-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.4 (5-2.4) CP:85208959"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, up to 40 centimetres from the longitudinal axis of the motorcycle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, up to 50 centimetres from the longitudinal axis of the motorcycle.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "25",
+      "text": "The car driver is facilitating the truck's overtaking manoeuvre, is their behaviour correct?",
+      "type": "single",
+      "explanation": "<div><div><p>The driver of the vehicle being overtaken <strong>must maintain an appropriate position and speed</strong> so that the manoeuvre can be carried out without risk of an accident.</p> <p><br>The position to be maintained will be:</p> <ul> <li>The driver who notices that another intends to overtake them <strong>is obliged to keep to the right edge of the carriageway</strong>.</li> </ul> <ul> <li><strong>However, they must</strong> keep <strong>to the left</strong> as much as possible, without interfering with the movement of vehicles that may be travelling in the opposite direction, when they want to change direction to the left or stop on that same side.</li> </ul> <p><br>By maintaining this position, visibility for the driver who wants to overtake is increased.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-4.1 (2-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.1 (2-4.2) CP:852116518"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because they are obliged to facilitate overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because they are crossing the continuous line that marks the boundary between the carriageway and the hard shoulder.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if their behaviour improves the flow of traffic.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.2"
+    },
+    {
+      "id": "26",
+      "text": "Between sunset and sunrise, is it permitted to travel on a motorcycle towing a trailer?",
+      "type": "single",
+      "explanation": "<div><div><p>Motorcycles, three-wheeled vehicles, mopeds and cycles (including bicycles), <strong>may tow a trailer or semi-trailer, whose mass does not exceed 50% of the unladen mass of the towing vehicle and</strong> the following conditions <strong>are met</strong>:</p> <ul> <li>That they <strong>travel by day</strong> and <strong>in conditions that do not reduce visibility</strong>.</li> </ul> <ul> <li>That <strong>the speed is reduced by 10%</strong> compared to the generic speeds established for these vehicles on roads outside built-up areas.</li> </ul> <ul> <li>That <strong>under no circumstances are persons transported in the towed vehicle</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.6 (5-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.6 (5-2.6) CP:6019"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if travelling at a speed 10% lower than the generic speed for the road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.6"
+    },
+    {
+      "id": "27",
+      "text": "On this road with three separate carriageways, which carriageway should you travel on?",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>roads divided into two carriageways</strong> by central reservations, dividers or other means, vehicles must <strong>use</strong> the <strong>right-hand</strong> carriageway.<br><br>On <strong>roads divided into three carriageways</strong>, the <strong>central</strong> one may be designated for traffic in <strong>one or two directions</strong>, and the <strong>side</strong> carriageways for traffic in <strong>one direction only</strong>, unless the authority responsible for traffic indicates otherwise.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-4 (1-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-4 (1-2.4) CP:85209542"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only on the central carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only on the right-hand carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the right-hand carriageway and on the central one when there are signs permitting me to do so.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.4"
+    },
+    {
+      "id": "28",
+      "text": "Why is it advisable to change the lubricating oil periodically?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Changing the oil filter</strong></p> <ul> <li>The frequency with which it must be changed is indicated by the manufacturer in the vehicle's maintenance manual.</li> </ul> <p><strong>Checking for leaks</strong></p> <ul> <li>Oil is highly polluting, so if it is changed, it must not fall on the ground or be poured down the drain.</li> </ul> <ul> <li>It must go to a collection centre.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-2.3.1 (9-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 9-2.3.1 (9-2.3) CP:835683"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Because, when in good condition, it keeps the engine in good shape for longer and wear on parts is reduced.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Because over time the oil becomes more viscous and does not flow correctly between the parts.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Because with use and over time the oil loses an excessive amount of volume and must be replenished.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-2.3"
+    },
+    {
+      "id": "29",
+      "text": "If the road is equipped with a turning bay or similar element, must you use that element to make a turn?",
+      "type": "single",
+      "explanation": "<div><div><p>In <strong>squares, roundabouts and road junctions</strong> (crossings), the <strong>centre</strong> shall be left to the left, <strong>unless</strong> the road <strong>is equipped</strong> or signposted to leave it to the right.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:85209558"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only if a sign indicates it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, even if there is no sign indicating it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it makes no difference.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "30",
+      "text": "The maximum speed for a multi-purpose vehicle on a motorway is...",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper </strong>speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower </strong>speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:85209561"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "120 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "100 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "90 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    }
+  ]
+}

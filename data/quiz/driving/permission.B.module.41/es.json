@@ -1,0 +1,1058 @@
+{
+  "title": "Permiso de Conducción A - Modulo 41",
+  "description": "Trata la vulnerabilidad de los niños de 6-10 años como peatones, la velocidad máxima de furgones en autopista, los síntomas iniciales de la fatiga, las comprobaciones previas al adelantamiento, la conducción bajo lluvia con ciclistas y los vehículos para personas con movilidad reducida.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "Como peatones, los niños de entre 6 y 10 años son especialmente vulnerables debido a que en caso de atropello el mayor daño se produce habitualmente en...",
+      "type": "single",
+      "explanation": "<div><div><p>Los niños se enfrentan a un entorno viario que no está pensado para ellos, en el que también suelen encontrar bastantes problemas. Además, <strong> son especialmente vulnerables</strong> en caso de atropello, ya que <strong> debido a su baja estatura</strong>, el mayor <strong> impacto</strong> se produce habitualmente <strong> en la cabeza o en partes vitales del cuerpo</strong>. <br>�</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.2 (7-1.4) CP:852116082"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "las rodillas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "las extremidades inferiores.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "la cabeza o en partes vitales del cuerpo.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "02",
+      "text": "¿Cuál es la velocidad máxima de un furgón de hasta 3.500 kg en autopista?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque la Ley de tráfico determina los límites de velocidad y los casos en los que se debe moderar, los conductores deben adecuar la velocidad a las diferentes situaciones en las que se desarrolla el tráfico, ya que a pesar de respetar los límites de velocidad, puede ser inadecuada para esas condiciones.</p> <ul> <li><strong>Velocidad máxima</strong>: límite <strong>superior </strong>de velocidad permitido para circular por una vía.</li> </ul> <ul> <li><strong>Velocidad mínima</strong>: límite <strong>inferior </strong>de velocidad permitido para circular por una vía.</li> </ul> <p>Los <strong>titulares de la vía fijarán, mediante el empleo de la señalización</strong> correspondiente, <strong>las limitaciones de velocidad específicas que correspondan</strong> con arreglo a las características del tramo de la vía. En defecto de señalización específica, se cumplirá la genérica establecida para cada vía.</p> <p>Además, en<strong> carreteras convencionales con separación física</strong> de los dos sentidos de circulación, <strong>el titular de la vía podrá fijar </strong>(mediante señal)<strong> un límite máximo de 100 km/h</strong> para turismos, motocicletas y autocaravanas con masa máxima autorizada igual o inferior a 3.500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:100041175"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "100 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "90 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "80 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "03",
+      "text": "Algunos de los síntomas característicos que anuncian la aparición de la fatiga en el conductor son:",
+      "type": "single",
+      "explanation": "<div><div><p>Si conducimos muchas horas sin descansar, antes o después nuestro rendimiento empezará a disminuir y, sin apenas notarlo, la conducción se irá volviendo cada vez más peligrosa. Por ello, es vital que conozcamos los <strong> efectos</strong> que tiene la fatiga en el conductor y que sepamos reconocer a tiempo la aparición de sus <strong> síntomas</strong>.</p> <p>Entre los <strong> efectos de la fatiga</strong>, podemos destacar las siguientes alteraciones:</p> <ul> <li>La <strong> visión</strong> puede volverse <strong> borrosa </strong> y la <strong> sensibilidad auditiva</strong> puede disminuir.</li> </ul> <ul> <li>Aumenta la sensación de pesadez y <strong> agarrotamiento muscular</strong>, los <strong> dolores de nuca y espalda</strong>, las migrañas, los calambres y otras sensaciones molestas.</li> </ul> <ul> <li><strong>Disminuye la capacidad de concentración</strong> del conductor, por lo que <strong> se distrae con más facilidad</strong> y en mayor número de ocasiones.</li> </ul> <ul> <li>Se <strong> reduce</strong> el número de <strong> correcciones</strong> en la trayectoria y los <strong> movimientos </strong> son<strong> más lentos y menos precisos</strong>, por lo que las maniobras resultarán menos eficaces y con un aumento considerable de los errores.</li> </ul> <ul> <li>Aparecen movimientos indicadores de fatiga, como <strong> cambios de postura frecuentes </strong> para<strong> acomodarse</strong>, <strong> estiramientos</strong>, <strong> bostezos</strong>, <strong> parpadeos</strong>, etc.</li> </ul> <ul> <li>Se <strong> conduce de manera mucho más pasiva</strong> (de forma automatizada).</li> </ul> <ul> <li><strong>Se asumen más riesgos</strong> y aumentan las conductas hostiles o agresivas hacia los demás usuarios.</li> </ul> <ul> <li>Disminuye la cantidad y la calidad de la información que se recoge del entorno.</li> </ul> <ul> <li>Aumentan los errores en la toma de decisiones.</li> </ul> <ul> <li><strong>Disminuye la capacidad de reacción</strong>, por lo que el<strong> tiempo de reacción es mayor</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>La fatiga altera la percepción, la atención, la movilidad, el comportamiento y la toma de decisiones.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:100010618"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Ansiedad, depresión y problemas de concentración.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Bostezos, cambios de postura constantes y molestias en la nuca.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Calambres en los brazos, espasmos en las piernas y crisis epilépticas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "04",
+      "text": "¿Cuál de los tres factores de riesgo es el que está menos implicado entre las causas de los accidentes de tráfico?",
+      "type": "single",
+      "explanation": "<div><div><p>Los <strong> principales factores</strong> que intervienen en un accidente son el factor <strong>humano</strong>, el factor <strong>vía y su entorno</strong> y el factor <strong>vehículo</strong>. No obstante, no todos tienen la misma relevancia como causa de un accidente, ya que <strong>la mayoría</strong> se deben al <strong>factor humano</strong> y, los menos frecuentes los debidos solamente al factor vehículo:&nbsp;<br>&nbsp;</p> <ul> <li>El <strong>factor humano</strong> es <strong>el principal responsable de</strong> que se produzcan <strong>entre el 70% y el 90% </strong>de los accidentes. Esto significa que <strong>la mayoría</strong> de accidentes se producen <strong>por comportamientos inadecuados</strong> del conductor.</li> </ul> <ul> <li>El <strong>factor vía</strong> y su <strong>entorno </strong>aparecen como factores implicados <strong>entre el 10 y el 35% </strong>de los accidentes.</li> </ul> <ul> <li>El <strong>factor vehículo </strong>está implicado entre el <strong>4 y el 13%</strong> de los accidentes. Aparece en un grado menor a los otros dos factores debido a las importantes mejoras técnicas introducidas en su diseño y construcción.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90008145"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El factor vía y su entorno.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El factor humano.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El factor vehículo.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "05",
+      "text": "Antes de iniciar un adelantamiento, ¿qué debe hacer?",
+      "type": "single",
+      "explanation": "<div><div><p>3º. <strong>Comprobar </strong>que:</p> <ul> <li>El conductor del vehículo <strong>al que pretende&nbsp;</strong><strong>adelantar, no ha indicado su propósito de</strong>&nbsp;<strong>desplazarse</strong> hacia el mismo lado, ya que si lo ha hecho tendrá preferencia. No obstante, si después de un tiempo prudencial este conductor no iniciara el desplazamiento, se le podrá adelantar advirtiéndoselo previamente con señales acústicas u ópticas.</li> </ul> <ul> <li>Los conductores de <strong>los </strong>vehículos <strong>que le sigan</strong>&nbsp;por el mismo carril, <strong>no han iniciado la maniobra</strong>&nbsp;de adelantar a su vehículo.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-3.1 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.1 (2-4.1) CP:85208991"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Comprobar que los vehículos de detrás no tienen los intermitentes encendidos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Comprobar que los vehículos de detrás mantienen la distancia de seguridad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Comprobar que los vehículos que circulan detrás por el mismo carril, no han iniciado el adelantamiento.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "06",
+      "text": "En una situación de lluvia y ciclistas circulando, debemos...",
+      "type": "single",
+      "explanation": "<div><div><p>Los vehículos para evitar accidentes deberán...</p> <ul> <li>En los <strong>adelantamientos</strong>... <ul> <li><strong>no iniciar</strong> ni continuar un <strong>adelantamiento si vienen ciclistas</strong> que circulan <strong>en sentido&nbsp;contrario</strong>.</li> <li>dejar en todo momento una <strong>separación lateral de seguridad de al menos un metro y medio</strong>.</li> </ul> </li> </ul> <ul> <li>Extremar la <strong>precaución si llueve</strong>, <strong>hay viento o mala visibilidad</strong>, ya que tienen <strong>más probabilidad de caerse </strong>o moverse bruscamente.</li> </ul> <ul> <li><strong>Evitar las señales acústicas </strong>cerca de ellos, en caso necesario hacerlo a una distancia suficiente <strong>para no asustarlos</strong>.</li> </ul> <ul> <li><strong>Extremar la precaución en </strong>urbanizaciones, zonas de ocio y demás <strong>lugares frecuentados por ciclistas</strong>, especialmente en verano y días de fiesta, o cuando existan vehículos estacionados u obstáculos que necesiten esquivar.</li> </ul> <ul> <li><strong>Evitar las distracciones</strong>, ya que están relacionadas de forma directa con los accidentes sufridos por ellos.</li> </ul> <p>Las <strong>lesiones más graves </strong>en los <strong>ciclistas</strong>, cuando son víctimas de un <strong>atropello</strong>, se localizan en la <strong>cabeza</strong>. El uso del casco reduce considerablemente la probabilidad de sufrir este tipo de lesiones, en cualquier tipo de vía.</p> <p>Nunca se debe adelantar a un ciclista sin dejar una buena separación lateral, ya que pueden moverse lateralmente de forma involuntaria, especialmente al pedalear en una subida, y que, al adelantarlos, pueden recibir un golpe de aire que los desestabilice con facilidad.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.4 (7-1.4) CP:320011"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "al estar cerca de ellos hacer señales acústicas para indicar nuestra presencia.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "mantener la velocidad y estar atento al cumplimiento de la señalización vertical.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "extremar la precaución porque existe más probabilidad de caídas.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "07",
+      "text": "Los vehículos para personas con movilidad reducida, si no existe vía o parte de ella que les esté especialmente destinada...",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando <strong> no exista una vía o parte</strong><strong> </strong> de ella que les esté especialmente <strong> destinada</strong>, deberán circular <strong> por el arcén de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p> <ul> <li><strong>Ciclos </strong> y <strong> ciclomotores</strong>.</li> <li>Vehículos de <strong> tracción animal</strong>.</li> <li><strong>Vehículos especiales </strong> con MMA <strong> hasta 3.500 kg</strong>.</li> <li>Vehículos para personas de <strong> movilidad reducida</strong>.</li> <li>Vehículos en <strong> seguimiento de ciclistas</strong>.<br>&nbsp;</li> </ul> <p>No obstante, en los descensos prolongados con curvas, cuando las razones de seguridad lo permitan, los conductores de bicicletas podrán abandonar el arcén y circular por la parte derecha de la calzada que necesiten.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:85209520"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "pueden circular por autovía.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "pueden circular por autopista.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "deben circular por el arcén, siempre que sea transitable y suficiente.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "08",
+      "text": "¿En qué caso no le está permitido adelantar detrás de otro vehículo que ya está adelantando?",
+      "type": "single",
+      "explanation": "<div><div><p>Además, aunque no exista señal queda <strong> prohibido</strong> adelantar, a los <strong> vehículos</strong> que ya <strong> estén adelantando</strong> a otro, si se tiene que invadir la parte de la calzada reservada a la circulación en sentido contrario.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:90002093"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Nunca está permitido adelantar cuando otro vehículo ya esté adelantando.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cuando circule por una glorieta.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cuando no tenga visibilidad suficiente de la parte delantera de la vía.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "09",
+      "text": "Desde el punto de vista de la seguridad pasiva, la carrocería tiene como función...",
+      "type": "single",
+      "explanation": "<div><div><p>Durante un accidente, el chasis y la carrocería cumplen estas dos <strong> funciones</strong>:<br>&nbsp;</p> <ul> <li><strong>Absorber la máxima cantidad de la energía</strong><strong> </strong> que se libera en el accidente, ya que <strong> la que no absorba</strong> el vehículo <strong> pueden absorberla los ocupantes, sufriendo graves lesiones</strong> como consecuencia de ello.</li> </ul> <ul> <li><strong>Proteger a los ocupantes</strong>, evitando que las deformaciones que se producen lleguen a provocarles alguna lesión o que queden atrapados en su interior.<br>&nbsp;</li> </ul> <p>Para cumplir con estas dos funciones, los vehículos tienen unas <strong> estructuras de deformación programada</strong><strong> </strong> que permiten absorber energía, conservando intacto un habitáculo de seguridad para los ocupantes (parte delantera y trasera fácilmente deformables y el habitáculo casi indeformable).</p> <p><em><strong>No debemos modificar la carrocería, ya que en caso de atropello el peatón podría sufrir lesiones más graves.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.1 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.1 (7-3.3.2) CP:85209354"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "mejorar la aerodinámica favoreciendo una conducción económica.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "absorber la máxima cantidad de energía producida en un accidente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "mantener las ruedas en contacto con la calzada.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "10",
+      "text": "¿Puede sobrepasar la marca longitudinal continua central?",
+      "type": "single",
+      "explanation": "<div><div><p>Marca longitudinal continua</p> <p>Una marca longitudinal continua significa que ningún conductor con su vehículo o animal debe atravesarla ni circular con su vehículo sobre ella, o circular por la izquierda de la misma cuando la marca separe los dos sentidos de circulación (excepto en los casos establecidos en el Reglamento General de Circulación,). Se excluyen de este significado las líneas continuas de borde de calzada, ya que al estar situadas en el arcén pueden ser ocasionalmente atravesadas cuando resulte necesario invadir este por razones de emergencia.&nbsp;</p> <p><br>Una marca longitudinal constituida por dos líneas continuas y paralelas tiene el mismo significado que la formada por una sola línea continua.</p> <p><br>Determinadas marcas longitudinales continuas pueden también tener las siguientes funciones:</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:85209400"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, para realizar un cambio de dirección.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, si se trata de una calzada de un solo sentido.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "11",
+      "text": "¿Qué tipo de motor deben llevar los vehículos de movilidad personal?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Vehículo de Movilidad Personal (VMP)</strong>: Vehículo de una o más ruedas dotado de una única plaza y propulsado exclusivamente por motores eléctricos que pueden proporcionar al vehículo una velocidad máxima por diseño comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sillín si están dotados de sistema de autoequilibrado. Se excluyen de esta definición los vehículos sin sistema de autoequilibrado y con sillín, los vehículos concebidos para competición, los vehículos para personas con movilidad reducida y los vehículos con una tensión de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p> <p><strong>Vehículo personal ligero</strong>: Vehículo de movilidad personal con una velocidad máxima de fabricación entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad máxima de fabricación entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definición los vehículos diseñados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los vehículos motorizados o elementos de apoyo a la movilidad y autonomía personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC Def-2.2 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.2 (Def-2) CP:847514"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Eléctrico o híbrido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Eléctrico únicamente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Eléctrico, híbrido o de combustión, indistintamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "12",
+      "text": "De los siguientes, ¿cuál es un vehículo de movilidad personal?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Vehículo de Movilidad Personal (VMP)</strong>: Vehículo de una o más ruedas dotado de una única plaza y propulsado exclusivamente por motores eléctricos que pueden proporcionar al vehículo una velocidad máxima por diseño comprendida entre 6 y 25 km/h. Solo pueden estar equipados con un asiento o sillín si están dotados de sistema de autoequilibrado. Se excluyen de esta definición los vehículos sin sistema de autoequilibrado y con sillín, los vehículos concebidos para competición, los vehículos para personas con movilidad reducida y los vehículos con una tensión de trabajo mayor a 100 VCC o 240 VCA y los ciclomotores.</p> <p><strong>Vehículo personal ligero</strong>: Vehículo de movilidad personal con una velocidad máxima de fabricación entre 6 y 25 km/h, si su peso es inferior a 25 kg, o una velocidad máxima de fabricación entre 6 y 14 km/h, si su peso es superior a 25 kg. Se excluyen de esta definición los vehículos diseñados y fabricados para ser utilizados exclusivamente por las Fuerzas Armadas, los vehículos motorizados o elementos de apoyo a la movilidad y autonomía personal que son destinados exclusivamente para ser utilizados por personas con discapacidad o con movilidad reducida, y los ciclos o las bicicletas de pedales con pedaleo asistido.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC Def-2.2 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.2 (Def-2) CP:6077"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Una bicicleta con pedaleo asistido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Un vehículo para personas con movilidad reducida.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Un patinete eléctrico.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "13",
+      "text": "El semáforo cuadrado de cada carril obliga...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Una luz verde en forma de flecha apuntando hacia abajo</strong>: Indica que está permitido circular por el carril. No obstante, no exime de la obligación de detenerse ante una luz roja circular o de obedecer cualquier señal o marca vial que obligue a detenerse o a ceder el paso, o, en su ausencia, del cumplimiento de las normas generales sobre prioridad de paso.<br><br><strong>Una luz blanca o amarilla en forma de flecha fija o intermitente</strong> <strong> apuntando hacia abajo en oblicuo</strong>, indica la necesidad de irse incorporando en condiciones de seguridad al carril hacia el que apunta la flecha, ya que por el carril que circula va a quedar cerrado en corto espacio.<br><br><strong>Una luz roja en forma de aspa</strong> determina la prohibición de ocupar el carril indicado. Los conductores de los vehículos que circulen por este carril deberán abandonarlo en el tiempo más breve posible.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.4-3 (3-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-3 (3-4.3) CP:85209407"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a todos los vehículos que circulan por la calzada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a los vehículos de tres y cuatro ruedas solamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a los vehículos que circulan por el carril donde está el semáforo.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.3"
+    },
+    {
+      "id": "14",
+      "text": "Esta señal, ¿qué indica?",
+      "type": "single",
+      "explanation": "<div><div><p>S-200 <br><strong> PRESEÑALIZACIÓN DE GLORIETA </strong><strong><br></strong> <br>Indica las direcciones de las distintas salidas de la próxima glorieta. Si alguna inscripción figura sobre fondo azul, indica que la salida conduce hacia una autopista o una autovía.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-4.1 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4.1 (3-5.3.4) CP:85209425"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El lugar a partir del cual rigen las normas de las autopistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Las direcciones de las distintas salidas en la próxima glorieta.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que hay una vía que tiene cuatro carreteras.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "15",
+      "text": "¿Le está permitido circular con un turismo a más de 90 km/h por esta carretera convencional?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque la Ley de tráfico determina los límites de velocidad y los casos en los que se debe moderar, los conductores deben adecuar la velocidad a las diferentes situaciones en las que se desarrolla el tráfico, ya que a pesar de respetar los límites de velocidad, puede ser inadecuada para esas condiciones.</p> <ul> <li><strong>Velocidad máxima</strong>: límite <strong>superior </strong>de velocidad permitido para circular por una vía.</li> </ul> <ul> <li><strong>Velocidad mínima</strong>: límite <strong>inferior </strong>de velocidad permitido para circular por una vía.</li> </ul> <p>Los <strong>titulares de la vía fijarán, mediante el empleo de la señalización</strong> correspondiente, <strong>las limitaciones de velocidad específicas que correspondan</strong> con arreglo a las características del tramo de la vía. En defecto de señalización específica, se cumplirá la genérica establecida para cada vía.</p> <p>Además, en<strong> carreteras convencionales con separación física</strong> de los dos sentidos de circulación, <strong>el titular de la vía podrá fijar </strong>(mediante señal)<strong> un límite máximo de 100 km/h</strong> para turismos, motocicletas y autocaravanas con masa máxima autorizada igual o inferior a 3.500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:895335"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, salvo para adelantar, caso en que podrá alcanzar los 110 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, cuando la circulación sea fluida.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, en ningún caso.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "16",
+      "text": "La niebla, ¿puede producir una pérdida de adherencia en los neumáticos?",
+      "type": "single",
+      "explanation": "<div><div><p>La niebla <strong> reduce la visibilidad y</strong> la <strong> adherencia,</strong> por ello debe:</p> <ul> <li>Extremar la <strong>precaución</strong>...&nbsp; <ul> <li>cuando circule <strong>cerca de ríos o zonas húmedas</strong>, ya que suele aparecer con frecuencia.</li> <li>ante la <strong>presencia de ciclistas</strong> en la vía.</li> </ul> </li> </ul> <ul> <li>Encender las <strong> luces</strong> para ver y que le vean y fijarse en las marcas viales.</li> </ul> <ul> <li><strong>Eliminar</strong> las pequeñas <strong> gotas</strong> del parabrisas y mantener ventilado el habitáculo para <strong> evitar</strong> que se <strong> empañen</strong> los <strong> cristales</strong>.</li> </ul> <ul> <li>Aumentar la <strong> distancia de seguridad</strong> <strong> y adaptar la velocidad</strong> al campo de visión y a la adherencia.</li> </ul> <ul> <li><strong>No adelantar</strong> si no se tiene una buena visibilidad.</li> </ul> <ul> <li><strong>Dejar de conducir</strong> cuando la <strong> visibilidad</strong> sea prácticamente <strong> nula</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.4 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.4 (7-4.4) CP:6631"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, nunca, la niebla sólo produce falta de visibilidad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, al mojarse el asfalto.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sólo en caso de que la niebla sea muy intensa.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "17",
+      "text": "El consumo de alcohol, ¿afecta a la capacidad visual del conductor?",
+      "type": "single",
+      "explanation": "<div><div><p>El alcohol <strong>es un importante factor de riesgo</strong> al volante, <strong>responsable de muchos muertos y heridos</strong> cada año en todo el mundo. <strong>A</strong><strong>ltera gravemente la capacidad</strong> para conducir con seguridad, <strong> incluso tomando pequeñas cantidades</strong>.</p> <p><strong>Efectos&nbsp;y alteraciones que produce en el conductor</strong>...</p> <p><strong>Comportamiento:</strong></p> <ul> <li>Tiene una <strong>falsa seguridad en sí mismo</strong>, por lo que <strong>asume más riesgos</strong>.</li> </ul> <ul> <li>Suele ser <strong>menos prudente</strong> y <strong>comete</strong> más <strong>infracciones</strong>.</li> </ul> <ul> <li>Puede responder de una forma <strong> impulsiva, agresiva o descortés</strong> ante los demás.</li> </ul> <p><strong>Percepción del entorno:</strong></p> <ul> <li>Se<strong> aprecian </strong> de forma<strong> incorrecta </strong> las<strong> distancias y </strong> las<strong> velocidades</strong> a las que circulan los demás conductores.</li> </ul> <ul> <li>Se <strong> reduce el campo visual</strong> (<strong>visión túnel</strong>).</li> </ul> <ul> <li><strong>Percibe peor</strong> las señales y las luces de los semáforos o de los otros vehículos.</li> </ul> <ul> <li>Es <strong> más</strong> sensible a los <strong> deslumbramientos</strong>.</li> </ul> <p><strong>Atención:</strong></p> <ul> <li><strong>Aumentan las distracciones</strong> al volante, especialmente en situaciones complejas.</li> </ul> <p><strong>Psicomotricidad:</strong></p> <ul> <li>Se <strong>reduce la precisión</strong> y es más <strong>difícil que coordine</strong> correctamente sus <strong>movimientos</strong>.</li> </ul> <p><strong>Proceso de toma de decisiones:</strong></p> <ul> <li><strong>Aumenta el tiempo de reacción</strong>.</li> </ul> <ul> <li>Se cometen más errores.</li> </ul> <p><strong><em>Los conductores que circulan con frecuencia bajo los efectos del alcohol, tienen mayor probabilidad de terminar sufriendo o causando un accidente.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100041396"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, aumenta su capacidad visual.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, disminuye su capacidad visual.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, no se ve afectada su capacidad visual.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "18",
+      "text": "En una vía de sentido único hay una isleta en el centro, ¿por dónde se deberá circular?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cuando</strong> existan refugios, isletas o dispositivos de guía que <strong> separen</strong> dos <strong> sentidos</strong> de circulación, <strong> se debe circular</strong> <strong> por</strong> la parte de la calzada que quede a <strong> la derecha</strong> de los mismos, <strong> dejándolos a la izquierda. </strong><br><br>Cuando estos elementos estén <strong> en</strong> una <strong> vía de sentido único o dentro de</strong> la parte correspondiente a <strong> un sentido</strong>, se puede circular <strong> tanto por la derecha como por la izquierda</strong> (se pueden dejar a ambos lados).<br><br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-4 (1-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-4 (1-2.4) CP:100086779"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Por la parte derecha de la isleta obligatoriamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Por la parte izquierda de la isleta obligatoriamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Indistintamente por la parte derecha o por la izquierda de la isleta.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.4"
+    },
+    {
+      "id": "19",
+      "text": "Al incorporarse con su automóvil a una autopista, ¿qué debe tener en cuenta?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando la <strong> incorporación</strong> se realice utilizando un <strong> carril de aceleración</strong>, el conductor deberá:<br>&nbsp;</p> <ol> <li><strong>Asegurarse</strong> al principio del carril de que puede hacerlo sin peligro.</li> <li><strong>Ceder el paso</strong> a los que circulen por la vía a la que pretende incorporarse, llegando a <strong>detenerse</strong>, si fuera necesario, <strong>al principio del carril</strong>.</li> <li><strong>Acelerar</strong> hasta alcanzar la velocidad adecuada al final del carril para incorporarse a la vía sin peligro.</li> </ol> <p><em>Es importante tomar la decisión al principio del carril, ya que cuanto más avance, menos espacio quedará para acelerar y adecuar la velocidad a la del resto de vehículos.</em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:85209610"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La posición, trayectoria y velocidad de los vehículos que se acercan.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que siempre debe detenerse al final del carril de incorporación.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que no es obligatorio ceder el paso a los vehículos que circulan por la autopista.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "20",
+      "text": "¿Cuál es la velocidad máxima permitida en esta vía para un camión de 3.500 kg de MMA?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque la Ley de tráfico determina los límites de velocidad y los casos en los que se debe moderar, los conductores deben adecuar la velocidad a las diferentes situaciones en las que se desarrolla el tráfico, ya que a pesar de respetar los límites de velocidad, puede ser inadecuada para esas condiciones.</p> <ul> <li><strong>Velocidad máxima</strong>: límite <strong>superior </strong>de velocidad permitido para circular por una vía.</li> </ul> <ul> <li><strong>Velocidad mínima</strong>: límite <strong>inferior </strong>de velocidad permitido para circular por una vía.</li> </ul> <p>Los <strong>titulares de la vía fijarán, mediante el empleo de la señalización</strong> correspondiente, <strong>las limitaciones de velocidad específicas que correspondan</strong> con arreglo a las características del tramo de la vía. En defecto de señalización específica, se cumplirá la genérica establecida para cada vía.</p> <p>Además, en<strong> carreteras convencionales con separación física</strong> de los dos sentidos de circulación, <strong>el titular de la vía podrá fijar </strong>(mediante señal)<strong> un límite máximo de 100 km/h</strong> para turismos, motocicletas y autocaravanas con masa máxima autorizada igual o inferior a 3.500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:85209556"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "90 kilómetros por hora.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "80 kilómetros por hora.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "70 kilómetros por hora.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "21",
+      "text": "Un turismo de nueva matriculación de uso privado, ¿cuándo deberá pasar su primera inspección técnica periódica (ITV)?",
+      "type": "single",
+      "explanation": "<div><div><p>Los vehículos matriculados deben pasar la inspección técnica periódica antes de finalizar la vigencia indicada en su tarjeta ITV, pudiendo pasar dicha inspección <strong>hasta 30 días naturales antes </strong>de dicha fecha. No obstante, la nueva vigencia empezará a contar cuando finalice la vigencia anterior.</p> <p><strong>Frecuencia de las inspecciones técnicas periódicas:</strong></p> <ul> <li>Ciclomotores de dos ruedas: <ul> <li>Hasta tres años,&nbsp;no la pasan (Exentos).</li> <li>De más de tres años,&nbsp;cada 2 años (Bienal).</li> </ul> </li> </ul> <ul> <li>Ciclomotores de tres ruedas, cuadriciclos ligeros, motocicletas, vehículos de tres ruedas, cuadriciclos y quads: <ul> <li>Hasta cuatro años, no la pasan (Exentos).</li> <li>De más de cuatro años, cada 2 años (Bienal).</li> </ul> </li> </ul> <ul> <li>Vehículos a motor para el transporte de personas hasta 9 plazas incluido el conductor. (Turismos de uso privado y autocaravanas): <ul> <li>Hasta cuatro años,&nbsp;no la pasan (Exentos).</li> <li>De cuatro a diez años,&nbsp;cada 2 años (Bienal).</li> <li>De más de diez años,&nbsp;cada año (Anual).</li> </ul> </li> </ul> <ul> <li>Vehículos a motor concebidos y fabricados principalmente para el transporte de mercancías y vehículos mixtos cuya MMA no supere 3,5 toneladas: <ul> <li>Hasta dos años, no la pasan (Exentos).</li> <li>De dos a seis años, cada 2 años (Bienal).</li> <li>De seis a diez años, cada año (Anual).</li> <li>De más de diez años, cada 6 meses (Semestral).</li> </ul> </li> </ul> <ul> <li>Remolques con MMA superior a 750 kg: <ul> <li>Hasta diez años, cada año (Anual).</li> <li>De más de diez años, cada 6 meses (Semestral).</li> </ul> </li> </ul> <ul> <li>Caravanas remolcadas de más de 750 kg hasta 3,5 toneladas de MMA: <ul> <li>Hasta seis años, no la pasan (Exentos).</li> <li>De más de seis años, cada 2 años (Bienal).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 6-2.2.1 (6-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.2.1 (6-2.2.1) CP:100058018"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A los 3 años a contar desde la fecha de expedición de la tarjeta de inspección técnica.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A los 5 años a contar desde la fecha de matriculación.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A los 4 años a contar desde la fecha de matriculación.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.2.1"
+    },
+    {
+      "id": "22",
+      "text": "Todo conductor que abandone su puesto para descargar mercancía del vehículo, deberá dejar siempre...",
+      "type": "single",
+      "explanation": "<div><div><p>Como <strong>norma general</strong> las operaciones de <strong>carga o descarga</strong> deberán realizarse <strong>fuera de la vía</strong>. Excepcionalmente, cuando sea imprescindible realizarlas en la vía, <strong>se deben tener en cuenta</strong> las siguientes normas:</p> <ul> <li>Si es posible <strong>se realizarán por el lado</strong> del vehículo <strong>más próximo al borde de la calzada</strong>.</li> </ul> <ul> <li><strong>Se respetarán las normas</strong> sobre las paradas y estacionamientos, <strong>y</strong> en poblado además, <strong>las que dicte la autoridad municipal</strong> sobre horas y lugares.</li> </ul> <ul> <li><strong>Inmovilizar</strong> el vehículo adecuadamente.</li> </ul> <ul> <li>Queda <strong>prohibido depositar mercancía en la calzada, arcén y zonas peatonales</strong>.</li> </ul> <ul> <li>Se deberán utilizar los medios necesarios para hacerlo rápidamente evitando peligros, ruidos y molestias innecesarias a los demás usuarios.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.1 (5-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.1 (5-2.1) CP:100057335"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "el motor arrancado y las luces de emergencia encendidas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "el motor parado y el vehículo debidamente calzado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "el motor parado y el sistema de arranque desconectado.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.1"
+    },
+    {
+      "id": "23",
+      "text": "Un agente le indica, desde su vehículo, que debe detenerse en el lado derecho, ¿cómo lo señaliza?",
+      "type": "single",
+      "explanation": "<div><div><p>Los agentes podrán dar órdenes o indicaciones a los usuarios, mientras utilizan la señal luminosa (V-1), a través de la megafonía o por cualquier otro medio, entre los cuales está&nbsp;el&nbsp;siguiente:</p> <ul> <li><strong>Brazo extendido hacia abajo inclinado y fijo</strong>.</li> </ul> <p>El agente <strong>desde un vehículo indica la obligación de detenerse en el lado derecho</strong>, a los usuarios a los que va dirigida la señal.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.2-3 (3-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-3 (3-2.3) CP:100121651"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Con una bandera roja.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Con una bandera amarilla.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Con el brazo extendido hacia abajo inclinado y fijo.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-3-2.pdf",
+      "manualSection": "3-2.3"
+    },
+    {
+      "id": "24",
+      "text": "En una motocicleta, ¿puede sobresalir la carga por el lateral?",
+      "type": "single",
+      "explanation": "<div><div><p>En los vehículos de <strong> anchura inferior a un metro</strong> (motos, ciclomotores, etc.), la carga podrá sobresalir:</p> <ul> <li><strong>0,25</strong> metros por la parte <strong> trasera</strong>.</li> </ul> <ul> <li><strong>0,50</strong> metros a <strong> cada lado</strong> de su eje longitudinal.</li> </ul> <p>En estos vehículos <strong>la carga no podrá sobresalir por la parte delantera</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.4 (5-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.4 (5-2.4) CP:85208959"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, hasta 40 centímetros del eje longitudinal de la motocicleta.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, hasta 50 centímetros del eje longitudinal de la motocicleta.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "25",
+      "text": "El conductor del turismo está facilitando la maniobra de adelantamiento al camión, ¿es correcto su comportamiento?",
+      "type": "single",
+      "explanation": "<div><div><p>El conductor del vehículo que está siendo adelantado, <strong>debe mantener una posición y velocidad adecuada</strong> para que la maniobra se pueda realizar sin riesgo de accidente.</p> <p><br>La&nbsp;posición que debe mantener será:</p> <ul> <li>El conductor que advierta que otro tiene la intención de adelantarle, <strong>está obligado a ceñirse al borde derecho de la calzada</strong>.</li> </ul> <ul> <li><strong>No obstante, deberá</strong> ceñirse <strong>a la izquierda</strong> todo lo posible, sin interferir la marcha de los vehículos que puedan circular en sentido contrario, cuando quiera cambiar de dirección a la izquierda o parar en ese mismo lado.</li> </ul> <p><br>Manteniendo esta posición aumenta la visibilidad del conductor que quiera adelantar.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-4.1 (2-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.1 (2-4.2) CP:852116518"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, porque está obligado a facilitar el adelantamiento.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque rebasa la línea continua que delimita la calzada del arcén.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sólo si con su comportamiento mejora la fluidez de la circulación.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.2"
+    },
+    {
+      "id": "26",
+      "text": "Entre la puesta y la salida del sol, ¿está permitido circular con una motocicleta que arrastra un remolque?",
+      "type": "single",
+      "explanation": "<div><div><p>Las motocicletas, vehículos de tres ruedas, ciclomotores y ciclos (incluidas las bicicletas), <strong>podrán arrastrar un remolque o semirremolque, cuya masa no supere el 50% de la masa en vacío del vehículo tractor y</strong> se <strong>cumplan</strong> las siguientes condiciones:</p> <ul> <li>Que <strong>circulen de día</strong> y <strong>en condiciones que no disminuyan la visibilidad</strong>.</li> </ul> <ul> <li>Que <strong>la velocidad quede reducida en un 10%</strong> respecto a las velocidades genéricas que se establecen para estos vehículos en vías fuera de poblado.</li> </ul> <ul> <li>Que <strong>en ningún caso transporten personas en el vehículo remolcado</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.6 (5-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.6 (5-2.6) CP:6019"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sólo si se circula a una velocidad un 10% inferior a la genérica de la vía.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.6"
+    },
+    {
+      "id": "27",
+      "text": "En esta vía con tres calzadas separadas, ¿por qué calzada debe circular?",
+      "type": "single",
+      "explanation": "<div><div><p>En <strong> vías divididas en dos calzadas</strong> por medianas, separadores u otros medios, los vehículos deben <strong> utilizar</strong> la calzada de la <strong> derecha</strong>.<br><br>En <strong> vías divididas en tres calzadas</strong>, la <strong> central</strong> podrá estar destinada a la circulación en <strong> uno o dos sentidos</strong>, y las calzadas <strong> laterales</strong>, para la circulación en <strong> uno sólo</strong>, salvo que la autoridad responsable del tráfico lo indique de otra forma.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-4 (1-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-4 (1-2.4) CP:85209542"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sólo por la calzada central.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sólo por la calzada de la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Por la calzada de la derecha y por la central cuando haya señales que así me lo permitan.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.4"
+    },
+    {
+      "id": "28",
+      "text": "¿Por qué es aconsejable cambiar periódicamente el aceite lubricante?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cambiar el filtro de aceite</strong></p> <ul> <li>La frecuencia con la que se debe cambiar, la indica el fabricante en el libro de mantenimiento del vehículo.</li> </ul> <p><strong>Comprobar si hay fugas</strong></p> <ul> <li>El aceite es altamente contaminante, por lo que si se cambia, no debe caer al suelo ni ser vertido en la alcantarilla.</li> </ul> <ul> <li>Debe ir a un centro de recogida.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 9-2.3.1 (9-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 9-2.3.1 (9-2.3) CP:835683"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Porque, estando en buenas condiciones, mantiene el buen estado del motor más tiempo y el desgaste de las piezas es menor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Porque el aceite con el tiempo se vuelve más viscoso y no fluye correctamente entre las piezas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Porque el aceite con el uso y pasado un tiempo pierde excesiva cantidad de volumen y hay que reponerlo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-2.3"
+    },
+    {
+      "id": "29",
+      "text": "Si la vía está acondicionada con una raqueta u otro elemento similar, ¿debe utilizar dicho elemento para realizar un giro?",
+      "type": "single",
+      "explanation": "<div><div><p>En las <strong>plazas, glorietas y encuentros de vías</strong> (cruces), se dejará a la izquierda <strong>el centro</strong> de las mismas, <strong>salvo</strong> que la vía <strong>esté acondicionada</strong> o señalizada para dejarlo a su derecha.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:85209558"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, pero sólo si lo indica una señal.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, aunque no haya señal que lo indique.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, es indiferente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "30",
+      "text": "La velocidad máxima para un vehículo mixto adaptable en autopista es...",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque la Ley de tráfico determina los límites de velocidad y los casos en los que se debe moderar, los conductores deben adecuar la velocidad a las diferentes situaciones en las que se desarrolla el tráfico, ya que a pesar de respetar los límites de velocidad, puede ser inadecuada para esas condiciones.</p> <ul> <li><strong>Velocidad máxima</strong>: límite <strong>superior </strong>de velocidad permitido para circular por una vía.</li> </ul> <ul> <li><strong>Velocidad mínima</strong>: límite <strong>inferior </strong>de velocidad permitido para circular por una vía.</li> </ul> <p>Los <strong>titulares de la vía fijarán, mediante el empleo de la señalización</strong> correspondiente, <strong>las limitaciones de velocidad específicas que correspondan</strong> con arreglo a las características del tramo de la vía. En defecto de señalización específica, se cumplirá la genérica establecida para cada vía.</p> <p>Además, en<strong> carreteras convencionales con separación física</strong> de los dos sentidos de circulación, <strong>el titular de la vía podrá fijar </strong>(mediante señal)<strong> un límite máximo de 100 km/h</strong> para turismos, motocicletas y autocaravanas con masa máxima autorizada igual o inferior a 3.500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:85209561"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "120 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "100 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "90 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    }
+  ]
+}

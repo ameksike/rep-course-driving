@@ -1,0 +1,998 @@
+{
+  "title": "Permiso de Conducción A - Señales de Tráfico",
+  "description": "Test específico sobre señales de tráfico: identifica e interpreta las indicaciones de agentes de autoridad desde vehículos policiales con luz roja, las señales manuales de operarios en zonas de obras y la aplicación de las señales reglamentarias en situaciones reales de conducción.",
+  "category": "Driving",
+  "image": "src/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "image": "src/01.png",
+      "text": "¿Qué le indica un agente de policía si desde su vehículo emite una luz roja intermitente o destellante hacia adelante?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121943"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que debo detenerme en el lado derecho, delante del vehículo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios.",
+          "value": 1,
+          "feedback": "Correcto: Debes detenerte en el lado derecho, delante del vehículo policial, en un lugar seguro donde no interfieras con el tráfico."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que debo detenerme en el lado derecho, detrás del vehículo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte delante del vehículo policial, no detrás."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que debo detenerme en el lado izquierdo, detrás del vehículo policial, en un lugar donde no genere mayores riesgos o molestias para el resto de los usuarios.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte en el lado derecho, delante del vehículo policial, no en el lado izquierdo ni detrás."
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "image": "src/02.png",
+      "text": "Si un agente de tráfico, desde su vehículo, le ordena detenerse mediante el encendido de una luz roja intermitente hacia delante, ¿dónde deberá hacerlo?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121943"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "En el lado derecho de la calzada, detrás del vehículo policial.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte en el lado derecho, delante del vehículo policial, no detrás."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Donde no genere mayores riesgos ni molestias para el resto de usuarios.",
+          "value": 1,
+          "feedback": "Correcto: Debes detenerte en un lugar seguro donde no interfieras con el tráfico."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "En el lado izquierdo de la calzada, delante del vehículo policial.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte en el lado derecho, delante del vehículo policial, no en el lado izquierdo."
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "image": "src/01.png",
+      "text": "Si un vehículo de la policía de tráfico se sitúa detrás de usted y enciende una luz roja intermitente hacia delante, ¿qué debe hacer?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121945"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Detenerse en el lado izquierdo de la calzada, delante del vehículo policial.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte en el lado derecho, delante del vehículo policial, no en el lado izquierdo."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Detenerse en el lado derecho y, en su caso, seguir las instrucciones del agente.",
+          "value": 1,
+          "feedback": "Correcto: Debes detenerte en el lado derecho, delante del vehículo policial, y seguir las instrucciones del agente si es necesario."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reducir la velocidad y apartarse a la derecha, para facilitar el adelantamiento.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes detenerte en el lado derecho, delante del vehículo policial, no solo reducir la velocidad y apartarse."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "image": "src/04.png",
+      "text": "En este tramo en obras, ¿debe obedecer la señal que sujeta el operario para facilitar la incorporación del camión que sale desde un camino de tierra?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-5 CP:100121946"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, pero solo si el camión ha entrado ya en la intersección.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes obedecer la señal del operario independientemente de si el camión ha entrado o no en la intersección, ya que su función es regular el tráfico en la zona de obras."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque tengo preferencia sobre los vehículos que circulen por una vía sin pavimentar.",
+          "value": 0,
+          "feedback": "Incorrecto: No tienes preferencia sobre los vehículos que circulen por una vía sin pavimentar, y debes obedecer la señal del operario para garantizar la seguridad de todos los usuarios en la zona de obras."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, debo obedecer las indicación del personal de la obra.",
+          "value": 1,
+          "feedback": "Correcto: Debes obedecer las indicaciones del personal de la obra, ya que su función es regular el tráfico en la zona de obras para garantizar la seguridad de todos los usuarios."
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "image": "src/04.png",
+      "text": "La persona destinada a la regulación del paso de vehículos en este tramo en obras le muestra esta señal. ¿Qué debe hacer?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-5 CP:100121947"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Continuar la marcha, ya que la señal solo afecta a los vehículos de la obra.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes obedecer la señal del operario, ya que su función es regular el tráfico en la zona de obras para garantizar la seguridad de todos los usuarios."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Continuar la marcha, ya que como no es un agente no está obligado a obedecerle.",
+          "value": 0,
+          "feedback": "Incorrecto: Debes obedecer la señal del operario, ya que su función es regular el tráfico en la zona de obras para garantizar la seguridad de todos los usuarios, independientemente de que sea un agente o no."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Detenerse hasta que el personal de la obra indique que puede continuar.",
+          "value": 1,
+          "feedback": "Correcto: Debes detenerte hasta que el personal de la obra indique que puedes continuar, ya que su función es regular el tráfico en la zona de obras para garantizar la seguridad de todos los usuarios."
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "image": "src/06.png",
+      "text": "Las luces de los semáforos con la silueta de un ciclo, afectan...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121948"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "solo a los ciclos.",
+          "value": 1,
+          "feedback": "Correcto: Las luces de los semáforos con la silueta de un ciclo afectan exclusivamente a los ciclistas, regulando su paso en las intersecciones."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "solo a los ciclomotores.",
+          "value": 0,
+          "feedback": "Incorrecto: Las luces de los semáforos con la silueta de un ciclo no afectan a los ciclomotores, sino exclusivamente a los ciclistas."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a ciclos y ciclomotores.",
+          "value": 0,
+          "feedback": "Incorrecto: Las luces de los semáforos con la silueta de un ciclo no afectan a los ciclomotores, sino exclusivamente a los ciclistas."
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "image": "src/06.png",
+      "text": "¿Qué usuarios deben obedecer este semáforo?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121949"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Los conductores de todos los vehículos de dos ruedas.",
+          "value": 0,
+          "feedback": "Incorrecto: Este semáforo afecta exclusivamente a los ciclistas, no a todos los vehículos de dos ruedas."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Los conductores de ciclos.",
+          "value": 1,
+          "feedback": "Correcto: Este semáforo afecta exclusivamente a los ciclistas."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Los conductores de ciclos y de ciclomotores.",
+          "value": 0,
+          "feedback": "Incorrecto: Este semáforo afecta exclusivamente a los ciclistas, no a los ciclomotores."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "image": "src/08.png",
+      "text": "Esta señal, ¿qué indica?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121950"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Peligro por la proximidad de una intersección a distinto nivel.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta señal no indica peligro por la proximidad de una intersección a distinto nivel, sino que se refiere a un tramo con varios accesos directos a la vía."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por la proximidad de un tramo en el que existen varios accesos directos a la vía.",
+          "value": 1,
+          "feedback": "Correcto: Esta señal indica peligro por la proximidad de un tramo en el que existen varios accesos directos a la vía, lo que puede aumentar el riesgo de accidentes."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Intersección donde se debe ceder el paso.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta señal no indica una intersección donde se debe ceder el paso, sino que se refiere a un tramo con varios accesos directos a la vía."
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "image": "src/09.png",
+      "text": "La señal indica peligro por...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121951"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "una intersección con cambio obligatorio del sentido de la marcha.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta señal no indica una intersección con cambio obligatorio del sentido de la marcha, sino que se refiere a un tramo con varios accesos directos a la vía."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "una intersección donde usted no tiene prioridad.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta señal no indica una intersección donde no tienes prioridad, sino que se refiere a un tramo con varios accesos directos a la vía."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "la proximidad de una glorieta con circulación en el sentido indicado por las flechas.",
+          "value": 1,
+          "feedback": "Correcto: Esta señal indica peligro por la proximidad de una glorieta con circulación en el sentido indicado por las flechas, lo que requiere precaución al acercarse a la intersección."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "image": "src/09.png",
+      "text": "La señal indica que se aproxima...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121952"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A una glorieta con circulación en el sentido indicado por las flechas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A una intersección en la que tienen preferencia los vehículos que entran por la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A una intersección en la que tengo prioridad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "image": "src/11.png",
+      "text": "Esta señal advierte del peligro por...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cruce de tranvía.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parada de vehículos que circulan por raíles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La proximidad de un paso a nivel sin barreras.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "image": "src/12.png",
+      "text": "Esta señal indica la existencia de...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Un cruce sin prioridad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Un paso a nivel, puente móvil o muelle a una distancia de 200 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Un cruce con una línea de tranvía.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "image": "src/12.png",
+      "text": "Esta señal...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Indica peligro por la proximidad de una incorporación de una vía con tres carriles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "En el lado derecho, indica peligro por la existencia de un paso a nivel, puente móvil o muelle a una distancia de 200 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "En el lado izquierdo, indica peligro por la existencia de un paso a nivel, puente móvil o muelle a una distancia de 200 m.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "image": "src/14.png",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121956"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Proximidad a un cruce con una línea de tranvía.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La existencia de un paso a nivel, un puente móvil o un muelle a una distancia de 100 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La cercanía de un paso a nivel al lado derecho.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "image": "src/15.png",
+      "text": "La señal indica...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121957"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Carril obligatorio para entrar a un aeropuerto.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por la proximidad de un lugar donde vuelan aeronaves a baja altura sobre la vía y que pueden originar ruidos imprevistos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Acceso prohibido a un aeropuerto.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "image": "src/16.png",
+      "text": "Esta señal indica peligro por la proximidad de...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121958"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Un tramo de vía con posible obstrucción en la calzada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Un resalte o badén en la vía o pavimento en mal estado.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Un tramo de vía con pendientes ascendentes y descendentes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "image": "src/17.png",
+      "text": "¿De qué peligro advierte la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121958"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De la proximidad de un resalte en la vía.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "De la proximidad de un badén en la vía.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "De la proximidad de una zona en la que el pavimento está en mal estado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "image": "src/18.png",
+      "text": "La señal indica...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Peligro por fuerte pendiente ascendente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por fuerte pendiente descendente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Peligro por la existencia de un desnivel lateral a lo largo de la vía.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "image": "src/19.png",
+      "text": "Esta señal advierte de la existencia de un peligro por...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Una fuerte pendiente ascendente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Escalón lateral.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Una fuerte pendiente descendente.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "image": "src/19.png",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Bajada peligrosa por fuerte pendiente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Una zona en la que son frecuentes los desprendimientos de rocas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Subida peligrosa por fuerte pendiente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "image": "src/21.png",
+      "text": "¿De qué peligro advierte la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121963"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "De la proximidad de un lugar frecuentado por niños, como escuelas, zonas de juego, etc.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "De la proximidad de uno o varios pasos para peatones.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "image": "src/22.png",
+      "text": "¿De qué peligro advierte la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121964"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Una vía reservada y obligatoria para peatones.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Peligro por la proximidad de uno o varios pasos para peatones.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "image": "src/22.png",
+      "text": "¿De qué peligro advierte la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121965"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De la proximidad de un lugar o tramo con elevado tránsito de peatones.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "De la proximidad de un lugar frecuentado por niños, como escuelas, zonas de juego, etc.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "De la proximidad de una zona reservada para los peatones.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "image": "src/24.png",
+      "text": "¿De qué peligro advierte la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121966"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De la proximidad de un lugar o tramo con elevado tránsito de peatones y ciclistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "De la proximidad de una zona reservada para peatones y ciclistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "De la proximidad de un paso para peatones adosado o compartido con un paso para ciclistas.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "image": "src/25.png",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121967"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Una zona reservada para el uso peatonal.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Una zona de coexistencia.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Un lugar frecuentado por niños, tales como escuelas o zonas de juegos.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "image": "src/25.png",
+      "text": "La señal indica peligro por la proximidad de...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121968"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "una zona peatonal.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "un lugar frecuentado por niños.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "uno o varios pasos para peatones.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "image": "src/27.png",
+      "text": "¿Qué indica la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121969"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Peligro por la proximidad de un lugar frecuentado por personas con dificultades motrices o sensoriales.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por la proximidad de un lugar frecuentado por personas mayores.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Peligro por la proximidad de un lugar donde las personas mayores tienen prioridad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "image": "src/28.png",
+      "text": "Esta señal, ¿qué indica?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121970"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Entrada prohibida a ciclistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Proximidad de un paso para ciclistas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Lugar reservado para la circulación de bicicletas y ciclomotores.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "image": "src/28.png",
+      "text": "¿Qué indica la señal?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121971"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Carril obligatorio para ciclistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Peligro por la proximidad de un paso para ciclistas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Prohíbe el paso a los ciclistas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "image": "src/30.png",
+      "text": "La señal indica...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121972"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "peligro por la proximidad de un paso para ciclistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "peligro por la proximidad de una intersección donde los ciclistas tienen prioridad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "peligro por la proximidad de un tramo con circulación frecuente de ciclistas.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    }
+  ]
+}

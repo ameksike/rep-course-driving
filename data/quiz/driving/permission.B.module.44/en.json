@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 44",
+  "description": "Covers the obligations of the overtaken vehicle once overtaking is complete, whether traffic accidents are preventable, mandatory daytime lighting in specific circumstances, the legal definition of a vehicle, accident mortality statistics, and the scope of the Class B driving licence.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "Must the red vehicle move back to the right when the overtaking manoeuvre is finished?",
+      "type": "single",
+      "explanation": "<div><div><p>On carriageways with <strong>at least two lanes</strong> in the <strong>direction of travel</strong>, the driver who is about to perform a new overtaking manoeuvre <strong>may remain in the lane</strong> used for the previous one, provided they ensure they can do so <strong>without unduly obstructing drivers travelling behind</strong> their vehicle at a higher speed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:320338"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, so as not to obstruct the vehicle following it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because there is a free lane to the left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it can continue travelling in the central lane.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "02",
+      "text": "Can traffic accidents be avoided?",
+      "type": "single",
+      "explanation": "<div><div><p>Although it is commonly thought that they cannot be avoided, <strong>the reality of traffic accidents</strong> is that <strong>most could have been avoided</strong>. They are <strong>predictable events</strong>, which are not due to chance or coincidence, but to a series of circumstances that <strong>increase the probability</strong> of an accident occurring, known as <strong>risk factors</strong>.<br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:320931"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, in general they are predictable events.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, they are due to chance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the condition of roads is improved.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "03",
+      "text": "During the day it is compulsory to switch on the appropriate lights when travelling...",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have the dipped headlights switched on, together with the sidelights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads located within built-up areas (urban roads, through roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads located outside built-up areas (interurban) that are sufficiently lit.</li> </ul> <p><em><strong>When in doubt, we will switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, that are sufficiently lit.</li> </ul> <ul> <li>When there are weather or environmental conditions that significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also advisable to use them when our vehicle does not have daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:852117402"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "over a movable bridge.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on a lane reserved for high-occupancy vehicles (HOV).",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "through underpasses or road sections affected by the \"Tunnel\" sign.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "04",
+      "text": "A vehicle is any device...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A device suitable for travel on</strong> <strong>public or private roads</strong> or land for common use.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-1 (Def-1)</div><p></p></div>",
+      "topics": [
+        "TC Def-1 (Def-1) CP:884879"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "suitable for travel on public roads.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "that is on the public road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "that only has an engine.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-1"
+    },
+    {
+      "id": "05",
+      "text": "Are traffic accidents one of the main causes of mortality?",
+      "type": "single",
+      "explanation": "<div><div><p>Traffic accidents are one of the main causes of mortality and injuries, especially among the younger population. In fact, in Spain they are the <strong>main cause of youth mortality</strong>, specifically in the age bracket <strong>between 15 and 29 years</strong>, and of <strong>spinal cord injuries</strong> as a result of trauma.</p> <p><strong>Most drivers with a licence of between 1 and 2 years involved in accidents with casualties are between 18 and 24 years old.</strong></p> <p><strong>From the age of 15, mortality increases</strong> significantly, coinciding with the appearance of the <strong>first moped riders</strong>. Furthermore, according to accident data, most drivers under 24 years old killed in traffic accidents are male.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.1 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.1 (7-1.4) CP:321458"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, especially among elderly people.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, especially among young people.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "06",
+      "text": "With a class B driving licence, can you drive a motor vehicle with a maximum authorised mass of more than 3,500 kilograms?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>B</strong></p> <p>Minimum 18 years of age.</p> <p>Permits driving...</p> <ul> <li>Motor vehicles whose maximum authorised mass <strong>does not exceed</strong> <strong>3,500 kg</strong> that are designed and constructed for the transport of <strong>no more than eight passengers</strong> in addition to the driver. <ul> <li>These motor vehicles <strong>may tow:</strong> <ul> <li>Trailers with MAM <strong>not exceeding</strong> 750 kg (light trailer).</li> <li>Trailers with MAM <strong>exceeding</strong> 750 kg provided the <strong>combination does not exceed</strong> 3,500 kg.</li> <li>Trailers with MAM <strong>exceeding</strong> 750 kg, but if the combination exceeds 3,500 kg and <strong>does not exceed</strong> 4,250 kg, it will be necessary to pass a skills and behaviour test called <strong>B-96 authorisation</strong>.</li> </ul> </li> </ul> </li> </ul> <ul> <li><strong>With more than two years' seniority, motor vehicles without a trailer powered by alternative fuels,</strong> that <strong>transport goods within the national territory with MAM up to 4,250 kg, provided the increase in mass is solely due to the weight of the propulsion system</strong> (batteries, etc.).</li> </ul> <ul> <li>Motor tricycles and quadricycles. To drive motor tricycles whose maximum power exceeds <strong>15 kW</strong>, you must be 21 years old.</li> </ul> <ul> <li>Mopeds and vehicles for people with reduced mobility.</li> </ul> <ul> <li>Any special vehicle and combinations thereof: <ul> <li><strong>Agricultural</strong>.</li> <li><strong>Non-agricultural</strong>, whose maximum authorised speed does not exceed 40 km/h and whose maximum authorised mass does not exceed 3,500 kg. If either of these limits is exceeded, the driving licence corresponding to its maximum authorised mass will be required. The number of persons transported, including the driver, shall not exceed nine.</li> </ul> </li> </ul> <p>This licence <strong>does not authorise</strong> driving motorcycles with or without a sidecar.</p> <p>However, persons in possession of a valid class B licence with <strong>more than three years' seniority</strong> may drive within the national territory motorcycles that the <strong>class A1</strong> licence <strong>authorises</strong> driving.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.2 (6-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-1.2 (6-1.2) CP:100087147"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, when the licence has been held for more than 3 years.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, provided its maximum authorised mass does not exceed 4,250 kilograms.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, as a general rule.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-1.2"
+    },
+    {
+      "id": "07",
+      "text": "On a motorway, what is the maximum speed at which a motorcycle may travel?",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper</strong> speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower</strong> speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:90006500"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "120 km/h, and up to 140 km/h when overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "120 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "100 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "08",
+      "text": "On this motorway, which lane should you travel in?",
+      "type": "single",
+      "explanation": "<div><div><p>With <strong>three or more lanes</strong> in the same direction, <strong>lorries</strong>, <strong>vans</strong>, <strong>special vehicles</strong> with MAM exceeding 3,500 kg, and <strong>vehicle combinations</strong> of <strong>more than seven metres</strong> in length, shall travel in the rightmost lane, being able exceptionally to use the next lane, but never the remaining ones.</p> <p><br>These vehicles may leave the right-hand lane <strong>when traffic or road circumstances</strong> <strong>advise</strong> it and on condition that they <strong>do not hinder</strong> the movement of vehicles following them.</p> <p><strong>Other motor vehicles</strong> shall travel on the right and <strong>may use the other</strong> lanes<strong>.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.2 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.2 (1-2.3) CP:320153"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Normally in the right-hand lane.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "In the lane most convenient for your destination.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "In the left-hand lane.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "09",
+      "text": "If due to an emergency, a driver is forced to immobilise their vehicle on a motorway, can they do so on the central reservation?",
+      "type": "single",
+      "explanation": "<div><div><p>If, as a result of an <strong>accident or breakdown, the vehicle or its load obstructs the carriageway</strong>, <strong>the driver</strong>, <strong>after properly signalling the vehicle or the obstruction created</strong>, shall take the necessary measures to have it removed in the shortest possible time. The driver must <strong>move it off the carriageway</strong> and position it <strong>complying</strong> with the <strong>parking regulations</strong> wherever possible.</p> <p>Those vehicles that <strong>can continue moving</strong> shall do so <strong>immediately</strong>, ensuring they are travelling safely. If they need breakdown assistance, they must leave the traffic lanes as soon as possible and head towards the first available exit, using the right-hand hard shoulder of the road for this purpose. If this is not possible, they must stop on said hard shoulder or in the place where they cause the least obstruction to traffic, such as a lay-by, if one exists.</p> <p><strong>In the event of an accident or breakdown</strong>, as a general rule, if the vehicle is immobilised with no possibility of resuming travel, <strong>the occupants must leave the vehicle</strong> safely, provided there is a safe place outside the traffic area and, in any event, they must exit on the side opposite to the traffic flow <strong>without walking or remaining</strong> in the lanes and hard shoulders that make up the traffic area. <strong>If traffic conditions do not allow it, they shall remain in the passenger compartment with the seatbelt fastened.</strong></p> <p><strong>The driver must</strong> wear the high-visibility <strong>reflective vest</strong> <strong>when getting out of the vehicle</strong> and occupying the <strong>carriageway or hard shoulder of an interurban road.</strong> However, it is advisable to have as many vests as there are seats in the vehicle, so that, if needed, all occupants can use one.</p> <p>Completing the accident report form on the road is prohibited; it must be done in a safe place off the road.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:852117237"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, under no circumstances should the vehicle be left immobilised on the central reservation.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if necessary and as an exception to avoid obstructing traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, the vehicle must always be left immobilised on the right-hand hard shoulder.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "10",
+      "text": "Is this van correctly immobilised?",
+      "type": "single",
+      "explanation": "<div><div><p>The stops and parking situations <em><strong>marked in bold/italic</strong></em>, in addition to being prohibited, may be considered dangerous or seriously obstructing traffic when they constitute a risk or obstacle in the following cases:</p> <p>1.- <em>When the <strong>distance between the vehicle and the opposite edge of the carriageway or a longitudinal line that cannot be crossed is less than 3 metres</strong>, or in any case, when it does not allow other vehicles to pass.</em></p> <p>2.- <em>On <strong>central reservations, dividers, islands or other traffic channelling elements</strong>.</em></p> <p><em>3.- <em>Those that <strong>obstruct dropped kerbs for people with physical disabilities</strong>.</em></em></p> <p><em><em>4.- </em></em><em>When they <strong>prevent another properly stopped or parked vehicle from joining traffic</strong>.</em></p> <p>5.-<em> When they <strong>prevent the turn authorised by the corresponding sign</strong></em>.</p> <p>6.- <em>Those that <strong>obstruct the normal use of the exit or access to a building</strong> by persons or animals, or by vehicles at a <strong>correctly marked dropped kerb</strong></em>.</p> <p><em><strong>All other stops or parking situations that, even though not included in the above sections, constitute a danger or seriously obstruct the movement of pedestrians, vehicles or animals</strong>.</em></p> <p>In cases where the vehicle is stopped or parked in a dangerous place or one that seriously obstructs traffic, officers may proceed to have it removed from the road and impounded.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100007449"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because it has switched on the hazard lights and allows passage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, the distance between the van and the continuous line is less than 3 metres.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if it is a stop and the driver is at their post.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "11",
+      "text": "What are the units found in many hospitals for treating victims with physical or emotional injuries resulting from a road accident called?",
+      "type": "single",
+      "explanation": "<div><div><p>Traffic accidents also represent an <strong>enormous economic impact which</strong>, directly or indirectly, <strong>we all end up bearing</strong> as citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:90006631"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Trauma Emergency Unit.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Traffic Accident Unit.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Family Medicine Unit.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "12",
+      "text": "Is the registered owner of a vehicle required to notify its sale to the relevant Traffic Authority?",
+      "type": "single",
+      "explanation": "<div><div><p>This is the <strong>document that authorises the circulation of vehicles</strong>. Said document <strong>is issued by the Provincial Traffic Authority</strong>, after verifying that the vehicle meets the appropriate conditions for circulation. It <strong>contains</strong> the <strong>identifying data</strong> of the vehicle, such as: registration number, make, model, service it is intended for, number of seats, MAM, date of registration and owner's data, among others. In the case of vehicles equipped with automated driving systems, their characteristics as well, both in terms of degree of automation and operational use environment.</p> <p>The circulation permit is <strong>compulsory</strong> for all <strong>motor vehicles</strong>, as well as for <strong>trailers and semi-trailers</strong> with <strong>MAM exceeding 750 kg</strong>.</p> <p>The owner of a vehicle whose circulation permit or licence has been <strong>stolen, damaged or lost</strong>, <strong>may request a duplicate</strong>. Its issue alone will invalidate the original. Consequently, if the <strong>original is subsequently recovered</strong>, it must be immediately <strong>destroyed</strong>.</p> <p>When there is any <strong>change in any of the data</strong> recorded in the Vehicle Register, the vehicle <strong>owner</strong> shall have a period of <strong>15 days from the date it occurred to notify it</strong>. In any case, a new circulation permit or licence will be issued if the change of data notified affects data that must be entered in said document.</p> <p>In the event of <strong>vehicle transfer</strong>, the <strong>seller must notify</strong> the Traffic Authority of the transfer <strong>within a maximum period of 10 days</strong>. The <strong>buyer must apply for renewal</strong> of the circulation permit <strong>within 30 days of acquisition</strong>; otherwise, the vehicle may not circulate. <strong>The Traffic Authority</strong> to which the application was directed <strong>will carry out the change of ownership</strong> in the Vehicle Register if this has not already been done at the seller's request, <strong>and will issue a new circulation permit</strong> or licence in their name.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.1 (6-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.1 (6-2.1) CP:826457"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, the obligation falls on the buyer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, within 10 days.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only for private cars and motorcycles, within 10 days.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.1"
+    },
+    {
+      "id": "13",
+      "text": "As a general rule, what is the section of road that passes through a built-up area called?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Within built-up area = urban road or through road</strong></p> <ul> <li><strong>Urban road</strong>: all roads within a settlement except through roads.</li> </ul> <ul> <li><strong>Through road</strong>: a section of <strong>road</strong> that passes <strong>through a built-up area</strong>, except when there is an alternative road or bypass to which it has access.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-2.1 (1-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-2.1 (1-2.2) CP:893247"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Dual carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Conventional road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Through road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.2"
+    },
+    {
+      "id": "14",
+      "text": "A two-wheeled vehicle that, by design, develops a maximum speed of more than 45 kilometres per hour, is...",
+      "type": "single",
+      "explanation": "<div><div><p>A vehicle with <strong>2 wheels</strong> without a sidecar.<br><br>Its engine has a <strong>displacement exceeding 50 cm³</strong> (cubic centimetres) if it is internal combustion <strong>and/or</strong> it can develop a maximum speed by design <strong>exceeding 45 km/h.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-2.3 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.3 (Def-2) CP:852116534"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a motorcycle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a moped.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a bicycle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "15",
+      "text": "In general, a driver who is under the influence of alcohol...",
+      "type": "single",
+      "explanation": "<div><div><p>Alcohol <strong>is an important risk factor</strong> when driving, <strong>responsible for many deaths and injuries</strong> each year around the world. It <strong>seriously impairs the ability</strong> to drive safely, <strong>even when consuming small amounts</strong>.</p> <p><strong>Effects and alterations it produces in the driver</strong>...</p> <p><strong>Behaviour:</strong></p> <ul> <li>They have a <strong>false sense of self-confidence</strong>, so they <strong>take more risks</strong>.</li> </ul> <ul> <li>They tend to be <strong>less cautious</strong> and <strong>commit</strong> more <strong>traffic violations</strong>.</li> </ul> <ul> <li>They may respond in an <strong>impulsive, aggressive or discourteous manner</strong> towards others.</li> </ul> <p><strong>Perception of the environment:</strong></p> <ul> <li><strong>Distances and</strong> the <strong>speeds</strong> at which other drivers are travelling are <strong>perceived incorrectly</strong>.</li> </ul> <ul> <li>The <strong>visual field is reduced</strong> (<strong>tunnel vision</strong>).</li> </ul> <ul> <li>Signs and the lights of traffic lights or other vehicles are <strong>perceived more poorly</strong>.</li> </ul> <ul> <li>They are <strong>more</strong> sensitive to <strong>glare</strong>.</li> </ul> <p><strong>Attention:</strong></p> <ul> <li><strong>Distractions while driving increase</strong>, especially in complex situations.</li> </ul> <p><strong>Psychomotor skills:</strong></p> <ul> <li><strong>Precision is reduced</strong> and it is <strong>harder to correctly coordinate</strong> their <strong>movements</strong>.</li> </ul> <p><strong>Decision-making process:</strong></p> <ul> <li><strong>Reaction time increases</strong>.</li> </ul> <ul> <li>More errors are made.</li> </ul> <p><strong><em>Drivers who frequently drive under the influence of alcohol are more likely to end up suffering or causing an accident.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:826030"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "tends to behave aggressively and recklessly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "tends to behave courteously and respectfully towards the rules.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "is less sensitive to changes in light and glare.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "16",
+      "text": "Which vehicles may travel in a lane going in the opposite direction to the usual one, as a general rule?",
+      "type": "single",
+      "explanation": "<div><div><p>When the carriageway has more than one lane in the same direction, <strong>lanes</strong> may be set up for use <strong>in the opposite direction</strong> to the usual one, properly signposted <strong>with marker signals and</strong>, in some cases, also <strong>with square or lane traffic lights</strong>.</p> <p>These lanes are set up...</p> <ul> <li><strong>To improve traffic flow. Only</strong> motorcycles and private cars without a trailer may use them, being <strong>prohibited for all other vehicles</strong>.</li> </ul> <ul> <li><strong>Due to roadworks on the carriageway. All vehicles</strong> authorised to travel on the road under construction <strong>may use it</strong>, <strong>unless</strong> there is an <strong>express prohibition.</strong></li> </ul> <p><br>&nbsp;</p> <p><strong>Rules of use</strong></p> <p><br>Those travelling on a lane used <strong>in the opposite direction</strong> to the usual one must travel respecting the same rules as in the additional circumstantial lane (<strong>lights, speed, etc.</strong>).</p> <p>Those travelling on lanes designated for the <strong>normal direction</strong>, <strong>adjacent to the</strong> lane used in the <strong>opposite direction</strong> to the usual one, shall travel:</p> <ul> <li><strong>at least</strong> with the <strong>dipped headlights</strong> on, both by day and by night, and</li> </ul> <ul> <li>at a maximum speed of <strong>80 km/h</strong> and a minimum of <strong>60 km/h</strong>, <strong>unless</strong> there is <strong>more than one lane</strong> in their direction, in which case the <strong>speed limits</strong> for each road shall apply.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.3 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.3 (1-2.5) CP:886893"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Private cars and motorcycles.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Private cars, with or without a trailer, and motorcycles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Any vehicle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "17",
+      "text": "At a pedestrian crossing, should you signal to pedestrians to cross the carriageway?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Increase attention and reduce speed</strong>, if appropriate: <ul> <li>When approaching a <strong>stationary bus</strong>, especially a school transport bus, as <strong>pedestrians hidden</strong> by the bus itself may cross.</li> <li>When approaching <strong>pedestrian crossings</strong>, school zones or <strong>congested areas.</strong></li> <li>When <strong>leaving a car park</strong>, especially on ramps.</li> <li>When a <strong>vehicle stops in front</strong>. The occupants may open the door and get out without looking.</li> <li>When pedestrians are <strong>talking</strong> on their <strong>mobile</strong>. Sometimes they are not paying attention and we must <strong>pay more attention to them</strong>.</li> <li>When travelling on <strong>roads near towns and leisure areas</strong>, <strong>especially in</strong> the <strong>summer</strong> months.</li> <li>When <strong>weather conditions</strong> are <strong>adverse</strong>, such as on <strong>rainy days</strong>. Pedestrians tend to engage in <strong>riskier behaviour</strong> on those days.</li> </ul> </li> </ul> <ul> <li><strong>Do not signal for them to cross the carriageway</strong>. Other drivers may not have noticed their presence and the pedestrian, trusting, may be run over.</li> </ul> <ul> <li><strong>Be careful when reversing</strong>. Many pedestrian accidents occur because the driver has not seen the pedestrian.</li> </ul> <ul> <li><strong>Do not park on the pavement</strong> as it forces the pedestrian to invade the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:884973"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because other drivers may not have noticed their presence.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but only if they are going to cross there.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because that way pedestrians can cross safely.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "18",
+      "text": "Crossing a level crossing must be done...",
+      "type": "single",
+      "explanation": "<div><div><p>It is <strong>prohibited</strong> <strong>to enter</strong> a <strong>level crossing or movable bridge</strong> whose barriers or half-barriers are <strong>across or in motion</strong>, <strong>or</strong> when the indications of their <strong>traffic lights prevent</strong> passage. In these cases vehicles <strong>must</strong> <strong>stop one behind the other</strong> in the appropriate lane until they are free to pass.<br><br><strong>If</strong> a level crossing <strong>has no barriers, half-barriers or traffic lights</strong>, no road user should <strong>enter</strong> it without first ensuring that <strong>no vehicle travelling on rails is approaching</strong>.<br><br><strong>Crossing</strong> the railway track <strong>must be done without delay</strong> <strong>and</strong> after ensuring that, due to traffic circumstances or other reasons, <strong>there is no risk</strong> <strong>of becoming immobilised inside</strong> the crossing.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.1 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.1 (1-5.2) CP:320486"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "very quickly so as not to coincide with the train.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "very slowly and with the dipped headlights on so the train driver can see us.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "without delay and after checking there is no risk of becoming stopped on the railway track.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "19",
+      "text": "If the driver of a vehicle is going to move laterally invading another lane...",
+      "type": "single",
+      "explanation": "<div><div><p>As with all manoeuvres, the steps to follow are:</p> <p><br>1. <strong>Carefully observe</strong> that you can do so without obstructing or endangering other users.</p> <p>2. <strong>Signal</strong> after confirming that the manoeuvre can be performed, with the indicator or arm in the corresponding position. You must stop signalling when the vehicle is in the appropriate position.</p> <p>3. <strong>Perform</strong> the manoeuvre:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Bearing in mind that vehicles travelling in the lane you want to move into have priority and <strong>you must give way to them</strong>.</li> <li>&nbsp;&nbsp;&nbsp;</li> <li>Starting the move <strong>with</strong> sufficient <strong>notice and without sharp steering</strong> (progressively).</li> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Without obstructing the movement</strong> of other vehicles.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.3-3 (2-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.3-3 (2-3.1) CP:893342"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "they have priority over the vehicles travelling in the other lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "they must respect the priority of vehicles travelling in the other lane.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "they will have priority over other vehicles if there is an acceleration lane.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-2-3.pdf",
+      "manualSection": "2-3.1"
+    },
+    {
+      "id": "20",
+      "text": "Cannabis consumption affects the driver's behaviour because...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Altered <strong>perception of the environment, time and space</strong>.</li> </ul> <ul> <li>Difficulty <strong>concentrating</strong>.</li> </ul> <ul> <li>Increases <strong>drowsiness</strong>, <strong>distractions</strong> and <strong>reaction time</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-7 (7-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-7 (7-2.7) CP:881964"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "it increases their level of attention.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "it decreases drowsiness.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "it increases their reaction time.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.7"
+    },
+    {
+      "id": "21",
+      "text": "Can you park in a lane reserved for exclusive use of urban public transport?",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>lanes or parts of the road reserved exclusively for the circulation or service of certain users.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:852117661"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, you can stop and park.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only outside service hours.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "22",
+      "text": "Can depression affect driving?",
+      "type": "single",
+      "explanation": "<div><div><p>Depression is a very common illness in our society, which can be <strong>very dangerous for driving</strong> safely, and can cause effects such as:</p> <ul> <li><strong>Distractions increase</strong>. <ul> <li>The driver focuses all their attention on their thoughts and ignores the traffic environment.</li> </ul> </li> </ul> <ul> <li><strong>Environmental information is lost</strong>. <ul> <li>The search for important information is less active, so it may take longer to detect important events.</li> </ul> </li> </ul> <ul> <li><strong>Greater insecurity is experienced</strong>. <ul> <li>Decision-making is more uncertain, so the driver may <strong>make errors or behave unexpectedly</strong> for others.</li> </ul> </li> </ul> <ul> <li><strong>Greater sensitivity to drowsiness and fatigue</strong>. <ul> <li>It is advisable <strong>not to drive at night</strong>, in monotonous environments or for many hours.</li> </ul> </li> </ul> <ul> <li><strong>Greater irritability and anxiety occur</strong>. <ul> <li>Events may upset the driver and trigger impulsive or disproportionate reactions towards others.</li> </ul> </li> </ul> <p><strong><em>When suffering from depression, you should consult a specialist before getting behind the wheel.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:100058183"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, it is harder to maintain the necessary attention, for example.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Depression does not affect driving, but the medication taken to treat it does.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "23",
+      "text": "Is it compulsory to signal when joining traffic even when there is no lateral movement?",
+      "type": "single",
+      "explanation": "<div><div><p>1st <strong>Observe</strong>, even following another person's guidance, whether the <strong>position</strong>, <strong>distance</strong>, <strong>trajectory</strong> and <strong>speed</strong> of the <strong>users</strong> travelling on the road you intend to join allow the <strong>manoeuvre to be performed without obstructing or endangering them</strong>. If not, the joining manoeuvre cannot begin, as <strong>they have priority</strong> and <strong>you must give way to them</strong>.</p> <p><br>2nd <strong>Signal</strong> after confirming that the manoeuvre can be performed. <strong>Even if</strong> joining is done <strong>without lateral movement</strong> (in a straight line), the <strong>indicator</strong> or <strong>arm</strong> in the corresponding position shall be used momentarily.</p> <p><em>If traffic density does not allow you to join, you may signal so that others can facilitate the manoeuvre.</em></p> <p><br>3rd <strong>Perform</strong> the manoeuvre without obstructing the movement of other users, paying special attention to <strong>not abruptly modifying</strong> <strong>either their position or their speed</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:85208162"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only in built-up areas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "24",
+      "text": "If you are making a very tight turn on your motorcycle at a slow speed, what precaution should you take?",
+      "type": "single",
+      "explanation": "<div><div><p>Before entering a bend, you should <strong>analyse</strong>:</p> <ul> <li>The condition of the <strong>road surface</strong>.</li> </ul> <ul> <li>The <strong>radius</strong> of the bend (how tight or open it is).</li> </ul> <ul> <li>The <strong>banking</strong> (inclination of the road).</li> </ul> <ul> <li>The degree of <strong>danger</strong> (panels).</li> </ul> <p>During its development, the <strong>vehicle</strong> should be kept as <strong>horizontal</strong> as possible.</p> <p>To do this, you should:</p> <ul> <li><strong>Brake before entering and select the appropriate gear</strong>.</li> </ul> <ul> <li><strong>Turn</strong> the <strong>handlebars</strong> precisely (<strong>according to speed</strong>).</li> </ul> <ul> <li>With the trajectory under control, <strong>accelerate smoothly and consistently</strong>.</li> </ul> <ul> <li>Continue accelerating at the exit of the bend.</li> </ul> <ul> <li>On a motorcycle making a very tight turn at slow speed, you must not brake with the front brake, as the wheel could lock and cause a fall.</li> </ul> <p>However, if the front tyres lose grip and we notice that the vehicle is not turning as it should, the throttle must be released and the brake must not be applied.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-2 (7-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-2 (7-4.2) CP:90003037"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Not braking with the front brake because the wheel could lock and cause a fall.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At such a slow speed no precaution is necessary.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "You must compensate for the gyroscopic effect with your body weight.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.2"
+    },
+    {
+      "id": "25",
+      "text": "When driving a private car, what should you do to reduce the probability of being involved in an accident with a two-wheeled vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>Some tips to avoid accidents are:</p> <ul> <li><strong>Always travel in your lane</strong> and, if you need to change to another one, check that no vehicles are travelling in it. <strong>At certain speeds it can be difficult to spot a motorcycle</strong>, as it does not have the same bulk as a private car.</li> </ul> <ul> <li><strong>Respect right-of-way rules.</strong></li> </ul> <ul> <li><strong>Do not travel in parallel</strong> with a two-wheeled vehicle.</li> </ul> <ul> <li>Maintain an adequate <strong>safety distance</strong>, especially in towns.</li> </ul> <ul> <li>Take extra care in <strong>poor weather conditions</strong>, such as rain, wind or ice, or in poor visibility conditions, as there is a greater likelihood of abrupt movements or falls by motorcyclists.</li> </ul> <p><em><strong>To minimise injuries in the event of a fall, the motorcycle rider should try to slide along the ground as relaxed as possible until coming to a stop.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.3 (7-1.4) CP:100057404"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Not respecting the lateral safety distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Not respecting the frontal safety distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Travelling in parallel for as short a time as possible.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "26",
+      "text": "On this road, what is the maximum speed permitted for a private car, if it does not intend to overtake?",
+      "type": "single",
+      "explanation": "<div><div><p>Although traffic law determines speed limits and the cases in which speed must be reduced, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting speed limits, the speed may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the <strong>upper</strong> speed limit permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the <strong>lower</strong> speed limit permitted to travel on a road.</li> </ul> <p>The <strong>road owners will set, through the use of the corresponding signage</strong>, <strong>the specific speed restrictions that apply</strong> according to the characteristics of the road section. In the absence of specific signage, the generic one established for each road shall be followed.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of travel, <strong>the road owner may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for private cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:100058221"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "110 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "90 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "120 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "27",
+      "text": "Does this discontinuous transverse marking require you to stop before crossing it?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Discontinuous transverse line</strong></p> <p>A dashed line placed across one or more lanes indicates that, except in abnormal circumstances that reduce visibility, no vehicle or animal or its load must cross it when it must give way in compliance with the obligation imposed by any of the following signs or elements:</p> <ul> <li>vertical sign or road marking to give way,</li> <li>green or flashing amber turning arrow on a traffic light,</li> <li>or, when there is no priority sign, by application of the rules governing it.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:90008155"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because not stopping does not pose any danger to traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, unless necessary to give way.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if visibility is reduced.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "28",
+      "text": "On which types of roads are mopeds prohibited from travelling?",
+      "type": "single",
+      "explanation": "<div><div><p>The following are permitted to travel on motorways and dual carriageways:</p> <ul> <li>All motor vehicles capable of reaching a speed of 60 km/h on the flat.</li> <li>Special vehicles: <ul> <li>if they <strong>exceed</strong> the established masses and dimensions, only if their <strong>special authorisation indicates</strong> so.</li> <li>if they <strong>do not exceed</strong> said masses or dimensions, if they can <strong>exceed</strong> <strong>60 km/h on the flat</strong>.</li> </ul> </li> </ul> <p>Their use is <strong>prohibited</strong> for cycles*, mopeds and motor cycles, vehicles for people with reduced mobility, pedestrians, animals, animal-drawn vehicles and personal mobility vehicles (PMV).</p> <p><em>* Cyclists <strong>over 14 years old</strong> may <strong>travel</strong> on the <strong>hard shoulders</strong> of <strong>dual carriageways</strong>, <strong>unless</strong> at the entrance there is a <strong>prohibition</strong> sign.</em></p> <p>Motorways and dual carriageways <strong>may also pass through built-up areas.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-2.2 (1-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-2.2 (1-2.2) CP:852114163"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On all roads located outside built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On motorways and dual carriageways.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On conventional roads without a hard shoulder.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.2"
+    },
+    {
+      "id": "29",
+      "text": "If you are forced to perform an emergency stop, is it advisable to press the brake pedal to the floor and maintain maximum pressure until the end?",
+      "type": "single",
+      "explanation": "<div><div><p>In an emergency (vehicle with anti-lock braking system ABS): the ABS is designed to <strong>prevent wheel lock-up</strong> during sharp braking. It <strong>acts</strong> by automatically correcting driver error, <strong>regulating the braking force of each wheel based on its grip</strong>. This allows the vehicle's trajectory to be controlled and the braking force to be maximised.</p> <p>In an <strong>emergency stop</strong>, along with the brake pedal, the clutch pedal must be pressed to the floor to prevent the engine from stalling and the ABS from stopping working. Furthermore, constant pressure must be maintained on the brake pedal without releasing it (the system modulates the brake fluid pressure, transmitting knocking, vibrations or noises to the pedal).</p> <p>In addition to ABS, there are other technological advances that improve the braking system's performance in an emergency stop. One of these is the <strong>brake assist system (BAS)</strong>, which <strong>detects when</strong> the driver presses <strong>the brake pedal</strong> with the intention of <strong>urgently</strong> stopping the vehicle, and <strong>ensures all wheels receive maximum braking pressure</strong> without locking them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:100058066"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if the vehicle has an ABS system.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, in all cases.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "30",
+      "text": "As a general rule, in which seats should child restraint systems be installed that minors under 135 centimetres in height are required to use?",
+      "type": "single",
+      "explanation": "<div><div><p>In vehicles with <strong>up to nine seats</strong>, including the driver, <strong>minors</strong> of <strong>height equal to or less than 135 cm</strong> must use <strong>approved child restraint systems</strong> duly adapted to their height and weight, <strong>and must be seated in the rear seats</strong>.</p> <p><strong>Exceptionally</strong> they may occupy the <strong>front seat</strong>, provided they use approved child restraint systems duly adapted to their height and weight, in the following cases:</p> <ul> <li>When the vehicle <strong>has no</strong> rear seats.</li> </ul> <ul> <li>When <strong>all</strong> rear seats are already <strong>occupied</strong> by minors of height equal to or less than 135 cm.</li> </ul> <ul> <li>When it is <strong>not possible to install</strong> all child restraint systems in said seats.</li> </ul> <p>In the event they occupy the front seats and the vehicle has a frontal airbag, they may only use <strong>rearward-facing restraint systems</strong> if the airbag has been deactivated.</p> <p>Child restraint systems shall always be installed in the vehicle in accordance with the instructions provided by their manufacturer.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:8509536"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In the front seat if it is rear-facing, in other cases in the rear seats.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "In the front seat.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "In the rear seats.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    }
+  ]
+}

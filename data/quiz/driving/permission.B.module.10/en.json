@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 10",
+  "description": "Covers special road markings (yellow zigzag), the effects of poor damping on bends, driver hand signals, tractor use of the hard shoulder, reversible lanes, and the vehicle classification by driving licence category.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "The yellow zig-zag marking indicates the place on the carriageway...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Zig-zag marking</strong></p> <p>Indicates the place on the carriageway where parking is prohibited for vehicles in general, as it is reserved for a special use that does not involve any vehicle remaining for a long period. It is generally used in bus stop zones (no parking) or areas designated for loading and unloading vehicles. It may also be placed alongside parking markings 7.3 or 7.4, in cases where the zig-zag line only applies during certain periods (which must be specified by a vertical sign).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.4 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.4 (3-6.5) CP:6536"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "reserved for bus parking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "where parking is not permitted, but stopping is allowed.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "reserved for bus stops, where no other vehicles may stop.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "02",
+      "text": "If the shock absorbers are in poor condition, in bends the vehicle will...",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> wear</strong> of the suspension can be increased<strong>&nbsp;by</strong>:</p> <ul> <li><strong>Driving style,</strong>&nbsp;which is the factor that has the greatest influence.</li> </ul> <ul> <li>Lack of <strong> wheel balancing</strong>.</li> </ul> <ul> <li>The <strong> condition of the carriageway</strong> (potholes, bumps, etc).</li> </ul> <p>Currently, <strong> maintenance</strong> of this system consists of <strong> replacing the shock absorbers</strong> in accordance with the manufacturer's recommendations.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.3 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.3 (7-3.3.1) CP:8510399"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "lose stability.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "tend to go straight on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "always veer to the left in the direction of travel.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "03",
+      "text": "Of the signals this driver is making, which one should you follow?",
+      "type": "single",
+      "explanation": "<div><div><p>If a manoeuvre is signalled using both methods (indicator lights and arm) and the signals <strong> do NOT contradict each other</strong>, <strong> both</strong> signals will be <strong> valid</strong>.<br><br>If a manoeuvre is signalled using both methods (indicator lights and arm) and the signals <strong> DO contradict each other</strong>, <strong> only</strong> the signal <strong> made with the arm</strong> will be <strong> valid</strong>.<strong> </strong><br><br><em><strong>Note</strong>: signalling a manoeuvre does not mean you have priority to carry it out.</em><strong> </strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1 )</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1 ) CP:887603"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Neither, as it indicates the vehicle has broken down.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The one made with the indicator, because they are going to change lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The one made with the arm.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1 "
+    },
+    {
+      "id": "04",
+      "text": "This tractor with a maximum authorised mass of 3,500 kilograms, is it travelling correctly on the hard shoulder?",
+      "type": "single",
+      "explanation": "<div><div><p>When there is <strong> no road or part</strong><strong> </strong> of one<strong> specially designated</strong> for them, the following drivers must travel <strong> on the right-hand hard shoulder</strong>, if it is passable and sufficient, and if not, using only as much of the carriageway as is strictly necessary:</p> <ul> <li><strong>Cycles </strong> and <strong> mopeds</strong>.</li> <li>Animal-<strong>drawn vehicles</strong>.</li> <li><strong>Special vehicles </strong> with an MAM of <strong> up to 3,500 kg</strong>.</li> <li>Vehicles for people with <strong> reduced mobility</strong>.</li> <li>Vehicles <strong> following cyclists</strong>.<br>&nbsp;</li> </ul> <p>However, on long downhill stretches with bends, where safety reasons permit, cyclists may leave the hard shoulder and use as much of the right-hand side of the carriageway as they need.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:852114564"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it must travel in the right-hand lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only if it has broken down.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "05",
+      "text": "May a van use a reversible lane?",
+      "type": "single",
+      "explanation": "<div><div><p>When on a two-way road there are <strong>double broken lines marking a lane</strong> on both sides, <strong>this indicates that</strong> the lane <strong>is reversible</strong>, meaning that the <strong>direction of travel</strong> in it can be regulated in <strong>either direction</strong> by <strong>lane traffic signals</strong> (square signals) or other means.</p> <p>Drivers using these lanes <strong>must</strong> have at least their <strong>dipped headlights</strong> switched on, both day and night. Furthermore, they <strong>must not</strong> <strong>encroach on</strong> the lane to their <strong>left</strong>.</p> <p>The maximum speed in these lanes is not restricted, so drivers may travel at the <strong>maximum speed of the road</strong>. <strong>There is also no restriction on who may use them</strong>, and therefore all drivers may do so.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.3 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.3 (1-2.5) CP:90007262"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only when its maximum authorised mass does not exceed 3,500 kilograms.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "06",
+      "text": "Is it compulsory to carry a high-visibility vest in a multi-purpose adapted vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p><strong> Buses</strong>, as well as <strong> multi-purpose vehicles</strong><strong> </strong> and <strong> motor vehicles</strong><strong> </strong> used for <strong> the transport of goods</strong>, the latter two with an <strong> MAM exceeding 3,500</strong><strong> kg</strong>, <strong> and </strong> <strong> non-special vehicle combinations</strong>, must carry the following equipment...</p> <ul> <li><strong>The luminous hazard pre-warning device</strong>. <ul> <li><em><strong>Characteristics</strong>: horizontal field of visibility of 360 degrees and vertically a minimum of ± 8 degrees upwards and downwards; <strong>Luminous intensity: </strong>at grade 0, between 40 and 700 effective candelas, and at grades ±8 between 25 and 600 candelas. In both cases, this intensity must be maintained for at least 30 minutes; <strong>IP protection grade: </strong>at least IP54; <strong>Flash frequency: </strong>between 0.8 and 2 Hz; <strong>Autonomous power supply</strong> via battery or rechargeable battery within the vehicle itself, guaranteeing its use after 18 months; It must in all cases communicate its activation, deactivation and geopositioning to the national access point for traffic and mobility every 100 seconds.</em></li> </ul> </li> </ul> <ul> <li>A high-visibility reflective vest.</li> </ul> <ul> <li>An <strong> approved fire extinguisher</strong>, appropriate and in working order.</li> </ul> <ul> <li>Motor vehicles for <strong> the transport of persons</strong>: <ul> <li>Up to 9 seats, including the driver, <strong>not compulsory except for TAXIS</strong> which must carry one of class 5A/21B in accordance with taxi regulatory ordinances.</li> <li>More than 9 up to 23 seats including the driver;&nbsp;<strong>one</strong><strong> </strong> of class 8A/34B.</li> <li>More than 23 seats including the driver;&nbsp;<strong>one</strong><strong> </strong> of class 21A/113B.</li> <li>School transport with more than 23 seats including the driver;&nbsp;<strong>two</strong><strong> </strong> of class 21A/113B.<br>&nbsp;</li> </ul> </li> </ul> <ul> <li>Motor vehicles and vehicle combinations for the <strong> transport of goods</strong><strong> </strong> and merchandise: <ul> <li>More than 3,500 kg up to 7,000 kg MAM;&nbsp;<strong>one</strong><strong> </strong> of class 21A/113B.</li> <li>More than 7,000 kg up to 20,000 kg MAM;&nbsp;<strong>one</strong><strong> </strong> of class 34A/144B.</li> <li>More than 20,000 kg MAM;&nbsp;<strong>two</strong><strong> </strong> of class 34A/144B.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:852114834"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, but it is recommended.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when it is used for the transport of persons and not goods.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "07",
+      "text": "The driver must...",
+      "type": "single",
+      "explanation": "<div><div><p>Maintain their own <strong> freedom of movement</strong>, the necessary <strong> field of vision</strong> (180° with a dry and clean windscreen) and <strong> continuous attention to driving</strong>, so as to guarantee their own safety, the safety of the other vehicle occupants and that of other road users. To this end, they must take special care to <strong> maintain a proper seating position</strong><strong> </strong> and ensure that the rest of the <strong> passengers</strong> do the same, and that <strong> objects or animals</strong><strong> </strong> being transported are properly positioned so that <strong> there is no interference</strong><strong> </strong> between the driver and any of them.<br><br>The use by the driver, while the vehicle is in motion, of devices such as <strong> internet-enabled screens, television monitors, and video or DVD players</strong> is considered <strong> incompatible with the mandatory continuous attention to driving</strong>. Exceptions include the use of monitors visible to the driver and whose use is necessary for viewing pedestrian access or exit, or for use in vehicles fitted with a rear-view camera, as well as GPS devices (the driver <strong> must not operate the GPS</strong> while the vehicle is <strong> in motion</strong>).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:90003106"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "always look straight ahead.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "constantly observe what is happening on the road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only watch drivers approaching from behind.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "08",
+      "text": "What do the signs and plates on the rear of this lorry indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>Their purpose is to <strong> inform</strong> road users of certain <strong> circumstances or characteristics</strong> of the <strong> vehicle</strong>, the <strong> service it provides</strong>, the <strong> load it is carrying or </strong> its <strong> driver</strong>, so that they can take the necessary precautions and adopt appropriate behaviour.</p> <p><strong>V-1 Priority vehicle.</strong></p> <p>Consists of a luminous device with one or more blue lights.</p> <p><strong>V-2 Vehicle-obstacle on the road.</strong></p> <p>Consists of a luminous device with one or more amber-coloured lights, indicating the position on the road or its vicinity of a vehicle performing a service, activity or work operation, while stationary or parked, or travelling at a speed not exceeding 40 km/h. Vehicles operating under special transport arrangements and their pilot or escort vehicles, as well as escort vehicles for sporting events, cycle rides and other events and military convoys, must also use it. Vehicles required to use the V-2 signal may additionally carry retro-reflective markings with alternating red and white stripes around the vehicle's perimeter. In the event of a breakdown, dipped headlights and hazard lights must be used.</p> <p><strong>V-3 Police vehicle</strong> <strong> on non-urgent duty.</strong></p> <p>Side markings showing the name of the force. They may also carry reflective outline markings, position or cruise lights the same colour as the V-1 signal, located within the priority signalling, and a panel with the same illumination and markings of the force.</p> <p><strong>V-4 Speed restriction.</strong></p> <p>Indicates that the vehicle must not travel at a speed, in km/h, greater than the figure shown on the sign. Certain drivers must display it at the rear of their vehicle due to their personal circumstances; special vehicles and their combinations, and vehicles requiring special authorisation.</p> <p><strong>V-5 Slow vehicle.</strong></p> <p>A motor vehicle or vehicle combination that, by design, cannot exceed a speed of 40 km/h.</p> <p><strong>V-6 Long vehicle.</strong></p> <p>Indicates that the vehicle or vehicle combination is more than 12 metres in length.</p> <p><strong>V-7 Spanish nationality distinguishing mark.</strong></p> <p>Indicates that the vehicle is registered in Spain. Those carrying number plates with the European flag and the letter E do not need to display it when travelling in other EU member states.</p> <p><strong>V-8 Foreign nationality distinguishing mark.</strong></p> <p>Indicates that the vehicle is registered in the country corresponding to the letters shown (compulsory when travelling in Spain, unless the number plates carry the code of the EU state to which they belong and the symbol of its flag).</p> <p><strong>V-9 Public service.</strong></p> <p>Placed at the front and rear of the vehicle, indicating it is dedicated to providing public services. Use of this sign is only required when stipulated by the regulations governing the public service in question.</p> <p><strong>V-10 School transport.</strong></p> <p>A plate is placed at the front and another at the rear.</p> <p><strong>V-11 Transport of dangerous goods.</strong></p> <p>A plate is placed at the front and another at the rear.</p> <p><strong>V-12 Test or research plate.</strong></p> <p>A plate is placed at the front and another at the rear.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-4 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 5-4 (5-4) CP:321296"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That it is carrying food products.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That it is carrying dangerous goods and is more than 12 metres long.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That its weight and dimensions are greater than normal.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "09",
+      "text": "On an interurban road, may the driver of a moped overtake an agricultural tractor travelling on the hard shoulder?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles required to travel on the hard shoulder are <strong> prohibited</strong> from doing so <strong>in a parallel position</strong>, with the exception of the following, which may travel in a column of two:<br>&nbsp;</p> <ul> <li><strong>Bicycles, keeping to the far right</strong> of the road. <ul> <li>However, on sections with poor visibility or when forming a group, they must travel in single file.</li> <li>On <strong> dual carriageways, they may only</strong> travel <strong> on the hard shoulder</strong>, without encroaching on the carriageway under any circumstances.</li> </ul> </li> </ul> <ul> <li><strong>Mopeds</strong>, when the hard shoulder is passable and sufficient, <strong> without encroaching on the carriageway under any circumstances</strong>.<strong> </strong><br>&nbsp;</li> </ul> <p>Drivers of vehicles required to travel on the hard shoulder, <strong>except </strong>for <strong>bicycles</strong>, are <strong> prohibited from overtaking</strong> another <strong> if</strong> the duration of travelling <strong>in parallel exceeds 15 seconds or a distance of 200 m</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:100058064"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, in all cases.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, vehicles travelling on the hard shoulder may not be overtaken.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the parallel run does not exceed 200 metres or 15 seconds.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "10",
+      "text": "Does a category A1 driving licence authorise the holder to ride motorcycles with a sidecar?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A1</strong></p> <p>Minimum age 16.</p> <p>Authorises riding motorcycles (including with sidecar) with:</p> <ul> <li>A maximum cylinder capacity of 125 cc.</li> </ul> <ul> <li>A maximum power output of 11 kW = 14.96 bhp.</li> </ul> <ul> <li>A maximum power-to-weight ratio of 0.1 kW/kg.</li> </ul> <p>Also authorises riding:</p> <ul> <li>Motor tricycles whose maximum power output does not exceed 15 kW (20.4 bhp).</li> </ul> <ul> <li>Those vehicles authorised by the AM licence and the LCM licence.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.2 (6-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-1.2 (6-1.2) CP:85208881"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, if the licence has been held for 2 years.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-1.2"
+    },
+    {
+      "id": "11",
+      "text": "In a vehicle with 5 seats including the driver, what is the maximum number of children aged under the height of 135 centimetres who may travel?",
+      "type": "single",
+      "explanation": "<div><div><p>In addition to the obligation on <strong>the driver</strong> to be in full control of their vehicle at all times, they are also <strong>obliged to maintain a proper seating position, ensure that the rest of the passengers do the same, and to position objects and animals being transported correctly</strong>, so that there is no interference between the driver and any of them.</p> <p><strong>The number of persons</strong> being transported <strong>must not exceed the number of seats</strong> (each person occupies one seat regardless of their age).</p> <p>It is also <strong>not permitted to exceed the maximum authorised mass</strong> of the vehicle (MAM), and therefore the weight of the persons being transported and their luggage must be taken into account.</p> <p>In a car, both <strong>the number of seats</strong> (or seating positions) <strong>and the MAM</strong> are <strong>recorded</strong> both <strong>on the technical inspection card and on the registration document</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1 (5-1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1 (5-1) CP:100057586"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "3, as they may not occupy the front seat under any circumstances.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "4, provided they all use an approved child restraint system.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "6, even if some of them do not use a child restraint system.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1"
+    },
+    {
+      "id": "12",
+      "text": "When should windscreen wiper blades be replaced?",
+      "type": "single",
+      "explanation": "<div><div><p>These are elements that <strong>cannot be considered</strong> active or passive <strong>safety</strong> features but <strong>help the driver</strong> to maintain attention or facilitate their response.</p> <p>Examples...</p> <ul> <li>Passenger compartment <strong>climate control</strong>.</li> </ul> <ul> <li><strong>Comfort</strong> and <strong>ergonomics</strong>. In cold or rainy conditions, <strong>the fairing</strong> (aerodynamic bodywork) on a motorcycle <strong>provides a more comfortable ride</strong>.</li> </ul> <ul> <li>Features that <strong>provide visibility</strong>... <ul> <li><strong>Rear-view mirrors and glazed surfaces</strong>.</li> <li><strong>Windscreen wipers and rear window wipers.</strong>&nbsp;These are the devices used to facilitate vision through the windscreen and rear window in cases of rain, fog, snow, mud, etc. They work by sweeping rubber strips across the glass. The rubber strips, known as blades, harden and crack over time and must be replaced to ensure they clean properly (without leaving unwiped areas and without producing noise during their sweep). The windscreen wiper has several operating speeds; it is advisable to use the slowest possible speed to avoid visual distraction and premature wear. Furthermore, these devices must not be operated when the glass is dry, as the blade would drag accumulated dust and scratch the glass.</li> <li><strong>Windscreen washers and rear window washers</strong>.&nbsp;These devices spray jets of liquid onto the glass to improve cleaning and prevent scratching from accumulated dust. The liquid used must be a mixture of distilled water with a cleaning agent and an anti-freeze additive for winter use. Ordinary water must not be used, as limescale can block the nozzles through which the water flows and it can also freeze. Maintenance consists of checking the fluid level in the reservoir, usually located in the engine compartment, and keeping the nozzles clean and correctly aligned (the jet of liquid must reach the top of the arc defined by the wiper blades).</li> <li><strong>Anti-ice and anti-mist devices</strong> (ventilation/air conditioning and heated rear window).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.3 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.3 (7-3.3.3) CP:852117547"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Compulsorily every two years.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When the rubber blades are damaged.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Always before the vehicle's technical inspection.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "13",
+      "text": "In general, fatigue causes the driver to experience...",
+      "type": "single",
+      "explanation": "<div><div><p>If we drive for many hours without resting, sooner or later our performance will begin to decline and, almost imperceptibly, driving will become increasingly dangerous. It is therefore vital that we are aware of the <strong> effects</strong> of fatigue on the driver and that we know how to recognise the onset of its <strong> symptoms</strong> in good time.</p> <p>Among the <strong> effects of fatigue</strong>, the following changes are particularly notable:</p> <ul> <li><strong>Vision</strong> may become <strong> blurred</strong> and <strong>auditory sensitivity</strong> may decrease.</li> </ul> <ul> <li>There is an increased feeling of heaviness and <strong>muscle stiffness</strong>, <strong>neck and back pain</strong>, headaches, cramp and other discomforts.</li> </ul> <ul> <li><strong>The driver's ability to concentrate decreases</strong>, meaning they <strong>become distracted more easily</strong> and on more occasions.</li> </ul> <ul> <li>The <strong>number of corrections</strong> to the trajectory <strong>decreases</strong> and <strong>movements</strong> become <strong>slower and less precise</strong>, meaning manoeuvres will be less effective and errors will increase considerably.</li> </ul> <ul> <li>Movements indicating fatigue appear, such as <strong>frequent changes in posture</strong> to <strong>get comfortable</strong>, <strong>stretching</strong>, <strong>yawning</strong>, <strong>blinking</strong>, etc.</li> </ul> <ul> <li>Driving becomes <strong>much more passive</strong> (automatic).</li> </ul> <ul> <li><strong>More risks are taken</strong> and hostile or aggressive behaviour towards other road users increases.</li> </ul> <ul> <li>The amount and quality of information gathered from the surroundings decreases.</li> </ul> <ul> <li>Errors in decision-making increase.</li> </ul> <ul> <li><strong>Reaction capacity decreases</strong>, meaning <strong>reaction time increases</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Fatigue alters perception, attention, mobility, behaviour and decision-making.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:90013019"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "an improvement in visual acuity.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "an increase in auditory sensitivity.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "blurred vision and difficulty focusing on objects.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "14",
+      "text": "You are travelling in a car towing a trailer with an MAM of less than 750 kg carrying goods. Regarding the distribution of the load, must you take any special precautions?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> load being transported</strong> in the vehicle, along with any accessories used for its arrangement and protection, must be positioned in such a way that they <strong> cannot:</strong></p> <ul> <li><strong><strong>Compromise</strong> the <strong> stability,</strong></strong> or negatively affect acceleration and braking.</li> </ul> <ul> <li><strong>Obscure the lighting devices</strong>, plates, distinguishing marks or the driver's signals.</li> </ul> <ul> <li><strong>Trail, fall or shift</strong> in a dangerous manner.</li> </ul> <ul> <li><strong>Produce noise, dust or other nuisances </strong> that could be avoided (if it produces dust or could fall, <strong>it must be completely and effectively covered</strong>).</li> </ul> <p>It is <strong>prohibited to drive</strong> a vehicle whose <strong>load has fallen</strong> onto the road due to <strong>improper securing</strong>, creating serious danger.<br>&nbsp;</p> <p>In <strong>cars</strong>, the <strong>load</strong> must be placed in the <strong>boot</strong>, distributing its weight evenly. If this is not possible, bear in mind that:</p> <ul> <li><strong>Loose objects</strong> must not be placed in the passenger compartment, as they could be thrown about and injure the occupants.</li> </ul> <ul> <li>Placing <strong>heavy</strong> and <strong>bulky objects on the roof rack</strong> can compromise the vehicle's stability and may even <strong>cause it to overturn</strong>. Furthermore, <strong>fuel consumption increases</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.2 (5-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.2 (5-2.2) CP:847501"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, the load must be evenly distributed and securely fastened to prevent it from shifting and potentially destabilising the vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, unless the maximum authorised mass of the trailer is exceeded.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, it must be placed at the rear of the trailer to lower the centre of gravity and ensure the vehicle's stability.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.2"
+    },
+    {
+      "id": "15",
+      "text": "Are pregnant women exempt from wearing a properly fastened seatbelt?",
+      "type": "single",
+      "explanation": "<div><div><p>The following are <strong>exempt from using the seatbelt</strong> or other restraint systems, <strong>on any road</strong>:</p> <ul> <li><strong>Drivers</strong> who are <strong>reversing or parking</strong>.</li> </ul> <ul> <li><strong>Persons</strong> who hold a <strong>certificate of exemption on serious medical or disability grounds</strong> (they must show it to officers who request it).</li> </ul> <p>Furthermore, the following are <strong>not obliged to use one</strong> when travelling <strong>within a built-up area</strong>, <strong>except on motorways, dual carriageways or conventional roads that pass through the built-up area</strong>:</p> <ul> <li><strong>Goods distributors</strong>, when <strong>travelling short distances</strong> to carry out <strong>loading and unloading operations</strong>.</li> </ul> <ul> <li><strong>Drivers and passengers</strong> of vehicles <strong>on emergency call</strong>.</li> </ul> <ul> <li><strong>Taxi drivers when on duty</strong>. Similarly, when travelling in <strong>urban traffic or urban areas</strong> of large cities, they <strong>may transport persons under 135 cm in height without using</strong> an appropriate <strong>approved restraint device</strong> adapted to their height and weight, <strong>provided they occupy a rear seat</strong>.</li> </ul> <ul> <li><strong>Persons accompanying a pupil</strong> or learner <strong>during instruction or aptitude tests and who are in charge of the dual controls</strong> of the vehicle, taking responsibility for road safety.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.2 (5-1.1.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.2 (5-1.1.2) CP:1162"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as a general rule, as it may cause harm to the foetus.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, unless they hold a certificate of exemption on serious medical grounds.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when occupying rear seats and without the need for a medical certificate.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.2"
+    },
+    {
+      "id": "16",
+      "text": "If a novice driver registers a breath alcohol reading of 0.20 milligrams per litre, will the traffic officer require them to take a second breathalyser test?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>If the result</strong> of the breathalyser test <strong> exceeds the maximum permitted level</strong> <strong>or</strong>, even <strong>without reaching these limits</strong>, the driver <strong> shows clear signs</strong> of being under the influence of alcohol, <strong> the officer will subject the person to a second test</strong> using a procedure similar to that used for the first test <strong>and will inform them</strong> of their right to:</p> <ul> <li>Ensure that a <strong> minimum of 10 minutes elapses between the first and second test</strong>.</li> </ul> <ul> <li>Make any statements or observations they consider appropriate.</li> </ul> <ul> <li>Have the results verified by means of blood, urine or other analysis.</li> </ul> <p>If, despite showing clear signs of intoxication, the test is negative, officers may record the symptomatic data and report them to the court.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-8 (7-2.8)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-8 (7-2.8) CP:100057289"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, for that the reading must exceed 0.25 milligrams per litre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if they are directly involved in a road traffic accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, for greater certainty and for verification purposes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "17",
+      "text": "This sign gives advance warning of a...",
+      "type": "single",
+      "explanation": "<div><div><p>S-15a</p> <p><strong>NO THROUGH ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the carriageway shown on the sign with a red border has no exit.</p> <p>&nbsp;</p> <p>S-15b</p> <p><strong>ADVANCE WARNING OF NO THROUGH ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the carriageway shown on the sign with a red border has no exit. The mirror image may be used to reflect the actual road layout.</p> <p>&nbsp;</p> <p>S-15c</p> <p><strong>ADVANCE WARNING OF NO THROUGH ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the carriageway shown on the sign with a red border has no exit. The mirror image may be used to reflect the actual road layout.</p> <p>&nbsp;</p> <p>S-15d</p> <p><strong>ADVANCE WARNING OF NO THROUGH ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the carriageway shown on the sign with a red border has no exit.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:100057918"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "road closed to traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "no through road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "one-way road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "18",
+      "text": "The driver of this three-wheeled vehicle fitted with a protective roll structure and seatbelts, as stated on its technical inspection card, must they wear a helmet?",
+      "type": "single",
+      "explanation": "<div><div><p>Furthermore, the following must <strong>compulsorily wear an approved and correctly fastened protective helmet</strong>, both <strong>drivers and passengers</strong>:</p> <ul> <li>motorcycles with or without a sidecar,</li> </ul> <ul> <li>three-wheeled vehicles and quadricycles,</li> </ul> <ul> <li>mopeds, and</li> </ul> <ul> <li>special vehicles of the «quad» type.</li> </ul> <p><em><strong>Responsibility for ensuring a passenger wears a helmet lies with the driver.</strong></em></p> <p><strong>Officers</strong> responsible for traffic enforcement <strong>may immobilise the vehicle when the driver or passenger does not wear a protective helmet</strong>.</p> <p>However, <strong>when these vehicles have protective roll structures and seatbelts and this is stated on their technical inspection card</strong>, their occupants <strong>are exempt from wearing a helmet</strong>, and <strong>must use the seatbelt</strong> instead.</p> <p>If <strong>the helmet does not have a visor</strong>, it is <strong>advisable to wear protective goggles</strong> to prevent eye problems.</p> <p>Drivers and, where applicable, <strong>occupants of bicycles and cycles</strong> in general <strong>are required to wear a protective helmet</strong> <strong>on urban roads, interurban roads and through-roads</strong>, in the situations and under the <strong>conditions established by regulations</strong>, <strong>its use being compulsory for those under the age of sixteen</strong>, <strong>and also for those travelling on interurban roads</strong>.</p> <p><strong>Cyclists are exempt</strong> from wearing a helmet <strong>on prolonged uphill climbs or in extreme heat conditions</strong>.</p> <p>The driver of a <strong>personal mobility vehicle</strong> is also <strong>required</strong> to wear a <strong>protective helmet</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:100056934"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, on both urban and interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, they are exempt.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only on conventional roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "19",
+      "text": "How must a motorcycle passenger be seated?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>On motorcycles and mopeds</strong>, in addition to the rider and, where applicable, the occupant of the sidecar, <strong>a maximum of one passenger may travel provided that</strong> the following conditions are met:</p> <ul> <li>This is <strong>stated on the vehicle's registration document or licence</strong>.</li> </ul> <ul> <li>They are <strong>over 12 years of age</strong> (under 12 is prohibited). <strong>Exceptionally, children aged over 7 may travel</strong> on motorcycles or mopeds <strong>ridden by their father, mother, legal guardian, or adults authorised by them</strong>.</li> </ul> <ul> <li>They <strong>use the seat located behind the rider</strong> (placing the passenger between the rider and the handlebars is prohibited).</li> </ul> <ul> <li>They sit <strong>astride the seat</strong>, with <strong>feet resting on the side footrests</strong>.</li> </ul> <p>On <strong>cycles</strong> that by design can only be occupied by one person, <strong>an additional approved child seat may be fitted to carry a child up to seven years of age, provided the rider is an adult</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:100024911"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In any position, as long as they are comfortable.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Astride the seat with feet resting on the side footrests.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Astride, between the rider and the handlebars.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "20",
+      "text": "This sign indicates the point from which a previous sign restricting... no longer applies.",
+      "type": "single",
+      "explanation": "<div><div><p>R-501<br><strong>END OF SPEED RESTRICTION </strong><br><br>Marks the point from which a previous maximum speed sign no longer applies.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-7 (3-5.2.6)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-7 (3-5.2.6) CP:320279"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "overtaking prohibition.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "minimum speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "maximum speed.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.6"
+    },
+    {
+      "id": "21",
+      "text": "When a motorcyclist involved in an accident has a nosebleed, the correct course of action is...",
+      "type": "single",
+      "explanation": "<div><div><p>These types of haemorrhage <strong>are particularly dangerous</strong>, as when blood flows internally it is not visible and may damage an organ. There is a possibility that blood shed internally may escape externally through the body's natural orifices (externalised haemorrhage).<strong> </strong></p> <p>If blood comes <strong>from the ear</strong>, it <strong>may</strong> be due to a <strong>fracture at the base of the skull</strong>. In this case <strong>the casualty should be placed in the recovery position</strong> or PLS <strong>on the side of the bleeding ear</strong> and the ear should be covered with sterile gauze (<strong>never plug it</strong>).</p> <p>If blood comes <strong>from the nose</strong>, it <strong>may</strong> be due to a <strong>skull fracture</strong>. In this case <strong>if the casualty is unconscious, place them in the recovery position</strong>.</p> <p>If blood comes <strong>from the mouth</strong>, it may be due to:</p> <ul> <li>A lung injury (blood coughed up). Place the casualty in a semi-seated position.</li> </ul> <ul> <li>A stomach injury (vomiting blood). Place the casualty in the recovery position or PLS.</li> </ul> <p><em><strong>These haemorrhages represent an extremely serious situation. They must never be plugged or packed.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.2.5 (8-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.2.5 (8-3.2) CP:90002092"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "never to plug or pack the bleeding.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to remove their helmet in order to plug the bleeding.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to lay them face up to stop the bleeding.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.2"
+    },
+    {
+      "id": "22",
+      "text": "How many rear-view mirrors must a two-wheeled moped have?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>compulsory rear-view mirrors</strong> on <strong>cars</strong> (M1) and on <strong>lorries</strong> and <strong>vans</strong> with an MAM of up to 2 t are:</p> <ul> <li>An <strong>exterior left-hand</strong> mirror (class III).</li> <li>An <strong>interior</strong> mirror (class I) that allows the driver to see at least part of the flat, horizontal road surface from the horizon to 60 m behind the vehicle and over a width of 20 m.</li> <li>If the interior mirror does not allow the required view (when towing a trailer, when sun blinds are fitted, etc.), an exterior right-hand mirror is compulsory (in all other cases it is optional).</li> </ul> <p>Motorcycles, with or without a sidecar, must carry rear-view mirrors (class L):</p> <ul> <li>At least <strong>one</strong> on the <strong>left</strong>, if their maximum speed <strong> does not exceed 100 km/h</strong>.</li> <li>One on the <strong>left </strong>and one on the <strong>right</strong>, <strong> if they exceed 100 km/h</strong>.</li> </ul> <p><strong>Two-wheeled mopeds</strong>&nbsp;must carry at least one rear-view mirror <strong>on the left</strong>.</p> <p><strong>Three-wheeled mopeds, light quadricycles, three-wheeled vehicles and quadricycles</strong>, if <strong>fitted with bodywork</strong> that covers the rider fully or partially, are <strong>required</strong> to carry the <strong>same</strong> mirrors as a <strong>car</strong>.</p> <p><strong>Three-wheeled vehicles and quadricycles</strong> that are <strong>NOT fitted</strong> with <strong>bodywork</strong> covering the rider fully or partially <strong>must</strong> carry both the <strong>left</strong> and the <strong>right</strong> rear-view mirror.</p> <p><strong>Types of mirrors</strong></p> <ul> <li><strong>Convex mirrors</strong>&nbsp;offer a wider field of view but make objects appear smaller and further away (false impression of distance).</li> <li><strong>Flat mirrors</strong>&nbsp;provide a true image.</li> <li><strong>Panoramic mirrors</strong>&nbsp;provide a wider image but do NOT replace exterior rear-view mirrors.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:893109"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At least two, one on the left and one on the right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At least one on the left, with an optional second one on the right.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At least one on the right, with an optional second one on the left.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "23",
+      "text": "When crossing a hard shoulder used by pedestrians in an area where there is no pedestrian zone, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers have priority of passage for their vehicles over pedestrians, except in the following cases where they must <strong>give way to pedestrians</strong>:</p> <ol> <li>At <strong>pedestrian crossings</strong>, on <strong>pavements</strong> and in other <strong>pedestrian zones</strong>.</li> <li>When turning their vehicle to <strong>enter another road</strong> and pedestrians are crossing it, even if there is <strong>no designated crossing</strong> for them.</li> <li>When the vehicle <strong>crosses a hard shoulder</strong> being used by pedestrians who have no pedestrian zone available to them.</li> <li>When <strong>crossing pedestrian zones</strong> through the designated access points.</li> <li>When pedestrians are about to board or have just alighted from a collective passenger transport vehicle at a designated stop, and they are between the vehicle and the nearest pedestrian area or refuge.</li> <li>When pedestrians form <strong>a military formation</strong>, a school party or an organised procession.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.2 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.2 (1-5.2) CP:100011410"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Give way to the pedestrians, as they have priority.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Alert the pedestrians to your presence by sounding the horn.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Continue driving, as you have right of way.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "24",
+      "text": "To avoid dazzling other road users you must...",
+      "type": "single",
+      "explanation": "<div><div><p>When the eyes receive a source of light greater than they can tolerate, temporary blindness occurs, known as dazzle.</p> <p>To <strong> avoid dazzling</strong> others, you must <strong>switch from full beam to dipped headlights</strong> as soon as there is any possibility of dazzling any road user, and in particular:</p> <ul> <li>Drivers <strong>travelling in the opposite direction</strong>, even if they do not comply with this obligation.</li> </ul> <ul> <li>Drivers <strong>travelling in the same direction</strong> who could be dazzled by their <strong>rear-view mirrors</strong>.</li> </ul> <p>Full beam must not be switched back on until you are certain that no road user can be dazzled.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.5.1 (4-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.5.1 (4-2.5) CP:7509004"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "always use full beam headlights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "increase your speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "switch from full beam to dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.5"
+    },
+    {
+      "id": "25",
+      "text": "At a brow of a hill, is it permitted to stop or park?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>On <strong> bends</strong> and <strong> brows of hills with reduced visibility</strong> and in their vicinity.</li> <li>In <strong> tunnels</strong>, <strong> underpasses</strong> and <strong> sections</strong> with the <strong> \"Tunnel\" sign</strong>.</li> <li>At <strong> junctions</strong> and in their vicinity, <strong>if it hinders other vehicles from turning</strong>;&nbsp;or on <strong> interurban roads, if</strong>&nbsp;it creates danger due to poor <strong> visibility</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100057265"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, unless visibility is reduced.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stopping is permitted, but not parking.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "26",
+      "text": "To overtake this vehicle...",
+      "type": "single",
+      "explanation": "<div><div><p>Rain reduces visibility <strong> by settling on</strong> <strong> windscreens and mirrors</strong>, causing them <strong> to mist up</strong> <strong> or</strong>, by settling on <strong> headlights</strong> and reducing their effectiveness.</p> <p>Furthermore, as water accumulates on the carriageway, <strong> road markings become less visible</strong> and <strong> lights reflect</strong> off the water.</p> <p>To improve visibility in these conditions, you should:</p> <ul> <li>Switch on the <strong> appropriate lights</strong> to <strong> see better and be seen</strong>.</li> </ul> <ul> <li>Use the <strong> windscreen wipers</strong> and rear window wiper at the <strong>slowest</strong> possible <strong> speed</strong>.</li> </ul> <ul> <li><strong>Prevent</strong> <strong>mist</strong> from forming on the windows, keep the passenger compartment ventilated using the climate control, air conditioning, etc.</li> </ul> <p>In cases of torrential rain, the best course of action is to park in a safe, elevated location, leaving the sidelights on and, where applicable, the hazard lights.</p> <p><em><strong>When rain is forecast, the condition of the tyres and windscreen wipers should be checked.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:852116057"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "no special precautions are required.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "you must wait until a section where the carriageway is dry.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "particular care must be taken, as spray from the vehicle ahead may obstruct your visibility.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "27",
+      "text": "Is double parking permitted?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>In time-limited parking zones: <ul> <li>without displaying the authorising marker (ticket)&nbsp;or,</li> <li>when the vehicle has been left parked beyond the maximum permitted time. <ul> <li>In both cases officers may immobilise or remove the parked vehicle.</li> </ul> </li> </ul> </li> <li>In front of correctly signed dropped kerbs.</li> <li>In double file (<em><strong>without the driver present</strong></em>). <ul> <li>Double file stopping is only permitted when there is no space nearby and it does not obstruct traffic flow.</li> </ul> </li> <li>In zones marked for loading and unloading (<em><strong>during hours of use</strong></em>).</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:825153"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the driver does not leave the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when the duration of parking is less than two minutes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "28",
+      "text": "Must high-visibility reflective vests be approved?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>High-visibility reflective vest</strong><strong>:</strong></p> <ul> <li>Must be <strong> approved</strong><strong> </strong> and may be yellow, orange-red or red.</li> </ul> <ul> <li>Must be worn when leaving the vehicle and occupying the carriageway or hard shoulder on interurban roads.</li> </ul> <ul> <li>Should be stored in a location <strong> not exposed to light</strong>, but that is <strong> accessible</strong><strong> </strong> and allows the driver to exit the vehicle wearing it.</li> </ul> <ul> <li>When performing the functions of a pilot or escort vehicle, vests must be provided for both the driver and each member of the auxiliary crew.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:100058457"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Not compulsory, but recommended.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only orange ones; yellow ones do not need to be approved.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "29",
+      "text": "If you consume alcohol, can your reaction distance increase?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Reaction time, and</strong>&nbsp;therefore <strong>reaction distance</strong>, <strong>increase</strong> due to...</p> <ul> <li>The <strong>driver's poor condition</strong>: <ul> <li><strong>Advanced age</strong>.</li> <li><strong>Fatigue</strong>, <strong>drowsiness</strong> and certain <strong>illnesses</strong>.</li> <li>Consumption of <strong>alcohol</strong>, <strong>drugs</strong> and certain <strong>medicines</strong> (tranquillisers among others).</li> <li><strong>Emotional state</strong>, for example after a heated argument.</li> </ul> </li> </ul> <ul> <li>High <strong>temperatures</strong> inside the vehicle.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:100010616"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because reaction time does not change.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if you are not accustomed to drinking alcohol.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because reaction time increases.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "30",
+      "text": "Must you stop at these road markings?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cyclist crossing marking</strong></p> <p>A marking consisting of two transverse broken and parallel lines on the carriageway indicates a cyclist crossing at which vehicles travelling on the road must give way to cyclists.</p> <p>To make their presence more noticeable, the surface at cyclist crossings may be painted, preferably in red.</p> <p>Cyclist crossings may also be indicated by two transverse broken and parallel lines of half the normal size, especially when placed alongside pedestrian crossings indicated by the pedestrian crossing marking, so as to differentiate the space reserved for each type of road user.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:852113761"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, always, to give way.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, as it is neither a pedestrian crossing nor a stop line.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, when a cyclist is crossing, because they have priority.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    }
+  ]
+}

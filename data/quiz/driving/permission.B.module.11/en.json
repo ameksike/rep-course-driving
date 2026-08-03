@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 11",
+  "description": "Covers the frequency of vehicle technical inspections (ITV) by age, mandatory reflective equipment for night-time pedestrians, mandatory insurance coverage, correct seatbelt use, and overtaking restrictions.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "A van more than 10 years old, how often must it undergo the periodic technical inspection?",
+      "type": "single",
+      "explanation": "<div><div><p>Registered vehicles must undergo the periodic technical inspection before the validity period indicated on their ITV card expires, and may undergo said inspection <strong>up to 30 calendar days before</strong> that date. However, the new validity period will start counting when the previous validity period ends.</p> <p><strong>Frequency of periodic technical inspections:</strong></p> <ul> <li>Two-wheeled mopeds: <ul> <li>Up to three years, exempt (not required).</li> <li>More than three years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Three-wheeled mopeds, light quadricycles, motorcycles, three-wheeled vehicles, quadricycles and quads: <ul> <li>Up to four years, exempt (not required).</li> <li>More than four years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Motor vehicles for transporting persons up to 9 seats including the driver. (Private use cars and motorhomes): <ul> <li>Up to four years, exempt (not required).</li> <li>From four to ten years, every 2 years (Biennial).</li> <li>More than ten years, every year (Annual).</li> </ul> </li> </ul> <ul> <li>Motor vehicles designed and manufactured mainly for the transport of goods and mixed vehicles whose MAM does not exceed 3.5 tonnes: <ul> <li>Up to two years, exempt (not required).</li> <li>From two to six years, every 2 years (Biennial).</li> <li>From six to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Trailers with MAM exceeding 750 kg: <ul> <li>Up to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Towed caravans over 750 kg up to 3.5 tonnes MAM: <ul> <li>Up to six years, exempt (not required).</li> <li>More than six years, every 2 years (Biennial).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.2.1 (6-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.2.1 (6-2.2.1) CP:852117307"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Biennial.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Every four years.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Semi-annual.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.2.1"
+    },
+    {
+      "id": "02",
+      "text": "What must every pedestrian carry when walking at night on the hard shoulder of a road outside a built-up area?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Pedestrians</strong> who <strong>walk</strong> on the <strong>carriageway or hard shoulder</strong> of a road located <strong>outside a built-up area</strong>, between sunset and sunrise or in meteorological or environmental conditions that <strong>significantly reduce visibility</strong>, <strong>must carry</strong> an approved <strong>luminous or retroreflective element</strong> that is <strong>visible</strong> at a minimum distance of <strong>150 metres</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.4 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.4 (1-3.1) CP:846746"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A yellow reflector that can be seen at a minimum distance of 50 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A mobile phone.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A luminous or reflective element that is visible at a minimum distance of 150 metres.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "03",
+      "text": "What damages are not covered by the compulsory insurance for the person who caused an accident?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>The following damages caused are covered</strong></p> <ul> <li>To <strong>persons</strong>, <strong>except</strong>: <ul> <li>damages due solely to the <strong>conduct</strong> or <strong>negligence</strong> of the injured party, or</li> <li>to force majeure unrelated to the driving or operation of the vehicle; defects or breakdowns of the vehicle shall not be considered cases of force majeure.</li> </ul> </li> </ul> <ul> <li>To the <strong>property</strong> of <strong>third parties</strong> when <strong>civilly liable</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong>The following damages are not covered</strong><strong>:</strong></p> <ul> <li><strong><strong>Personal</strong> damages suffered by the driver of the vehicle that caused the accident.</strong></li> </ul> <ul> <li>Damages suffered by the insured vehicle, by the goods transported in it, and the property owned by the policyholder, the insured, the owner or the driver, as well as those of the spouse or relatives up to the third degree of consanguinity or affinity of the above.</li> </ul> <ul> <li>Personal and material damages if the <strong>vehicle</strong> responsible for the accident had been <strong>stolen</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.3.2 (6-2.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.3.2 (6-2.3.2) CP:90010057"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Personal damages suffered by the responsible driver.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Personal damages suffered by the occupants of the vehicle that caused the accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Damages caused to the other vehicle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.3.2"
+    },
+    {
+      "id": "04",
+      "text": "A van with a MAM below 3,500 kg is four years old; when must it undergo its next periodic technical inspection (MOT)?",
+      "type": "single",
+      "explanation": "<div><div><p>Registered vehicles must undergo the periodic technical inspection before the validity period indicated on their ITV card expires, and may undergo said inspection <strong>up to 30 calendar days before</strong> that date. However, the new validity period will start counting when the previous validity period ends.</p> <p><strong>Frequency of periodic technical inspections:</strong></p> <ul> <li>Two-wheeled mopeds: <ul> <li>Up to three years, exempt (not required).</li> <li>More than three years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Three-wheeled mopeds, light quadricycles, motorcycles, three-wheeled vehicles, quadricycles and quads: <ul> <li>Up to four years, exempt (not required).</li> <li>More than four years, every 2 years (Biennial).</li> </ul> </li> </ul> <ul> <li>Motor vehicles for transporting persons up to 9 seats including the driver. (Private use cars and motorhomes): <ul> <li>Up to four years, exempt (not required).</li> <li>From four to ten years, every 2 years (Biennial).</li> <li>More than ten years, every year (Annual).</li> </ul> </li> </ul> <ul> <li>Motor vehicles designed and manufactured mainly for the transport of goods and mixed vehicles whose MAM does not exceed 3.5 tonnes: <ul> <li>Up to two years, exempt (not required).</li> <li>From two to six years, every 2 years (Biennial).</li> <li>From six to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Trailers with MAM exceeding 750 kg: <ul> <li>Up to ten years, every year (Annual).</li> <li>More than ten years, every 6 months (Semi-annual).</li> </ul> </li> </ul> <ul> <li>Towed caravans over 750 kg up to 3.5 tonnes MAM: <ul> <li>Up to six years, exempt (not required).</li> <li>More than six years, every 2 years (Biennial).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.2.1 (6-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.2.1 (6-2.2.1) CP:893696"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In two years.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Next year.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "In six months.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.2.1"
+    },
+    {
+      "id": "05",
+      "text": "If the abdominal strap of the seat belt is placed above the abdomen...",
+      "type": "single",
+      "explanation": "<div><div><p>For the seat belt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchors and buckles</strong>) and correctly <strong>fitted</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone</strong> <strong>and through</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>abdominal strap</strong> must be <strong>over the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>; otherwise it can cause serious internal injuries.</li> </ul> <ul> <li>Once buckled, it should be pulled upward so that it fits <strong>snugly against the body</strong>, without slack (neither too tight nor too loose), as in the event of an accident the body would travel a greater distance and could impact the steering wheel or windshield. <strong>The use of clips</strong> to reduce pressure is <strong>prohibited</strong>. In addition, you should <strong>avoid</strong> driving with <strong>very bulky clothing</strong>, as it reduces the effectiveness of the belt.</li> </ul> <p>The <strong>submarine effect</strong> is one of the greatest risks produced by incorrect use of the seat belt or seat. This effect <strong>occurs when</strong> the belt is unable to adequately restrain the <strong>driver</strong> during an accident and the body <strong>slides under the abdominal strap</strong>.</p> <p>To avoid it:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc. can encourage it.</li> </ul> <ul> <li>Adjust the seat and belt; <strong>do not recline the seat excessively</strong> or drive lying down.</li> </ul> <p>Furthermore, <strong>during pregnancy</strong> the seat belt <strong>is also effective</strong>. However, <strong>there are systems</strong> that allow the belt to sit <strong>below the abdomen</strong>, increasing the safety of both the mother and the foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:893038"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "it can cause serious internal injuries during an accident.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the seat belt works effectively.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "driving is more comfortable and safe.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "06",
+      "text": "During the day and in sunny weather, you must have the dipped headlights on when...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>All</strong> vehicles travelling must have at least the dipped headlights or low beam switched on, BOTH DAY AND NIGHT, on:</p> <ul> <li>A <strong>reversible lane</strong>.</li> </ul> <ul> <li><strong>Roads</strong> that have a <strong>circumstantial additional lane</strong>.</li> </ul> <ul> <li>A <strong>lane enabled for travel in the opposite direction to the usual, and on the</strong> lane in the normal direction <strong>adjacent</strong> to the enabled one.</li> </ul> <p>In all cases where <strong>lighting is compulsory</strong>, cyclists riding <strong>on interurban roads</strong> must also <strong>wear a reflective garment</strong> that allows them to be distinguished at a distance of 150 m.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.4 (4-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.4 (4-2.4) CP:100058164"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "travelling at a speed below 40 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "travelling on narrow sections of road with many bends.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "travelling on a reversible lane.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.4"
+    },
+    {
+      "id": "07",
+      "text": "If a non-priority vehicle is performing a service normally reserved for priority vehicles and its driver signals this with acoustic and light signals, other drivers...",
+      "type": "single",
+      "explanation": "<div><div><p>When <strong>other drivers</strong> <strong>perceive</strong> the <strong>special signals</strong> of a vehicle travelling on an <strong>emergency service</strong> (priority or non-priority), they <strong>must</strong> take the necessary measures according to the circumstances of the moment and place to <strong>give way</strong>, <strong>normally pulling over</strong> to the <strong>right</strong> or stopping if necessary.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-4.3 (1-5.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-4.3 (1-5.3) CP:100057119"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "will give way, stopping if necessary.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "are not obliged to give way, as it is not a priority vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "will move to the right, but will not stop their vehicles under any circumstances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.3"
+    },
+    {
+      "id": "08",
+      "text": "To drive safely on rainy days, it is advisable for drivers to:",
+      "type": "single",
+      "explanation": "<div><div><p>Rain reduces visibility <strong>when it settles on</strong> the <strong>windows and mirrors</strong>, <strong>misting</strong> them <strong>up</strong>, or when it settles on the <strong>headlights</strong> and reduces their effectiveness.</p> <p>In addition, as it accumulates on the road surface, <strong>road markings are harder to see</strong> and <strong>lights</strong> <strong>reflect</strong> in the water.</p> <p>To improve visibility in these circumstances you should:</p> <ul> <li>Switch on the appropriate <strong>lights</strong> to <strong>see</strong> better <strong>and to be seen</strong>.</li> </ul> <ul> <li>Use the <strong>windscreen wipers</strong> and rear window wiper at the <strong>slowest</strong> possible <strong>speed</strong>.</li> </ul> <ul> <li><strong>Prevent</strong> <strong>condensation</strong> from misting the windows; keep the cabin ventilated using the air conditioning, climate control, etc.</li> </ul> <p>In cases of torrential rain, the best thing to do is to park in a safe, elevated place, leaving the position lights on and, if applicable, the hazard lights.</p> <p><em><strong>If rain is forecast, check the condition of the tyres and windscreen wipers.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:90006809"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Brake sharply to prevent the wheels from locking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Drive with the windows down to prevent condensation forming on the windscreen.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Keep all surfaces that allow them to see and be seen clean.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "09",
+      "text": "On two-way urban roads, on which side of the carriageway may you park your car, if there is no signage prohibiting it?",
+      "type": "single",
+      "explanation": "<div><div><p>You may stop and park <strong>WITHIN the carriageway and the hard shoulder</strong>, even if the hard shoulder is <strong>usable*</strong>, provided that a <strong>free space</strong> of at least <strong>3 m is left</strong> for traffic.</p> <p>In addition, the following rules must be taken into account:</p> <ul> <li>On <strong>one-way roads</strong>, stopping and parking <strong>on both sides</strong> is permitted.</li> </ul> <ul> <li>On <strong>two-way roads</strong>, stopping and parking is only permitted on the <strong>right-hand side</strong>.</li> </ul> <p><em>* The <strong>usable part of the hard shoulder</strong> is the area that certain users may use. Therefore, on <strong>interurban</strong> roads, stopping or parking is only permitted <strong>outside the usable hard shoulder</strong>. If the hard shoulder is <strong>NOT usable</strong>, stopping or parking on it <strong>is permitted</strong>, even if it is paved.</em></p> <p>Tow trucks responding to <strong>breakdown assistance</strong> on urban roads will be permitted to <strong>stop or park</strong> for the <strong>minimum time necessary</strong> to remove broken-down or accident-damaged vehicles, provided no new hazard is created and no obstruction to traffic is caused.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.1 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.1 (2-8.2) CP:320946"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On both sides, in any case.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the right side in the direction of travel.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On both sides, but only when it does not obstruct traffic.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "10",
+      "text": "What should be done with used vehicle oil?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Changing the oil filter</strong></p> <ul> <li>The frequency at which it should be changed is indicated by the manufacturer in the vehicle maintenance manual.</li> </ul> <p><strong>Checking for leaks</strong></p> <ul> <li>Oil is highly polluting, so if changed, it must not fall to the ground or be poured down the drain.</li> </ul> <ul> <li>It must be taken to a collection centre.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-2.3.1 (9-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 9-2.3.1 (9-2.3) CP:321289"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Hand it in at an oil recovery container.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Dump it on the ground.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Pour it down a drain or sewer.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-2.3"
+    },
+    {
+      "id": "11",
+      "text": "Where will you overtake this tram travelling along the centre of a two-way road?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Exceptionally</strong>, overtaking is permitted <strong>on the right</strong>, if there is sufficient space and with maximum caution:</p> <ul> <li><strong>Vehicles that are clearly indicating</strong> their intention to <strong>change direction to the left or stop</strong> on that side.</li> </ul> <ul> <li><strong>Within built-up areas</strong>, on roads that have <strong>at least two lanes</strong> for the <strong>same direction</strong>, delimited by longitudinal markings.</li> </ul> <ul> <li>When travelling on a <strong>two-way road</strong> and there are <strong>trams travelling along the centre</strong> of the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:100058515"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On the right or on the left, it makes no difference.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the right.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "12",
+      "text": "When approaching a pedestrian crossing not regulated by traffic lights, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Travel at <strong>moderate speed and</strong>, if necessary, <strong>stop the vehicle</strong>:</p> <ol> <li>When approaching <strong>cyclist crossings</strong>.</li> <li>When approaching a <strong>level crossing or</strong> a <strong>movable bridge</strong>.</li> <li>When approaching <strong>roundabouts</strong>.</li> <li>When approaching <strong>pedestrian crossings not regulated by traffic lights or traffic officers</strong>.</li> <li>When approaching <strong>narrowings</strong>.</li> <li>When approaching <strong>intersections where you do not have priority</strong>. If <strong>intersections without priority</strong> are properly <strong>signposted</strong> and <strong>visibility</strong> is practically <strong>zero</strong>, it is <strong>prohibited to exceed</strong> a speed of <strong>50 km/h</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-3.1 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3.1 (1-4.3) CP:885061"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sound the horn to warn pedestrians.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Always stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Moderate speed, stopping if necessary.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "13",
+      "text": "In the event of an accident, does the compulsory insurance of the vehicle responsible for the accident cover damages caused to the other party?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>The following damages caused are covered</strong></p> <ul> <li>To <strong>persons</strong>, <strong>except</strong>: <ul> <li>damages due solely to the <strong>conduct</strong> or <strong>negligence</strong> of the injured party, or</li> <li>to force majeure unrelated to the driving or operation of the vehicle; defects or breakdowns of the vehicle shall not be considered cases of force majeure.</li> </ul> </li> </ul> <ul> <li>To the <strong>property</strong> of <strong>third parties</strong> when <strong>civilly liable</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong>The following damages are not covered</strong><strong>:</strong></p> <ul> <li><strong><strong>Personal</strong> damages suffered by the driver of the vehicle that caused the accident.</strong></li> </ul> <ul> <li>Damages suffered by the insured vehicle, by the goods transported in it, and the property owned by the policyholder, the insured, the owner or the driver, as well as those of the spouse or relatives up to the third degree of consanguinity or affinity of the above.</li> </ul> <ul> <li>Personal and material damages if the <strong>vehicle</strong> responsible for the accident had been <strong>stolen</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.3.2 (6-2.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.3.2 (6-2.3.2) CP:100087227"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, and it also covers damages to the insured vehicle even if it is responsible for the accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, except if the vehicle responsible for the accident had been stolen.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; it only covers damages to the insured vehicle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.3.2"
+    },
+    {
+      "id": "14",
+      "text": "You are driving at night at the maximum permitted speed on an insufficiently lit road outside a built-up area and the high beam headlights fail. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>If due to an irreparable <strong>breakdown</strong> in the lighting system, you have to drive with a lower intensity light, you must <strong>reduce speed</strong> until reaching a speed that allows you to stop the vehicle within the illuminated area.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.6 (4-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.6 (4-2.6) CP:8509580"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop the vehicle on the carriageway with the parking lights on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Reduce speed and continue driving with dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Switch on the front fog lights and continue driving.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.6"
+    },
+    {
+      "id": "15",
+      "text": "On ice or snow, it is advisable to drive...",
+      "type": "single",
+      "explanation": "<div><div><p>Snow is <strong>particularly slippery</strong> when the <strong>first flakes fall</strong> <strong>or</strong> it is <strong>freshly fallen and soft</strong>. When it is <strong>hardened</strong> (frozen), it is <strong>the same as ice.</strong></p> <p>To <strong>prevent</strong> the <strong>vehicle</strong> from losing grip and <strong>skidding</strong>, the driver <strong>should</strong>:</p> <ul> <li>Use the <strong>highest</strong> possible <strong>gear</strong> (<strong>2nd or 3rd</strong>) to <strong>move off</strong>, <strong>drive</strong>, on <strong>bends</strong> and on <strong>uphill slopes</strong>.</li> </ul> <ul> <li>Use the <strong>lowest</strong> possible <strong>gear</strong> on <strong>downhill slopes</strong>.</li> </ul> <ul> <li>Use the vehicle's controls <strong>in advance and gently</strong>.</li> </ul> <ul> <li>Drive at <strong>reduced speed and increase the safety</strong> distance.</li> </ul> <ul> <li>Drive <strong>in the tracks</strong> of other vehicles <strong>if there is a lot of snow</strong>.</li> </ul> <ul> <li>Remove snow that has accumulated in the wheel arches.</li> </ul> <ul> <li><strong>Use chains or special tyres</strong>.</li> </ul> <p>In addition, if travelling to an area where it may snow, in case you get stuck, it is advisable to have a full fuel tank, warm clothing, water and food, torches, etc.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.5 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.5 (7-4.4) CP:826093"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "using the lowest possible gear.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "using the highest possible gear.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "braking hard on bends.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "16",
+      "text": "Is there any passive safety device in the vehicle that can replace the seat belt?",
+      "type": "single",
+      "explanation": "<div><div><p>The airbag inflates at a speed of approximately 300 km/h, so the following <strong>precautions</strong> must be taken:</p> <ul> <li><strong>Do not sit</strong> too <strong>close to the steering wheel</strong> (a distance of approximately 25 cm should be left).</li> </ul> <ul> <li>Fasten the seat belt. <strong>The airbag is a complement</strong> to the seat belt and not a substitute.</li> </ul> <ul> <li><strong>Deactivate the passenger airbag if a rear-facing child seat is fitted</strong>.</li> </ul> <ul> <li><strong>Do not place objects near the airbag or put your feet</strong> on the dashboard.</li> </ul> <p><em><strong>Airbags and headrests can lose effectiveness if the seat belt is not fastened.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:852114043"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, although others complement it in the event of an accident.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, the driver's airbag.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, ergonomic seats that adapt to the shape of the body.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "17",
+      "text": "Why is wind from the right side dangerous when overtaking large vehicles?",
+      "type": "single",
+      "explanation": "<div><div><p>Wind represents a <strong>danger when blowing sideways</strong> against the vehicle, as it <strong>can alter its course and even overturn it.</strong></p> <p>You can detect it by looking at the trees along the road. Nevertheless, locations where it frequently blows are signposted with the danger sign (P-29), and even with a <strong>wind sock</strong> that <strong>indicates the side the wind is blowing from</strong> <strong>and the intensity</strong> with which it does so.</p> <p><strong>To reduce the effects of crosswind</strong> you should:</p> <ul> <li><strong>Reduce speed</strong> and drive in low gears so that deviations are less violent.</li> </ul> <ul> <li><strong>Hold the steering wheel firmly</strong> but without rigidity, <strong>and pull it into the wind</strong> to correct deviations and maintain your course.</li> </ul> <p>The <strong>danger increases</strong> when the wind blows in <strong>gusts or in bursts</strong>. It also increases <strong>when</strong> the vehicle <strong>passes</strong> any <strong>obstacle that acts as a windbreak</strong> (buildings, large vehicles, mountains, ravines, tunnels, etc.), as it <strong>can suddenly alter its course</strong> because <strong>the driver had been turning the steering wheel</strong> to counteract the action of the wind.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.2 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.2 (7-4.4) CP:100007976"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Because it prevents me from seeing the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Because it slows my vehicle down and prevents me from overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Because I could lose control of the vehicle and leave the road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "18",
+      "text": "On a road with several lanes in the same direction, do the signs apply to the full width of the carriageway?",
+      "type": "single",
+      "explanation": "<div><div><p>Signs directed at drivers shall apply to <strong>the full width of the carriageway they may use</strong>, <strong>except</strong>:</p> <ul> <li>When the sign is <strong>within a lane</strong>.</li> </ul> <ul> <li>When it has a <strong>panel that limits its message</strong>.</li> </ul> <p>To facilitate the interpretation of signs, an inscription may be added on a rectangular supplementary panel placed below them or inside a rectangular panel containing the sign.</p> <p><strong>When a sign imposes the obligation to stop</strong>, <strong>travel may not be resumed until the requirement</strong> established by the sign has been complied with.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-3 (3-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-3 (3-1.1) CP:100010557"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, all signs apply to the full width of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, they will only affect the lane closest to the signage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, as a general rule, although their application may be limited to one or more lanes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "19",
+      "text": "On a closed road where it is not possible to drive forward, but it is possible to turn around, is reversing permitted?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, reversing is <strong>prohibited</strong> on all <strong>roads</strong>.</p> <p><strong>Exceptionally</strong>, <strong>reversing is permitted on closed roads</strong> where it is not possible to change direction or turn around. In these cases you may reverse <strong>the minimum indispensable distance</strong>, and may even <strong>enter an intersection</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.7-1 (2-7)</div><p></p></div>",
+      "topics": [
+        "TC 2.7-1 (2-7) CP:320286"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but without entering an intersection.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, if it does not travel more than 15 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-2-7.pdf",
+      "manualSection": "2-7"
+    },
+    {
+      "id": "20",
+      "text": "On this carriageway, is it permitted to use the opposite lane to pass the lorry that is stationary?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Passing stationary vehicles blocking their lane (broken down, involved in an accident, etc.), after making sure there is no <strong>danger</strong> (<strong>if</strong> the reason for <strong>the immobilisation</strong> is imposed <strong>by traffic needs</strong>, <strong>you may not pass it</strong>, and you must stay behind it).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-6 (2-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-6 (2-4.4) CP:100010372"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, after checking that it can be passed safely.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because there is a continuous longitudinal line that prohibits it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if there are two or more lanes in the opposite direction.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.4"
+    },
+    {
+      "id": "21",
+      "text": "What danger does this sign warn us about?",
+      "type": "single",
+      "explanation": "<div><div><p>P-32<br><strong>OBSTRUCTION ON THE CARRIAGEWAY </strong><br><br>Danger due to the proximity of a place where vehicles are obstructing the carriageway due to breakdown, accident or other causes.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:320899"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Slippery road surface.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Lateral drop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Obstruction on the carriageway.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "22",
+      "text": "The officer, with short and frequent whistle blasts, orders...",
+      "type": "single",
+      "explanation": "<div><div><p>When a <strong>traffic officer</strong> uses their <strong>whistle</strong> to give:</p> <ul> <li>A <strong>series of short and frequent blasts</strong>, they <strong>order vehicles to stop</strong>.</li> </ul> <ul> <li>A <strong>long blast</strong>, they <strong>order traffic to resume</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-2 (3-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-2 (3-2.2) CP:320425"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to accelerate to avoid congestion.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to resume driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to stop.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-3-2.pdf",
+      "manualSection": "3-2.2"
+    },
+    {
+      "id": "23",
+      "text": "Is it permitted to drive a car towing a light trailer with a class B licence?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>B</strong></p> <p>Minimum age 18 years.</p> <p>Authorises driving...</p> <ul> <li>Motor vehicles whose maximum authorised mass <strong>does not exceed</strong> <strong>3,500 kg</strong> designed and constructed for the transport of <strong>no more than eight passengers</strong> in addition to the driver. <ul> <li>These vehicles <strong>may tow:</strong> <ul> <li>Trailers whose MAM <strong>does not exceed</strong> 750 kg (light trailer).</li> <li>Trailers whose MAM <strong>exceeds</strong> 750 kg provided the <strong>combination does not exceed</strong> 3,500 kg.</li> <li>Trailers whose MAM <strong>exceeds</strong> 750 kg, but if the combination exceeds 3,500 kg and <strong>does not exceed</strong> 4,250 kg, it will be necessary to pass a skills and behaviour test called <strong>B-96 authorisation</strong>.</li> </ul> </li> </ul> </li> </ul> <ul> <li><strong>With more than two years of seniority, motor vehicles without a trailer powered by alternative fuels,</strong> that <strong>transport goods within national territory with MAM up to 4,250 kg, provided the increase in mass is exclusively due to the weight of the propulsion system</strong> (batteries, etc.).</li> </ul> <ul> <li>Motor tricycles and quadricycles. To drive motor tricycles whose maximum power exceeds <strong>15 kW</strong>, a minimum age of 21 years is required.</li> </ul> <ul> <li>Mopeds and vehicles for persons with reduced mobility.</li> </ul> <ul> <li>Any special vehicle and combination thereof: <ul> <li><strong>Agricultural</strong>.</li> <li><strong>Non-agricultural</strong>, whose maximum authorised speed does not exceed 40 km/h and whose maximum authorised mass does not exceed 3,500 kg. If either of these limits is exceeded, the driving licence corresponding to its maximum authorised mass will be required. The number of persons transported, including the driver, shall not exceed nine.</li> </ul> </li> </ul> <p>This licence <strong>does not authorise</strong> driving motorcycles with or without sidecar.</p> <p>Nevertheless, persons holding a valid class B licence with <strong>more than three years</strong> of seniority may drive within national territory motorcycles of those <strong>authorised</strong> by the class A1 licence.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.2 (6-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-1.2 (6-1.2) CP:852116868"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, under any circumstances.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but only if the maximum authorised mass of the combination does not exceed 3,500 kilograms.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in any case.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-1.2"
+    },
+    {
+      "id": "24",
+      "text": "When entering a sufficiently illuminated tunnel outside a built-up area, what lights should you switch on?",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have the dipped headlights or low beam switched on, together with the position lights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads located within built-up areas (urban roads, through roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads located outside built-up areas (interurban) that are sufficiently illuminated.</li> </ul> <p><em><strong>When in doubt, switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, that are sufficiently illuminated.</li> </ul> <ul> <li>When there are meteorological or environmental conditions that significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also advisable to use them when your vehicle does not have daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:8509335"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only the position lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The position lights and the front fog lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The position lights and the dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "25",
+      "text": "At intersections and their vicinity, if the turning of other vehicles is impeded, it is prohibited to...",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>On <strong>bends</strong> and <strong>crests with reduced visibility</strong> and in their vicinity.</li> <li>In <strong>tunnels</strong>, <strong>underpasses</strong> and <strong>sections</strong> with the <strong>\"Tunnel\" sign.</strong></li> <li>At <strong>intersections</strong> and in their vicinity, <strong>if it impedes the turning</strong> of other vehicles; or on <strong>interurban roads, if</strong> danger is created due to lack of <strong>visibility</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:90007969"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "park only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "stop and park.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "stop only.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "26",
+      "text": "If you are driving at night on an urban road, what lighting should you use?",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have the dipped headlights or low beam switched on, together with the position lights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads located within built-up areas (urban roads, through roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads located outside built-up areas (interurban) that are sufficiently illuminated.</li> </ul> <p><em><strong>When in doubt, switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, that are sufficiently illuminated.</li> </ul> <ul> <li>When there are meteorological or environmental conditions that significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also advisable to use them when your vehicle does not have daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:90006719"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only position lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Position lights and high beam.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Position lights and dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "27",
+      "text": "In a time-limited parking area, as a general rule, is it permitted to park without displaying the authorising permit?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>In time-limited parking areas: <ul> <li>without displaying the authorising permit (ticket), or</li> <li>when the vehicle remains parked beyond the maximum permitted time. <ul> <li>In both cases officers may immobilise or remove the parked vehicle.</li> </ul> </li> </ul> </li> <li>In front of properly signposted dropped kerbs.</li> <li>Double parking (<em><strong>without a driver</strong></em>). <ul> <li>Double parking is only permitted for stopping when there is no space nearby and it does not obstruct traffic.</li> </ul> </li> <li>In areas signposted for loading and unloading (<em><strong>during hours of use</strong></em>).</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100058057"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, furthermore the vehicle may be ordered to be immobilised.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, although the vehicle cannot be immobilised or removed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, while an occupant remains inside the vehicle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "28",
+      "text": "At a signposted bus stop, what is prohibited?",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>lanes or parts of the road reserved exclusively for the circulation or service of certain users.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:85209002"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stopping and parking.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Overtaking in the vicinity.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Driving through it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "29",
+      "text": "The traffic light shows a steady amber light. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>A <strong>non-flashing amber light means</strong> that vehicles <strong>must stop under the same conditions as if it were a steady red light, unless</strong>, when it illuminates, <strong>the vehicle is so close to the stop line that it cannot stop</strong> before the traffic light <strong>with sufficient safety</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-2.1 (3-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-2.1 (3-4.2) CP:321085"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Give way and then proceed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Pass before the red light comes on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop before the traffic light, when I can do so safely.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.2"
+    },
+    {
+      "id": "30",
+      "text": "One of the effects that anxiolytics can produce is...",
+      "type": "single",
+      "explanation": "<div><div><p>They are used <strong>to treat</strong> <strong>mental illnesses</strong> such as depression, anxiety and sleep disorders, among others.</p> <p><strong>They can seriously impair the ability to drive</strong> safely, so in certain cases, regulations prohibit driving while under their influence.</p> <p>Among the <strong>effects</strong> that some psychoactive drugs, such as anxiolytics, sedatives, hypnotics, antidepressants, neuroleptics and antipsychotics can produce, is an <strong>increase in reaction time</strong> and the appearance of <strong>periods of drowsiness and blurred vision</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.2 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.2 (7-2.3) CP:85208927"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "reduced sensitivity to glare.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the onset of periods of drowsiness.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "increased visual acuity.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    }
+  ]
+}

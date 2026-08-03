@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 38",
+  "description": "Covers action to take during a tunnel fire, the use of horns in populated areas, provisional directional panels in roadworks, merging onto a motorway via an acceleration lane, cargo overhang on motorcycles, and respiratory allergies while driving.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "In the event of a fire inside a tunnel, what safety measure, among others, should the driver take?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Move the vehicle</strong> as far as possible to the <strong>right</strong>, to avoid obstructing the passage of emergency vehicles.</p> <p><strong>Switch off the engine</strong>, leaving the <strong>key in</strong> and the <strong>doors open</strong>.</p> <p><strong>The occupants</strong> shall leave the vehicle and quickly make their way to the <strong>nearest refuge or exit</strong>, <strong>in the direction away from the fire</strong>, without <strong>under any circumstances walking on the carriageway</strong> if there are areas excluded from vehicle traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.2 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.2 (2-8.1) CP:100057980"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Leave the engine running and abandon the tunnel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Switch off the engine and remain inside the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Move the vehicle to the right to give way to the emergency services.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "02",
+      "text": "In a built-up area, is it permitted to use acoustic warnings?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Acoustic warnings may only be used</strong> (non-priority vehicles)...</p> <ul> <li><strong>Both within and outside built-up areas;</strong>&nbsp;to <strong>avoid</strong> a possible <strong>accident</strong> or <strong>knockdown</strong>, when carrying out an <strong>emergency service</strong> and especially on <strong>narrow roads</strong> with <strong>many bends</strong>.</li> </ul> <ul> <li>Only <strong>outside built-up areas;</strong>&nbsp;to <strong>signal</strong> the <strong>intention</strong> to <strong>overtake</strong>.</li> </ul> <p>The use of the horn is limited because it <strong>causes noise pollution</strong>, which can lead to nervous disturbances in people exposed to high noise levels for a certain period of time (traffic jams, roadworks, etc). Therefore, it <strong>must be used</strong> <strong>gently</strong>, with <strong>short</strong> and <strong>brief blasts</strong>, its <strong>unmotivated</strong>, exaggerated use or use for purposes other than traffic-related ones (greeting, reprimanding, etc) being <strong>prohibited</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2.1 (2-1) CP:320534"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, exclusively to avoid an accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, to avoid an accident or to warn other users that an emergency service is being carried out.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "03",
+      "text": "In a roadworks zone there is a temporary directional panel, what does it indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Temporary directional panel</strong></p> <p>Prohibits passage and provides information on the direction of traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.3-2.1 (3-3)</div><p></p></div>",
+      "topics": [
+        "TC 3.3-2.1 (3-3) CP:90002056"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It warns of danger due to roadworks.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The presence of a bend and its direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It prohibits passage and provides information on the direction of traffic.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-3-3.pdf",
+      "manualSection": "3-3"
+    },
+    {
+      "id": "04",
+      "text": "When joining a motorway via an acceleration lane, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>When <strong>joining</strong> using an <strong>acceleration lane</strong>, the driver must:<br>&nbsp;</p> <ol> <li><strong>Ensure</strong> at the start of the lane that they can do so safely.</li> <li><strong>Give way</strong> to those travelling on the road they intend to join, <strong>stopping</strong>, if necessary, <strong>at the beginning of the lane</strong>.</li> <li><strong>Accelerate</strong> to reach the appropriate speed at the end of the lane to join the road safely.</li> </ol> <p><em>It is important to make the decision at the start of the lane, as the further you advance, the less space will remain to accelerate and match the speed of the other vehicles.</em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:745632"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Accelerate; vehicles travelling on the motorway must give way.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Accelerate to reach the maximum permitted speed of the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Give way and join at an appropriate speed.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "05",
+      "text": "On a motorcycle, how much can the load carried protrude at the front and rear?",
+      "type": "single",
+      "explanation": "<div><div><p>On vehicles <strong>less than one metre wide</strong> (motorcycles, mopeds, etc.), the load may protrude:</p> <ul> <li><strong>0.25</strong> metres at the <strong>rear</strong>.</li> </ul> <ul> <li><strong>0.50</strong> metres on <strong>each side</strong> of its longitudinal axis.</li> </ul> <p>On these vehicles <strong>the load may not protrude at the front</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.4 (5-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.4 (5-2.4) CP:100058026"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Nothing at the front and up to 0.25 metres at the rear.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Nothing; the load cannot protrude either at the front or the rear.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Up to 0.25 metres both at the front and the rear.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "06",
+      "text": "When suffering from a respiratory allergy it is advisable...",
+      "type": "single",
+      "explanation": "<div><div><p>The symptoms of this condition are often very similar to those of a simple cold: watery eyes, blurred vision, constant need to blow the nose, sneezing, fatigue, headaches, etc., and <strong>they can cause</strong> <strong>errors</strong> in <strong>distance calculation</strong> and a <strong>reduced ability to maintain concentration</strong> in traffic, in addition to the drowsiness that antihistamines used to relieve the symptoms can cause.</p> <p><strong><em>A respiratory illness without proper treatment (cold, allergy, etc.), can cause the driver drowsiness, loss of attention and concentration.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:90008161"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to drive with the windows open.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to follow the treatment and advice of your doctor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to travel at dawn.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "07",
+      "text": "If the GPS navigation system is portable, what is recommended?",
+      "type": "single",
+      "explanation": "<div><div><p>Navigation systems can be a great help to the driver, but they can also <strong>be an important source of distraction</strong> if not used properly. By following the recommendations detailed below, the possibility of having an accident due to their use is reduced...</p> <ul> <li><strong>Programme the GPS navigator before starting the journey</strong> (route, speed limits, etc.). Operating a GPS while driving is very dangerous as it distracts us from driving.</li> </ul> <p><strong><em>Although the navigation system can help us control speed, the main source of information should always be the speedometer.</em></strong></p> <ul> <li><strong>Listen to the voice instructions and avoid looking at the screen.</strong></li> </ul> <ul> <li><strong>Pay attention to the signs, road condition and traffic</strong>. Although the navigator usually advises the most appropriate route at each moment, <strong>the driver's judgement must always prevail.</strong></li> </ul> <ul> <li>If the navigator is <strong>portable</strong>: <ul> <li>Use the <strong>appropriate mount</strong> for the device.</li> <li>Place it at a <strong>correct height</strong>, <strong>without obstructing the view</strong> of the road, and in a location that allows it to be consulted <strong>without having to look away</strong> from the road. The GPS must <strong>never be near an airbag</strong>, as it can hinder its deployment and endanger the vehicle occupants.</li> <li>Arrange the <strong>cables</strong> in a way that does <strong>not obstruct</strong> driving, especially the operation of the steering wheel and gear lever.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:6359"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Arrange the connection cables so that they do not obstruct driving.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Place it on the dashboard, in the location where the airbag is.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Always follow its instructions, even if they contradict the signage.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "08",
+      "text": "At this junction, can you proceed when the green light comes on?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Even</strong> when having <strong>right of way</strong>, <strong>no driver</strong> should <strong>enter</strong> an intersection, a <strong>pedestrian crossing</strong> or a <strong>cycle crossing</strong>, <strong>if</strong> the traffic situation is such that they can foreseeably <strong>become stopped</strong> in a way that <strong>prevents</strong> or obstructs <strong>cross traffic</strong>.<br><br>If this occurs, the driver who has their <strong>vehicle stopped</strong> at a <strong>traffic-light-controlled intersection</strong> and whose position is an <strong>obstacle</strong> to traffic, <strong>must exit it without waiting for traffic to be permitted in the direction they intend to take</strong>, provided that in doing so they do not obstruct those advancing in the permitted direction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-2.5 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.5 (1-5.1) CP:85209422"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, always, because I have priority.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but I must wait until I can pass without blocking it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but I must give way to vehicles on the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "09",
+      "text": "Who must use seatbelts on a bus?",
+      "type": "single",
+      "explanation": "<div><div><p>The driver and occupants of vehicles shall be obliged to use, properly fastened, <strong>approved seatbelts</strong>, both when travelling on urban and interurban roads. It shall not be required in those vehicles that do not have them installed. <br><br><br>In vehicles with <strong>more than nine seats</strong>, the <strong>driver</strong>, guide or person in charge of the group, through audiovisual means or by signs or pictograms placed in visible locations at each seat, shall <strong>inform</strong> passengers of the <strong>obligation</strong> to wear approved seatbelts or other approved child restraint systems. <br><br><strong>Minors</strong> of height equal to or less than 135 cm <strong>aged three or older</strong>, must use <strong>approved child restraint systems</strong> properly adapted to their height and weight. <strong>When these systems are not available</strong>, they shall use appropriate <strong>seatbelts</strong>. <br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:90006554"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The driver only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "In addition to the driver, passengers over 3 years of age.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "All passengers.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    },
+    {
+      "id": "10",
+      "text": "At an intersection a vehicle appears to be about to fail to give way, what can you do to anticipate a possible hazard?",
+      "type": "single",
+      "explanation": "<div><div><p>To have <strong>sufficient time</strong> to avoid risks, and to <strong>reduce the distance</strong> travelled before reacting to possible unforeseen events, it is recommended...</p> <ul> <li><strong>Distrust others and prepare to act.</strong>&nbsp;You can <strong>significantly reduce reaction time</strong> by imagining what the worst that could happen would be and preparing for it (for example, placing your foot on the brake pedal without pressing it).</li> </ul> <ul> <li><strong>Adapt speed to circumstances.</strong>&nbsp;To anticipate risks and stop the vehicle safely, it is necessary to always travel at a speed appropriate to the circumstances.</li> </ul> <ul> <li><strong>Make yourself seen and understood.</strong>&nbsp;Other drivers must also be able to anticipate our behaviour. Therefore, you must <strong>signal</strong> in advance the <strong>manoeuvres</strong> you intend to perform and maintain the signal until complete. You must also make proper use of the <strong>lighting</strong> system, especially when lighting conditions are unfavourable. Furthermore, you <strong>must avoid falling into the blind spots</strong> of other vehicles' mirrors, especially if they are heavy vehicles.</li> </ul> <p><em><strong>A preventive driver is aware that we all make mistakes and anticipates the risk.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.2 (10-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.2 (10-2.1) CP:852116291"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Continue driving, because in the event of an accident it will be the other driver's fault.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Accelerate to reach the intersection before the other vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Place your foot on the brake pedal, without pressing it, in case braking is necessary.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.1"
+    },
+    {
+      "id": "11",
+      "text": "The obligation to leave sufficient space to allow overtaking shall not apply...",
+      "type": "single",
+      "explanation": "<div><div><p>It will be sufficient to maintain a <strong>distance to avoid collision</strong>:</p> <ul> <li>In <strong>built-up areas</strong>.</li> <li>Where <strong>overtaking is prohibited</strong>.</li> <li>Where there is <strong>more than one lane in the same direction</strong>.</li> <li>When <strong>traffic</strong> is <strong>saturated</strong>.</li> <li>When you <strong>intend to overtake</strong>.</li> </ul> <p>The <strong>minimum</strong> separation that must be maintained can be indicated with sign (R-300) Minimum separation. This separation <strong>may not be less</strong> than what is indicated on the sign, <strong>except for overtaking</strong>. If it appears without a distance indication, remember that you must maintain the safety distance.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7) CP:90007897"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "where overtaking is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on roads with a single lane for each direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on conventional roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    },
+    {
+      "id": "12",
+      "text": "When stopping or parking, the direction indicator must be used...",
+      "type": "single",
+      "explanation": "<div><div><p>1st&nbsp;<strong>Observe</strong>&nbsp;that you can do so without hindering or endangering others.</p> <p>2nd&nbsp;<strong>Signal</strong>&nbsp;with the indicator or the arm in the appropriate position and, if reducing speed considerably, with the brake light or the arm moving up and down.</p> <p>3rd&nbsp;<strong>Perform</strong>&nbsp;the manoeuvre, progressively reducing speed and <strong>taking into account the place and manner of positioning the vehicle</strong>, any <strong>prohibitions</strong> that may exist and the <strong>necessary precautions</strong> to ensure the vehicle is properly immobilised.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2 (2-8.2) CP:320621"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on the left side.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "corresponding to the side on which you stop or park.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on the right side.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "13",
+      "text": "When the load protrudes from a vehicle, is it mandatory to signal it with the panel in the image?",
+      "type": "single",
+      "explanation": "<div><div><p>During <strong>daytime</strong> in clear conditions:</p> <ul> <li>At the <strong>front,</strong> it is <strong>not</strong> necessary.</li> </ul> <ul> <li>At the <strong>rear,</strong>&nbsp;<strong>1</strong> or <strong>2 panels</strong>&nbsp;(V-20) shall be placed. <ul> <li><strong>2 panels</strong> shall be placed at the ends of the load <strong>when it protrudes</strong> longitudinally <strong>across the full width of the rear</strong> of the vehicle. Their <strong>stripes shall form</strong> an <strong>inverted V</strong> geometry.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.5.1 (5-2.5.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.5.1 (5-2.5.1) CP:100057617"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, except for vehicles intended for goods transport.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "It is only mandatory if the load protrudes at the rear.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, for all types of vehicles, but only when the load is indivisible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.5.1"
+    },
+    {
+      "id": "14",
+      "text": "To pollute as little as possible it is advisable...",
+      "type": "single",
+      "explanation": "<div><div><p>Both <strong>fuel consumption</strong> and <strong>polluting emissions increase with speed</strong> (as speed increases, rolling resistance and air resistance increase). Therefore, it is recommended to travel at a moderate speed appropriate to the circumstances.</p> <p>Furthermore, to achieve efficient driving, <strong>speed must be kept as constant as possible, avoiding unnecessary accelerations and brakings</strong> (a <strong>constant average speed</strong> must be maintained for as long as possible).</p> <p>This is achieved through <strong>vision, anticipation and spacing techniques</strong> of preventive driving.</p> <p><strong><em>If you keep your distance from the vehicle in front, you will be able to maintain a more constant speed.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.4 (10-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.4 (10-2.4) CP:85209486"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to always maintain the same speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to use public transport as little as possible.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to keep speed as constant as possible, avoiding unnecessary accelerations and brakings.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.4"
+    },
+    {
+      "id": "15",
+      "text": "You park on the hard shoulder of an insufficiently lit through road, what lights must you leave on?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Position lights must be left on</strong> by vehicles between sunset and sunrise (<strong>at night</strong>), <strong>or</strong> under <strong>meteorological or environmental conditions</strong> that <strong>significantly reduce visibility</strong>:</p> <ul> <li><strong>Immobilised</strong> on the carriageway or hard shoulder of any road (including tunnels, underpasses, sections affected by the tunnel sign and enclosed places).</li> </ul> <ul> <li><strong>Parked</strong>: <ul> <li>On the <strong>impassable hard shoulder of an interurban road</strong>.</li> <li>On the <strong>carriageway or hard shoulder of an insufficiently lit through road</strong> (<strong>may be replaced</strong> by <strong>parking lights</strong>, or by position lights on the side corresponding to the carriageway, when parking is <strong>in line</strong>).</li> <li>On the <strong>carriageway or hard shoulder of an urban road</strong>, when the <strong>lighting does not allow</strong> other users to <strong>distinguish</strong> the vehicle at a sufficient distance.</li> </ul> </li> </ul> <p><strong>Bicycle</strong> riders, when lighting is mandatory, must also <strong>wear</strong> some <strong>reflective garment</strong> when travelling on <strong>interurban</strong> roads.</p> <p>Furthermore, <strong>position lights must switch on</strong> automatically <strong>whenever</strong> the vehicle has the <strong>dipped headlights, main beam or fog lights on</strong>. Therefore, they shall be kept on by all vehicles travelling between sunset and sunrise, when meteorological or environmental conditions significantly reduce visibility and when travelling through tunnels, underpasses or road sections affected by the tunnel sign.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-1.1.1 (4-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-1.1.1 (4-1.1.1) CP:100111559"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "None.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Position lights or parking lights.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Dipped headlights and hazard lights.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-1.1.1"
+    },
+    {
+      "id": "16",
+      "text": "What causes the most distractions while driving?",
+      "type": "single",
+      "explanation": "<div><div><p>The main cause of distractions are factors related to the driver's physical and mental state and behaviour, such as:</p> <ul> <li><strong>Fatigue</strong> and <strong>drowsiness</strong>.</li> </ul> <ul> <li><strong>Stress</strong>, <strong>anxiety</strong> or <strong>depression</strong>.</li> </ul> <ul> <li><strong>Advanced age</strong>.</li> </ul> <ul> <li>Consumption of <strong>alcohol</strong>, <strong>drugs</strong> and some <strong>medications</strong>.</li> </ul> <ul> <li><strong>Personality characteristics</strong>.</li> </ul> <ul> <li><strong>Behaviours that require the driver's attention</strong> for too long (interfering behaviours), such as: <ul> <li>Using the <strong>mobile phone</strong> (this is the behaviour that causes the most distractions).</li> <li>Looking at a map, following instructions or operating a <strong>GPS</strong> to reach a destination. However, this device is <strong>compatible with permanent attention</strong> to driving.</li> <li>Operating the <strong>music player</strong>.</li> <li><strong>Thinking</strong> about things unrelated to traffic that require a lot of concentration.</li> <li>Focusing attention on a <strong>conversation or arguing</strong> with a passenger.</li> <li><strong>Turning the head</strong> to talk to a passenger.</li> <li><strong>Playing</strong> with a child or with passengers.</li> <li>Expelling an <strong>insect</strong> from the vehicle.</li> <li><strong>Eating, drinking or smoking</strong> while driving.</li> <li><strong>Looking in the rear-view mirror</strong> or staring at some <strong>object near the road</strong>, such as <strong>advertising signs</strong>.</li> <li><strong>Searching</strong> for a place to park or information on the road, such as a hotel, a restaurant, etc.</li> </ul> </li> </ul> <p><br><strong><em>To drive safely, you must focus all your attention on the task of driving.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:85208174"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Listening to the radio.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Using the mobile phone.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Observing road signs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "17",
+      "text": "Does this pictogram included on a medicine package permit driving vehicles during treatment with it?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Precautions</strong>:</p> <ul> <li><strong>Self-medicating and driving</strong> can be <strong>very dangerous due to the side effects</strong> of some medications.</li> </ul> <ul> <li><strong>Consult your doctor</strong> or pharmacist and <strong>read the package leaflet</strong> in case they affect driving.</li> </ul> <ul> <li><strong>Follow the schedule</strong> prescribed by the doctor, regarding times and doses.</li> </ul> <ul> <li><strong>Do not mix medications</strong>, unless the doctor has indicated this.</li> </ul> <ul> <li><strong>At the start</strong> of any treatment you must <strong>be very cautious</strong> and only drive when necessary. However, we must avoid it while under treatments with some psychoactive drugs or other medications that cause drowsiness.</li> </ul> <ul> <li><strong>Do not mix medications with alcohol</strong>. Many of their side effects, such as drowsiness, can be potentiated.</li> </ul> <ul> <li>Beware of coffee or other substances, they can alter the effects of medications.</li> </ul> <p>Furthermore, it is important to know that <strong>not all people react the same way to pharmacological treatments</strong>.</p> <p>There are <strong>individual circumstances</strong>, such as age, consumption habits, physical condition, fatigue or being fasting, that <strong>can change the effect of medications</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.2 (7-2.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.2 (7-2.3.2) CP:884565"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, although it warns of possible side effects that affect driving.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, it indicates that the medication has no negative side effects on driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, taking it is incompatible with driving vehicles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3.2"
+    },
+    {
+      "id": "18",
+      "text": "What does this sign at the entrance of a street mean?",
+      "type": "single",
+      "explanation": "<div><div><p>A low emission zone is defined as an area delimited by a public administration, in the exercise of its competences, within its territory, of a continuous nature, in which <strong>restrictions on access, circulation and parking of vehicles</strong> are applied to improve air quality and mitigate greenhouse gas emissions.</p> <p>It is necessary to include a <strong>new</strong> harmonised <strong>sign</strong> to homogenise and facilitate interpretation for all citizens and professional drivers in all Spanish cities of the <strong>entry to a LEZ</strong>, as well as the traffic restrictions that affect them.</p> <p><strong>Sign R-120. Entry prohibited to vehicles based on their environmental badge or other environmental criteria.</strong></p> <ul> <li>Prohibition of access to vehicles based on their environmental badge or other established environmental criteria. The conditions will be specified on a supplementary panel or on a sign that includes the sign.</li> </ul> <p>Local authorities will provide the National Traffic Information Access Point with the identification of the areas and roads included in Low Emission Zones or other UVAR measures, including information on access criteria and their schedules, as well as dynamic and static information on temporary traffic restrictions in application of environmental pollution protocols. Existing types of authorisations will also be included.<br> &nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-3.1</div><p></p></div>",
+      "topics": [
+        "TC 10-3.1 CP:100086712"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Entry prohibited to all vehicles except motorcycles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Low emission zone.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Entry prohibited to all motor vehicles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": null
+    },
+    {
+      "id": "19",
+      "text": "Who should carry out basic life support actions on accident victims?",
+      "type": "single",
+      "explanation": "<div><div><p>The third step, assisting, is undoubtedly essential. It may seem a mistake to attend to the injured 'last', but it must be considered that by acting directly, the assistance will be delayed and you will be exposed to unnecessary dangers.</p> <p>The person providing assistance has the mission of keeping the injured person in the best possible condition until medical help arrives.</p> <p>As a general rule, the appropriate behaviour will be:</p> <ul> <li>Act <strong>quickly but without rushing</strong>.</li> </ul> <ul> <li>Establish a <strong>secure environment</strong>, reassure the victims and seek the collaboration of other people, ensuring that only those necessary act so as not to hinder the care of the accident victims.</li> </ul> <ul> <li>Provide the injured with the most appropriate assistance according to the circumstances. The assistance must be extremely careful so as not to worsen their condition. <strong>If in doubt, refrain from acting</strong> on the injured and focus on protecting, calling for help and providing emotional support.</li> </ul> <ul> <li>The <strong>unconscious victims, those with serious breathing difficulties or massive haemorrhages must be attended to first</strong>.</li> </ul> <ul> <li><strong>Loosen any garments</strong> that may constrict the injured person's neck and airways (if necessary, cut or tear them to avoid moving them).</li> </ul> <ul> <li><strong>Cover the injured</strong> lightly <strong>even in summer</strong>.</li> </ul> <ul> <li>Do not give medications, alcohol, ointments, creams, etc.</li> </ul> <ul> <li>Do not give the injured anything to drink as a general rule, and especially not alcoholic drinks.</li> </ul> <ul> <li>Avoid having the injured walk or making them walk.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-2.3 (8-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.3 (8-2.3) CP:85208894"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Specialised personnel, always.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "These actions must always be carried out in a hospital.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Specialised personnel, unless the person assisting is completely sure they know and can perform them.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-2.3"
+    },
+    {
+      "id": "20",
+      "text": "Is it permitted to signal a manoeuvre with the arm?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Before</strong> performing <strong>any manoeuvre</strong>, the <strong>driver</strong> must <strong>indicate their intention</strong> <strong>clearly</strong> and with sufficient <strong>advance notice</strong>, to make it easy for other users to understand and give them time to adapt their behaviour.<br><br>To fulfil this obligation, the driver shall <strong>use:</strong></p> <ul> <li>The vehicle's <strong>direction indicators (turn signals)</strong>, which shall be kept on throughout the entire duration of the manoeuvre and switched off as soon as it is completed.</li> </ul> <ul> <li>Alternatively, the <strong>arm.</strong> For the signals to be valid they must be made correctly and be visible to all users (in vehicles with a closed body, the left arm will generally be used).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:85207987"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but it must be visible to other users.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, signalling is done only with indicators.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but it is mandatory to use the indicators at the same time.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "21",
+      "text": "When it snows and the snow layer is not very deep, is it advisable to drive in the tracks left by other vehicles?",
+      "type": "single",
+      "explanation": "<div><div><p>Snow is <strong>especially slippery</strong> when the <strong>first flakes fall</strong> <strong>or</strong> when it is <strong>freshly fallen and soft</strong>. When it is <strong>hardened</strong> (frozen), it is <strong>the same as ice.</strong></p> <p>To <strong>prevent</strong> the <strong>vehicle</strong> from losing grip and <strong>skidding</strong>, the driver <strong>should</strong>:</p> <ul> <li>Use the <strong>highest</strong> possible <strong>gear</strong> (<strong>2nd or 3rd</strong>) to <strong>start</strong> moving, <strong>drive</strong>, on <strong>bends</strong> and on <strong>uphill gradients</strong>.</li> </ul> <ul> <li>Use the <strong>lowest</strong> possible <strong>gear</strong> on <strong>downhill gradients</strong>.</li> </ul> <ul> <li>Use the vehicle's controls with <strong>anticipation and smoothness</strong>.</li> </ul> <ul> <li>Drive at <strong>reduced speed and increase the safety distance</strong>.</li> </ul> <ul> <li>Drive <strong>in the tracks</strong> of other vehicles <strong>if there is a lot of snow</strong>.</li> </ul> <ul> <li>Remove the snow that accumulates in the wheel arches.</li> </ul> <ul> <li><strong>Use chains or special tyres</strong>.</li> </ul> <p>Furthermore, if you are travelling towards an area where it may snow, in case you get stuck, it is advisable to keep the fuel tank full, bring warm clothing, water and food, torches, etc.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.5 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.5 (7-4.4) CP:8510150"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as long as the passage of vehicles has thawed that area.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, better grip is always achieved by driving on compact snow.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the snow layer at the bottom of the tracks is frozen.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "22",
+      "text": "The rear fog light must be used in the event of...",
+      "type": "single",
+      "explanation": "<div><div><p>The rear fog light <strong>may only be switched on when</strong> the <strong>dipped, main beam or front fog light</strong> is on.</p> <p>It shall be used when there are <strong>especially adverse</strong> meteorological or environmental <strong>conditions</strong>, such as:</p> <ul> <li>thick <strong>fog</strong>,</li> </ul> <ul> <li>very <strong>heavy rain</strong>,</li> </ul> <ul> <li><strong>heavy</strong> snowfall or</li> </ul> <ul> <li><strong>dense</strong> clouds of dust or smoke.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.3.2 (4-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.3.2 (4-2.3) CP:85208835"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "dense clouds of smoke.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "night frost.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "sudden braking.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "23",
+      "text": "An injured person has burns. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>The correct behaviour when dealing with a burn victim is...</p> <ul> <li><strong>Do not touch</strong> the burned area, <strong>or remove clothing</strong> that is stuck to the skin.</li> </ul> <ul> <li><strong>Do not pierce or cut any blisters</strong> that may appear from the burn.</li> </ul> <ul> <li><strong>Never apply any ointment or cream</strong> to the burned area.</li> </ul> <ul> <li><strong>Apply cold water</strong>. If possible, submerge the burned area in water.</li> </ul> <ul> <li><strong>Cover the wound with clean, water-moistened dressings</strong>. If the burned area is extensive, available cloths can be used (for example clean sheets or towels). This partly reduces fluid loss through them.</li> </ul> <ul> <li>Secure the dressings with a bandage once placed, wherever possible.</li> </ul> <ul> <li>If two burned surfaces need to be bandaged, <strong>never bandage them together</strong>, <strong>always</strong> do so <strong>separately</strong>.</li> </ul> <ul> <li>If possible, <strong>keep the burned area elevated</strong> to reduce swelling, pain and inflammation.</li> </ul> <ul> <li>Monitor the injured person, especially for the possible onset of shock (collapse) and, in the case of burns to the face area, the onset of breathing difficulties.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.3.3 (8-3.3)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.3.3 (8-3.3) CP:85208820"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Clean the wound.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Remove the clothing stuck to the burn.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cover the burn with moist gauze.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.3"
+    },
+    {
+      "id": "24",
+      "text": "Travelling at 100 km/h the foot brake fails. How can you stop the vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>If the vehicle's brakes stop working, the driver must:</p> <p><strong>1.</strong></p> <p>Press and release the brake pedal (pump it). It may momentarily regain effectiveness if the problem is the presence of air in the circuit.</p> <p><strong>2.</strong></p> <p>If you think the brakes have overheated, release the pedal and allow them to cool.</p> <p><strong>3.</strong></p> <p>Keep to the right and reduce to lower gears. If needed, you can use the handbrake, but gently and progressively.</p> <p><strong>4.</strong></p> <p>If you cannot stop the vehicle, look for an emergency braking area (runaway truck ramp). If none exists, look for an exit, if possible uphill.</p> <p><strong>5.</strong></p> <p>As a last resort, try to scrape against an embankment, ditch or safety barrier (always avoid a frontal impact). In that case, cut the ignition and hold the steering wheel.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:85208822"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "With the handbrake only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "By pressing the clutch pedal and the brake pedal several times.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "By shifting to lower gears and finally with the handbrake.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "25",
+      "text": "Acoustic warnings can be used...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Acoustic warnings may only be used</strong> (non-priority vehicles)...</p> <ul> <li><strong>Both within and outside built-up areas;</strong>&nbsp;to <strong>avoid</strong> a possible <strong>accident</strong> or <strong>knockdown</strong>, when carrying out an <strong>emergency service</strong> and especially on <strong>narrow roads</strong> with <strong>many bends</strong>.</li> </ul> <ul> <li>Only <strong>outside built-up areas;</strong>&nbsp;to <strong>signal</strong> the <strong>intention</strong> to <strong>overtake</strong>.</li> </ul> <p>The use of the horn is limited because it <strong>causes noise pollution</strong>, which can lead to nervous disturbances in people exposed to high noise levels for a certain period of time (traffic jams, roadworks, etc). Therefore, it <strong>must be used</strong> <strong>gently</strong>, with <strong>short</strong> and <strong>brief blasts</strong>, its <strong>unmotivated</strong>, exaggerated use or use for purposes other than traffic-related ones (greeting, reprimanding, etc) being <strong>prohibited</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2.1 (2-1) CP:90008620"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to signal the intention to overtake only within built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on wide roads with few bends.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on narrow roads with many bends.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "26",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>P-27<br><strong>QUAY </strong><br><br>Danger because the road leads to a quay or a body of water.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:100058045"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Danger because the road leads to a quay or a body of water.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to a river overflowing.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Danger due to the proximity of a movable bridge.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "27",
+      "text": "Does a driver's attention level decrease when using a mobile phone?",
+      "type": "single",
+      "explanation": "<div><div><p>Although using a mobile phone with a <strong>hands-free device is permitted</strong>, you should know that it <strong>can also cause distractions</strong>, as part of the <strong>driver's attention is diverted to the conversation</strong> and it becomes more difficult to maintain the adequate level of attention needed to drive safely.</p> <p><strong><em>After one and a half minutes of conversation, even with a hands-free device, the driver stops perceiving an important part of the signals, reduces their attention by 40% and their average travelling speed, and also takes longer to react to unforeseen events.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:100111547"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if they do not use a hands-free system or if they are writing a text message.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, even when using a hands-free device.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; talking on the phone does not affect the driver's attention.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "28",
+      "text": "A parked vehicle is considered to seriously obstruct traffic when...",
+      "type": "single",
+      "explanation": "<div><div><p>Stops and parking in <em><strong>bold/italic</strong></em>, in addition to being prohibited, may be considered dangerous or as seriously obstructing traffic, when they constitute a risk or obstacle in the following cases:</p> <p>1.- <em>When the <strong>distance between the vehicle and the opposite edge of the carriageway or a longitudinal marking that cannot be crossed is less than 3 metres</strong> or, in any case, when passage of other vehicles is not permitted.&nbsp;</em></p> <p>2.- <em>On <strong>central reservations, separators, islands or other traffic channelling elements</strong>.&nbsp;</em></p> <p><em>3.- <em>Those that <strong>obstruct lowered kerbs for disabled persons</strong>.</em></em></p> <p><em><em>4.- </em></em><em>When <strong>another properly stopped or parked vehicle is prevented from joining the traffic flow</strong>.</em></p> <p>5.-<em>&nbsp;When <strong>the turn authorised by the corresponding sign is prevented</strong></em>.</p> <p>6.- <em>Those that <strong>obstruct the normal use of the exit or access to a property</strong> by people or animals, or by vehicles at a <strong>correctly signposted dropped kerb</strong></em>.</p> <p><em><strong>All other stops or parking not included in the above sections that constitute a danger or seriously obstruct the traffic of pedestrians, vehicles or animals</strong>.</em></p> <p>In cases where the vehicle is stopped or parked in a dangerous location or one that seriously obstructs traffic, officers may proceed to remove it from the road and deposit it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100115260"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the distance between the vehicle and the opposite edge of the carriageway is less than five metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "it parks on central reservations, traffic islands or other traffic channelling elements.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "it parks in a loading and unloading zone outside the hours of use.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "29",
+      "text": "If you have to unload your vehicle on a public road, you must do so...",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, <strong>loading or unloading</strong> operations must be carried out <strong>off the road</strong>. Exceptionally, when it is essential to carry them out on the road, the following rules <strong>must be observed</strong>:</p> <ul> <li>If possible, they shall be carried out <strong>on the side of the vehicle</strong> <strong>closest to the edge of the carriageway</strong>.</li> </ul> <ul> <li>The <strong>rules on stopping and parking shall be respected</strong>, and within built-up areas, also <strong>those issued by the municipal authority</strong> regarding times and locations.</li> </ul> <ul> <li>Properly <strong>immobilise</strong> the vehicle.</li> </ul> <ul> <li>It is <strong>prohibited to deposit goods on the carriageway, hard shoulder and pedestrian areas</strong>.</li> </ul> <ul> <li>The necessary means must be used to do it quickly, avoiding danger, noise and unnecessary inconvenience to other users.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.1 (5-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.1 (5-2.1) CP:100056209"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "depositing the goods in the nearest pedestrian area.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "as quickly as possible, avoiding unnecessary noise and inconvenience.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "without needing to comply with stopping or parking rules.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.1"
+    },
+    {
+      "id": "30",
+      "text": "What happens when the reflective vest is left exposed to light?",
+      "type": "single",
+      "explanation": "<div><div><p>High-visibility <strong>reflective vest</strong>:</p> <ul> <li>Must be <strong>approved</strong> and may be yellow, orange-red or red.</li> </ul> <ul> <li>Must be worn when getting out of the vehicle and occupying the carriageway or the hard shoulder of interurban roads.</li> </ul> <ul> <li>Must be stored in a place <strong>not exposed to light</strong>, but which is <strong>accessible</strong> and allows exiting the vehicle with it on.</li> </ul> <ul> <li>In the event of carrying out pilot protection or escort vehicle duties, vests must be carried for both the driver and each member of the auxiliary personnel.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:90006660"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Nothing, light does not damage the material.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "It loses its reflective properties.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It changes colour, although it retains its reflective properties.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    }
+  ]
+}

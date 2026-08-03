@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 37",
+  "description": "Covers the definition and weight of light trailers, driving in heavy snow or fog, the use of headlight flashes with dipped beams, fatal night-time pedestrian accidents, the distinction between reaction distance and braking distance, and wiper blade maintenance.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "Light trailers are those whose GVW...",
+      "type": "single",
+      "explanation": "<div><div><p>A <strong>non-self-propelled</strong> vehicle designed <strong>to be towed</strong> by a motor vehicle.</p> <p>Examples...</p> <ul> <li><strong>Full trailer.</strong>&nbsp;Has at least two axles, at least one of which is a steering axle.</li> <li><strong>Centre axle trailer.</strong>&nbsp;Its axle or axles are close to the centre of gravity and its coupling device is fixed.</li> </ul> <p>According to their maximum authorised mass (GVW) they are classified as...</p> <ul> <li><strong>Light</strong> trailers,&nbsp;those with a <strong>GVW of up to 750</strong> kg.</li> <li><strong>Non-light</strong> trailers,&nbsp;those with a <strong>GVW exceeding 750</strong> kg.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-2.1 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.1 (Def-2) CP:85208865"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "equals 750 kg.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "exceeds 750 kg.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "does not exceed 750 kg.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "02",
+      "text": "In the event of especially adverse weather conditions, such as heavy snowfall, which fog light must we have switched on?",
+      "type": "single",
+      "explanation": "<div><div><p>The rear fog light <strong>may only be switched on when</strong> the <strong>dipped, main beam or front fog light</strong> is on.</p> <p>It shall be used when there are <strong>especially adverse</strong> meteorological or environmental <strong>conditions</strong>, such as:</p> <ul> <li>thick <strong>fog</strong>,</li> </ul> <ul> <li>very <strong>heavy rain</strong>,</li> </ul> <ul> <li><strong>heavy</strong> snowfall or</li> </ul> <ul> <li><strong>dense</strong> clouds of dust or smoke.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.3.2 (4-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.3.2 (4-2.3) CP:100011028"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The rear fog light and under no circumstances will we switch on the front fog light.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The front fog light and under no circumstances will we switch on the rear fog light.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The rear fog light and, if available, the front fog light.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "03",
+      "text": "Is it permitted to flash with dipped headlights?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>dipped</strong>, <strong>main beam or both</strong> alternately may be used <strong>intermittently</strong>, at very short intervals and in a manner that <strong>avoids dazzling</strong>, in the same cases where acoustic warnings may be used and to replace them, since flashing does not cause noise pollution.</p> <p>It is <strong>prohibited to flash</strong> for purposes other than those mentioned (<strong>warning</strong> other drivers of the <strong>presence</strong> of <strong>officers</strong> to evade their control, greeting, etc).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2.1 (2-1) CP:85208985"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, both on urban and interurban roads.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, only on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, only on urban roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "04",
+      "text": "Most traffic accidents involving fatal pedestrian knockdowns occur on...",
+      "type": "single",
+      "explanation": "<div><div><p>Pedestrians <strong>are especially vulnerable</strong> to traffic hazards, so drivers must pay them <strong>special attention</strong>, mainly <strong>children and the elderly</strong>, who are the groups of pedestrians most <strong>at risk</strong> of suffering an accident with serious consequences.</p> <p>Around ten thousand accidents involving pedestrian casualties occur each year, in which three hundred pedestrians die. The following table shows a comparison between the number of accidents and fatalities by road type, as well as the proportion of fatalities per number of accidents:<br><br></p> <table style='border-collapse: collapse; width: 48.7828%; height: 124.815px; border-width: 1px; border-color: #f1c40f;' border='1'><colgroup><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'></colgroup> <tbody> <tr style='height: 58.871px;'> <td style='text-align: center; border-color: #f1c40f;'>ROAD TYPE</td> <td style='text-align: center; border-color: #f1c40f;'>ACCIDENTS&nbsp;(KNOCKDOWN)</td> <td style='text-align: center; border-color: #f1c40f;'>PEDESTRIANS&nbsp;KILLED</td> <td style='text-align: center; border-color: #f1c40f;'>PROPORTION</td> </tr> <tr style='height: 36.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Urban</td> <td style='text-align: center; border-color: #f1c40f;'>9,400</td> <td style='text-align: center; border-color: #f1c40f;'>180</td> <td style='text-align: center; border-color: #f1c40f;'>1.92%</td> </tr> <tr style='height: 29.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Interurban</td> <td style='text-align: center; border-color: #f1c40f;'>600</td> <td style='text-align: center; border-color: #f1c40f;'>120</td> <td style='text-align: center; border-color: #f1c40f;'>20%</td> </tr> </tbody> </table> <p>From this data we can see that <strong>more knockdowns occur in urban areas and more pedestrians die than in interurban areas</strong>, however, <strong>proportionally more pedestrians die per traffic accident on interurban roads</strong> than on urban roads due to the higher speed of vehicles. That is, <strong>the higher the speed, the greater the likelihood of pedestrian fatality</strong>, therefore the most serious accidents occur on conventional roads.</p> <p><br>In terms of lighting conditions, one of the most frequent scenarios occurs during the day and in good weather on motorways and dual carriageways, with the pedestrian repairing a broken-down vehicle or working as a roadside assistance or construction service and wearing a reflective vest. Among the contributing factors, driver distraction predominates.</p> <p><br>By vehicle type, most pedestrian fatalities are caused by knockdowns by cars, and in second place by knockdowns by trucks over 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:100010615"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "urban roads.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "conventional roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "motorways and dual carriageways.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "05",
+      "text": "The reaction distance...",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>reaction distance</strong> is the <strong>distance travelled</strong> by the vehicle <strong>during the reaction time</strong>, that is, the distance covered from when a hazard is seen until the vehicle's controls are operated. This distance <strong>depends on the driver's reaction time</strong> <strong>and the speed at which they are travelling</strong>.<br><br><strong><em>When speed increases, the reaction distance increases, as the vehicle will cover more distance during the reaction time.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:85208589"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "is always the same for all drivers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "depends only on the driver's physical and mental state.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "depends, among other factors, on the speed at which you are travelling.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "06",
+      "text": "When does the speed restriction imposed by this sign end?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Speed limit</strong></p> <p>Indicates the speed, expressed in km/h, that no vehicle must exceed.</p> <p>If the marking is located in a lane delimited by longitudinal markings, the obligation described applies exclusively to vehicles travelling in that lane.</p> <p>The established limit applies until the next 'End of restrictions', 'End of speed limit' or another maximum speed sign of a different value.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.3 (3-6.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.3 (3-6.3) CP:85209447"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When you encounter an end of restrictions sign.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "After passing the next junction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When you leave the through road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.3"
+    },
+    {
+      "id": "07",
+      "text": "Among the dangerous moments of mobile phone use are...",
+      "type": "single",
+      "explanation": "<div><div><p>Using a mobile phone while driving <strong>is comparable to driving with a blood alcohol level of 1 g/l</strong>, and it makes <strong>the risk of an accident four to nine times higher</strong> than when not using it. This increased risk is mainly due to the following reasons...</p> <ul> <li><strong>The driver's attention decreases</strong>. Searching for or operating the phone and the conversation itself require too much attention.</li> </ul> <ul> <li><strong>More violations are committed</strong>, especially from the 2-minute mark of conversation, during which up to 50% of signals may go unnoticed. Additionally, reaction time increases and safety distance is also likely to decrease.</li> </ul> <ul> <li><strong>Speed control.</strong>&nbsp;It is difficult to maintain an appropriate speed and abrupt, unexpected changes for other drivers often occur, although with a tendency to go more slowly.</li> </ul> <ul> <li><strong>Trajectory deviations.</strong>&nbsp;Deviations from the vehicle's trajectory are frequent and may result in leaving the lane or even the road.</li> </ul> <p><strong><em>The most frequent accident caused by mobile phone use is running off the road.</em></strong></p> <ul> <li><strong>Manoeuvrability problems.</strong>&nbsp;Holding the phone with the hands or shoulder prevents proper use of the steering wheel, indicators or gear change. While typing, circumstances may arise that cause an accident.</li> </ul> <ul> <li><strong>Disorientation.</strong>&nbsp;We may lose track of time or become disoriented, which may lead to making erroneous and dangerous decisions.</li> </ul> <p><em><strong>Most dangerous moments:</strong></em></p> <ul> <li><em><strong>When receiving the call.</strong></em></li> </ul> <ul> <li><em><strong>When dialling or sending messages.</strong></em></li> </ul> <ul> <li><em><strong>While talking.</strong></em></li> </ul> <ul> <li><em><strong>When hanging up and putting down the phone.</strong></em></li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:85209476"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "not using the mobile phone.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "hanging up and putting the phone away.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "receiving a call and stopping in a safe place to talk.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "08",
+      "text": "Windscreen wipers must be kept in good condition for safe driving. To do this you should...",
+      "type": "single",
+      "explanation": "<div><div><p>These are elements that <strong>cannot be considered</strong> active or passive <strong>safety</strong> elements but <strong>help the driver</strong> maintain attention or facilitate their response.</p> <p>Examples...</p> <ul> <li>Passenger compartment <strong>climate control</strong>.</li> </ul> <ul> <li><strong>Comfort</strong> and <strong>ergonomics</strong>. In cold or rainy weather, <strong>the fairing</strong> (aerodynamic structure) on a motorcycle <strong>provides more comfortable driving</strong>.</li> </ul> <ul> <li>Elements that <strong>provide visibility</strong>... <ul> <li><strong>Rear-view mirrors and glazed surfaces</strong>.</li> <li><strong>Windscreen wipers and rear window wipers.</strong>&nbsp;These are the devices used to facilitate vision through the windscreen and rear window in cases of rain, fog, snow, mud, etc. They work by sweeping rubber strips across the glass. The rubber strips, called blades, harden and crack over time and must be replaced to ensure proper cleaning (without leaving uncleaned areas or producing noise during sweeping). The windscreen wiper has several operating speeds; it is advisable to use the slowest possible speed to avoid visual distraction and premature wear. Furthermore, these devices must not be operated when the glass is dry, as the blade would drag accumulated dust and scratch it.</li> <li><strong>Windscreen washers and rear window washers</strong>.&nbsp;These devices spray jets of liquid onto the glass to improve cleaning and prevent scratching from accumulated dust. The liquid used must be a mixture of distilled water with a cleaning agent and an antifreeze additive for winter. Regular water must not be used, as limescale can block the nozzles through which the water flows and it can also freeze. Maintenance consists of checking the fluid level in the reservoir, usually located in the engine compartment, and keeping the nozzles through which the liquid exits clean and properly oriented (the jet of liquid must reach the highest part of the arc defined by the blades).</li> <li><strong>Anti-ice and anti-mist devices</strong> (ventilation/air conditioning and heated rear window).</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.3 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.3 (7-3.3.3) CP:100041163"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "check that the reservoir containing the windscreen washer fluid is always at the maximum level.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "inspect the wiper blades to ensure maximum efficiency.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "apply the liquid recommended by the manufacturer to the windscreen to facilitate the movement of the blades.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "09",
+      "text": "Are brakes an active safety device?",
+      "type": "single",
+      "explanation": "<div><div><p>Those devices intended to prevent the possibility of an accident occurring.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1 (7-3.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1 (7-3.3) CP:85209359"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, they are a passive safety element.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it is a mechanical system of the vehicle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3"
+    },
+    {
+      "id": "10",
+      "text": "The visual field of children is limited due to...",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>main causes</strong> of child knockdowns are <strong>recklessness, lack of knowledge of regulations and their perceptual and cognitive limitations</strong>, among which the following stand out:<br>&nbsp;</p> <ul> <li><strong>Their visual field is limited.</strong> Due to their <strong>short stature</strong>, children have a <strong>smaller visual field than adults</strong>.</li> </ul> <ul> <li><strong>Hearing problems.</strong> Children under seven years old are not fully capable of locating the direction of an approaching vehicle by sound alone.</li> </ul> <ul> <li><strong>Poor attention control.</strong> Children under ten years old do not usually pay sufficient attention to be safe, so they can easily become distracted.</li> </ul> <ul> <li><strong>They often confuse 'seeing' with 'being seen'.</strong> When they see a car, they may automatically think that the driver has also seen them.</li> </ul> <ul> <li><strong>They are unaware of traffic regulations.</strong> They usually do not know all the <strong>signs and appropriate behaviours for road use</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Most knockdowns of children occur at the end of the school day.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.2 (7-1.4) CP:85209338"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "their short stature.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "their lack of attention.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "their limited development of eyesight, mainly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "11",
+      "text": "Incorrect tyre inflation pressure...",
+      "type": "single",
+      "explanation": "<div><div><p>When the tyre <strong>inflation pressure</strong> is <strong>lower</strong> than necessary:</p> <ul> <li>The <strong>sidewalls deform more</strong> and <strong>overheat</strong> excessively.</li> </ul> <ul> <li>They <strong>wear more</strong> and faster at the <strong>edges</strong> of the tread (shoulders).</li> </ul> <ul> <li>The <strong>risk of a blowout increases</strong>.</li> </ul> <ul> <li><strong>Grip decreases</strong>, which is especially dangerous on slippery surfaces. Additionally, the risk of aquaplaning increases.</li> </ul> <ul> <li>The vehicle <strong>loses stability</strong> and <strong>fuel consumption increases</strong> (the under-inflated tyre offers more rolling resistance).</li> </ul> <p>If the tyre inflation <strong>pressure</strong> is <strong>higher</strong> than necessary:</p> <ul> <li>The <strong>contact area</strong> with the surface decreases, reducing grip.</li> </ul> <ul> <li>They <strong>wear more</strong> and faster at the <strong>centre</strong> of the tread.</li> </ul> <ul> <li>They <strong>do not absorb</strong> road <strong>irregularities</strong> well, causing the vehicle to <strong>vibrate more</strong> and the <strong>suspension</strong> components to <strong>deteriorate</strong>.</li> </ul> <p>If the <strong>pressure</strong> between wheels on the same axle is <strong>unbalanced (more dangerous)</strong>:</p> <ul> <li><strong>Each wheel</strong> will have a different <strong>grip and friction</strong> than intended.</li> </ul> <ul> <li>The vehicle will tend to pull <strong>towards the side of the more deflated tyre</strong>.</li> </ul> <ul> <li><strong>Braking</strong> will be more <strong>uneven</strong> (<strong>the indicated deviation is accentuated</strong>).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:8520724"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "can increase fuel consumption.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "reduces the risk of a tyre blowout.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "causes the tyre to wear evenly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "12",
+      "text": "This sign indicates the beginning of...",
+      "type": "single",
+      "explanation": "<div><div><p>S-3<br><strong>ROAD RESERVED FOR MOTOR VEHICLES </strong><br><br>Indicates the beginning of a road reserved for motor vehicle traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:90006688"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a motorway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a dual carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a road reserved for motor vehicle traffic.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "13",
+      "text": "Every driver is obliged to...",
+      "type": "single",
+      "explanation": "<div><div><p>Road users are obliged to behave in a manner that does not <strong>unduly obstruct</strong> traffic, or <strong>cause unnecessary danger, harm or inconvenience</strong> to <strong>people</strong> or <strong>damage to property or the environment</strong>. Furthermore, they are <strong>prohibited</strong> from throwing, depositing or abandoning on or near the road, objects or materials that may:</p> <ul> <li>Cause fire or pollution (cigarette butts, glass, oil, fuel, etc.).</li> </ul> <ul> <li>Endanger the safety of other users (washing the vehicle on the road, throwing peanut shells out the window, etc.).</li> </ul> <ul> <li><strong>Obstruct or make traffic dangerous</strong>, stopping or parking.</li> </ul> <ul> <li>Damage the road or its installations, or produce on it or in its vicinity effects that <strong>modify the appropriate conditions</strong> for driving, stopping or parking.</li> </ul> <p>Unless there is a justified reason, no one shall install, remove, move, hide or modify road signage without permission from the road authority or, where applicable, the authority responsible for regulating, ordering and managing traffic or the authority responsible for the installations.</p> <p>It is prohibited to modify the content of signs or to place plates, signs, markings or other objects that may cause confusion, reduce their visibility or effectiveness, dazzle road users or distract their attention.</p> <p>Users who create any obstacle or hazard on the road must remove it as soon as possible, meanwhile adopting the necessary measures so that it can be noticed by others and does not hinder traffic.</p> <p><strong>Speed bumps</strong> at pedestrian crossings are not considered obstacles on the carriageway, provided the safety of users, especially cyclists, is guaranteed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:8510060"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "behave in a manner that does not unduly obstruct traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "always travel below the maximum speed limit of the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "always travel at the maximum speed of the road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "14",
+      "text": "Overtaking is prohibited; can you make a U-turn?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, where <strong>overtaking is prohibited</strong>, <strong>changing direction</strong> is also <strong>prohibited</strong>.</p> <p>Other prohibited locations:</p> <p>1. When there is <strong>insufficient</strong> <strong>visibility</strong> to perform the manoeuvre safely (bends and crests with reduced visibility, when meteorological or environmental conditions reduce visibility, etc.).</p> <p>2. In <strong>tunnels</strong>, <strong>underpasses</strong> and other <strong>sections</strong> signposted with the tunnel sign (S-5).</p> <p>3. At <strong>level crossings</strong>.</p> <p>4. At <strong>pedestrian crossings</strong>, at <strong>intersections</strong> with <strong>cycle paths</strong> and in the vicinity of both.</p> <p>5. At <strong>intersections and</strong> in their <strong>vicinity</strong>, except:</p> <ul> <li>At <strong>roundabouts and circular traffic squares</strong>.&nbsp;&nbsp;&nbsp;</li> <li><strong>Intersections</strong> where you have <strong>priority</strong> and there is a sign indicating this.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.6-3 (2-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-3 (2-6.2) CP:852117257"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, if no vehicles are approaching from the opposite direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because the sign also prohibits making a U-turn.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because the sign does not prohibit it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-2-6.pdf",
+      "manualSection": "2-6.2"
+    },
+    {
+      "id": "15",
+      "text": "On an urban road with several lanes for each direction, which lane will you use as a general rule?",
+      "type": "single",
+      "explanation": "<div><div><p>Within built-up areas (urban roads and through roads), on carriageways with <strong>two or more lanes in the same direction</strong>, the driver of <strong>a motor vehicle or any special vehicle</strong>&nbsp;shall travel in:<br>&nbsp;</p> <ul> <li><strong>The lane most suited to their destination,</strong> <strong>if</strong> the lanes are <strong>delimited</strong> by longitudinal markings and provided it does not obstruct the movement of other vehicles. In that case, <strong>they must not</strong> <strong>leave</strong> the <strong>lane</strong> they are travelling in <strong>except to</strong> prepare to <strong>change direction, overtake, stop or park</strong>.</li> </ul> <ul> <li><strong>The right lane</strong>, <strong>if</strong> the lanes are <strong>not delimited</strong> by longitudinal markings.</li> </ul> <p>All types of vehicles <strong>must under no circumstances travel on pavements and other pedestrian areas</strong>. However, <strong>exceptions for personal mobility vehicles, bicycles and cycles will be regulated</strong> by regulation.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.3 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.3 (1-2.3) CP:320639"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The one most suited to your destination, whether or not the lanes are delimited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The right lane, always.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The one most suited to your destination, when the lanes are delimited by longitudinal markings.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "16",
+      "text": "When another vehicle travelling behind your car is very close, it is recommended...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>To avoid rear-end accidents</strong>, when driving, we must maintain a front safety distance from the vehicle ahead of <strong>at least 2 seconds in urban areas and 3 seconds on roads</strong>. However, under certain circumstances we must increase this distance by <strong>at least one more second</strong>.</p> <p>Examples:</p> <ul> <li>Driving under <strong>adverse environmental conditions</strong> (at night, rain, etc).</li> </ul> <ul> <li>When the <strong>driver's condition</strong> is not adequate (fatigue, drowsiness, etc).</li> </ul> <ul> <li>When another vehicle <strong>is following too closely</strong>.</li> </ul> <p>To know if you are travelling with a good safety distance, you can follow these steps:</p> <ul> <li>Take a fixed reference point on the road (for example, a building, a sign, a post, a traffic light, etc).</li> </ul> <ul> <li>When the rear wheels of the vehicle ahead pass it, mentally say \"one thousand and one, one thousand and two, one thousand and three\".</li> </ul> <ul> <li>If at the exact moment you finish, your vehicle passes the reference point, you are travelling about three seconds behind the vehicle ahead.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.3.1 (10-1.3)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.3.1 (10-1.3) CP:320219"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to move aside immediately so they can overtake.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to brake sharply to push the car following behind away.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to increase the safety distance in front whenever possible.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.3"
+    },
+    {
+      "id": "17",
+      "text": "Where is it prohibited to deposit goods during loading and unloading operations?",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, <strong>loading or unloading</strong> operations must be carried out <strong>off the road</strong>. Exceptionally, when it is essential to carry them out on the road, the following rules <strong>must be observed</strong>:</p> <ul> <li>If possible, they shall be carried out <strong>on the side of the vehicle</strong> <strong>closest to the edge of the carriageway</strong>.</li> </ul> <ul> <li>The <strong>rules on stopping and parking shall be respected</strong>, and within built-up areas, also <strong>those issued by the municipal authority</strong> regarding times and locations.</li> </ul> <ul> <li>Properly <strong>immobilise</strong> the vehicle.</li> </ul> <ul> <li>It is <strong>prohibited to deposit goods on the carriageway, hard shoulder and pedestrian areas</strong>.</li> </ul> <ul> <li>The necessary means must be used to do it quickly, avoiding danger, noise and unnecessary inconvenience to other users.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.1 (5-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.1 (5-2.1) CP:100057271"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In pedestrian areas, but it is permitted to deposit it on the carriageway and on the hard shoulder.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the carriageway, the hard shoulder and in pedestrian areas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the carriageway, but it is permitted to deposit it on the hard shoulder and in pedestrian areas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.1"
+    },
+    {
+      "id": "18",
+      "text": "If you get a puncture while driving, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>If due to <strong>accident or breakdown, the vehicle or its load obstruct the carriageway</strong>, <strong>the driver</strong>, <strong>after properly signalling the vehicle or the obstacle created,</strong>&nbsp;shall take the necessary measures to have it removed as soon as possible. They must <strong>place it off the carriageway</strong> and position it <strong>in compliance</strong> with <strong>parking regulations</strong> wherever possible.</p> <p>Vehicles that <strong>can continue moving</strong> shall do so <strong>immediately</strong>, ensuring they travel safely. If they require a breakdown service, they must leave the traffic lanes as soon as possible and head towards the first available exit using the right hard shoulder of the road. If this is not possible, they must stop on said hard shoulder or in the location causing the least obstruction to traffic, such as a lay-by, if available.</p> <p><strong>In the event of an accident or breakdown</strong>, as a general rule, if the vehicle is immobilised with no possibility of resuming travel, <strong>the occupants must leave the vehicle</strong> safely, provided there is a safe place outside the traffic platform and, in any case, must exit it on the side opposite to the traffic flow <strong>without walking or remaining</strong> in the lanes and hard shoulders that make up said platform. <strong>If traffic conditions do not allow this, they shall remain in the passenger compartment with their seatbelt fastened.</strong></p> <p><strong>The driver must</strong> wear the high-visibility <strong>reflective vest</strong> <strong>when getting out of the vehicle</strong> and occupying the <strong>carriageway or the hard shoulder of an interurban road.</strong>&nbsp;However, it is recommended to have as many vests as the vehicle has seats, so that, if needed, all occupants can use one.</p> <p>It is prohibited to complete the accident report on the road; it must be done in a safe place off the road.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100010831"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Continue driving until reaching the nearest garage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Quickly immobilise the vehicle off the carriageway or in a safe place.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop the vehicle quickly anywhere and abandon it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "19",
+      "text": "If you witness a traffic accident, are you obliged to notify the Authority or its officers if there are only minor injuries and traffic safety has been restored?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>What information should you provide when calling 112?</strong></p> <ul> <li>Location of the <strong>accident scene</strong> (road, number, kilometre point, locality, etc.).</li> </ul> <ul> <li><strong>Number and condition of the injured, vehicles</strong> involved and all information that can be provided about them.</li> </ul> <ul> <li><strong>Characteristics of the accident</strong> (trapped persons, risk of fall, etc.).</li> </ul> <ul> <li><strong>Your identity</strong>;&nbsp;name, phone, ID number, so they can verify the data and request more information if necessary (do not hang up until they give their confirmation).</li> </ul> <p>Furthermore, you <strong>must</strong> notify the Authority or its officers and <strong>remain or return to the accident scene</strong> until their arrival, unless they authorise you to leave the scene, you need to assist the injured or you yourself need to be attended to:</p> <ul> <li>If <strong>apparently any person has been injured or killed</strong>.</li> </ul> <ul> <li>When it is <strong>necessary to restore traffic safety</strong>.</li> </ul> <ul> <li><strong>When any of the persons</strong> involved in the accident <strong>requests it</strong>.</li> </ul> <p><strong>It will not be necessary</strong> to notify them, nor to remain at the scene, <strong>if only clearly minor injuries have occurred</strong>, traffic safety has been restored <strong>and none of the persons involved in the accident requests it</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-2.2 (8-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.2 (8-2.2) CP:100057919"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if any of the persons involved in the accident requests it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, always.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-2.2"
+    },
+    {
+      "id": "20",
+      "text": "What do rear-view mirrors allow you to do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Observation</strong> through <strong>mirrors</strong> provides us with <strong>information</strong> about what is happening <strong>behind and to the sides of the vehicle</strong>. This information is <strong>ESSENTIAL for</strong> travelling and being able to perform different manoeuvres with the <strong>necessary safety</strong>. Therefore, they must be checked <strong>frequently but briefly</strong>, so that what is happening at the front of the vehicle is not lost from view.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:85209349"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Observe only what is behind the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Observe at all times what surrounds the vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Avoid blind spots.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "21",
+      "text": "How should you drive for efficient driving?",
+      "type": "single",
+      "explanation": "<div><div><p>Both <strong>fuel consumption</strong> and <strong>polluting emissions increase with speed</strong> (as speed increases, rolling resistance and air resistance increase). Therefore, it is recommended to travel at a moderate speed appropriate to the circumstances.</p> <p>Furthermore, to achieve efficient driving, <strong>speed must be kept as constant as possible, avoiding unnecessary accelerations and brakings</strong> (a <strong>constant average speed</strong> must be maintained for as long as possible).</p> <p>This is achieved through <strong>vision, anticipation and spacing techniques</strong> of preventive driving.</p> <p><strong><em>If you keep your distance from the vehicle in front, you will be able to maintain a more constant speed.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.4 (10-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.4 (10-2.4) CP:893123"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "By travelling with the shortest possible gear ratio.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "By constantly changing speed to avoid straining the engine.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At a constant speed, avoiding sudden braking and acceleration.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.4"
+    },
+    {
+      "id": "22",
+      "text": "Can you lose points from your balance if you ride a motorcycle without properly fastening the protective helmet?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Serious</strong> or <strong>very serious</strong> offences:</p> <ul> <li><strong>Driving a vehicle with a licence or permit that does not authorise you to do so</strong>.</li> </ul> <ul> <li><strong>Failing to comply</strong> with legal <strong>provisions on right of way</strong>, and the obligation to stop at <strong>stop signs, give way signs and red traffic lights</strong>.</li> </ul> <ul> <li><strong>Failing to comply</strong> with legal <strong>provisions on overtaking while endangering or obstructing those travelling in the opposite direction</strong> and overtaking in locations or circumstances of reduced visibility.</li> </ul> <ul> <li>Performing a <strong>reversing manoeuvre on motorways and dual carriageways</strong>.</li> </ul> <ul> <li><strong>Not respecting the signs or orders of the authority</strong> responsible for regulating, ordering, managing, monitoring and enforcing traffic, or of its officers.</li> </ul> <ul> <li><strong>Not maintaining the safety distance</strong> from the vehicle ahead.</li> </ul> <ul> <li><strong>Driving</strong> a vehicle <strong>while the administrative driving authorisation is suspended</strong> or the use of the vehicle being driven is prohibited.</li> </ul> <ul> <li>Failing to use, or not using properly, the <strong>seatbelt, child restraint systems, helmet and other mandatory protective elements</strong>.</li> </ul> <ul> <li>Driving with a <strong>blood alcohol level above the established limit</strong> (in exhaled air more than 0.25 up to 0.50 mg/l, and professional drivers and licence holders with less than two years seniority more than 0.15 up to 0.30 mg/l).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-3.2 (6-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-3.2 (6-3.2) CP:852117165"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; it is an offence that does not entail the loss of points.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes; it is an offence that results in the loss of 4 points.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes; it is an offence that results in the loss of 6 points.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-3.2"
+    },
+    {
+      "id": "23",
+      "text": "To avoid knocking down pedestrians, special care must be taken...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Pay extra attention and reduce speed</strong>, if appropriate: <ul> <li>When approaching a <strong>stationary bus</strong>, especially if it is a school bus, as <strong>pedestrians hidden</strong> behind the bus <strong>may cross</strong>.</li> <li>When approaching <strong>pedestrian crossings</strong>, school zones or <strong>crowds</strong>.</li> <li>When <strong>leaving a garage</strong>, especially on ramps.</li> <li>When a <strong>vehicle stops ahead</strong>. The occupants may open the door and get out without looking.</li> <li>When pedestrians are <strong>talking</strong> on their <strong>mobile phone</strong>. They are sometimes not paying attention and we must <strong>pay more attention to them</strong>.</li> <li>When travelling on <strong>roads near towns and leisure areas</strong>, <strong>especially</strong> in <strong>summer</strong> months.</li> <li>When <strong>weather conditions</strong> are <strong>adverse</strong>, such as <strong>rainy days</strong>. Pedestrians tend to engage in <strong>higher-risk behaviours</strong> on those days.</li> </ul> </li> </ul> <ul> <li><strong>Do not signal for them to cross the carriageway</strong>. Other drivers may not have noticed their presence and the pedestrian, trusting, may be knocked down.</li> </ul> <ul> <li><strong>Take care when reversing</strong>. Many knockdowns occur because the driver did not see the pedestrian.</li> </ul> <ul> <li><strong>Do not park on the pavement</strong> as it forces the pedestrian to invade the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:100010785"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "when travelling on a motorway or dual carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "whenever a manoeuvre is being performed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "when driving in reverse.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "24",
+      "text": "In this area of the carriageway with blue markings...",
+      "type": "single",
+      "explanation": "<div><div><p>When the markings delimiting places where parking is permitted are a different colour (generally blue or green) instead of white, it indicates certain time restrictions, or that during certain periods of the day, the duration of authorised parking is limited.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-2.2 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-2.2 (3-6.5) CP:321682"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "parking is prohibited, but stopping is not.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "parking is permitted, but for a limited time.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "both stopping and parking are prohibited.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "25",
+      "text": "Of the following traffic situations, which one favours the onset of drowsiness while driving?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Time of day</strong>. <ul> <li>The <strong>most likely hours</strong> for drowsiness to appear are <strong>the early hours of the morning</strong> (especially between 3am and 5am) and <strong>the early afternoon</strong> (between 2pm and 4pm).</li> </ul> </li> </ul> <ul> <li><strong>Sleeping fewer hours than usual</strong>. <ul> <li>Sleeping little one night can make us feel very drowsy the next day. Furthermore, if we reduce our rest by one or two hours each night, within a few days we will experience strong drowsiness.</li> </ul> </li> </ul> <ul> <li><strong>Altering usual sleeping hours</strong>. <ul> <li>Avoid driving during hours when you are usually asleep and take extra care if you work rotating shifts.</li> </ul> </li> </ul> <ul> <li><strong>Quality of sleep</strong>. <ul> <li>Drowsiness may be felt if the quality of rest has not been good even when sleeping the necessary hours, for example, if sleep is constantly interrupted or the deepest phases are not reached.</li> </ul> </li> </ul> <ul> <li><strong>Monotonous traffic situations</strong>. <ul> <li>For example, driving at night on a <strong>motorway or dual carriageway</strong> without traffic favours the onset of drowsiness.</li> </ul> </li> </ul> <ul> <li><strong>Sedative and stimulant substances</strong>. <ul> <li><strong>Alcohol and some medications</strong> can encourage drowsiness. It is also important to <strong>avoid heavy meals</strong>, as they can have a sedative effect.</li> <li>Regarding the use of <strong>stimulant substances</strong> to prevent drowsiness, such as coffee, tea or energy drinks, we must bear in mind that <strong>they may be useful in the short term</strong>, but <strong>when their effects wear off</strong>, a <strong>rebound effect</strong> may occur in which drowsiness appears suddenly.</li> </ul> </li> </ul> <ul> <li><strong>Individual differences</strong>. <ul> <li>The quantity and quality of sleep, medication use or monotony at the wheel <strong>do not affect all drivers equally</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Sleep disorders</strong>. <ul> <li>Some very common sleep disorders, such as <strong>insomnia</strong>, can cause strong daytime drowsiness. There are also diseases, such as <strong>narcolepsy</strong>, that legally prevent the obtaining of a driving licence or permit.</li> </ul> </li> </ul> <p><br>&nbsp;</p> <p><strong><em>If there are sleep problems, bear in mind that you are not in perfect conditions to drive.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.2 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.2 (7-2.2) CP:100010834"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Monotonous situations, such as driving on a dual carriageway without traffic for many kilometres.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Driving on roads where frequent changes in the environment occur.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Driving in an urban area when traffic is heavy but flowing smoothly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "26",
+      "text": "What basic rule of efficient driving allows a driver to notice unforeseen events that may arise on the road with sufficient advance warning?",
+      "type": "single",
+      "explanation": "<div><div><p>To have <strong>sufficient time</strong> to avoid risks, and to <strong>reduce the distance</strong> travelled before reacting to possible unforeseen events, it is recommended...</p> <ul> <li><strong>Distrust others and prepare to act.</strong>&nbsp;You can <strong>significantly reduce reaction time</strong> by imagining what the worst that could happen would be and preparing for it (for example, placing your foot on the brake pedal without pressing it).</li> </ul> <ul> <li><strong>Adapt speed to circumstances.</strong>&nbsp;To anticipate risks and stop the vehicle safely, it is necessary to always travel at a speed appropriate to the circumstances.</li> </ul> <ul> <li><strong>Make yourself seen and understood.</strong>&nbsp;Other drivers must also be able to anticipate our behaviour. Therefore, you must <strong>signal</strong> in advance the <strong>manoeuvres</strong> you intend to perform and maintain the signal until complete. You must also make proper use of the <strong>lighting</strong> system, especially when lighting conditions are unfavourable. Furthermore, you <strong>must avoid falling into the blind spots</strong> of other vehicles' mirrors, especially if they are heavy vehicles.</li> </ul> <p><em><strong>A preventive driver is aware that we all make mistakes and anticipates the risk.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.2 (10-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.2 (10-1.2) CP:893862"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Lifting the foot off the accelerator and letting the vehicle coast in neutral.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Maintaining an adequate safety distance from the vehicle ahead.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Skipping gears, for example going from 3rd to 5th without going through 4th.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.2"
+    },
+    {
+      "id": "27",
+      "text": "How many rear-view mirrors must a motorcycle that can reach a speed exceeding 100 kilometres per hour carry?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>mandatory rear-view mirrors</strong> on <strong>cars</strong> (M1) and <strong>lorries</strong> and <strong>vans</strong> with a GVW of up to 2 t are:</p> <ul> <li>A <strong>left exterior</strong> mirror (class III).</li> <li>An <strong>interior</strong> mirror (class I) that allows seeing at least a part of the flat and horizontal road from the horizon to 60 m behind the vehicle and a width of 20 m.</li> <li>If the interior mirror does not allow the specified road view (when towing a trailer, using sunshades, etc), a right exterior mirror is mandatory (in all other cases it is optional).</li> </ul> <p>Motorcycles, with or without sidecar, shall carry rear-view mirrors (class L):</p> <ul> <li>At least <strong>one</strong> on the <strong>left</strong>, if their maximum speed <strong>does not exceed 100 km/h</strong>.</li> <li>One on the <strong>left</strong> and one on the <strong>right</strong>, <strong>if they exceed 100 km/h</strong>.</li> </ul> <p><strong>Two-wheeled mopeds</strong>&nbsp;shall carry at least one rear-view mirror <strong>on the left</strong>.</p> <p><strong>Three-wheeled mopeds, light quadricycles, three-wheeled vehicles and quadricycles</strong>, if <strong>fitted with bodywork</strong> that fully or partially covers the driver, shall be <strong>obliged</strong> to carry the <strong>same</strong> mirrors as if they were a <strong>car</strong>.</p> <p><strong>Three-wheeled vehicles and quadricycles</strong> that are <strong>NOT fitted</strong> with <strong>bodywork</strong> that fully or partially covers the driver <strong>must</strong> carry the <strong>left</strong> and <strong>right</strong> rear-view mirrors.</p> <p><strong>Types of mirrors</strong></p> <ul> <li><strong>Convex</strong> mirrors;&nbsp;offer a wider viewing angle but make the image smaller and further away (false sense of distance).</li> <li><strong>Flat</strong> mirrors;&nbsp;offer a real image.</li> <li><strong>Panoramic</strong> mirrors;&nbsp;offer a wider image but do NOT replace exterior rear-view mirrors.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:100057008"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "One rear-view mirror on the left side only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Two rear-view mirrors, one on each side.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "One rear-view mirror on the right side only.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "28",
+      "text": "A priority vehicle is travelling on an emergency call, are other drivers obliged to give way to it?",
+      "type": "single",
+      "explanation": "<div><div><p>In the event that these vehicles <strong>are travelling on an emergency call and signal it</strong> in the manner described, they will <strong>have priority over other</strong> vehicles and road users. Likewise, maintenance teams for road installations and infrastructure and vehicles attending a roadside assistance service shall also have priority of passage.</p> <p>Furthermore, they may travel above speed limits and <strong>shall be exempt from complying</strong> with other <strong>rules or signs</strong>, under their sole responsibility, except those of the Officers.</p> <p>However, <strong>they shall take care not to violate the right of way at intersections or traffic light signals</strong>, without first ensuring there is no risk of knockdown and that other drivers have stopped or are about to give way.</p> <p>On <strong>motorways and dual carriageways</strong>, when travelling on an urgent call and without compromising safety, <strong>they may exceptionally make a U-turn or reverse, travel in the opposite direction provided they do so on the hard shoulder</strong>, or enter the central reservation or its crossings.</p> <p>They are also permitted to pass through roads under repair provided they can do so safely and without causing damage to the works.</p> <p>Roadside <strong>assistance vehicles on public roads</strong> attending a service <strong>shall have priority of passage</strong> when carrying out an assistance operation and have communicated this to the competent authority for traffic regulation, ordering and management. <strong>When the vehicle is on a mission to access or arrive at the scene, it will use the light signal</strong> (V-2 yellow auto) and, if available, the three-tone acoustic signal (beep-beep-beep). When carrying out assistance tasks, it shall only use the light signal. <strong>They may not carry out any operation intended to repair the vehicle on the road, unless it takes less time</strong> than removing the immobilised vehicle <strong>or</strong> is <strong>essential to be able to remove it.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-4.1 (1-5.4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-4.1 (1-5.4.1) CP:90007729"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if the priority vehicle uses acoustic signals.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, they will even have to stop if necessary.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4.1"
+    },
+    {
+      "id": "29",
+      "text": "In this situation, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Travel at a <strong>moderate speed and</strong> if necessary <strong>stop the vehicle</strong>:</p> <ol> <li>When there are <strong>pedestrians or animals</strong> <strong>on</strong> the part of the <strong>road</strong> being used or their intrusion onto it can be anticipated, mainly if they are children, elderly people, blind or other visibly disabled persons.</li> <li>When <strong>approaching markets</strong>, educational centres, <strong>or</strong> <strong>places</strong> where the <strong>presence of children can be anticipated</strong>.</li> <li>When <strong>approaching a bus that is stopped</strong>, mainly if it is a school transport bus.</li> <li>In <strong>sections with buildings with immediate access to the road</strong>.</li> <li>When <strong>approaching cycles</strong> travelling on the carriageway or the hard shoulder of any road.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-3.1 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3.1 (1-4.3) CP:90006810"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Not reduce speed because the signage gives me priority.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Moderate speed, even stopping if necessary.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop, because the pedestrian has priority.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "30",
+      "text": "Is reducing traffic accidents the responsibility of all social actors involved (vehicle manufacturers, public administrations, drivers)...",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the likelihood of an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, sleepiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Excessive speed together with distractions are responsible for the majority of accidents on all types of roads</strong></em>.</p> <p>But <strong>in addition</strong>, it is also necessary for the driver to do everything within their power to <strong>avoid risk factors that depend on the vehicle or the road and its environment</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with proper preventive inspection and maintenance of the vehicle, <strong>investing in its safety</strong> and following the manufacturer's established plan.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to road factors</strong> can be avoided by adapting driving to road conditions (<strong>adjusting speed and increasing the safety distance</strong>, taking into account meteorological conditions, roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high numbers of deaths and injuries in road accidents, the collaboration of all social actors is necessary. <strong>We can contribute by making accident prevention one of our greatest concerns</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:6809"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, the only ones responsible are the drivers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it is a problem that public administrations must solve alone.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 32",
+  "description": "Covers lane selection on one-way urban roads, rules for carrying passengers on a motorcycle, safety distances by road type, vulnerable road user groups, and right-of-way at unmarked narrowings.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "On this one-way urban road, the driver of the yellow car...",
+      "type": "single",
+      "explanation": "<div><div><p>Within built-up areas (urban roads and through-roads), on carriageways with <strong> two or more lanes in the same direction</strong>, the driver of <strong> a motor vehicle or any special vehicle</strong>&nbsp;shall travel in:<br>&nbsp;</p> <ul> <li><strong>The lane that best suits their destination,</strong> <strong> if</strong> <strong>they are demarcated</strong> by longitudinal markings and&nbsp;provided it does not hinder the movement of other vehicles. In that case, they <strong>must not </strong>leave <strong>the lane</strong> in which they are travelling <strong>except to</strong> prepare to <strong>change direction, overtake, stop or park</strong>.</li> </ul> <ul> <li><strong>The right-hand lane</strong>, <strong> if</strong> the lanes <strong> are not demarcated</strong> by longitudinal markings.</li> </ul> <p>The circulation of all types of vehicles <strong>must in no case take place on pavements and other pedestrian areas</strong>. However, <strong>exceptions will be determined</strong> by regulation <strong>for personal mobility vehicles, bicycles and cycles</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.3 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.3 (1-2.3) CP:90007867"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "must travel in the lane furthest to their right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "may use the lane that best suits their destination.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "once a lane has been chosen, they cannot leave it to overtake.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "02",
+      "text": "On a motorcycle, is it permitted to carry a child between the handlebars and the rider?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>On motorcycles and mopeds</strong>, in addition to the rider and where applicable the sidecar occupant, <strong>a maximum of one passenger may travel provided</strong> the following conditions are met:</p> <ul> <li>That this is <strong>stated in the vehicle's registration permit or licence</strong>.</li> </ul> <ul> <li>That they are <strong>over 12 years old</strong> (prohibited under 12). <strong>Exceptionally, those over 7 years old may travel</strong> on motorcycles or mopeds <strong>driven by their father, mother, guardian or by adults authorised by them</strong>.</li> </ul> <ul> <li>That they <strong>use the seat located behind the rider</strong> (prohibited to place the passenger in an intermediate position between the rider and the handlebars).</li> </ul> <ul> <li>That they ride <strong>astride</strong>, with their <strong>feet resting on the side footpegs</strong>.</li> </ul> <p>On <strong>cycles</strong> which by construction cannot be occupied by more than one person, <strong>when the rider is of legal age they may carry a child up to seven years old in an approved additional seat</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:852114559"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, with the appropriate helmet suited to their size.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only when the rider is the father, mother or guardian.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "03",
+      "text": "When driving in reverse to park, must the driver wear a seatbelt?",
+      "type": "single",
+      "explanation": "<div><div><p>The following are <strong>exempt from using safety belts</strong> or other restraint systems, <strong>on any road</strong>:</p> <ul> <li><strong>Drivers</strong> who are <strong>reversing or parking</strong>.</li> </ul> <ul> <li><strong>People</strong> who hold a <strong>certificate of exemption for serious medical reasons or disabilities</strong> (they must show it to agents who request it).</li> </ul> <p>Furthermore, <strong>they are not obliged to use it</strong> when travelling <strong>within built-up areas</strong>, <strong>except on motorways, dual carriageways or conventional roads that pass through the locality</strong>:</p> <ul> <li><strong>Goods delivery persons</strong>, when <strong>travelling</strong> <strong>short distances</strong> to carry out <strong>loading and unloading operations</strong>.</li> </ul> <ul> <li><strong>Drivers and passengers</strong> of vehicles <strong>in emergency services</strong>.</li> </ul> <ul> <li><strong>Taxi drivers</strong> <strong>when on duty</strong>. Likewise, when travelling in <strong>urban traffic or urban areas</strong> of large cities, <strong>they may carry persons whose height does not reach 135 cm without using</strong> the corresponding <strong>approved restraint device</strong> adapted to their height and weight, <strong>provided they occupy a rear seat</strong>.</li> </ul> <ul> <li><strong>Persons accompanying a student</strong> or trainee <strong>during their training or in aptitude tests and who are in charge of the additional controls</strong> of the vehicle, taking responsibility for traffic safety.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.2 (5-1.1.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.2 (5-1.1.2) CP:100058373"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "They can only remove it if they are a taxi driver or delivery person.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, they must keep it fastened until the vehicle is stationary.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it is not mandatory.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.2"
+    },
+    {
+      "id": "04",
+      "text": "On a two-way road section, if you are not going to overtake, in what case must you maintain a minimum distance of 50 metres from the vehicle in front?",
+      "type": "single",
+      "explanation": "<div><div><p>A <strong> minimum separation of 50 metres</strong> must be maintained by drivers of...</p> <ul> <li>vehicles with <strong> more than 3,500 kg GVW</strong> and,</li> </ul> <ul> <li><strong>vehicles</strong> <strong> and combinations</strong> of vehicles <strong> more than 10 m in length</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7) CP:100056186"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When travelling at the maximum generic speed permitted for the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When driving a vehicle combination more than 10 metres in length.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When driving a lorry with a GVW of 3,000 kilograms.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    },
+    {
+      "id": "05",
+      "text": "What are the main vulnerable groups in traffic?",
+      "type": "single",
+      "explanation": "<div><div><p>There are certain <strong>population groups</strong> that, due to their characteristics, are more prone to being involved in an accident or are more sensitive to its negative consequences and, therefore, are called vulnerable groups.</p> <p>The main ones are <strong>children, young people and the elderly</strong> as drivers and as pedestrians, although we should also consider <strong>cyclists</strong> and drivers of <strong>motorcycles and mopeds</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4 (7-1.4) CP:100056210"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only groups who travel on foot.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only children and the elderly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Children, young people and the elderly.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "06",
+      "text": "On an urban road, on which side must persons travelling on the carriageway or hard shoulder pushing a two-wheeled moped travel?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>On an urban road</strong>, they shall travel on the <strong>right or the left,</strong><strong> </strong> depending on traffic, road or visibility conditions.</li> </ul> <ul> <li><strong>Outside built-up areas and on through-roads</strong>, as a general rule they shall travel <strong>on the left</strong>, though they may travel on the right when it is safer to do so.</li> </ul> <ul> <li>Those who <strong>push or pull</strong><strong> </strong> a cycle or two-wheeled moped, hand carts or similar devices, persons travelling in wheelchairs and <strong>groups of pedestrians</strong><strong> </strong> led by a person or forming a procession must travel on their <strong>right</strong>. They must also obey the <strong>signals</strong><strong> </strong> of drivers that apply to them (agents and traffic lights always).</li> </ul> <p>Except when forming a procession, pedestrians must walk in single file, especially in cases of poor visibility or heavy vehicle traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.1.2 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.1.2 (1-3.1) CP:100058063"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on their right.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on their left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on their right or left indifferently.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "07",
+      "text": "If at an unsignposted narrowing a car and an animal-drawn vehicle arrive simultaneously; which of the two vehicles will have right of way?",
+      "type": "single",
+      "explanation": "<div><div><p>In case of <strong> doubt </strong> about who entered first, right of way will belong to the vehicle with <strong> greater manoeuvring difficulty</strong>, according to the indicated order of priority.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-5.2 (1-5.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-5.2 (1-5.4) CP:85208060"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The one that has to reverse a greater distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The animal-drawn vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The car.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4"
+    },
+    {
+      "id": "08",
+      "text": "This sign indicates the location of...",
+      "type": "single",
+      "explanation": "<div><div><p>S-123<br><strong>REST AREA </strong><br><br>Indicates the location of a rest area.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-3 (3-5.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-3 (3-5.3.3) CP:321580"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a picnic area.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a rest area.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a service area.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.3"
+    },
+    {
+      "id": "09",
+      "text": "A stop seriously hinders traffic when...",
+      "type": "single",
+      "explanation": "<div><div><p>Stops and parking <em><strong>marked in bold/italics</strong></em>, in addition to being prohibited, can be considered dangerous or seriously hindering traffic when they constitute a risk or obstacle in the following cases:</p> <p>1.- <em>When the <strong>distance between the vehicle and the opposite edge of the carriageway or a longitudinal marking that cannot be crossed is less than 3 metres</strong> or, in any case, when other vehicles are not allowed to pass.&nbsp;</em></p> <p>2.- <em>On <strong>central reservations, dividers, islands or other traffic channelling elements</strong>.&nbsp;</em></p> <p><em>3.- <em>Those that <strong>obstruct dropped kerbs for people with physical disabilities</strong>.</em></em></p> <p><em><em>4.- </em></em><em>When it <strong>prevents another properly stopped or parked vehicle from joining the traffic flow</strong>.</em></p> <p>5.-<em>&nbsp;When it <strong>prevents the turn authorised by the corresponding sign</strong></em>.</p> <p>6.- <em>Those that <strong>obstruct the normal use of the exit or access to a building</strong> by people or animals, or by vehicles at a <strong>correctly signposted dropped kerb</strong></em>.</p> <p><em><strong>All other stops or parking that, without being included in the above sections, constitute a danger or seriously obstruct the traffic of pedestrians, vehicles or animals</strong>.</em></p> <p>In cases where the vehicle is stopped or parked in a dangerous place or one that seriously obstructs traffic, agents may proceed to remove it from the road and impound it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100057474"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "it takes place at a signposted and demarcated public transport stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "it obstructs the normal access to a building by people or animals.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "it takes place in a double line.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "10",
+      "text": "On this congested road, vehicles in the right lane are going faster than those in the left lane. Is this considered overtaking?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>It is not</strong> considered overtaking to <strong> travel faster</strong> <strong> than </strong> the <strong> vehicles </strong> in the <strong> adjacent lane</strong>, <strong>when</strong>:</p> <ul> <li><strong> traffic</strong> is so <strong> dense</strong> that vehicles occupy the full width of the carriageway and,</li> <li><strong>one can only </strong>travel at the <strong> speed</strong> of the <strong> vehicle</strong> <strong> ahead</strong> (preceding).<br> &nbsp;</li> </ul> <p>In this situation, no driver shall change lanes to overtake or to carry out any other manoeuvre other than to prepare to turn right or left, leave the carriageway or take a particular direction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-2 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-2 (2-4.1) CP:100057533"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as it is a dual carriageway it is considered overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, since the travelling speed depends on that of the vehicle ahead.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when overtaking heavy vehicles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "11",
+      "text": "According to accident statistics, what is one of the most common offences committed by drivers in traffic accidents with victims?",
+      "type": "single",
+      "explanation": "<div><div></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC</div><p></p></div>",
+      "topics": [
+        "TC CP:891997"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Travelling in the wrong direction or in a prohibited area.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Overtaking in a prohibited place.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Not maintaining the safety distance.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc.pdf",
+      "manualSection": null
+    },
+    {
+      "id": "12",
+      "text": "What lights should you use when driving at night through a through-road?",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have its dipped headlights on, together with the position lights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads located within built-up areas (urban roads, through-roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads located outside built-up areas (interurban) that are sufficiently illuminated.</li> </ul> <p><em><strong>When in doubt, switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, that are sufficiently illuminated.</li> </ul> <ul> <li>When there are meteorological or environmental conditions that significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also advisable to use them when our vehicle does not have daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:100058345"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Position lights and dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Position lights and main beam headlights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Position lights only.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "13",
+      "text": "Is it permitted to drive with an adhesive film that prevents the driver from seeing correctly through the rear window?",
+      "type": "single",
+      "explanation": "<div><div><p>For this <strong>&nbsp;observation</strong> to be <strong> effective</strong>, the <strong> windows must</strong>&nbsp;allow the driver a clear view of the road on which they are travelling, and must therefore be kept clean&nbsp;and <strong> free from films or stickers</strong>&nbsp;, <strong>except</strong> those provided for in the current regulations placed in a manner that does not impede visibility.</p> <p><br><strong>Only adhesive films or sun blinds</strong> are permitted against the sun, <strong>on the rear</strong><strong> windows</strong>&nbsp;<strong>of vehicles that have two exterior rear-view mirrors</strong>. It is <strong>forbidden </strong>to fit <strong>non-approved tinted </strong>or <strong>coloured glass</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:100057950"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the vehicle has a left-hand rear-view mirror.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only when the vehicle has an exterior rear-view mirror on each side.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, in no case.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "14",
+      "text": "The first rains make roads more slippery because...",
+      "type": "single",
+      "explanation": "<div><div><p>When the <strong>first drops</strong> fall, a slurry forms with the dirt making <strong>the road extremely slippery</strong>.</p> <p>To <strong>avoid</strong><strong> </strong>an <strong>accident</strong><strong> </strong>when the road is wet, in addition to having tyres with the correct pressure and tread, you should...</p> <ul> <li>Drive at a <strong>lower</strong> <strong>speed and increase the</strong> <strong>safety distance</strong>.</li> </ul> <ul> <li>Brake with <strong>more anticipation and smoothly</strong>.</li> </ul> <ul> <li>Bear in mind that the <strong>braking</strong><strong> distance</strong><strong> </strong>can increase by up to <strong>twice as much</strong>.</li> </ul> <ul> <li>When riding a <strong>motorcycle:</strong> <ul> <li>Keep it <strong>perpendicular</strong><strong> </strong>to the ground (vertical position).</li> <li><strong>Reduce speed </strong>when entering a slippery area (road markings, etc.), avoiding sudden acceleration or braking.</li> <li>When taking a bend,&nbsp;<strong>do not lean</strong><strong> </strong>too much and <strong>open </strong>the <strong>turning angle</strong>.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:100024875"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the first drops are denser and cause poorer drainage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the initial volume of precipitation concentrates in certain areas, forming large puddles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the water mixes with the dirt, oil and other materials on the asphalt, creating a slippery layer on the road surface.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "15",
+      "text": "Do factors such as fatigue, alcohol consumption or rain affect the accident rate?",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the probability of being involved in an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, sleepiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Speeding together with distractions are responsible for the majority of accidents on all types of roads</strong></em>.</p> <p>But <strong>furthermore</strong>, it is also necessary for the driver to do everything in their power to <strong>avoid risk factors that depend on the vehicle or the road and its surroundings</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with proper preventive maintenance of the vehicle, <strong>investing in its safety</strong> and following the plan established by the manufacturer.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to the road factor</strong> can be avoided by adapting driving to the conditions of the environment (<strong>adjusting speed and increasing the safety distance</strong>, taking into account weather conditions, roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high numbers of fatalities and injuries in road accidents, the collaboration of all social agents is necessary. <strong>We can collaborate by making accident prevention one of our greatest concerns</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:884166"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, since accidents are unpredictable and depend only on chance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, they are risk factors that increase the probability of being involved in an accident.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if driving a vehicle more than ten years old.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "16",
+      "text": "Drivers of vehicles intended for public service, such as taxis or private hire vehicles, what alcohol level must they not exceed when travelling on roads open to general traffic?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>blood alcohol level is the amount of alcohol present in the blood</strong>, measured by the:</p> <ul> <li>Amount of <strong>grams</strong> of alcohol per litre of <strong>blood</strong> <strong> (g/l).</strong></li> </ul> <ul> <li>Amount of <strong>milligrams</strong> of alcohol per litre of <strong>exhaled air</strong> <strong> (mg/l).</strong></li> </ul> <p><br>Below the permitted levels, it is still possible to have an accident due to the effects of alcohol.</p> <p><em><strong>The only truly safe level is 0.0 g/l.</strong></em></p> <p>The <strong>effects of alcohol are greater in drivers with little experience</strong> at the wheel. That is why a lower blood alcohol level applies to novice drivers.</p> <p>The maximum blood alcohol level according to driver type is as follows:</p> <ul> <li><strong>Underage:</strong> 0 mg/l in exhaled air and 0 g/l in blood.<br>&nbsp;</li> <li><strong>Novice </strong><em>(during the 2 years following obtaining the first driving permit or licence)</em><strong> and Professional </strong><em>(transport of goods in lorries and vans with GVW greater than 3.5 t, passengers on buses with more than 9 seats,&nbsp;or public service, school and minor transport, dangerous goods, special transport or emergency service)</em><strong>:</strong> 0.15 mg/l in exhaled air and 0.3 g/l in blood.</li> </ul> <ul> <li><strong>Other drivers, including those of Bicycles and Personal Mobility Vehicles:</strong> 0.25 mg/l in exhaled air and 0.5 g/l in blood.</li> </ul> <p>Only the seniority of the driving licence will be counted when driving a vehicle that the licence authorises them to drive.</p> <p><strong>From July 2022, buses</strong> with more than 9 seats including the driver with <strong>an alcohol ignition interlock interface</strong> must be equipped with them and <strong>their use will be mandatory</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:668341"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "0.15 grams of alcohol per litre of blood.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "0.25 grams of alcohol per litre of blood.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "0.30 grams of alcohol per litre of blood.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "17",
+      "text": "What should a driver do in the event of being dazzled by the lights of a vehicle travelling in the opposite direction?",
+      "type": "single",
+      "explanation": "<div><div><p>In the event of dazzle, you <strong>must reduce speed</strong> as much as necessary, <strong>even to a complete stop</strong>. The reduction in speed must be made <strong>without changing position on the carriageway</strong> (without moving onto the hard shoulder), as there is a risk of leaving the road or encountering users travelling on the hard shoulder.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.5.3 (4-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.5.3 (4-2.5) CP:100057342"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Accelerate, so that the dazzle time is as short as possible.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Switch on main beam headlights to increase visibility.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reduce speed as necessary, even to the point of stopping the vehicle.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.5"
+    },
+    {
+      "id": "18",
+      "text": "In the event of suffering from a chronic illness, it is essential...",
+      "type": "single",
+      "explanation": "<div><div><p>If you suffer from a chronic illness, these tips can help you reduce the risk of being involved in an accident.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3 (7-2.3) CP:90007954"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to modify the treatment when you are going to drive.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to abandon the treatment when you are going to drive.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to always consult a doctor about the effects and risks of the treatment on driving.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "19",
+      "text": "What is the reaction distance?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> reaction distance</strong> is the <strong> distance travelled</strong> by the vehicle <strong>during the reaction time</strong>, that is, the distance covered from when a hazard is seen until the vehicle controls are operated. This distance <strong> depends on the driver's reaction time</strong> <strong> and the speed at which they are travelling</strong>.<br><br><strong><em>When speed increases, the reaction distance increases, as the vehicle will cover a greater distance during the reaction time.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:100021816"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The distance covered from when a hazard is seen until the vehicle controls are operated.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The distance covered from when braking begins until the vehicle stops.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The distance that must be left between two vehicles travelling one behind the other.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "20",
+      "text": "There is heavy fog on this dual carriageway. Can you travel at less than 60 km/h?",
+      "type": "single",
+      "explanation": "<div><div><p>Fog <strong> reduces visibility and</strong> <strong> grip,</strong> so you should:</p> <ul> <li>Exercise extreme <strong>caution</strong>...&nbsp; <ul> <li>when travelling <strong>near rivers or damp areas</strong>, as it tends to appear frequently.</li> <li>when there is <strong>the presence of cyclists</strong> on the road.</li> </ul> </li> </ul> <ul> <li>Switch on the <strong> lights</strong> to see and be seen and pay attention to road markings.</li> </ul> <ul> <li><strong>Remove</strong> the small <strong> droplets</strong> from the windscreen and keep the passenger compartment ventilated to <strong> prevent</strong> the <strong> windows from misting</strong> up.</li> </ul> <ul> <li>Increase the <strong> safety distance</strong> <strong> and adapt speed</strong> to the field of vision and grip.</li> </ul> <ul> <li><strong>Do not overtake</strong> if you do not have good visibility.</li> </ul> <ul> <li><strong>Stop driving</strong> when <strong> visibility</strong> is practically <strong> nil</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.4 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.4 (7-4.4) CP:320975"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because it is a road for fast traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, on a dual carriageway you must never travel below the minimum permitted speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because in fog speed must be moderated.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "21",
+      "text": "On a motorway a driver is travelling in the left lane because they have just overtaken; must they return immediately to the right lane?",
+      "type": "single",
+      "explanation": "<div><div><p>Once <strong> the overtake is completed</strong>, you must <strong> return</strong> to the <strong> right</strong> <strong> lane</strong> as soon as possible and gradually, without forcing other users to change their course or speed (when you can see the overtaken vehicle in your mirrors).</p> <p>To return to the right lane, you must follow the steps mentioned in the previous topic (lateral movements).&nbsp;Remember: you must stop signalling when the lane change is completed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.5 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.5 (2-4.1) CP:100058236"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if they become an obstacle to vehicles following them.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, when no vehicle is following them, even if the right lane is clear.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, if the right lane is clear and traffic conditions allow.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "22",
+      "text": "Alcohol, fatigue and excessive speed, what risk factor are they part of?",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the probability of being involved in an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, sleepiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Speeding together with distractions are responsible for the majority of accidents on all types of roads</strong></em>.</p> <p>But <strong>furthermore</strong>, it is also necessary for the driver to do everything in their power to <strong>avoid risk factors that depend on the vehicle or the road and its surroundings</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with proper preventive maintenance of the vehicle, <strong>investing in its safety</strong> and following the plan established by the manufacturer.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to the road factor</strong> can be avoided by adapting driving to the conditions of the environment (<strong>adjusting speed and increasing the safety distance</strong>, taking into account weather conditions, roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high numbers of fatalities and injuries in road accidents, the collaboration of all social agents is necessary. <strong>We can collaborate by making accident prevention one of our greatest concerns</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:321234"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The road and environment factor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The human factor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The vehicle factor.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "23",
+      "text": "In a nine-seat car, including the driver, can nine minors travel?",
+      "type": "single",
+      "explanation": "<div><div><p>In addition to the obligation the <strong>driver</strong> has to be in a position to control their vehicle at all times, they are also <strong>obliged to maintain the correct position, ensure that the rest of the passengers maintain it and properly position the objects and animals being transported</strong>, so that there is no interference between the driver and any of them.</p> <p><strong>The number of persons</strong> transported <strong>must not exceed the number of seats</strong> (each person occupies one seat regardless of their age).</p> <p>The <strong>maximum authorised mass</strong> of the vehicle (GVW) <strong>must also not be exceeded</strong>, so the weight of the persons transported and their luggage must be taken into account.</p> <p>In a car, both <strong>the number of seats</strong> (or seats), <strong>and the GVW</strong>, are <strong>recorded</strong> both <strong>on the technical inspection card and on the registration document</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1 (5-1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1 (5-1) CP:100057939"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because the authorised number of seats is exceeded.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the children are under 12 years old.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, provided the driver is their father, mother or guardian.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1"
+    },
+    {
+      "id": "24",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>R-3<br><strong>PRIORITY ROAD </strong><br><br>Indicates to drivers of vehicles travelling on a road their priority at intersections over vehicles travelling on or coming from another road.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-2 (3-5.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-2 (3-5.2.1) CP:320366"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Public road with preferential attention classification.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Road on which you must give way to vehicles approaching from the right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Road with right of way at intersections over vehicles travelling on another road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.1"
+    },
+    {
+      "id": "25",
+      "text": "The driver who carries out an overtaking manoeuvre...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>During the execution</strong> of the overtake, the driver must drive their vehicle at a <strong>noticeably higher speed</strong> than that of the vehicle they intend to overtake.</p> <p><br>If <strong>after starting</strong> the overtake a dangerous situation arises, they must <strong>quickly reduce </strong>their speed<strong> and return </strong>to the right lane, using the appropriate signals in each case.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:85209003"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "may exceed the maximum speed set for motorways and dual carriageways by 20 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "must maintain a moderate speed, regardless of the time taken for the overtake.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "must travel at a noticeably higher speed than that of the vehicle they intend to overtake.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "26",
+      "text": "It is estimated that out of every 100 accidents, those due to the human factor are...",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> main factors</strong> involved in an accident are the <strong>human</strong> factor, the <strong>road and its environment</strong> factor and the <strong>vehicle</strong> factor. However, they do not all have the same relevance as a cause of an accident, since <strong>the majority</strong> are due to the <strong>human factor</strong> and the least frequent are those due solely to the vehicle factor:&nbsp;<br>&nbsp;</p> <ul> <li>The <strong>human factor</strong> is <strong>the main factor responsible for</strong> <strong>between 70% and 90% </strong>of accidents occurring. This means that <strong>the majority</strong> of accidents occur <strong>due to inappropriate behaviour</strong> by the driver.</li> </ul> <ul> <li>The <strong>road factor</strong> and its <strong>environment </strong>appear as factors involved in <strong>between 10 and 35% </strong>of accidents.</li> </ul> <ul> <li>The <strong>vehicle factor </strong>is involved in between <strong>4 and 13%</strong> of accidents. It appears to a lesser degree than the other two factors due to the significant technical improvements introduced in its design and construction.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:85208911"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "between 70 and 90.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "between 10 and 35.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "between 4 and 13.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "27",
+      "text": "What category would you classify a battery electric car and a plug-in hybrid with a minimum range of 40 km?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Zero emission vehicles.</strong></p> <p>Identifies the most efficient vehicles. The following will be entitled to this label:</p> <ul> <li><strong>battery electric vehicles (BEV)</strong>.</li> </ul> <ul> <li><strong>extended range electric vehicles (REEV)</strong>.</li> </ul> <ul> <li><strong>plug-in hybrid vehicles (PHEV)</strong> with <strong>a range of 40 km</strong>.</li> </ul> <ul> <li>fuel <strong>cell vehicles</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-3.2 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 10-3.2 (5-4) CP:100010682"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "0 emissions.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "ECO.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Class A.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "28",
+      "text": "On tram rails, what is prohibited?",
+      "type": "single",
+      "explanation": "<div><div><p>On&nbsp;<strong>lanes or parts of the road reserved exclusively for the circulation or service of certain users.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100041224"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parking, although stopping is permitted.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stopping and parking.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "29",
+      "text": "Does the driver of the red vehicle have any obligation?",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers who see another attempting to join the traffic flow <strong>must facilitate the manoeuvre as much as possible</strong>, principally if it is a <strong>public transport</strong> vehicle for <strong>passengers</strong> intending to pull out <strong>from a signposted stop</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-3 (2-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-3 (2-2.2) CP:883791"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes; they must facilitate, as much as possible, the green vehicle pulling out.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, they must stop so that the green vehicle can pull out.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "They have no obligation.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.2"
+    },
+    {
+      "id": "30",
+      "text": "Do pedestrians have the same rights as drivers to use public roads?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> public road</strong> is the space through which drivers, pedestrians and animals travel. For these <strong>journeys&nbsp;</strong>to be carried out with the <strong>utmost safety</strong>, the collaboration of users is necessary, which means they must <strong>apply </strong>the following&nbsp;<strong>principles and values of coexistence and respect:</strong><br> <br> <strong>Do not disturb.</strong></p> <p><strong>Do not surprise.</strong></p> <p><strong>Warn.</strong></p> <p><strong>Understand.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-1 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-1 (1-1) CP:85209048"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only in play areas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    }
+  ]
+}

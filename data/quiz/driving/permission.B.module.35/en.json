@@ -1,0 +1,1057 @@
+{
+  "title": "Driving Licence A - Module 35",
+  "description": "Covers the functions of the handbrake, mandatory daytime running lights for motorcycles, the cardiopulmonary resuscitation procedure, mixed longitudinal road markings, parking on a downhill slope, and the effects of depression on driving.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "What is the handbrake used for?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Pedals</strong></li> </ul> <ol> <li style='list-style-type: none;'> <ol> <li><strong>Clutch.&nbsp;</strong>Allows the engine to be coupled or decoupled from the transmission.</li> <li><strong>Service brake</strong> (foot brake).&nbsp;Acts on the brakes of all four wheels. Used to reduce speed and stop the vehicle.</li> <li><strong>Accelerator.</strong>&nbsp;Increases the engine rotation speed.</li> </ol> </li> </ol> <p style='padding-left: 40px;'>It is not advisable to drive a vehicle wearing flip-flops, as they could fall off and hinder the operation of the pedals or controls.</p> <ul> <li><strong>Steering wheel</strong>. It should be held on the outside, firmly but without gripping too tightly, in a <strong>position</strong> that usually ranges <strong>between ten to two and quarter to three</strong> on the clock.</li> <li><strong>Gear lever</strong>. Allows you to select the most appropriate gear for each situation.</li> <li><strong>Parking brake</strong> (handbrake). Used to keep the vehicle stationary. It generally only brakes the rear wheels, so it is not recommended to use it while the vehicle is in motion.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-2 (7-3.3.1) CP:85208777"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To keep the vehicle stationary when I park.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To brake the vehicle when driving downhill.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To brake the vehicle in town.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "02",
+      "text": "During the day, motorcycles are required to have the dipped headlight switched on...",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have the dipped beam or low beam switched on, together with the sidelights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads within built-up areas (urban roads, through roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads outside built-up areas (interurban roads) that are sufficiently illuminated.</li> </ul> <p><em><strong>When in doubt, switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, that are sufficiently illuminated.</li> </ul> <ul> <li>When weather or environmental conditions significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also advisable to use them when your vehicle does not have daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:118537"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "when travelling on any type of road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only when travelling on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only when weather conditions are adverse.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "03",
+      "text": "With an injured person who has stopped breathing, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>If you find that <strong>an injured person is not breathing</strong>, you must <strong>immediately perform</strong> the technique of <strong>Cardiopulmonary Resuscitation (CPR)</strong>, as they are in cardiorespiratory arrest.</p> <p>The aim of CPR is to supply blood flow and oxygen to the heart and brain, through manoeuvres such as mouth-to-mouth respiration and cardiac massage. These manoeuvres applied in the first few minutes can prevent death and minimise the casualties of the injured person.</p> <p>The steps to follow are:</p> <p><strong>1- Perform chest compressions</strong>. To do this you must:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Place the injured person on a <strong>hard surface, face up</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Kneel at their side at chest height.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Place <strong>the heel of your hand in the centre of the chest and the heel of your other hand on top of the first</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Interlock your fingers</strong> and make sure you <strong>do not apply pressure</strong> on the ribs, abdomen or the end of the sternum.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Keep your <strong>arms straight</strong> (perpendicular to the chest) and <strong>let your body weight fall to press the chest 4–5 cm</strong> (without bending the arms).</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Release the pressure without losing contact with the injured person and repeat the compression until reaching a total of <strong>30 compressions</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>The time used for compression and decompression should be equal.</li> </ul> <p><strong>2- After the 30 compressions, perform 2 mouth-to-mouth breaths</strong>.</p> <p>To do this you must:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Keep the airway open</strong> with the head-tilt chin-lift manoeuvre.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Pinch</strong> the soft part of <strong>the nose</strong> with the index and thumb fingers of the hand placed on the forehead.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Breathe in normally and place your lips around the victim's open mouth, ensuring a good seal.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Exhale air into the injured person's mouth while watching the chest rise</strong> for approximately one second; if not, check that the head-tilt chin-lift manoeuvre has been performed correctly and that the mouth is not obstructed.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Maintain the head-tilt chin-lift manoeuvre, remove your mouth and observe the chest fall as the air escapes.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>If the first breath was effective, perform a 2nd breath in the same way.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>If no air enters, repeat the 30 compressions and attempt the breaths again.</li> </ul> <p><strong>3- Then place your hands again in the centre of the chest and continue performing compressions and ventilations at a ratio of 30/2.</strong></p> <p><strong>If</strong> for any reason <strong>breaths cannot be given</strong>, <strong>perform</strong> only <strong>chest compressions</strong> <strong>at a continuous rate</strong> <strong>of 100 per minute</strong> (slightly less than 2 per second).</p> <p>If there is more than one rescuer, they should alternate every 1–2 minutes to prevent fatigue, trying to minimise the changeover time as much as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.2.3 (8-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.2.3 (8-3.2) CP:320685"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Give them a massage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Perform artificial respiration.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Place them in the recovery position.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.2"
+    },
+    {
+      "id": "04",
+      "text": "If on a road there is a continuous longitudinal line alongside a broken one...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Continuous longitudinal lines alongside broken lines</strong></p> <p>When the marking consists of a continuous longitudinal line alongside a broken one, drivers must take into account only the line on the side on which they are travelling.</p> <p>When the marking separates opposing directions of traffic, a vehicle that has begun an overtaking manoeuvre on a section with this type of marking from the lane adjacent to the broken line may cross the continuous line and return to its lane after completing the overtake or abandoning it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:100021861"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "no vehicle travelling on the road may cross either of the two lines.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the lane that has the broken line closest to it is reversible.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "we must only take into account the line closest to the lane we are travelling in.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "05",
+      "text": "Is it permitted to reverse in order to park?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Reversing</strong>, <strong>as a complementary manoeuvre</strong> for stopping, parking or joining the flow of traffic:</p> <ul> <li><strong>must not</strong> exceed <strong>15 metres</strong>,</li> </ul> <ul> <li><strong>nor enter an intersection</strong>.</li> </ul> <p>On <strong>motorways and dual carriageways</strong> it is <strong>prohibited</strong> to <strong>reverse</strong>, as on these roads stopping and parking are not permitted.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.7-2 (2-7)</div><p></p></div>",
+      "topics": [
+        "TC 2.7-2 (2-7) CP:321030"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, the minimum necessary distance, even if it exceeds 15 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, a maximum of 15 metres.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-2-7.pdf",
+      "manualSection": "2-7"
+    },
+    {
+      "id": "06",
+      "text": "In this hatched area, may drivers travel or stop on it?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Hatched area</strong></p> <p>An area marked with parallel oblique stripes enclosed within a continuous line means that no driver shall enter it with their vehicle or animal, except those required to travel on the hard shoulder.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.4 (3-6.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.4 (3-6.4) CP:100057101"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, they may neither travel nor stop on it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "They may stop, but travelling is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, all drivers may both stop and travel on it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.4"
+    },
+    {
+      "id": "07",
+      "text": "When parking a vehicle with a manual gearbox on a downhill slope, what precautions should you take?",
+      "type": "single",
+      "explanation": "<div><div><p>Once the vehicle has been brought to a standstill in the appropriate place and manner, if you wish to leave the driving seat, you must secure the vehicle and switch on the appropriate lights.</p> <p><strong>Measures to take to secure the vehicle...</strong></p> <ul> <li><strong>Stop the engine</strong> and disconnect the ignition system.</li> </ul> <ul> <li>Apply the <strong>parking brake</strong>.</li> </ul> <ul> <li>If you move away from the vehicle, <strong>prevent its use without authorisation</strong>.</li> </ul> <p>Furthermore, if the vehicle has been stopped on a slope you must:</p> <p><strong>Select the appropriate gear...</strong></p> <ul> <li>1st gear on uphill slopes.</li> </ul> <ul> <li>Reverse gear on downhill slopes.</li> </ul> <ul> <li>Park (P) position regardless of the type of slope, in vehicles with an automatic gearbox.</li> </ul> <p><strong>In addition</strong>, when it is a <strong>combination of vehicles</strong>, a <strong>vehicle over 3.5 t</strong> GVW, or a <strong>bus</strong>, the driver must leave it <strong>properly chocked</strong>:</p> <ul> <li><strong>resting one of the steering wheels against the kerb</strong>, turning them towards the centre of the carriageway on uphill slopes and outwards on downhill slopes, or,</li> </ul> <ul> <li><strong>placing suitable wheel chocks</strong>, without using stones or other items not intended for that purpose. The chocks must be removed before moving off.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.4 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.4 (2-8.2) CP:893877"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop the engine, apply the parking brake and leave 1st gear selected.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop the engine, apply the parking brake and leave reverse gear selected.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop the engine, apply the parking brake and leave a gear selected.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "08",
+      "text": "When suffering from depression, before getting behind the wheel it is advisable to...",
+      "type": "single",
+      "explanation": "<div><div><p>Depression is a <strong> </strong> very common illness in our society, which can be <strong> very dangerous for driving</strong> safely, potentially causing effects such as:</p> <ul> <li><strong>Increased distractions</strong>. <ul> <li>The driver focuses all their attention on their thoughts and neglects the traffic environment.</li> </ul> </li> </ul> <ul> <li><strong>Loss of information from the environment</strong>. <ul> <li>The search for important information is less active, so it may take longer to detect<strong> </strong> important events.</li> </ul> </li> </ul> <ul> <li><strong>Greater insecurity</strong>. <ul> <li>Decision-making is more uncertain, so the driver may <strong> make mistakes or behave unexpectedly</strong> to others.</li> </ul> </li> </ul> <ul> <li><strong>Greater sensitivity to drowsiness and fatigue</strong>. <ul> <li>It is advisable <strong> not to drive at night</strong>, in monotonous environments or for many hours.</li> </ul> </li> </ul> <ul> <li><strong>Increased irritability and anxiety</strong>. <ul> <li>Events may disturb the driver and trigger impulsive or disproportionate reactions towards others.</li> </ul> </li> </ul> <p><strong><em>When suffering from depression, you must consult a specialist before getting behind the wheel.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:85209273"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "consult a specialist.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "drink an alcoholic beverage to calm down.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "take tranquillisers for a few days.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "09",
+      "text": "When making a lateral movement, the direction indicator lights must be used...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Before</strong> carrying out <strong> any manoeuvre</strong>, the <strong> driver</strong> must <strong> indicate their intention </strong> clearly <strong> </strong> and with sufficient <strong> advance notice</strong>, to make it easy for other road users to understand and give them time to adjust their behaviour.<br><br>To fulfil this obligation, the driver <strong> shall use:</strong></p> <ul> <li>The <strong>direction indicators (indicators)</strong> of the vehicle, which&nbsp;shall remain on for the entire duration of the manoeuvre and be turned off as soon as it is completed.</li> </ul> <ul> <li>Failing that, the <strong> arm. </strong>For the signals to be valid they must be made correctly and be visible to all road users (in vehicles with a closed body the left arm will generally be used).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:85209379"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "only to signal the manoeuvre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only if the driver considers it necessary.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "sufficiently in advance of starting the manoeuvre, and throughout its execution.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "10",
+      "text": "In the event of an accident, is there a relationship between the seatbelt and the airbag of a vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>The airbag inflates at approximately 300 km/h, so the following <strong>precautions</strong> must be taken:</p> <ul> <li><strong>Do not sit</strong> too <strong>close to the steering wheel</strong> (a distance of approximately 25 cm should be left).</li> </ul> <ul> <li>Fasten the seatbelt. <strong>The airbag is a complement</strong> to the seatbelt, not a substitute for it.</li> </ul> <ul> <li><strong>Disconnect the passenger airbag if a rear-facing child seat is fitted</strong>.</li> </ul> <ul> <li><strong>Do not place objects near the airbag or rest feet</strong> on the dashboard.</li> </ul> <p><em><strong>Airbags and headrests may lose effectiveness if the seatbelt is not worn.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:6191"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, the airbag and the seatbelt are two incompatible safety systems.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, the protection of the airbag replaces that of the seatbelt.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, wearing the seatbelt complements the airbag.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "11",
+      "text": "On motorcycles, the rider's posture must be...",
+      "type": "single",
+      "explanation": "<div><div><p>To be able to handle the vehicle safely and comfortably, an appropriate posture must be maintained in the driving position. Only then will you be able to properly access the vehicle controls and operate them with the precision required, to react correctly to situations that arise. To do this you must:</p> <ul> <li><strong>Adjust the seat</strong> so you can <strong>fully depress</strong><strong> </strong> the<strong> pedals without shifting </strong> the<strong> body</strong> forward, with the <strong> legs slightly bent</strong>.</li> </ul> <ul> <li><strong>Adjust the backrest</strong> <strong> and</strong> the position of the <strong> steering wheel</strong> <strong> so</strong> that you can <strong> reach</strong> the top of it <strong> with both hands without taking your back</strong><strong> </strong> off the backrest. When holding it in the normal position, the <strong> arms</strong> should be <strong> slightly bent</strong>.</li> </ul> <ul> <li><strong>Adjust</strong> the height of the <strong> seat</strong> <strong> and</strong> the <strong> steering wheel</strong> so you can <strong> see the road over it</strong>.</li> </ul> <p>After adjusting the seat, backrest and headrest, the driver must adjust the rear-view mirrors and put on the seatbelt correctly.</p> <p>The posture of a motorcycle rider must be relaxed and not forced, without hunching the body more than necessary.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-1 (7-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-1 (7-3.1) CP:85209480"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "slightly forced, to avoid becoming too relaxed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "relaxed and not forced, without hunching the body more than necessary.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "as aerodynamic as possible, hunching the body as much as possible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.1"
+    },
+    {
+      "id": "12",
+      "text": "May motorcycle riders use audio helmets or earphones connected to a mobile phone while riding?",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers are <strong>prohibited from driving using any type of audio helmet or earphone connected to sound receiving or reproducing devices or other devices that reduce continuous attention to driving</strong>, except during practical driving tests on open roads for the purpose of obtaining a driving licence.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:100058096"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because they do not need to use their hands.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only when travelling within a built-up area.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "13",
+      "text": "On a section with buildings directly adjacent to the road, what precautions should be taken?",
+      "type": "single",
+      "explanation": "<div><div><p>You shall travel at a <strong> moderate speed and</strong>, if necessary, <strong>stop the vehicle</strong>:</p> <ol> <li>When there are <strong> pedestrians or animals</strong> <strong> on</strong> the part of the <strong> road</strong> being used or their entering it can be anticipated, particularly if they are children, elderly people, blind persons or other persons who are clearly impeded.</li> <li>When <strong> approaching markets</strong>, schools, <strong> or</strong> <strong>places </strong> where the <strong> presence of children is foreseeable</strong>.</li> <li>When <strong> approaching a bus at a stop</strong>, particularly if it is a school transport bus.</li> <li>On <strong> sections with buildings directly adjacent to the road</strong>.</li> <li>When <strong> approaching cyclists</strong> travelling on the carriageway or hard shoulder of any road.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-3.1 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3.1 (1-4.3) CP:320030"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "None, if no vehicles are coming in the opposite direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Reduce speed and, if necessary, stop the vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Maintain speed and be attentive to compliance with vertical signs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "14",
+      "text": "On a conventional road with one lane per direction, is overtaking permitted if a group of cyclists is travelling on the hard shoulder of the opposite direction?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles must, to avoid accidents...</p> <ul> <li>When <strong>overtaking</strong>... <ul> <li><strong>not begin</strong> or continue an <strong>overtake if cyclists are coming</strong> travelling in the <strong>opposite direction</strong>.</li> <li>at all times leave a <strong>lateral safety gap of at least one and a half metres</strong>.</li> </ul> </li> </ul> <ul> <li>Take extra <strong>care if it is raining</strong>, <strong>there is wind or poor visibility</strong>, as cyclists have a <strong>higher chance of falling </strong>or swerving suddenly.</li> </ul> <ul> <li><strong>Avoid acoustic signals </strong>near them; if necessary do so at a sufficient distance <strong>so as not to startle them</strong>.</li> </ul> <ul> <li><strong>Take extra care in </strong>residential areas, leisure zones and other <strong>places frequented by cyclists</strong>, especially in summer and on public holidays, or when there are parked vehicles or obstacles they may need to avoid.</li> </ul> <ul> <li><strong>Avoid distractions</strong>, as they are directly related to accidents involving cyclists.</li> </ul> <p>The <strong>most serious injuries </strong>in <strong>cyclists</strong>, when they are victims of a <strong>collision</strong>, are located in the <strong>head</strong>. Wearing a helmet considerably reduces the likelihood of suffering this type of injury, on any type of road.</p> <p>Never overtake a cyclist without leaving a good lateral gap, as they may move sideways involuntarily, especially when pedalling uphill, and when overtaking them they may receive a gust of air that easily destabilises them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.4 (7-1.4) CP:6648"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the group of cyclists is travelling on the hard shoulder.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, even if a lateral distance of less than 1.5 metres is left with the cyclists.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, if overtaking would hinder the group of cyclists.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "15",
+      "text": "Is it permitted to park a vehicle in front of a properly signed garage entrance?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>In time-limited parking zones: <ul> <li>without displaying the authorising permit (ticket)&nbsp;or,</li> <li>when the vehicle remains parked beyond the maximum permitted time. <ul> <li>In both&nbsp;cases officers may immobilise or remove the parked vehicle.</li> </ul> </li> </ul> </li> <li>In front of properly signed garage entrances.</li> <li>Double parking (<em><strong>without a driver</strong></em>). <ul> <li>Double parking is only permitted when stopping if there is no space nearby and traffic is not obstructed.</li> </ul> </li> <li>In zones signed for loading and unloading (<em><strong>during hours of use</strong></em>).</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:90007777"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if the hazard lights are left on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "16",
+      "text": "What behaviour should you avoid as a driver to reduce the risk of knocking down pedestrians?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Pay extra attention and reduce speed</strong>, if appropriate: <ul> <li>When approaching a <strong>stationary bus</strong>, especially a school bus, as <strong>pedestrians hidden</strong> by the bus itself may be crossing.</li> <li>When approaching <strong>pedestrian crossings</strong>, school zones or <strong>crowds.</strong></li> <li>When <strong>leaving a garage</strong>, especially on ramps.</li> <li>When a <strong>vehicle stops ahead</strong>. The occupants may open the door and get out without looking.</li> <li>When pedestrians are <strong>talking </strong>on their <strong>mobile phone</strong>. They are sometimes not paying attention and we must <strong>pay them more attention</strong>.</li> <li>When travelling on <strong>roads near towns and leisure areas</strong>, <strong>especially during </strong>the <strong>summer</strong> months.</li> <li>When <strong>weather conditions </strong>are <strong>adverse</strong>, such as on <strong>rainy</strong> days. Pedestrians tend to engage in <strong>riskier behaviour </strong>on those days.</li> </ul> </li> </ul> <ul> <li><strong>Do not signal for them to cross the carriageway</strong>. Other drivers may not have noticed their presence and the pedestrian, feeling confident, may be knocked down.</li> </ul> <ul> <li><strong>Be careful when reversing</strong>. Many collisions with pedestrians occur because the driver has not seen the pedestrian.</li> </ul> <ul> <li><strong>Do not park on the pavement </strong>as it forces pedestrians to enter the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:852114132"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Wearing sunglasses to avoid glare at dawn and dusk.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parking on the pavement.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reducing speed when overtaking a bus from which passengers are alighting.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "17",
+      "text": "Within a built-up area, may the dipped and main beam headlights be used alternately at very short intervals?",
+      "type": "single",
+      "explanation": "<div><div><p>It is permitted to <strong>use </strong>the <strong>dipped beam</strong>, <strong>main beam or both</strong> alternately, at very short intervals and in a manner that <strong>avoids</strong> <strong>dazzling</strong> other road users, in the same cases in which acoustic warnings may be used and in order to replace them, as flashes do not cause pollution.</p> <p>It is <strong>prohibited to flash</strong> for purposes other than those mentioned (<strong>warning </strong>other drivers of the <strong>presence </strong>of <strong>officers </strong>to avoid their checks, greeting, etc).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2.1 (2-1) CP:852114312"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, to avoid a possible accident.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Within a built-up area in no case; outside a built-up area it is permitted.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "18",
+      "text": "What is the suspension system for?",
+      "type": "single",
+      "explanation": "<div><div><p>The suspension system has the <strong> function</strong> of:</p> <ul> <li><strong>Keeping</strong> the <strong> wheels</strong> in contact with the <strong> road surface</strong> to maintain grip, reducing the possibility of skidding or locking the wheels, thus helping to prevent accidents.</li> </ul> <ul> <li><strong>Preventing</strong> the <strong> irregularities</strong> of the road from being <strong> transmitted to the vehicle</strong>, increasing <strong> comfort</strong> <strong> and</strong> <strong> convenience</strong>.<br>&nbsp;</li> </ul> <p>Depending on the hardness of the suspension fitted to the vehicle, we can find:</p> <ul> <li><strong>Soft suspensions;</strong>&nbsp;the vehicle is less stable, leans too much in bends, acceleration and braking, with a greater chance of losing grip. Bumps are felt less (more comfortable).</li> </ul> <ul> <li><strong>Hard suspensions;</strong>&nbsp;the vehicle is more stable and does not lean as much. Bumps are felt much more (less comfortable).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.3 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.3 (7-3.3.1) CP:90006673"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To absorb vibrations and maintain vehicle stability.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To move the wheels.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To prevent skidding.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "19",
+      "text": "To assist an injured person in a road accident, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Before assisting an injured person you must assess their condition. If there is more than one, you must assess the condition of all of them before beginning to assist any one of them.</p> <p>The first thing to assess in an injured person are their vital functions: <strong>consciousness, breathing and circulation</strong>, as if any of these fails their life is in danger.</p> <p>This assessment must be orderly and brief, less than 15 seconds.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.1 (8-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.1 (8-3.1) CP:85208815"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Call for help and check their breathing.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Call for help when necessary and sit the injured person up.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Call for help and give the injured person a drink to revive them.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.1"
+    },
+    {
+      "id": "20",
+      "text": "What are the damages to vehicles and their cargo, to the road and its surroundings, and to the environment caused as a result of a road traffic accident called?",
+      "type": "single",
+      "explanation": "<div><div><p>Road traffic accidents also represent an <strong> enormous economic impact which</strong>, directly or indirectly, <strong> is ultimately borne by all</strong> citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:90006807"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Material damages.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Administrative costs.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Human costs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "21",
+      "text": "This sign indicates the distance...",
+      "type": "single",
+      "explanation": "<div><div><p>S-840 <br><strong> ADVANCE WARNING OF MANDATORY STOP </strong><strong><br></strong> <br>Placed below the \"Give way\" sign, it indicates the distance to the \"Mandatory stop\" or \"Stop\" sign at the next junction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-5 (3-5.3.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-5 (3-5.3.5) CP:100057268"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to the place where you have to give way at the next junction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to the next junction regulated by a give way sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to the mandatory stop sign at the next junction.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.5"
+    },
+    {
+      "id": "22",
+      "text": "On this one-way carriageway with three lanes, is the vehicle correctly positioned to make a left turn?",
+      "type": "single",
+      "explanation": "<div><div><p>To <strong> turn</strong><strong> </strong> <strong> left</strong> on <strong> ONE-WAY </strong> roads, keep as close as possible to the <strong> LEFT EDGE</strong> of the carriageway.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:85209045"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, if no other vehicles are travelling.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because it must be positioned in the left-hand lane.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because there are no arrows on the road surface.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "23",
+      "text": "Can the seat position affect the effectiveness of the seatbelt?",
+      "type": "single",
+      "explanation": "<div><div><p>For the seatbelt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchorages and buckles</strong>) and correctly <strong>fitted</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone</strong> <strong>and through</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>lap strap</strong> must rest <strong>over the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>; otherwise, it may cause serious internal injuries.</li> </ul> <ul> <li>When fastened, it should be pulled upward so that it is <strong>snug against the body</strong>, without slack (neither too tight nor too loose), as in the event of an accident the body would travel a greater distance and could impact the steering wheel or windscreen. The <strong>use of clips</strong> to reduce pressure is <strong>prohibited</strong>. In addition, <strong>avoid</strong> driving with <strong>very bulky clothing</strong>, as this reduces the effectiveness of the seatbelt.</li> </ul> <p>The <strong>submarine effect</strong> is one of the greatest risks caused by improper use of the seatbelt or seat. This effect <strong>occurs when</strong> the seatbelt is unable to adequately restrain the <strong>driver</strong> during the accident and their body <strong>slides under the lap strap</strong>.</p> <p>To avoid it:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc,&nbsp;can encourage it.</li> </ul> <ul> <li>Adjust the seat and seatbelt;&nbsp;<strong>do not recline the seat excessively</strong> nor drive in a reclined position.</li> </ul> <p>Furthermore, <strong>during pregnancy</strong> the seatbelt <strong>is also effective</strong>. However, <strong>there are systems</strong> that allow the seatbelt to rest <strong>below the abdomen</strong>, increasing the safety of both the mother and the foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:85209339"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, it is not advisable to recline the seat too far back.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, as long as the seatbelt is fully snug.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "24",
+      "text": "Are you permitted to ride a moped on a road whose entrance displays this sign?",
+      "type": "single",
+      "explanation": "<div><div><p>R-104<br><strong>ENTRY PROHIBITED TO MOTORCYCLES </strong><br><br>Prohibition of access to motorcycles and three-wheeled vehicles classified as motorcycles.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-3 (3-5.2.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-3 (3-5.2.2) CP:852116076"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it prohibits access to cycles and mopeds.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it prohibits access to all two-wheeled motor vehicles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.2"
+    },
+    {
+      "id": "25",
+      "text": "This road is more than 6 m wide. Is it correct to travel over the lines separating the lanes?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Broken longitudinal line</strong></p> <p>A broken longitudinal line is intended to delineate lanes in order to guide traffic, and means that no driver may travel with their vehicle or animal on it, except when, due to the width of the lanes, it is necessary and road safety permits. These markings may be crossed to carry out certain permitted manoeuvres, such as turns or lane changes, always respecting the priority of the vehicle travelling in the lane to be entered.</p> <p><br>Certain broken longitudinal lines may also have the following functions:</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:85209527"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because there are two lanes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because I must travel within my lane.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, when no vehicles are coming in the opposite direction.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "26",
+      "text": "Travelling on a dual carriageway, a vehicle used for the transport of dangerous goods breaks down; is a car permitted to tow it?",
+      "type": "single",
+      "explanation": "<div><div><p>Any&nbsp;<strong>breakdown assistance operation on public roads</strong>&nbsp;shall be carried out by a breakdown assistance vehicle on public roads and its operator, in order to assist and rescue a vehicle immobilised on the road.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100057295"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, as long as it does not tow it more than 10 kilometres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only to the nearest place where it will not obstruct traffic.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "27",
+      "text": "Reversible lanes are demarcated by longitudinal markings...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Double broken longitudinal lines</strong></p> <p>This is a special case of broken longitudinal lines. They demarcate reversible lanes on both sides, in which the direction of travel is regulated in one direction or the other by lane traffic signals or other means.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:90007268"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "double broken on both sides.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "single broken on both sides.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "broken with a noticeably shorter gap.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "28",
+      "text": "Is the cyclist in the photograph riding correctly?",
+      "type": "single",
+      "explanation": "<div><div><p>When <strong> there is no road or part</strong><strong> </strong> of it <strong> specially designated</strong> for them, they must travel <strong> on the right-hand hard shoulder</strong>, if it is passable and wide enough, and if not, using the minimum necessary part of the carriageway, the drivers of:</p> <ul> <li><strong>Cycles </strong> and <strong> mopeds</strong>.</li> <li>Vehicles of <strong> animal traction</strong>.</li> <li><strong>Special vehicles </strong> with a GVW <strong> up to 3,500 kg</strong>.</li> <li>Vehicles for persons of <strong> reduced mobility</strong>.</li> <li>Vehicles <strong> following cyclists</strong>.<br>&nbsp;</li> </ul> <p>However, on long descents with bends, when safety reasons permit, cyclists may leave the hard shoulder and travel on the right-hand part of the carriageway as much as they need.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:321473"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as they only need to ride close to the right edge of the carriageway when being overtaken by a vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, as they are riding close to the right edge of the carriageway.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, they should be riding on the hard shoulder, even if it is not passable.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "29",
+      "text": "At a narrowing without priority signs, a car towing a trailer and a bus meet, and it is not known which entered first; which vehicle has right of way?",
+      "type": "single",
+      "explanation": "<div><div><p>In case of <strong> doubt </strong>about who entered first, the vehicle with the <strong> greatest difficulty manoeuvring</strong> shall have <strong> right of way</strong>, in accordance with the indicated order of priority.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-5.2 (1-5.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-5.2 (1-5.4) CP:85209301"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The bus.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The car towing the trailer.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The one that has to reverse the greater distance.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4"
+    },
+    {
+      "id": "30",
+      "text": "When should the bulbs of a car be replaced?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Lights are used to see, be seen and to signal</strong>. Therefore, it is very important to <strong>use them correctly and check</strong> their alignment, operation and condition frequently. If our <strong>beam is set too low it will take longer to detect an obstacle</strong>, and <strong>if it is set too high we will dazzle</strong> other road users. Regarding condition, as soon as light intensity decreases, we will replace the car's bulbs.</p> <p>The advances incorporated in vehicles' lighting systems are:</p> <ul> <li><strong>Xenon and bi-xenon bulbs.</strong>&nbsp;They emit a powerful bluish light, more similar to natural light, which allows you to see further, better illuminate the edge of the carriageway, reduce eye fatigue and the likelihood of dazzling others.</li> </ul> <ul> <li><strong>Light Emitting Diodes (LED).</strong>&nbsp;The light they emit is much clearer than xenon bulbs, and illuminates up to three times the distance.</li> </ul> <ul> <li><strong>Daytime running lights</strong><strong> </strong>.&nbsp;The brightness and contrast of the lights increases the vehicle's visibility in all circumstances. It has been calculated that having daytime running lights could save more than <strong> 200 lives per year</strong><strong> </strong> in Spain.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.5 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.5 (7-3.3.1) CP:884480"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only when they break.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "As soon as their light intensity decreases.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Always before the vehicle's technical inspection.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    }
+  ]
+}

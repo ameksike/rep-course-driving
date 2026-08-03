@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 19",
+  "description": "Covers the documents required on a motorcycle, the environmental classification of vehicles (ECO labels), signalling of rear-protruding cargo, efficient acceleration techniques, and preventive maintenance schedules.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "What vehicle-related documents must a motorcycle rider carry?",
+      "type": "single",
+      "explanation": "<div><div><p>For a vehicle to travel correctly on public roads, it is necessary to carry the <strong>originals or properly verified photocopies</strong> of the following documents:</p> <ul> <li><strong>Registration document</strong> (circulation licence for mopeds and motorised cycles).</li> </ul> <ul> <li><strong>Technical inspection card</strong> or a paper copy of the electronic roadworthiness test certificate with up-to-date inspections (technical characteristics certificate for mopeds), and the last technical inspection report if the vehicle has already undergone the test.</li> </ul> <p>PMVs must have a circulation certificate and be registered in the National Vehicle Register.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2 (6-2)</div><p></p></div>",
+      "topics": [
+        "TC 6-2 (6-2) CP:100007984"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The technical inspection card and the registration document.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The technical inspection card only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The registration document only.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2"
+    },
+    {
+      "id": "02",
+      "text": "According to their emission level and fuel type, the 0 emissions category includes...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>0 emissions vehicles.</strong></p> <p>Identifies the most efficient vehicles. The following will be entitled to this label:</p> <ul> <li><strong>Battery electric vehicles (BEV)</strong>.</li> </ul> <ul> <li><strong>Range-extended electric vehicles (REEV)</strong>.</li> </ul> <ul> <li><strong>Plug-in hybrid vehicles (PHEV)</strong> with <strong>40 km range</strong>.</li> </ul> <ul> <li><strong>Fuel cell</strong> vehicles.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-3.2 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 10-3.2 (5-4) CP:113713"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "battery electric vehicles.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "vehicles with an internal combustion engine.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "vehicles powered by liquefied petroleum gas (LPG).",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "03",
+      "text": "You are transporting a load in your car that protrudes from the rear. Must you mark it if travelling during the day?",
+      "type": "single",
+      "explanation": "<div><div><p>During the <strong>day</strong> and in clear weather:</p> <ul> <li>At the <strong>front,</strong> <strong>it is not</strong> necessary.</li> </ul> <ul> <li>At the <strong>rear,</strong>&nbsp;<strong>1</strong> or <strong>2 panels</strong>&nbsp;(V-20) must be placed. <ul> <li><strong>2 panels</strong> shall be placed at the ends of the load <strong>when it protrudes</strong> longitudinally <strong>across the full width of the rear</strong> of the vehicle. Their <strong>stripes shall form</strong> an inverted <strong>V geometry</strong>.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.5.1 (5-2.5.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.5.1 (5-2.5.1) CP:8510055"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It will only be marked at night or in adverse weather conditions.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, with a panel placed at the rear end of the load.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; in cars it is not mandatory to mark the load during the day.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.5.1"
+    },
+    {
+      "id": "04",
+      "text": "For an efficient driving style, how should you accelerate immediately after changing gear?",
+      "type": "single",
+      "explanation": "<div><div><p>Proper use of the vehicle's gears is one of the key aspects of saving fuel and reducing polluting gas emissions.</p> <p>To drive efficiently, use the <strong>highest possible gear</strong> (4th or 5th) <strong>even in the city</strong><strong>,</strong> and keep the <strong>engine</strong> running at <strong>low revs</strong>.</p> <p><strong>To achieve this you must...</strong></p> <ul> <li><strong>Use 1st as little as possible.</strong>&nbsp;Normally you should change to 2nd after 2 seconds or 6 metres.</li> </ul> <ul> <li><strong>Change</strong><strong> </strong>gear<strong> </strong>as <strong>soon</strong> as possible, then accelerate gently and progressively.</li> </ul> <ul> <li>Avoid <strong>unnecessary gear changes.</strong> It is recommended to <strong>skip</strong><strong> </strong>to <strong>higher gears</strong> <strong>without going through all of them</strong><strong>,</strong> as each change wastes fuel (it is not necessary to go up one gear at a time).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.2 (10-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.2 (10-2.2) CP:90006802"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Smoothly and progressively, without fully pressing the accelerator pedal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Pressing and releasing the accelerator pedal so the gear engages properly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Pressing the accelerator pedal fully to achieve rapid acceleration.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.2"
+    },
+    {
+      "id": "05",
+      "text": "To carry out preventive maintenance of the vehicle properly, the most advisable course of action is:",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the likelihood of having an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, drowsiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Speeding, along with distractions, is responsible for the majority of accidents on all types of roads.</strong></em></p> <p>But <strong>additionally</strong>, the driver must also do everything within their power to <strong>avoid risk factors that depend on the vehicle or on the road and its environment</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with proper inspection and preventive maintenance of the vehicle, <strong>investing in its safety</strong> and following the manufacturer's established plan.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to the road factor</strong> can be avoided by adapting driving to the conditions of the environment (<strong>adjusting speed and increasing the safety distance</strong>, taking into account weather conditions and roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high number of deaths and injuries in road accidents, the collaboration of all social agents is necessary. <strong>We can contribute by making accident prevention one of our main concerns.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90008659"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Following the manufacturer's instructions and passing the technical inspections.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only replacing broken parts and leaving worn ones until they break.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Taking the vehicle to the garage once a year, regardless of the kilometres driven.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "06",
+      "text": "On what type of roads do the most accidents with fatalities occur?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>More accidents occur on straight roads with good visibility</strong> than on bends.</p> <p>Straight roads are places where it is easier to become distracted.</p> <p>The <strong>majority of fatalities</strong> occur <strong>on interurban roads</strong> as <strong>speeds are higher</strong> than on urban roads.</p> <p><strong>Motorways and dual carriageways</strong> are generally <strong>safer</strong> than conventional roads because the directions of travel are separated, the alignment is less winding, there are no crossroads, etc.</p> <p>On <strong>urban roads</strong>, the <strong>most frequent type of accident is a side-on collision</strong>, and in the case of vans, a side and side-on collision.<br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-3 (7-1.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-3 (7-1.3) CP:320571"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On interurban roads.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On motorways within built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On through roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.3"
+    },
+    {
+      "id": "07",
+      "text": "This sign placed above a toll booth lane indicates that on it...",
+      "type": "single",
+      "explanation": "<div><div><p>S-32<br><strong>ELECTRONIC TOLL </strong><br><br>Indicates that a vehicle travelling on the lane or lanes so signposted may, in addition to other methods, pay the toll using the dynamic or electronic toll system, provided it is equipped with the technical means enabling its use.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:90007682"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "payment of the toll by the dynamic or electronic toll system is mandatory.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the toll can only be paid by card.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "payment can be made using the dynamic or electronic toll system.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "08",
+      "text": "Does the alcohol absorption time vary depending on the drink consumed?",
+      "type": "single",
+      "explanation": "<div><div><p>The main <strong>factors influencing the</strong> <strong>blood alcohol level</strong> are:</p> <ul> <li><strong>The driver's weight</strong>. <ul> <li><strong>Thin people may obtain a higher blood alcohol level</strong> having consumed the same amount as a heavier person.</li> </ul> </li> </ul> <ul> <li><strong>Sex</strong>. <ul> <li>In general, alcohol <strong>affects women more</strong>, so they are likely to obtain a higher blood alcohol level than men of the same weight who have drunk the same amount.</li> </ul> </li> </ul> <ul> <li><strong>Age</strong>. <ul> <li><strong>People under 18</strong> and those <strong>over 65 are more sensitive</strong> to the effects of alcohol.</li> </ul> </li> </ul> <ul> <li><strong>Personal circumstances</strong>. <ul> <li>Fatigue, drowsiness, anxiety, stress or other illnesses can influence blood alcohol levels and their effects on the body.</li> </ul> </li> </ul> <ul> <li><strong>The amount of alcohol consumed</strong> (the most important factor).</li> </ul> <ul> <li><strong>The time elapsed since consumption</strong>. <ul> <li>It can be <strong>detected</strong> in the blood <strong>within 5 minutes</strong>, although <strong>its peak level is reached between 30-90 minutes</strong> afterwards. It then begins to disappear very slowly until it is completely eliminated several hours later.</li> </ul> </li> </ul> <p><em><strong>As an average, we can say that the amount of alcohol in the blood begins to decrease one hour after stopping drinking.</strong></em></p> <ul> <li><strong>The speed at which one drinks</strong>. <ul> <li>If we leave a considerable amount of time between drinks, the body will have eliminated some of the alcohol before receiving the next dose.</li> </ul> </li> </ul> <ul> <li><strong>The time of day</strong>. <ul> <li>Alcohol <strong>is eliminated more slowly</strong> <strong>during</strong> the hours of <strong>sleep</strong>.</li> </ul> </li> </ul> <ul> <li><strong>The type of drink</strong>. <ul> <li>The alcohol in <strong>fermented drinks</strong> (beer, wine, etc.) <strong>is absorbed more slowly</strong> than that in distilled drinks (gin, rum, whisky, etc.). <strong>Carbonated or hot drinks</strong> also <strong>make</strong> blood alcohol levels <strong>rise more quickly</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Having an empty or full stomach</strong>. <ul> <li>Alcohol consumed with food enters the blood more slowly than when the stomach and intestines are empty.</li> </ul> </li> </ul> <p><strong><em>Alcoholic drinks do not affect all people equally.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100010789"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, absorption occurs at a fixed rate regardless of the drink consumed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, alcohol from fermented drinks is absorbed more quickly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, alcohol from distilled drinks is absorbed more quickly.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "09",
+      "text": "If you are travelling on an acceleration lane, must you give way to vehicles on the road you intend to join?",
+      "type": "single",
+      "explanation": "<div><div><p>When joining a road using an <strong>acceleration lane</strong>, the driver must:<br>&nbsp;</p> <ol> <li><strong>Make sure</strong> at the start of the lane that they can do so safely.</li> <li><strong>Give way</strong> to those travelling on the road they intend to join, coming to a <strong>stop</strong> if necessary <strong>at the start of the lane</strong>.</li> <li><strong>Accelerate</strong> to reach the appropriate speed at the end of the lane to join the road safely.</li> </ol> <p><em>It is important to make the decision at the start of the lane, as the further you advance, the less space there will be to accelerate and match the speed of the other vehicles.</em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:321387"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, if I am joining from the right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because I have priority.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "10",
+      "text": "The red light is on at the traffic signal and a green arrow is showing. Can you continue straight ahead?",
+      "type": "single",
+      "explanation": "<div><div><p>A <strong>non-flashing red light prohibits entry</strong>. While it is on, it <strong>requires you to stop without crossing the traffic light nor</strong>, if it exists, <strong>the nearest stop line before it</strong>.</p> <p><strong>If the traffic light is</strong> within or <strong>on the opposite side of an intersection</strong>, vehicles <strong>must not enter it nor</strong>, if it exists, <strong>cross the stop line located before it</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-2.1 (3-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-2.1 (3-4.2) CP:320657"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but I must pass in the left lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.2"
+    },
+    {
+      "id": "11",
+      "text": "If a driver shows clear symptoms of being under the influence of alcohol but the test result is negative, what will the traffic officers do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>If the result</strong> of the breathalyser test <strong>exceeds the maximum permitted level</strong> <strong>or</strong>, even <strong>without reaching these limits</strong>, the driver <strong>shows clear symptoms</strong> of being under the influence of alcohol, <strong>the officer will subject the individual to a second test</strong> using a procedure similar to the first <strong>and will inform them</strong> that they have the right to:</p> <ul> <li>Verify that a <strong>minimum of 10 minutes elapses</strong> between the first and second test.</li> </ul> <ul> <li>Make any statements or observations they consider appropriate.</li> </ul> <ul> <li>Have the results verified by blood, urine or other analysis.</li> </ul> <p>If, despite showing clear symptoms of intoxication, the test is negative, the officers may record the symptomatic data and communicate them to the court.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-8 (7-2.8)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-8 (7-2.8) CP:8520733"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "They are obliged to let them continue on their way.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "They will carry out a second test for further assurance.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "They will immobilise the vehicle and impose a penalty.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "12",
+      "text": "A good practice to prevent accidents is...",
+      "type": "single",
+      "explanation": "<div><div><p>To have <strong>sufficient time</strong><strong> </strong>to avoid risks, and to <strong>reduce the distance</strong><strong> </strong>travelled before reacting to possible unexpected events, it is recommended to...</p> <ul> <li><strong>Be wary of others and be prepared to act.</strong>&nbsp;The <strong>reaction time</strong> can be <strong>significantly reduced</strong> by imagining what the worst that could happen would be and preparing for it (for example, placing your foot on the brake pedal without pressing it).</li> </ul> <ul> <li><strong>Adapt speed to circumstances.</strong><strong>&nbsp;</strong>To anticipate risks and stop the vehicle safely, it is always necessary to travel at a speed appropriate to the circumstances.</li> </ul> <ul> <li><strong>Make yourself seen and understood.</strong><strong>&nbsp;</strong>Other drivers must also be able to anticipate our behaviour. Therefore, you must <strong>signal</strong><strong> </strong>the <strong>manoeuvres</strong><strong> </strong>you intend to perform in advance and maintain the signal until the manoeuvre is complete. You must also make proper use of the <strong>lighting</strong> system, especially when lighting conditions are unfavourable. In addition, you <strong>must</strong> <strong>avoid</strong> <strong>falling into the blind spots</strong><strong> </strong>of other vehicles' mirrors, especially if they are heavy vehicles.</li> </ul> <p><em><strong>A defensive driver is aware that we all make mistakes and anticipates risk.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.2 (10-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.2 (10-1.2) CP:90007258"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "making sure other drivers can anticipate manoeuvres by making yourself clearly seen and understood.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "always driving very slowly to anticipate all risk situations.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "signalling in advance only those manoeuvres that could be dangerous.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.2"
+    },
+    {
+      "id": "13",
+      "text": "At this intersection, which car will go first?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, in cases where <strong>NO SIGNS EXIST</strong> to regulate right of way, the driver<strong> </strong>is <strong>obliged to GIVE WAY</strong> to <strong>vehicles</strong> approaching <strong>from the RIGHT</strong>, regardless of the type of vehicle.<br><br>To fulfil this obligation without causing unnecessary inconvenience or danger, the driver must identify intersections as early as possible, especially those from which vehicles may be approaching from the right.<br><br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-2.2 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.2 (1-5.1) CP:100058441"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The blue one.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The red one.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The yellow one.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "14",
+      "text": "It is prohibited to make a U-turn...",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, where <strong>overtaking is prohibited</strong>, changing <strong>direction</strong> is also <strong>prohibited</strong>.</p> <p>Other prohibited locations:</p> <p>1. When there is <strong>insufficient visibility</strong> to perform the manoeuvre safely (bends and crests with limited visibility, when weather or environmental conditions reduce visibility, etc.).</p> <p>2. In <strong>tunnels</strong>, <strong>underpasses</strong> and other <strong>sections</strong> signposted with the tunnel sign (S-5).</p> <p>3. At <strong>level crossings</strong>.</p> <p>4. At <strong>pedestrian crossings</strong>, at <strong>intersections</strong> with <strong>cycle paths</strong> and in the vicinity of both.</p> <p>5. At <strong>intersections and</strong> in their <strong>vicinity</strong>, except:</p> <ul> <li>At <strong>roundabouts and gyratories</strong>.&nbsp;&nbsp;&nbsp;</li> <li><strong>Intersections</strong> where you <strong>have priority</strong> and there is a sign indicating this.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.6-3 (2-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-3 (2-6.2) CP:100057418"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "where you have to cross a longitudinal line.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on road sections affected by the \"tunnel\" sign.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on road sections where overtaking is not prohibited.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-2-6.pdf",
+      "manualSection": "2-6.2"
+    },
+    {
+      "id": "15",
+      "text": "How long should resuscitation of an accident victim last?",
+      "type": "single",
+      "explanation": "<div><div><p>If you find that <strong>an injured person is not breathing</strong>, you must <strong>immediately perform</strong> the technique of <strong>Cardiopulmonary Resuscitation (CPR)</strong>, as they are in cardiorespiratory arrest.</p> <p>The objective of CPR is to provide blood flow and oxygen to the heart and brain, through manoeuvres such as mouth-to-mouth breathing and cardiac massage. These manoeuvres applied in the first few minutes can prevent death and minimise lasting effects on the injured person.</p> <p>The steps to follow are:</p> <p><strong>1- Perform chest compressions</strong>. To do this:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Place the injured person on a <strong>hard surface, face up</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Kneel beside them at chest level.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Place <strong>the heel of one hand in the centre of the chest and the heel of your other hand on top of the first</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Interlock your fingers</strong> and make sure you <strong>do not apply pressure</strong> to the ribs, abdomen or end of the sternum.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Keep your <strong>arms straight</strong> (perpendicular to the chest) and <strong>let the weight of your body press the chest down 4-5 cm</strong> (without bending your arms).</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Release pressure without losing contact with the injured person and repeat the compression until a total of <strong>30 compressions</strong> have been performed.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>The time spent compressing and decompressing should be equal.</li> </ul> <p><strong>2- After the 30 compressions, give 2 rescue breaths mouth-to-mouth</strong>.</p> <p>To do this:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Keep the airway open</strong> with the head-tilt chin-lift manoeuvre.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Pinch</strong> the soft part of <strong>the nose</strong> with the index finger and thumb of the hand placed on the forehead.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Inhale normally and seal your lips around the open mouth of the victim.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Breathe air into the injured person's mouth while watching for the chest to rise</strong>, for approximately one second; if this does not happen, check that the head-tilt chin-lift manoeuvre has been performed correctly and that the mouth is not obstructed.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Maintain the head-tilt chin-lift, remove your mouth and watch the chest fall as the air leaves.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>If the first breath was effective, give a 2nd breath in the same way.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>If no air enters, repeat the 30 compressions and try the rescue breaths again.</li> </ul> <p><strong>3- Then place your hands back in the centre of the chest and continue performing compressions and breaths at a ratio of 30/2.</strong></p> <p><strong>If</strong> for any reason <strong>rescue breaths cannot be given</strong>, <strong>perform</strong> only <strong>chest compressions</strong> at a continuous <strong>rate of 100 per minute</strong> (slightly less than 2 per second).</p> <p>If there is more than one rescuer, they should take turns every 1-2 minutes to prevent fatigue, trying to take as little time as possible in the changeover.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.2.3 (8-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.2.3 (8-3.2) CP:90008260"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A maximum of 5 minutes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "If after 2 minutes they have not recovered, it is better to stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Until they recover or medical help arrives.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.2"
+    },
+    {
+      "id": "16",
+      "text": "On a two-way road, there are no signs or road markings prohibiting a U-turn. When is making a U-turn permitted?",
+      "type": "single",
+      "explanation": "<div><div><p>1st <strong>Check</strong> that it can be done without hindering or endangering other road users, refraining from performing the manoeuvre if these conditions are not met.</p> <p><br>2nd <strong>Signal</strong> the intention to slow down and lateral movements, using the indicator lights or arm.</p> <p><br>3rd <strong>Perform</strong> the manoeuvre bearing in mind that:</p> <ul> <li>A <strong>suitable location</strong> must be chosen to make the U-turn in such a way that the road is blocked for the shortest possible time, ensuring that other road users will not be endangered or obstructed.</li> </ul> <ul> <li><strong>When</strong> your presence <strong>on the carriageway prevents vehicles behind you from continuing</strong>, <strong>you must move off to the right side</strong>, if possible, until traffic conditions allow you to do so. <ul> <li>If you cannot move onto the hard shoulder, find another location where you will not impede traffic.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.6-2 (2-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-2 (2-6.1) CP:321647"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Whenever you want, because it is always permitted.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When it does not endanger other road users.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Never.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-2-6.pdf",
+      "manualSection": "2-6.1"
+    },
+    {
+      "id": "17",
+      "text": "If travelling at a speed above 40 km/h, you may not use full beam headlights...",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles equipped with them must use them when travelling at <strong>more than 40 km/h</strong>:</p> <ul> <li><strong>Between</strong><strong> </strong>sunset<strong>&nbsp;and </strong>sunrise,<strong> </strong>on roads <strong>outside built-up areas</strong>&nbsp;(interurban),&nbsp;<strong>insufficiently</strong><strong> illuminated</strong>.</li> </ul> <ul> <li>At <strong>any time</strong> of day,<strong> </strong>through <strong>tunnels, underpasses and</strong><strong> </strong><strong>road sections</strong><strong> </strong>affected by the <strong>\"tunnel\" sign, that are insufficiently illuminated.</strong></li> </ul> <p><br>&nbsp;</p> <p><strong>However, they shall use</strong><strong> </strong>dipped<strong> </strong>or<strong> low beam headlights:</strong></p> <ul> <li><strong>Vehicles</strong><strong> that do not have </strong><strong>full beam headlights</strong>.</li> </ul> <ul> <li><strong>When</strong> travelling with full beam headlights and <strong>there is the possibility of dazzling&nbsp;</strong>other road users.</li> </ul> <p><strong>When</strong> travelling at a <strong>speed not exceeding 40 km/h</strong>, either <strong>dipped headlights</strong> or <strong>full beam headlights</strong> may be used (either of the two).</p> <p>It is <strong>prohibited to use full beam headlights</strong> when the vehicle is <strong>stopped or parked</strong>, or when travelling on roads <strong>within built-up areas</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.2.1 (4-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.2.1 (4-2.2.1) CP:100057178"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on insufficiently lit motorways.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "in insufficiently lit underpasses.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "when there is a possibility of dazzling other road users.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.2.1"
+    },
+    {
+      "id": "18",
+      "text": "The driver of the white vehicle wants to return quickly to the right lane because they see a hazard. What should the driver of the green vehicle do?",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, the driver of the overtaken vehicle <strong>must not modify their speed</strong>.</p> <p>However, they will be <strong>obliged to reduce it</strong>, when once overtaking has begun a <strong>situation</strong> arises that could <strong>endanger</strong> any road user, <strong>unless</strong> the <strong>driver</strong> of the vehicle <strong>doing the overtaking reduces their speed</strong> and thereby increases the risk of an accident, although they will still be obliged to make it easier for them to return to their lane.</p> <p>It is <strong>prohibited to increase speed</strong> or perform manoeuvres that prevent or obstruct the overtaking.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-4.2 (2-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.2 (2-4.2) CP:100021843"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Increase speed so that the white driver abandons the manoeuvre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Nothing, as they have no obligation.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reduce speed to facilitate the return to the lane.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.2"
+    },
+    {
+      "id": "19",
+      "text": "On urban roads, drivers must be very careful, as most pedestrian knockdowns involving elderly people are due to...",
+      "type": "single",
+      "explanation": "<div><div><p>The most common <strong>violations</strong> and risky behaviours of <strong>pedestrians</strong> are:</p> <ul> <li>Entering or <strong>crossing</strong> the road in an unlawful manner.</li> </ul> <ul> <li><strong>Not positioning themselves correctly</strong> on carriageways or hard shoulders.</li> </ul> <ul> <li><strong>Not using</strong> <strong>pedestrian crossings</strong> or not obeying <strong>traffic lights.</strong></li> </ul> <ul> <li><strong>Getting out of the vehicle without checking whether another vehicle is coming.</strong></li> </ul> <p>The most common <strong>violations</strong> by <strong>drivers</strong> that most frequently endanger pedestrians are:</p> <ul> <li>Failing to comply with <strong>traffic light</strong> indications showing amber or red.</li> </ul> <ul> <li><strong>Not respecting pedestrians'</strong> <strong>right of way</strong>.</li> </ul> <ul> <li><strong>Parking</strong> on the <strong>pavement</strong> or at <strong>pedestrian crossings</strong>.</li> </ul> <ul> <li><strong>Not reducing speed</strong> at pedestrian crossings.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:85209253"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "not following traffic rules when walking on pavements.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "not using pedestrian crossings to cross the road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "not obeying traffic officers' signals.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "20",
+      "text": "You are travelling at 70 km/h. Which lane must you use?",
+      "type": "single",
+      "explanation": "<div><div><p>S-53 c <br><strong> TRANSITION FROM TWO TO THREE TRAFFIC LANES, WITH THE MAXIMUM SPEED SPECIFIED IN EACH </strong><strong><br></strong> <br>Indicates, on a section with two lanes in one direction of travel,&nbsp;that it will become three lanes in the same direction&nbsp;of travel. It also indicates the maximum speed permitted on each of them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-2 (3-5.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-2 (3-5.3.2) CP:321116"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Whichever suits my destination best.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The centre one.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The right-hand one.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.2"
+    },
+    {
+      "id": "21",
+      "text": "Accidents caused by distraction are more frequent among...",
+      "type": "single",
+      "explanation": "<div><div><p>Road traffic accidents in which driver distraction appears as an involved factor <strong>are more frequent</strong>:</p> <ul> <li>Among <strong>young people</strong>, aged 18-25, and those <strong>over 70</strong>.</li> </ul> <ul> <li>When the driver has <strong>passengers</strong>.</li> </ul> <ul> <li>In <strong>summer,</strong> on leisure journeys, at <strong>weekends</strong> and during the <strong>day.</strong></li> </ul> <ul> <li><strong>On roads</strong> (in urban areas they are less frequent), <strong>especially on motorways and dual carriageways</strong>, as monotony and reduced attention <strong>tend to occur more frequently</strong> on these roads.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Children making noise in the rear seats can cause the driver to become distracted and affect their state and behaviour.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5 (7-2.5) CP:320846"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "young people aged 18-25 and those over 70.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "novice drivers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "people over 65.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "22",
+      "text": "Among the symptoms of pollen allergy is...",
+      "type": "single",
+      "explanation": "<div><div><p>The symptoms of this illness are usually very similar to those of a simple cold: watery eyes, blurred vision, constant need to blow one's nose, sneezing, fatigue, headaches, etc., and&nbsp;<strong>can cause</strong> <strong>errors</strong> in <strong>distance calculation</strong> and a <strong>reduced ability to maintain concentration</strong> in traffic, in addition to the drowsiness that antihistamines used to relieve symptoms can cause.</p> <p><strong><em>A respiratory illness without proper treatment (cold, allergy, etc.) can cause the driver drowsiness, loss of attention and concentration.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:852113880"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "nausea and vomiting.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "muscle aches.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "continuous sneezing and irritated eyes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "23",
+      "text": "During the day, you will use the dipped or low beam headlights of your car when travelling...",
+      "type": "single",
+      "explanation": "<div><div><p>When a carriageway has more than one lane in the same direction, <strong>lanes</strong><strong> </strong>may be opened for use <strong>in the opposite direction</strong><strong> </strong>to the usual, duly signposted <strong>with delineator signs and</strong>, in some cases, also <strong>with square traffic lights</strong> or lane signals.</p> <p>Such lanes are opened...</p> <ul> <li><strong>To improve traffic flow.&nbsp;Only</strong> motorcycles and cars without a trailer may use them, being <strong>prohibited for all other vehicles</strong>.</li> </ul> <ul> <li><strong>Due to roadworks.&nbsp;All vehicles</strong> authorised to travel on the road under construction may use it, <strong>unless</strong> there is an <strong>express prohibition.</strong></li> </ul> <p><br>&nbsp;</p> <p><strong>Rules of use</strong></p> <p><br>Those travelling on a lane being used <strong>in the opposite direction</strong> to the usual must comply with the same rules as in the additional circumstantial lane (<strong>lighting, speed, etc.</strong>).</p> <p>Those travelling on lanes intended for the <strong>normal direction</strong>, <strong>adjacent to the</strong> lane being used in the <strong>opposite direction</strong> to the usual, shall travel:</p> <ul> <li><strong>at least</strong> with the <strong>dipped or low beam headlights</strong><strong> </strong>on, both day and night, and</li> </ul> <ul> <li>at a maximum speed of <strong>80 km/h</strong> and minimum of <strong>60 km/h,</strong><strong> unless</strong> there is <strong>more than one lane</strong> in their direction, in which case the <strong>speed limits</strong> of each road apply.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.3 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.3 (1-2.5) CP:100057734"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on a lane reserved for buses.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on a lane opened in the opposite direction to the usual.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on a high-occupancy vehicle (HOV) lane.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "24",
+      "text": "Can a 3,500-kilogram GVW lorry carry a temporary-use spare wheel?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Motor vehicles and vehicle combinations in circulation must carry the following accessories, spare parts and tools</strong></p> <p><strong>Cars</strong>, <strong>multipurpose vehicles</strong> and <strong>motor vehicles</strong> for <strong>goods transport</strong>, the latter two with a <strong>GVW not exceeding 3,500 kg</strong>, except three-wheeled vehicles and quadricycles, must carry the following equipment:</p> <ul> <li><strong>The luminous hazard pre-warning device</strong>. <ul> <li><em><strong>Characteristics</strong>: 360-degree horizontal field of vision and a minimum of ± 8 degrees vertically upwards and downwards; <strong>Light intensity: </strong>in grade 0, between 40 and 700 effective candelas, and in grades ±8 between 25 and 600 candelas. In both cases, said intensity shall be maintained for at least 30 minutes; <strong>IP protection grade: </strong>at least IP54; <strong>Flash frequency: </strong>between 0.8 and 2 Hz; <strong>Autonomous power supply</strong> via battery or rechargeable battery in the vehicle itself, guaranteeing use after 18 months; It must communicate, in any case, its activation, deactivation and geolocation to the national access point for traffic and mobility every 100 seconds.&nbsp;</em></li> </ul> </li> </ul> <ul> <li><strong>A high-visibility reflective vest</strong>.</li> </ul> <ul> <li>A full <strong>spare wheel</strong> or a temporary-use wheel, <strong>with</strong> the <strong>tools necessary</strong> for wheel changing, <strong>or</strong> an <strong>alternative system</strong> for wheel changing that provides sufficient guarantees of vehicle mobility. In these cases, travel must comply with the specific limitations of each alternative (generally emergency wheels have a speed limit of 80 km/h and a distance limit of between 50 and 200 km).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:90007939"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is mandatory to carry a full wheel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because only cars can carry this type of wheel as a spare.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "25",
+      "text": "Can you install non-approved tinted or coloured glass in your car?",
+      "type": "single",
+      "explanation": "<div><div><p>For this <strong>observation</strong> to be <strong>effective</strong>, the <strong>glass must</strong>&nbsp;allow the driver a clear view of the road they are travelling on, so they must be kept clean&nbsp;and <strong>free from films or stickers</strong>&nbsp;, <strong>except</strong> those permitted by current regulations placed in a way that does not obstruct visibility.</p> <p><br><strong>It is only permitted</strong> to carry <strong>adhesive film or sun blinds</strong> on the <strong>rear</strong> <strong>windows</strong> of vehicles that <strong>have two exterior rear-view mirrors</strong>. It is <strong>prohibited</strong> to fit <strong>NON-APPROVED tinted</strong> or <strong>coloured glass</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:100057180"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if visibility is not significantly reduced.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "26",
+      "text": "If you are involved in an accident, must you stop to help restore traffic safety?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Road users</strong> who find themselves <strong>involved in a traffic accident</strong>, or who, not being involved, <strong>witness or become aware</strong> of one, are <strong>obliged to</strong> take the necessary measures to:</p> <ul> <li><strong>Assist or request assistance</strong> to attend to the victims, if there are any.</li> </ul> <ul> <li><strong>Provide their collaboration</strong> to avoid danger, <strong>restore</strong> as far as possible <strong>traffic safety</strong>, clarify the facts and cooperate with the Authority or its agents.</li> </ul> <p><strong>If</strong> a person <strong>has been killed or seriously injured</strong> in the accident, or the Authority or its agents have been notified, <strong>alteration of the state of things</strong> and of the traces or other evidence that may be useful in establishing responsibility <strong>shall be avoided</strong>, <strong>unless failing to do so jeopardises the safety</strong> of the injured or of traffic.</p> <p><strong>Uninvolved users are not obliged</strong> to comply with these measures <strong>when</strong>:</p> <ul> <li>The <strong>Authority</strong> or its agents <strong>are already present</strong> at the scene.</li> </ul> <ul> <li>Their collaboration is <strong>clearly not necessary</strong>.</li> </ul> <p>In these cases it is advisable to continue and move away from the scene, avoiding curiosity from obstructing traffic and relief measures. If there are officers present, their instructions must be followed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-1 (8-1)</div><p></p></div>",
+      "topics": [
+        "TC 8-1 (8-1) CP:100057619"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, this task falls to the traffic police.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, as far as possible.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if there are fatalities or seriously injured persons.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-1"
+    },
+    {
+      "id": "27",
+      "text": "If you are going to park a car on flat ground and you are moving away from it, among other measures, you must...",
+      "type": "single",
+      "explanation": "<div><div><p>Once the vehicle is immobilised in the correct place and manner, if you wish to leave the driving position, you must secure its immobilisation and switch on the appropriate lights.</p> <p><strong>Measures to ensure immobilisation...</strong></p> <ul> <li><strong>Switch off the engine</strong> and disconnect the ignition system.</li> </ul> <ul> <li>Apply the <strong>parking brake</strong>.</li> </ul> <ul> <li>If you move away from the vehicle, <strong>prevent its use without authorisation</strong>.</li> </ul> <p>Additionally, if the vehicle has been stopped on a slope, you must:</p> <p><strong>Select the appropriate gear...</strong></p> <ul> <li>1st gear on uphill slopes.</li> </ul> <ul> <li>Reverse gear on downhill slopes.</li> </ul> <ul> <li>The parking position (P), regardless of the type of slope, in vehicles with an automatic gearbox.</li> </ul> <p><strong>Additionally</strong>, when it is a <strong>vehicle combination</strong>, a vehicle <strong>with a GVW over 3.5 t</strong>, or a <strong>bus</strong>, its driver must leave it <strong>properly chocked</strong>:</p> <ul> <li><strong>resting one of the steering wheels against the kerb</strong>, turning them towards the centre of the carriageway on uphill slopes and outwards on downhill slopes&nbsp;or,</li> </ul> <ul> <li><strong>placing appropriate wheel chocks</strong>, without being able to use stones or other elements not intended for this purpose. Chocks must be removed before setting off.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.4 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.4 (2-8.2) CP:826348"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "take the necessary precautions to prevent its use without authorisation.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "place chocks or rest the wheels against the kerb.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "always select the parking position in the gearbox.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "28",
+      "text": "If a driver tests positive in drug detection tests, can the tests be repeated for verification purposes?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Tests</strong> for the <strong>detection of alcohol shall consist of checking the exhaled air</strong> using authorised devices and, <strong>for the detection of the presence of drugs</strong> in the body, a <strong>saliva test</strong> using an authorised device <strong>and</strong> a <strong>subsequent analysis</strong> of a sufficient saliva sample.</p> <p>However, when there are justified reasons that prevent these tests from being carried out, medical examination of the individual or clinical analyses deemed most appropriate by the medical staff at the health centre to which they are transferred may be ordered.</p> <p><strong>For verification purposes,</strong> at the request of the individual or by order of a judge, <strong>the tests</strong> for the detection of alcohol or drugs <strong>may be repeated</strong>, which shall consist preferably <strong>of blood analysis, except</strong> in duly justified exceptional circumstances. When the verification test yields a positive result, it will be paid for by the individual.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-8 (7-2.8)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-8 (7-2.8) CP:100057255"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, at the driver's request or by order of a judge.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the driver has consumed several different substances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "29",
+      "text": "What does the amber-coloured luminous signal, visible from all directions, on top of the agricultural tractor warn about?",
+      "type": "single",
+      "explanation": "<div><div><p>Their function is to <strong>inform</strong> road users of certain <strong>characteristics or circumstances</strong> of the <strong>vehicle</strong>, the <strong>service it provides</strong>, the <strong>load it is transporting</strong> or its own <strong>driver</strong>, so that they may take the necessary precautions and adopt the appropriate behaviour.</p> <p><strong>V-1 Priority vehicle.</strong></p> <p>Consists of a lighting device with one or more blue lights.</p> <p><strong>V-2 Vehicle-obstacle on the road.</strong></p> <p>Consists of a lighting device, with one or more amber lights, indicating the position on the road or in its vicinity of a vehicle performing a service, activity or work operation, stopped or parked, or at a speed not exceeding 40 km/h. It must also be used by vehicles in special transport service and their pilot or accompanying vehicles, as well as vehicles accompanying sporting events, cycling marches and other events and military columns. Vehicles required to use the V-2 signal may also carry retro-reflective markings with alternating red and white stripes on the vehicle outline. In the event of a breakdown, the vehicle must travel with dipped headlights and hazard lights on.</p> <p><strong>V-3 Police vehicle</strong> <strong>in non-urgent service.</strong></p> <p>Lettering on the sides with the name of the Force. Additionally, they may carry reflective outline markings, position or low-speed lighting in the same colour as the V.1 signal, located in the priority signalling area, and a sign with the same lighting and lettering of the Force.</p> <p><strong>V-4 Speed limit.</strong></p> <p>Indicates that the vehicle must not travel at a speed higher, in km/h, than the figure shown on the sign. Certain drivers must display it on the rear of the vehicle due to their personal circumstances; special vehicles and their combinations and vehicles requiring special authorisation.</p> <p><strong>V-5 Slow vehicle.</strong></p> <p>Motor vehicle or vehicle combination that, by construction, cannot exceed a speed of 40 km/h.</p> <p><strong>V-6 Long vehicle.</strong></p> <p>Indicates that the vehicle or vehicle combination has a length exceeding 12 metres.</p> <p><strong>V-7 Spanish nationality identification.</strong></p> <p>Indicates that the vehicle is registered in Spain. Those with licence plates bearing the European flag and the letter E will not need to display it when travelling in other EU member states.</p> <p><strong>V-8 Foreign nationality identification.</strong></p> <p>Indicates that the vehicle is registered in the country corresponding to the initials shown (mandatory to travel in Spain, unless the licence plates carry the initials of the EU State to which they belong and the symbol representing its flag).</p> <p><strong>V-9 Public service.</strong></p> <p>Placed at the front and rear of the vehicle and indicates that it is dedicated to providing public services. The use of this sign shall only be required when so stipulated by the regulations governing the public service in question.</p> <p><strong>V-10 School transport.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p> <p><strong>V-11 Hazardous goods transport.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p> <p><strong>V-12 Test or research plate.</strong></p> <p>A plate shall be placed at the front and another at the rear.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-4 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 5-4 (5-4) CP:100057585"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That it is operating as an emergency vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That it cannot travel at more than 30 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Its presence on the road or in its vicinity.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "30",
+      "text": "This sign indicates...",
+      "type": "single",
+      "explanation": "<div><div><p>S-19<br><strong>BUS STOP </strong><br><br>Indicates the place reserved for a bus stop.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:320499"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a lane reserved exclusively for buses.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a lane reserved for buses and taxis.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the place reserved for a bus stop.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    }
+  ]
+}

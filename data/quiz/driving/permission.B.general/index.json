@@ -1,0 +1,12 @@
+{
+  "composite": {
+    "sources": ["permission.A.*"],
+    "distribution": "balanced"
+  },
+  "limit": 300,
+  "quota": 297,
+  "time": 45,
+  "timeless": true,
+  "mode": ["exam", "practice", "training"],
+  "language": ["es", "en"]
+}

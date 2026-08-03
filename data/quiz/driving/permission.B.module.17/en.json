@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 17",
+  "description": "Covers action to take when cargo falls on the road, items to check in a preventive maintenance, restricted parking zones, alcohol limits for novice drivers, and the consequences of refusing a breathalyser test.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "In the event of load falling onto the carriageway, the driver must, as far as possible...",
+      "type": "single",
+      "explanation": "<div><div><p>If due to <strong>accident or breakdown, the vehicle or its load obstruct the carriageway</strong>, <strong>the driver</strong>, <strong>after properly signalling the vehicle or the obstacle created,</strong>&nbsp;shall take the necessary measures to have it removed as quickly as possible. They must <strong>move it off the carriageway</strong> and position it <strong>in compliance</strong> with <strong>parking regulations</strong>&nbsp;whenever possible.</p> <p>Vehicles that <strong>can continue moving</strong> shall do so <strong>immediately</strong>, ensuring they travel safely. If they need a breakdown service, they must leave the traffic lanes as quickly as possible and head for the first available exit using the right hard shoulder. If this is not possible, they must stop on said hard shoulder or at the place where they cause the least obstruction to traffic, such as a lay-by, if one exists.</p> <p><strong>In the event of an accident or breakdown</strong>, as a general rule, if the vehicle is immobilised with no possibility of resuming travel,&nbsp;<strong>the occupants must leave the vehicle</strong>&nbsp;safely, as long as there is a safe place outside the traffic platform and, in any case, they must exit from the side opposite the traffic flow&nbsp;<strong>without walking or remaining</strong>&nbsp;in the lanes and hard shoulders that make up said platform.&nbsp;<strong>If traffic conditions do not allow this, they shall remain in the passenger compartment with their seatbelt fastened.</strong></p> <p><strong>The driver must</strong> wear a high-visibility <strong>reflective vest</strong>, <strong>when getting out of the vehicle</strong>&nbsp;and occupying the <strong>carriageway or hard shoulder of an interurban road.</strong>&nbsp;However, it is recommended to have as many vests as the vehicle has seats, so that, if needed, all occupants can use one.</p> <p>It is prohibited to complete the accident report form on the road; it must be done in a safe place away from it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100058167"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "continue driving to report the incident to the traffic police.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "remove it from the carriageway as quickly as possible.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "leave the vehicle crosswise in the middle of the carriageway to block traffic.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "02",
+      "text": "What should you check in a preventive maintenance service?",
+      "type": "single",
+      "explanation": "<div><div><p>Whenever possible, <strong>avoid</strong><strong>&nbsp;</strong>driving through <strong>urban centres</strong>, roads with heavy <strong>traffic</strong><strong> </strong>or any other place that prevents maintaining a constant average speed.</p> <p><strong>Switch off the engine</strong><strong> </strong>during prolonged stops (for example, <strong>more than 60 seconds</strong>), to avoid idling fuel consumption.</p> <p>If you need to use the <strong>air conditioning or climate control</strong>, set it to a temperature of approximately <strong>23 °C</strong>. Remember that using these accessories increases fuel consumption.</p> <p>Use the vehicle's <strong>ventilation and forced air circulation</strong><strong> </strong>devices to ventilate the passenger compartment, as driving with <strong>windows down</strong><strong> </strong>increases aerodynamic drag and fuel consumption.</p> <p>The following are considered <strong>mistaken fuel-saving measures</strong>:</p> <ul> <li>Using <strong>petrol with a lower octane rating</strong> than the manufacturer recommends.</li> <li><strong>Driving</strong> downhill <strong>in neutral</strong>. This can also cause loss of vehicle control.</li> </ul> <p><strong>Avoid&nbsp;</strong>carrying more <strong>weight</strong><strong> </strong>than necessary and <strong>position the load</strong><strong> </strong>correctly as these factors also affect fuel consumption. In addition, the roof rack should only be used when there is no other option as it increases consumption (even when empty).</p> <p>Carry out proper <strong>preventive maintenance</strong> on the vehicle (tyres, brakes, lighting, air filter, etc.), this will help you avoid unnecessary breakdowns, fuel consumption and polluting emissions.</p> <p><strong>Do not modify the exterior parts</strong> of the vehicle (skirts, spoilers, motorcycle fairing, etc.), as this can increase aerodynamic drag and therefore fuel consumption.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.5 (10-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.5 (10-2.5) CP:321140"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The tread depth only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The condition of tyres, brakes and lighting.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only the oil level and brake fluid level.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.5"
+    },
+    {
+      "id": "03",
+      "text": "If your vehicle is not authorised, in a zone reserved exclusively for people with reduced mobility...",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>lanes or parts of the road reserved exclusively for the circulation or service of certain users.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:90008435"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "parking is prohibited, but stopping is permitted.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "stopping and parking are permitted as long as the space is unoccupied.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "both stopping and parking are prohibited.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "04",
+      "text": "Do drivers with a driving licence less than one year old have to comply with any special speed limitation simply because they are novice drivers?",
+      "type": "single",
+      "explanation": "<div><div><p>A person will be considered a <strong>novice driver</strong> when they obtain a driving licence for the first time, <strong>during the first year</strong><strong> </strong>of its validity.</p> <p>Novice drivers are <strong>obliged for one year to display the \"L\"</strong> (a rectangular reflective sign with a green background and the letter L in white) <strong>placed</strong> in a <strong>visible position on the upper-left rear</strong> of the vehicle. Exceptionally, <strong>on motorcycles</strong>&nbsp;and three-wheeled vehicles, it is sufficient for the sign to be placed <strong>in a visible position at the rear</strong>.</p> <p><strong><em>This sign must measure 19.50 cm high by 15 cm wide.</em></strong></p> <p>In cases where a novice driver has their licence revoked or suspended, the period of revocation or suspension will be added to the year during which these two conditions must be met.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.6 (6-1.6)</div><p></p></div>",
+      "topics": [
+        "TC 6-1.6 (6-1.6) CP:667804"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes; they may not exceed 100 km/h when travelling on motorways or dual carriageways.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes; they may not exceed 80 km/h when travelling on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-1.6"
+    },
+    {
+      "id": "05",
+      "text": "At a breathalyser check, a driver produces a result above the maximum permitted level. Must they take a second test?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>If the result</strong> of the breathalyser test <strong>exceeds the maximum permitted level</strong> <strong>or</strong>, even <strong>without reaching these limits</strong>, the driver <strong>shows clear symptoms</strong> of being under the influence of alcohol, <strong>the officer will subject the individual to a second test</strong> using a procedure similar to the first <strong>and will inform them</strong> that they have the right to:</p> <ul> <li>Verify that a <strong>minimum of 10 minutes elapses</strong> between the first and second test.</li> </ul> <ul> <li>Make any statements or observations they consider appropriate.</li> </ul> <ul> <li>Have the results verified by blood, urine or other analysis.</li> </ul> <p>If, despite showing clear symptoms of intoxication, the test is negative, the officers may record the symptomatic data and communicate them to the court.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-8 (7-2.8)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-8 (7-2.8) CP:100057427"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, they will be taken to a health centre for a blood test.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, for verification purposes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if they show clear signs of having consumed alcohol.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "06",
+      "text": "What is advisable to do to check that the seatbelt is working correctly?",
+      "type": "single",
+      "explanation": "<div><div><p>For the seatbelt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchors and clasps</strong>) and correctly <strong>fitted</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone</strong> <strong>and across</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>lap strap</strong> must be <strong>across the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>; otherwise it can cause serious internal injuries.</li> </ul> <ul> <li>Once fastened, it should be pulled upward so that it <strong>fits snugly against the body</strong>, neither too tight nor too loose, since in the event of an accident the body would travel a greater distance and could impact the steering wheel or windscreen. The use of <strong>clips to reduce pressure is prohibited</strong>. In addition, driving with <strong>very bulky clothing</strong> should be <strong>avoided</strong>, as it reduces the effectiveness of the belt.</li> </ul> <p>The <strong>submarine effect</strong> is one of the greatest risks produced by incorrect use of the belt or seat. This effect <strong>occurs when</strong> the belt is unable to adequately restrain the <strong>driver</strong> during the accident and their body <strong>slides under the lap strap</strong>.</p> <p>To avoid it:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc. can facilitate it.</li> </ul> <ul> <li>Adjust the seat and belt;&nbsp;<strong>do not recline the seat excessively</strong> or drive in a reclined position.</li> </ul> <p>Additionally, <strong>during pregnancy</strong> the seatbelt <strong>is also effective</strong>. However, <strong>there are systems</strong> that allow the belt to sit <strong>below the abdomen</strong>, increasing the safety of both the mother and the foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:835783"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Nothing, it is not necessary to check the seatbelt's operation.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "You should fasten the belts and accelerate the vehicle sharply.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The anchors and clasps should be checked.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "07",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>Location signs may be used to indicate the border between two States,&nbsp;the boundary between two administrative divisions of the same State or the name of a town,&nbsp;river, pass, place or other similar circumstance.</p> <p>S-500<br><strong>ENTERING A BUILT-UP AREA </strong></p> <p>Indicates the name of the town being entered, as well as the point from which the rules for driving in built-up areas apply. The upper sub-panel reinforces the message that driving must be adapted in the presence of pedestrians, cyclists or other vulnerable road users. Additionally, the maximum speed permitted on that road from that point may be included, regardless of the fact that different limits may exist on other roads within the built-up area.</p> <p>S-510</p> <p><strong>END OF BUILT-UP AREA</strong></p> <p>&nbsp;</p> <p>Indicates the name of the town being left, as well as the point from which the rules for driving in built-up areas cease to apply.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-4.4 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4.4 (3-5.3.4) CP:90007906"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Entering a through road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "End of built-up area, although the rules relating to it apply until the next \"End of prohibitions\" sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "End of built-up area, with the rules relating to it ceasing to apply.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "08",
+      "text": "Is lighting considered a vehicle safety system?",
+      "type": "single",
+      "explanation": "<div><div><p>Those devices designed to prevent the possibility of an accident occurring.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1 (7-3.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1 (7-3.3) CP:321699"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, passive safety.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, active safety.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it only serves to see and be seen.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3"
+    },
+    {
+      "id": "09",
+      "text": "Does drug use affect reaction capacity?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Not all drugs are the same, although all are dangerous for road safety.</strong><strong><em> </em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-7 (7-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-7 (7-2.7) CP:320469"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, by reducing it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, by increasing it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.7"
+    },
+    {
+      "id": "10",
+      "text": "As a general rule, how should you signal your intention to change lane?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Before</strong> performing <strong>any manoeuvre</strong>, the <strong>driver</strong> must <strong>indicate their intention</strong> <strong>clearly</strong> and with sufficient <strong>advance notice</strong>, to help other road users understand it and give them time to adapt their behaviour.<br><br>To fulfil this obligation the driver <strong>will use:</strong></p> <ul> <li>The vehicle's <strong>direction indicators (turn signals)</strong>, which&nbsp;must be kept on for the entire duration of the manoeuvre and turned off as soon as it is completed.</li> </ul> <ul> <li>Failing that, the <strong>arm.</strong> For signals to be valid they must be made correctly and be visible to all road users (in vehicles with a closed body, the left arm will generally be used).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:100057176"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "With the direction indicators.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "With the brake lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "With the horn.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "11",
+      "text": "Why should the protective helmet not be removed from an injured motorcyclist?",
+      "type": "single",
+      "explanation": "<div><div><p>Injured persons <strong>must not be moved</strong> unless absolutely necessary, as their injuries may be worsened (serious danger to the spinal cord).</p> <p>The <strong>neck</strong> of an injured person must be <strong>protected from</strong> possible <strong>sudden movements</strong>, especially if the injured person is unconscious.</p> <p>The <strong>helmet must not be removed to avoid spinal injuries,</strong>&nbsp;<strong>except</strong> in cases where it is clearly indicated and <strong>the proper technique is known</strong> (minimum two people required). For example, if it is not possible to access the injured person to carry out cardio-pulmonary resuscitation.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-2.1.3 (8-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.1.3 (8-2.1) CP:85209440"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To avoid the risk of spinal injuries.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To prevent the head from touching the ground.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To keep the head warm.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-2.1"
+    },
+    {
+      "id": "12",
+      "text": "Does this sign indicate that a mandatory direction and sense must be followed?",
+      "type": "single",
+      "explanation": "<div><div><p>Mandatory signs are those that indicate a compulsory traffic rule.</p> <p>R-400 b - c - a - e - d<br><strong>MANDATORY DIRECTION </strong><br><br>The arrow <strong>indicates the direction and sense</strong> that vehicles are <strong>obliged</strong> to follow.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-6 (3-5.2.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-6 (3-5.2.5) CP:100058244"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, this sign is not a mandatory sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, it indicates the nearest exit.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.5"
+    },
+    {
+      "id": "13",
+      "text": "The white vehicle wants to join traffic coming from a private residential garage. Must you give way to it?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>As an exception</strong> to the general rule, in cases where <strong>no signs exist and REGARDLESS of the side from which they are approaching</strong>, right of way is given to:</p> <ul> <li>Vehicles travelling on a <strong>paved road</strong> over those coming from an unpaved one.</li> <li>At <strong>roundabouts</strong>, those already on the circular road over those intending to enter.</li> <li>Vehicles travelling on a <strong>motorway or dual carriageway</strong> over those intending to join it.</li> <li>Those travelling on a <strong>public road</strong> over those wishing to join from a private road.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-2.2 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.2 (1-5.1) CP:100056611"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if the white vehicle is a public service vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because it is joining from the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "14",
+      "text": "Can a driver do anything to reduce the likelihood of having an accident due to the \"road and environment factor\"?",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the likelihood of having an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, drowsiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Speeding, along with distractions, is responsible for the majority of accidents on all types of roads.</strong></em></p> <p>But <strong>additionally</strong>, the driver must also do everything within their power to <strong>avoid risk factors that depend on the vehicle or on the road and its environment</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with proper inspection and preventive maintenance of the vehicle, <strong>investing in its safety</strong> and following the manufacturer's established plan.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to the road factor</strong> can be avoided by adapting driving to the conditions of the environment (<strong>adjusting speed and increasing the safety distance</strong>, taking into account weather conditions and roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high number of deaths and injuries in road accidents, the collaboration of all social agents is necessary. <strong>We can contribute by making accident prevention one of our main concerns.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:847509"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, adapt their driving to the conditions of the environment.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because they cannot act on the road or its environment.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if their vehicle has the latest passive safety advances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "15",
+      "text": "The prohibition on travelling faster than the speed indicated by the sign ends...",
+      "type": "single",
+      "explanation": "<div><div><p>R-301<br><strong>MAXIMUM SPEED </strong><br><br>Prohibition on travelling at a speed, expressed in kilometres per hour, greater than that indicated on the sign.</p> <p>It applies from the place where it is located until the next \"End of speed limit\", \"End of prohibitions\" or another \"Maximum speed\" sign, unless it is placed on the same post as a danger warning sign or on the same panel as it, in which case the prohibition ends when the indicated danger ends.</p> <p>Placed on a road without priority, it ceases to be in force upon leaving an intersection with a priority road.</p> <p>If the limit indicated by the sign coincides with the maximum speed permitted for the type of road, it serves as a general reminder of the prohibition on exceeding it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:320093"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "when you pass beyond the section regulated by traffic lights.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only when you find another \"End of prohibitions\" sign or another \"Maximum speed\" sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only when you find an \"End of speed limit\" sign.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "16",
+      "text": "At an unsignposted intersection, is a car obliged to give way to a tram?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles travelling on <strong>rails have priority</strong> of passage over other road users (trains always).<br><br>However, at crossings <strong>with trams</strong>, <strong>signs may exist</strong> that regulate priority <strong>in favour of drivers</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.1 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.1 (1-5.2) CP:33935"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when the tram is approaching from the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "17",
+      "text": "Are goods distributors, when carrying out successive short-distance loading and unloading operations, exempt from wearing a seatbelt?",
+      "type": "single",
+      "explanation": "<div><div><p>The following are <strong>exempt from using a seatbelt</strong> or other restraint systems, <strong>on any road</strong>:</p> <ul> <li><strong>Drivers</strong> who are <strong>reversing or parking</strong>.</li> </ul> <ul> <li><strong>People</strong> who have a <strong>medical exemption certificate for serious medical reasons or who are disabled</strong> (they must show it to officers who request it).</li> </ul> <p>Additionally, <strong>they are not obliged to use it</strong> when travelling <strong>in built-up areas</strong>, <strong>except on motorways, dual carriageways or conventional roads that pass through the town</strong>:</p> <ul> <li><strong>Goods distributors</strong>, when <strong>travelling short distances</strong> to carry out <strong>loading and unloading operations</strong>.</li> </ul> <ul> <li><strong>Drivers and passengers</strong> of vehicles <strong>in emergency services</strong>.</li> </ul> <ul> <li><strong>Taxi drivers</strong> when <strong>on duty</strong>. Likewise, when travelling in <strong>urban traffic or urban areas</strong> of large cities, they <strong>may transport people whose height does not reach 135 cm without using</strong> the corresponding <strong>approved restraint device</strong> adapted to their height and weight, <strong>provided they occupy a rear seat</strong>.</li> </ul> <ul> <li><strong>People accompanying a student</strong> or learner <strong>during their instruction or in aptitude tests and who are in charge of the additional controls</strong> of the vehicle, taking responsibility for traffic safety.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.2 (5-1.1.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.2 (5-1.1.2) CP:100057926"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, on all types of roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, in built-up areas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.2"
+    },
+    {
+      "id": "18",
+      "text": "As a general rule, in a car travelling on an urban road, seatbelt use is mandatory for...",
+      "type": "single",
+      "explanation": "<div><div><p>The driver and occupants of vehicles are obliged to use, properly fastened, <strong>approved seatbelts</strong>, both when driving on urban and interurban roads. It will not be required in vehicles that do not have them fitted. <br><br><br>In vehicles with <strong>more than nine seats</strong>, the <strong>driver</strong>, guide or person in charge of the group, through audiovisual means or by means of notices or pictograms placed in visible positions at each seat, <strong>will inform</strong> passengers of the <strong>obligation</strong> to wear fastened seatbelts or other approved child restraint systems. <br><br><strong>Minors</strong> of a height equal to or less than 135 cm who are <strong>aged three or over</strong> must use <strong>approved child restraint systems</strong> properly adapted to their height and weight. <strong>When</strong> these systems are <strong>not available</strong>, appropriate <strong>seatbelts</strong> will be used.<br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:100057166"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "all occupants.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the driver, but not for occupants of rear seats.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "occupants of rear seats but not for the driver.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    },
+    {
+      "id": "19",
+      "text": "When approaching a pedestrian crossing, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Travel at <strong>moderate speed and</strong> stop the vehicle if necessary:</p> <ol> <li>When approaching <strong>cyclist crossings</strong>.</li> <li>When approaching a <strong>level crossing</strong> or a <strong>movable bridge</strong>.</li> <li>When approaching <strong>roundabouts</strong>.</li> <li>When approaching <strong>pedestrian crossings not controlled by traffic lights or officers</strong>.</li> <li>When approaching <strong>bottlenecks</strong>.</li> <li>When approaching <strong>intersections where you do not have priority</strong>. If <strong>intersections without priority</strong> are properly <strong>signposted</strong> and <strong>visibility</strong> is practically <strong>zero</strong>, exceeding a speed of <strong>50 km/h is prohibited</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-3.1 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3.1 (1-4.3) CP:90006649"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Use the horn to warn pedestrians.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Always stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reduce speed, stopping if necessary.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "20",
+      "text": "It is compulsory to complete an overtaking manoeuvre by returning to the right-hand lane...",
+      "type": "single",
+      "explanation": "<div><div><p>Once the <strong>overtaking is complete</strong>, you must <strong>return</strong> to the <strong>right-hand lane</strong> as soon as possible and gradually, without forcing other road users to change their trajectory or speed (when you can see the overtaken vehicle in your mirrors).</p> <p>To return to the right-hand lane, follow the steps discussed in the previous topic (lateral movements).&nbsp;Remember: you must stop signalling once the lane change is complete.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.5 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.5 (2-4.1) CP:85213413"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "as close as possible to the overtaken vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "abruptly with the hazard lights on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "gradually and without obstructing.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "21",
+      "text": "For economical driving, it is recommended that petrol engines change gear...",
+      "type": "single",
+      "explanation": "<div><div><p>Proper use of the vehicle's gears is one of the key aspects of saving fuel and reducing polluting gas emissions.</p> <p>To drive efficiently, use the <strong>highest possible gear</strong> (4th or 5th) <strong>even in the city</strong><strong>,</strong> and keep the <strong>engine</strong> running at <strong>low revs</strong>.</p> <p><strong>To achieve this you must...</strong></p> <ul> <li><strong>Use 1st as little as possible.</strong>&nbsp;Normally you should change to 2nd after 2 seconds or 6 metres.</li> </ul> <ul> <li><strong>Change</strong><strong> </strong>gear<strong> </strong>as <strong>soon</strong> as possible, then accelerate gently and progressively.</li> </ul> <ul> <li>Avoid <strong>unnecessary gear changes.</strong> It is recommended to <strong>skip</strong><strong> </strong>to <strong>higher gears</strong> <strong>without going through all of them</strong><strong>,</strong> as each change wastes fuel (it is not necessary to go up one gear at a time).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.2 (10-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.2 (10-2.2) CP:826328"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "between 1,500 rpm and 2,000 revolutions per minute.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "between 2,000 rpm and 2,500 revolutions per minute.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "between 3,000 rpm and 3,500 revolutions per minute.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.2"
+    },
+    {
+      "id": "22",
+      "text": "If the journey you are about to make is short, is it permitted to carry a young child in your arms?",
+      "type": "single",
+      "explanation": "<div><div><p>It is a device (seat) capable of accommodating in a generally seated position a child occupant of a motor vehicle. It is designed to reduce the risk of the child sustaining injuries in the event of a collision or sudden deceleration of the vehicle, by <strong>limiting the mobility of the body</strong>.</p> <p><strong>The rear centre seat is the safest</strong> for installation, as it is the least affected by side impacts. <strong>Older models are divided into groups</strong> according to the child's weight, and <strong>the most current ones</strong> are approved to <strong>cover a specific height range (i-Size)</strong>.</p> <p>The <strong>i-Size system</strong> includes a <strong>top tether</strong> or <strong>support leg</strong>, which provides greater safety, in addition to the <strong>ISOFIX</strong> system that ensures easier and correct installation. <strong>It allows rear-facing travel until at least 15 months</strong> of age <strong>or 83 cm in height</strong> (some cover up to 105 cm); however, it is recommended and safe for the child to travel rear-facing for as long as possible. <strong>Some</strong> models with this system <strong>allow 360° rotation</strong> without removing the device, greatly facilitating the placement of the occupant in the seat.</p> <p><em><strong>You must never travel with a child in your arms, as in an accident at just 5 km/h, the force of impact makes it almost impossible to hold onto them.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.4 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.4 (7-3.3.2) CP:100058462"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, when the entire journey is on urban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, use of a child restraint system is mandatory.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if travelling at a speed equal to or below 30 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "23",
+      "text": "In the event of an accident, when is an airbag most effective?",
+      "type": "single",
+      "explanation": "<div><div><p>The airbag inflates at approximately 300 km/h, so the following <strong>precautions</strong> must be taken:</p> <ul> <li><strong>Do not sit</strong> too <strong>close to the steering wheel</strong> (approximately 25 cm should be left).</li> </ul> <ul> <li>Fasten your seatbelt. <strong>The airbag is a complement</strong> to the seatbelt, not a substitute.</li> </ul> <ul> <li><strong>Disable the passenger airbag if a rear-facing child seat is installed</strong>.</li> </ul> <ul> <li><strong>Do not place objects near the airbag or put your feet</strong> on the dashboard.</li> </ul> <p><em><strong>Airbags and headrests may lose effectiveness if the seatbelt is not fastened.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:6769"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When the driver's face is less than 10 centimetres from the steering wheel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When used together with the seatbelt.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When used together with the headrest.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "24",
+      "text": "In identical traffic situations, reaction time...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Reaction time</strong> is the time that elapses <strong>from when the driver sees a hazard to when they respond to it</strong>. A reaction time of <strong>0.75 seconds</strong> is generally considered normal, although <strong>it can vary</strong> in the same person, since, among other factors, it <strong>can increase</strong> due to an <strong>inadequate psychophysical state</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:884367"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "is the same for all drivers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "can vary depending on the driver's psychophysical state.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "is always the same; the driver's psychophysical state has no influence.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "25",
+      "text": "Whenever a driver enters a public road from an exclusively private path...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>As an exception</strong> to the general rule, in cases where <strong>no signs exist and REGARDLESS of the side from which they are approaching</strong>, right of way is given to:</p> <ul> <li>Vehicles travelling on a <strong>paved road</strong> over those coming from an unpaved one.</li> <li>At <strong>roundabouts</strong>, those already on the circular road over those intending to enter.</li> <li>Vehicles travelling on a <strong>motorway or dual carriageway</strong> over those intending to join it.</li> <li>Those travelling on a <strong>public road</strong> over those wishing to join from a private road.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-2.2 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.2 (1-5.1) CP:90007305"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "they are obliged to make sure they can do so safely.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "they are obliged to stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "they have right of way.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "26",
+      "text": "What precaution must you take if you install a rear-facing restraint device?",
+      "type": "single",
+      "explanation": "<div><div><p>The airbag inflates at approximately 300 km/h, so the following <strong>precautions</strong> must be taken:</p> <ul> <li><strong>Do not sit</strong> too <strong>close to the steering wheel</strong> (approximately 25 cm should be left).</li> </ul> <ul> <li>Fasten your seatbelt. <strong>The airbag is a complement</strong> to the seatbelt, not a substitute.</li> </ul> <ul> <li><strong>Disable the passenger airbag if a rear-facing child seat is installed</strong>.</li> </ul> <ul> <li><strong>Do not place objects near the airbag or put your feet</strong> on the dashboard.</li> </ul> <p><em><strong>Airbags and headrests may lose effectiveness if the seatbelt is not fastened.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:320101"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The device cannot be installed if the vehicle is equipped with a front airbag.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Disable the front airbag automatically or manually.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Ensure the restraint device is out of range of the airbag.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "27",
+      "text": "Can the environment be affected by road traffic accidents?",
+      "type": "single",
+      "explanation": "<div><div><p>Road accidents also represent an <strong>enormous economic impact that</strong>, directly or indirectly, <strong>we all ultimately bear</strong> as citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:90006521"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when they occur on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "28",
+      "text": "Does drinking alcohol with a meal, even in small quantities, affect driving?",
+      "type": "single",
+      "explanation": "<div><div><p>Alcohol <strong>is an important risk factor</strong> when driving, <strong>responsible for many deaths and injuries</strong> every year around the world. <strong>It seriously impairs the ability</strong> to drive safely, <strong>even when consuming small amounts</strong>.</p> <p><strong>Effects and alterations it produces in the driver</strong>...</p> <p><strong>Behaviour:</strong></p> <ul> <li>Has a <strong>false sense of self-confidence</strong>, so <strong>takes more risks</strong>.</li> </ul> <ul> <li>Tends to be <strong>less cautious</strong> and <strong>commits</strong> more <strong>violations</strong>.</li> </ul> <ul> <li>May respond in an <strong>impulsive, aggressive or discourteous manner</strong> towards others.</li> </ul> <p><strong>Perception of the environment:</strong></p> <ul> <li><strong>Distances and</strong> the <strong>speeds</strong> at which other drivers travel are perceived <strong>incorrectly</strong>.</li> </ul> <ul> <li>The <strong>visual field is reduced</strong> (<strong>tunnel vision</strong>).</li> </ul> <ul> <li><strong>Perceives</strong> traffic signs and lights from traffic signals or other vehicles <strong>less clearly</strong>.</li> </ul> <ul> <li>Is <strong>more</strong> sensitive to <strong>glare</strong>.</li> </ul> <p><strong>Attention:</strong></p> <ul> <li><strong>Distractions increase</strong> when driving, especially in complex situations.</li> </ul> <p><strong>Psychomotor skills:</strong></p> <ul> <li><strong>Precision is reduced</strong> and it is more <strong>difficult to coordinate</strong> movements <strong>correctly</strong>.</li> </ul> <p><strong>Decision-making process:</strong></p> <ul> <li><strong>Reaction time increases</strong>.</li> </ul> <ul> <li>More errors are made.</li> </ul> <p><strong><em>Drivers who frequently drive under the influence of alcohol are more likely to end up suffering or causing an accident.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:852116504"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, the driver's movements at the wheel become faster.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, it impairs concentration and increases reaction time.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because food counteracts the negative effects.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "29",
+      "text": "To save fuel, how should the vehicle be ventilated?",
+      "type": "single",
+      "explanation": "<div><div><p>Whenever possible, <strong>avoid</strong><strong>&nbsp;</strong>driving through <strong>urban centres</strong>, roads with heavy <strong>traffic</strong><strong> </strong>or any other place that prevents maintaining a constant average speed.</p> <p><strong>Switch off the engine</strong><strong> </strong>during prolonged stops (for example, <strong>more than 60 seconds</strong>), to avoid idling fuel consumption.</p> <p>If you need to use the <strong>air conditioning or climate control</strong>, set it to a temperature of approximately <strong>23 °C</strong>. Remember that using these accessories increases fuel consumption.</p> <p>Use the vehicle's <strong>ventilation and forced air circulation</strong><strong> </strong>devices to ventilate the passenger compartment, as driving with <strong>windows down</strong><strong> </strong>increases aerodynamic drag and fuel consumption.</p> <p>The following are considered <strong>mistaken fuel-saving measures</strong>:</p> <ul> <li>Using <strong>petrol with a lower octane rating</strong> than the manufacturer recommends.</li> <li><strong>Driving</strong> downhill <strong>in neutral</strong>. This can also cause loss of vehicle control.</li> </ul> <p><strong>Avoid&nbsp;</strong>carrying more <strong>weight</strong><strong> </strong>than necessary and <strong>position the load</strong><strong> </strong>correctly as these factors also affect fuel consumption. In addition, the roof rack should only be used when there is no other option as it increases consumption (even when empty).</p> <p>Carry out proper <strong>preventive maintenance</strong> on the vehicle (tyres, brakes, lighting, air filter, etc.), this will help you avoid unnecessary breakdowns, fuel consumption and polluting emissions.</p> <p><strong>Do not modify the exterior parts</strong> of the vehicle (skirts, spoilers, motorcycle fairing, etc.), as this can increase aerodynamic drag and therefore fuel consumption.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.5 (10-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.5 (10-2.5) CP:320777"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "By opening only the rear windows.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Using the air vents on the dashboard.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "By opening all the windows.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-2.5"
+    },
+    {
+      "id": "30",
+      "text": "On this bend with limited visibility, is stopping permitted?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>On <strong>bends</strong> and <strong>crests with limited visibility</strong> and in their vicinity.</li> <li>In <strong>tunnels</strong>, <strong>underpasses</strong> and <strong>sections</strong> with the <strong>\"Tunnel\" sign.</strong></li> <li>At <strong>intersections</strong> and in their vicinity, <strong>if it obstructs the turning</strong> of other vehicles;&nbsp;or on <strong>interurban</strong> roads, <strong>if</strong> it creates a hazard due to lack of <strong>visibility</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:885090"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Not on the bend, but in its vicinity.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, neither on the bend nor in its vicinity.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    }
+  ]
+}

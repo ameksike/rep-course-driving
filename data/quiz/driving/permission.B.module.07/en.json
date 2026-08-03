@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 07",
+  "description": "Covers bicycle circulation rules in urban areas, the maximum alcohol limit for novice drivers, the safe opening of vehicle doors, overtaking cyclists on narrow roads, and safety precautions while refuelling.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "As a general rule, are cyclists over 18 years of age permitted to ride their bicycles on pavements?",
+      "type": "single",
+      "explanation": "<div><div><p>Within built-up areas (urban roads and through-roads), on carriageways with <strong>two or more lanes in the same direction</strong>, the driver of <strong>a motor vehicle or any special vehicle</strong>&nbsp;shall travel in:<br>&nbsp;</p> <ul> <li><strong>The lane most convenient for their destination,</strong> <strong>if</strong> the lanes are <strong>delineated</strong> by longitudinal markings and provided this does not obstruct the movement of other vehicles. In that case, they <strong>must not</strong> <strong>leave</strong> the <strong>lane</strong> in which they are travelling <strong>except to</strong> prepare to <strong>change direction, overtake, stop or park</strong>.</li> </ul> <ul> <li><strong>The right-hand lane</strong>, <strong>if</strong> the lanes are <strong>not delineated</strong> by longitudinal markings.</li> </ul> <p>The movement of all types of vehicles <strong>must in no case take place on pavements and other pedestrian zones</strong>. However, <strong>exceptions will be determined</strong> by regulation <strong>for personal mobility vehicles, bicycles and cycles</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.3 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.3 (1-2.3) CP:100087096"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if they travel at a speed equal to or less than 15 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "02",
+      "text": "What blood alcohol limit must a novice driver not exceed when driving a car?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>blood alcohol level is the amount of alcohol present in the blood</strong>, measured by the:</p> <ul> <li>Number of <strong>grams</strong> of alcohol per litre of <strong>blood</strong> <strong>(g/l).</strong></li> </ul> <ul> <li>Number of <strong>milligrams</strong> of alcohol per litre of <strong>exhaled air</strong> <strong>(mg/l).</strong></li> </ul> <p><br>Even below the permitted limits, it is still possible to have an accident due to the effects of alcohol.</p> <p><em><strong>The only truly safe level is 0.0 g/l.</strong></em></p> <p>The <strong>effects of alcohol are greater on drivers with little experience</strong> behind the wheel. For this reason, a lower blood alcohol limit applies to novice drivers.</p> <p>The maximum blood alcohol level by type of driver is as follows:</p> <ul> <li><strong>Under-age:</strong> 0 mg/l in exhaled air and 0 g/l in blood.<br>&nbsp;</li> <li><strong>Novice</strong> <em>(during the 2 years following the award of the first driving licence or permit)</em> <strong>and Professional</strong> <em>(goods transport in lorries and vans with a maximum authorised mass greater than 3.5 t, passengers in buses with more than 9 seats, public service, school and children's transport, dangerous goods, special transport or emergency services)</em><strong>:</strong> 0.15 mg/l in exhaled air and 0.3 g/l in blood.</li> </ul> <ul> <li><strong>All other drivers, including Cyclists and Personal Mobility Vehicle users:</strong> 0.25 mg/l in exhaled air and 0.5 g/l in blood.</li> </ul> <p>The seniority of the driving licence shall only be counted when driving a vehicle authorised by that licence.</p> <p><strong>From July 2022, buses</strong> with more than 9 seats including the driver fitted with an <strong>alcohol interlock interface</strong> must have them installed and <strong>their use will be mandatory</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:884578"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "0.10 milligrams of alcohol per litre of exhaled air.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "0.15 milligrams of alcohol per litre of exhaled air.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "0.0 milligrams of alcohol per litre of exhaled air.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "03",
+      "text": "When may doors be opened to exit the vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, <strong>entry and exit</strong> from the vehicle shall be made <strong>through</strong> the door on the <strong>side closest to the edge of the road</strong>.</p> <p>It is <strong>prohibited to travel with the vehicle's doors open</strong>, to <strong>open them before the vehicle has come to a complete standstill, and to open them</strong> or alight from the vehicle <strong>without first ensuring that doing so poses no danger</strong> or inconvenience to other users, especially riders of two-wheeled vehicles.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-3 (5-3)</div><p></p></div>",
+      "topics": [
+        "TC 5-3 (5-3) CP:100057494"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When the vehicle is stationary and after checking there is no danger.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Whenever it is stationary, even if it obstructs other users.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When the vehicle is stationary or travelling at less than 10 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-3"
+    },
+    {
+      "id": "04",
+      "text": "If the necessary safety conditions are met and you are about to overtake a cyclist on this road, what lateral clearance must you leave?",
+      "type": "single",
+      "explanation": "<div><div><p>When overtaking <strong>outside built-up areas the most vulnerable users</strong> (pedestrians, animals, two-wheeled vehicles or animal-drawn vehicles), <strong>vehicles immobilised on the road, or breakdown vehicles while carrying out assistance and rescue operations,</strong>&nbsp;the manoeuvre must be carried out <strong>occupying part or all of the adjacent lane</strong> of the carriageway, provided the necessary conditions for doing so are met; in any case, <strong>the lateral clearance must not be less than 1.50 metres. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Overtaking cycles or mopeds)</em></p> <p><em>A driver of a vehicle intending to carry out <strong>an overtake (within or outside a built-up area) of a cycle or moped</strong>, or a group of them, <strong>must do so by occupying part or all of the adjacent or opposite lane</strong>, as applicable, of the carriageway and <strong>maintaining a safety width of at least 1.5 metres</strong>, <strong>except where the carriageway has more than one lane per direction, in which case a complete lane change is mandatory</strong>. It is <strong>prohibited to overtake in a way that endangers or obstructs cyclists travelling in the opposite direction</strong>, even if those cyclists are travelling on the hard shoulder.</em></p> <p><strong>Drivers</strong> of <strong>two-wheeled vehicles</strong> who overtake <strong>outside built-up areas</strong>, shall do so in such a way that a <strong>lateral clearance</strong> of <strong>no less than 1.50 metres</strong> is maintained between the overtaking vehicle and the most protruding part of the vehicle being overtaken.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:852113910"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It depends on the speed at which the vehicle is travelling.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Equal to or greater than 1.50 metres.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At least 1 metre.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "05",
+      "text": "What precautions, among others, must you take when refuelling the vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>When refuelling, you must <strong>switch off</strong> the <strong>engine</strong>, turn off the ignition, switch off the lights, <strong>electrical systems</strong> such as the radio <strong>and</strong> devices that <strong>emit electromagnetic radiation</strong> such as mobile phones.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:100057130"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Switch off the lights, but other electrical systems such as the radio may remain on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Switch off the engine and switch on the hazard warning lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Switch off the vehicle's radio and mobile phones.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "06",
+      "text": "If due to a breakdown you are travelling on a motorway at an abnormally low speed, disrupting traffic flow, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Any driver who, <strong>due to emergency</strong> reasons, is forced to travel on a <strong>motorway or dual carriageway</strong> at an abnormally low speed, must <strong>leave it at the first exit</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.5 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.5 (1-4.1) CP:321486"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop on the hard shoulder and request assistance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Travel on the hard shoulder to the nearest service area.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Travel on the hard shoulder and leave at the first exit.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "07",
+      "text": "Must trailers and semi-trailers have a technical inspection certificate?",
+      "type": "single",
+      "explanation": "<div><div><p>This is the document that <strong>certifies that the vehicle meets the technical requirements necessary for road use</strong>. It is <strong>compulsory for</strong> all <strong>mopeds, motor vehicles, trailers and semi-trailers</strong>, whether light or non-light.</p> <p><strong>Vehicle manufacturers</strong> <strong>shall issue the technical inspection certificate in electronic format (e-ITV)</strong> for complete vehicles that transport goods or persons (<strong>type B card for categories M and N</strong>), as well as for two- and three-wheeled vehicles, quadricycles and quads, all of them complete (<strong>type BL card</strong>). The Spanish traffic authority (DGT) will then assign the Vehicle Identification Number (<strong>NIVE</strong>) and record any annotations on the e-ITV by electronic means, and will also issue a paper copy.</p> <p>In vehicle combinations made up of motor vehicles and trailers or semi-trailers with a maximum authorised mass of up to 750 kg, the ITV card of the trailer or semi-trailer and the reverse of the ITV card of the motor vehicle shall state that a coupling system compatible with that of the trailer has been fitted.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.2 (6-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.2 (6-2.2) CP:85208870"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, all of them.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but only non-light ones.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, the towing vehicle's certificate is sufficient.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.2"
+    },
+    {
+      "id": "08",
+      "text": "The driver of a vehicle who is forced to carry out an emergency service...",
+      "type": "single",
+      "explanation": "<div><div><p>If, as a result of particularly serious circumstances, the driver of a <strong>non-priority vehicle</strong> is <strong>forced to carry out</strong> a service reserved for priority vehicles, they shall endeavour to ensure that <strong>other users are aware of</strong> their presence and situation by <strong>using</strong> the audible warning device (<strong>horn</strong>) intermittently <strong>and</strong> activating the <strong>hazard warning lights</strong>, if fitted, or by waving a handkerchief or similar means (they may also use <strong>headlight flashes</strong>).<br><br>These drivers must <strong>comply with ALL traffic regulations, especially at junctions</strong>.<br><br>At any time, enforcement officers may require the driver to justify the reason for travelling as an emergency service.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-4.2 (1-5.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-4.2 (1-5.3) CP:893122"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "is obliged to comply with traffic rules and signals.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "is not obliged to comply with traffic lights, but must comply with signs.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "is not obliged to comply with traffic rules, but must comply with signs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.3"
+    },
+    {
+      "id": "09",
+      "text": "On interurban roads, what is the most common violation committed by pedestrians who are victims of being run over?",
+      "type": "single",
+      "explanation": "<div><div><p>The most common <strong>violations</strong> and risky behaviours among <strong>pedestrians</strong> are:</p> <ul> <li>Suddenly stepping onto or <strong>crossing</strong> the road unlawfully.</li> </ul> <ul> <li><strong>Not positioning themselves correctly</strong> on carriageways or hard shoulders.</li> </ul> <ul> <li><strong>Failing to use pedestrian crossings</strong> or not complying with <strong>traffic lights.</strong></li> </ul> <ul> <li><strong>Getting out of a vehicle without checking for oncoming traffic.</strong></li> </ul> <p>The most common <strong>violations</strong> by <strong>drivers</strong> that endanger pedestrians are:</p> <ul> <li>Failing to comply with <strong>traffic light</strong> signals at amber or red.</li> </ul> <ul> <li><strong>Not giving way</strong> to pedestrians.</li> </ul> <ul> <li><strong>Parking</strong> on the <strong>pavement</strong> or at <strong>pedestrian crossings</strong>.</li> </ul> <ul> <li><strong>Not moderating speed</strong> at pedestrian crossings.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:8509278"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Failing to comply with traffic lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Being on or walking along the carriageway unlawfully.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Failing to obey officers' signals.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "10",
+      "text": "If a towel is placed on a vehicle seat, in the event of an accident...",
+      "type": "single",
+      "explanation": "<div><div><p>For the seat belt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchors and buckles</strong>) and correctly <strong>positioned</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone</strong> <strong>and across</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>lap strap</strong> must rest <strong>across the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>; otherwise, it can cause serious internal injuries.</li> </ul> <ul> <li>Once fastened, pull it upward so that it is <strong>snug against the body</strong>, without slack (neither too tight nor too loose), as in the event of an accident, the body would travel a greater distance and could strike the steering wheel or windscreen. The use of <strong>clips to reduce pressure is prohibited</strong>. Furthermore, you should <strong>avoid</strong> driving in <strong>very bulky clothing</strong>, as this reduces the effectiveness of the belt.</li> </ul> <p>The <strong>submarining effect</strong> is one of the greatest risks caused by incorrect use of the seat belt or seat. This effect <strong>occurs when</strong> the seat belt is unable to adequately restrain the <strong>driver</strong> during the accident and their body <strong>slides under the lap strap</strong>.</p> <p>To avoid this:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc.,&nbsp;can encourage it.</li> </ul> <ul> <li>Adjust the seat and seat belt;&nbsp;<strong>do not recline the seat excessively</strong> or drive lying down.</li> </ul> <p>Furthermore, <strong>during pregnancy</strong> the seat belt <strong>is also effective</strong>. However, <strong>systems exist</strong> that allow the belt to be positioned <strong>below the abdomen</strong>, increasing safety for both mother and foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:8520356"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "it increases the likelihood of the submarining effect occurring.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "it eliminates the possibility of the submarining effect occurring.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "it reduces the risk of suffering whiplash.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "11",
+      "text": "What precaution must every driver take to reduce the risk of running over pedestrians?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Exercise extreme caution and reduce speed</strong>, where appropriate: <ul> <li>When approaching a <strong>stationary bus</strong>, especially a school bus, as <strong>pedestrians hidden</strong> by the bus itself <strong>may cross</strong>.</li> <li>When approaching <strong>pedestrian crossings</strong>, school zones or <strong>crowds.</strong></li> <li>When <strong>leaving a garage</strong>, especially on ramps.</li> <li>When a <strong>vehicle stops ahead</strong>. Occupants may open the door and alight without looking.</li> <li>When pedestrians are <strong>talking</strong> on their <strong>mobile phone</strong>. They are sometimes not paying attention and we must <strong>pay them extra attention</strong>.</li> <li>When travelling on <strong>roads near towns and leisure areas</strong>, <strong>especially in</strong> the <strong>summer</strong> months.</li> <li>When <strong>weather conditions</strong> are <strong>adverse</strong>, such as on <strong>rainy</strong> days. Pedestrians tend to engage in <strong>riskier behaviour</strong> on such days.</li> </ul> </li> </ul> <ul> <li><strong>Do not gesture for pedestrians to cross the carriageway</strong>. Other drivers may not have noticed them and the pedestrian, feeling confident, may be run over.</li> </ul> <ul> <li><strong>Be careful when reversing</strong>. Many accidents involving pedestrians occur because the driver has not seen them.</li> </ul> <ul> <li><strong>Do not park on the pavement</strong>, as this forces pedestrians onto the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:90007776"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On multi-lane roads, gesture for pedestrians to cross the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Pay attention when leaving a garage, especially if on a ramp.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sound the horn when passing them to warn them of our presence.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "12",
+      "text": "Is a lorry driver required to carry a reflective vest in their vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Buses</strong>, as well as <strong>mixed vehicles</strong> and <strong>motor vehicles</strong> intended for <strong>the transport of goods</strong>, the latter two with a <strong>maximum authorised mass exceeding 3,500 kg</strong>, <strong>and</strong> <strong>non-special vehicle combinations</strong>, must carry the following equipment...</p> <ul> <li><strong>The luminous hazard pre-warning device</strong>. <ul> <li><em><strong>Characteristics</strong>: horizontal field of visibility of 360 degrees and vertically a minimum of ± 8 degrees upwards and downwards; <strong>Light intensity: </strong>at level 0, between 40 and 700 effective candelas, and at levels ±8 between 25 and 600 candelas. In both cases, this intensity shall be maintained for at least 30 minutes; <strong>IP protection rating: </strong>at least IP54; <strong>Flash frequency: </strong>between 0.8 and 2 Hz; <strong>Autonomous power supply</strong> via battery or rechargeable battery within the vehicle itself, guaranteeing use after 18 months; It must in all cases communicate its activation, deactivation and geopositioning to the national access point for traffic and mobility information every 100 seconds.</em></li> </ul> </li> </ul> <ul> <li>A high-visibility reflective vest.</li> </ul> <ul> <li>An <strong>approved fire extinguisher</strong>, appropriate and in working order.</li> </ul> <ul> <li>Motor vehicles for <strong>passenger transport</strong>: <ul> <li>Up to 9 seats including the driver, <strong>not compulsory except TAXIS</strong> which must carry one of class 5A/21B in accordance with taxi regulatory ordinances.</li> <li>More than 9 up to 23 seats including the driver;&nbsp;<strong>one</strong> of class 8A/34B.</li> <li>More than 23 seats including the driver;&nbsp;<strong>one</strong> of class 21A/113B.</li> <li>School transport with more than 23 seats including the driver;&nbsp;<strong>two</strong> of class 21A/113B.<br>&nbsp;</li> </ul> </li> </ul> <ul> <li>Motor vehicles and vehicle combinations for the <strong>transport of goods</strong> and cargo: <ul> <li>More than 3,500 kg up to 7,000 kg maximum authorised mass;&nbsp;<strong>one</strong> of class 21A/113B.</li> <li>More than 7,000 kg up to 20,000 kg maximum authorised mass;&nbsp;<strong>one</strong> of class 34A/144B.</li> <li>More than 20,000 kg maximum authorised mass;&nbsp;<strong>two</strong> of class 34A/144B.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:100058019"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if they regularly travel on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "13",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>S-53 c <br><strong> TRANSITION FROM TWO TO THREE LANES, WITH MAXIMUM SPEED INDICATED FOR EACH LANE </strong><strong><br></strong> <br>Indicates, on a section with two lanes in one direction of travel,&nbsp;that the road is about to widen to three lanes in the same direction&nbsp;of travel. It also indicates the maximum speed permitted on each lane.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-2 (3-5.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-2 (3-5.3.2) CP:90006678"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The transition from one to two lanes, with a compulsory special lane for slow vehicles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The transition from two to three lanes, with advisory maximum speed signage.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The transition from two to three lanes, with permitted maximum speed signage.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.2"
+    },
+    {
+      "id": "14",
+      "text": "Whenever there is sufficient space and taking the utmost precautions, overtaking on the right is permitted...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Exceptionally</strong>, overtaking <strong>on the right</strong> is permitted, where there is sufficient space and with maximum caution:</p> <ul> <li><strong>Of vehicles clearly indicating</strong> their intention to <strong>turn left or stop</strong> on that side.</li> </ul> <ul> <li><strong>Within built-up areas</strong>, on roads with <strong>at least two lanes</strong> in the <strong>same direction</strong>, delineated by longitudinal markings.</li> </ul> <ul> <li>When travelling on a <strong>two-way road</strong> where <strong>trams travel along the centre</strong> of the carriageway.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:90013039"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on interurban roads, at junctions and their approaches.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on motorways and dual carriageways that run exclusively within built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on urban roads with two or more lanes delineated by longitudinal markings.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "15",
+      "text": "Can the inexperience of a passenger be the cause of a motorcycle accident?",
+      "type": "single",
+      "explanation": "<div><div><p>Motorcycles and mopeds are means of transport <strong>used with increasing frequency</strong>, especially in large cities. However, it must be borne in mind that riding them tends to be more dangerous, as they are <strong>less visible</strong>, <strong>less stable and more fragile</strong> than other vehicles, meaning that accidents involving this type of vehicle can <strong>easily prove fatal for their occupants.</strong></p> <p><em><strong>The probability of dying or suffering injury is much greater on a two-wheeled vehicle than in a car or a heavy vehicle.</strong></em></p> <p>One of the main causes of <strong>fatalities</strong> in motorcycle and moped accidents is that their occupants <strong>do not always wear a helmet</strong>. We should also be aware that the <strong>part of the body most frequently affected</strong> in these accidents is <strong>the head and face</strong>, which gives an indication of how important it is to wear a correctly fastened helmet when using these vehicles.</p> <p>Regarding the characteristics of motorcycle accidents, studies show that <strong>the most frequent</strong> type is a <strong>frontal or front-lateral collision with another vehicle</strong>, the <strong>most common causes</strong> being <strong>violations</strong> committed by both <strong>motorcycle</strong> riders and drivers of <strong>other</strong> motor vehicles, as well as the <strong>inexperience of the passenger</strong>, particularly in bends.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.3 (7-1.4) CP:321469"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, especially in bends.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, due to the increased weight.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "16",
+      "text": "Which of the following reasons may explain why the vehicle is the risk factor that appears to a lesser degree as the primary cause of road traffic accidents?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>main factors</strong> involved in an accident are the <strong>human</strong> factor, the <strong>road and its environment</strong> factor and the <strong>vehicle</strong> factor. However, they do not all have the same significance as a cause of an accident, since <strong>the majority</strong> are due to the <strong>human factor</strong> and the least frequent are those due solely to the vehicle factor:&nbsp;<br>&nbsp;</p> <ul> <li>The <strong>human factor</strong> is <strong>the main cause responsible for between 70% and 90%</strong> of accidents. This means that <strong>the majority</strong> of accidents are caused by <strong>inappropriate behaviour</strong> on the part of the driver.</li> </ul> <ul> <li>The <strong>road factor</strong> and its <strong>environment</strong> appear as contributing factors in <strong>between 10 and 35%</strong> of accidents.</li> </ul> <ul> <li>The <strong>vehicle factor</strong> is involved in between <strong>4 and 13%</strong> of accidents. It appears to a lesser degree than the other two factors due to the significant technical improvements introduced in vehicle design and construction.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:100087137"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The significant technical improvements introduced in its design and construction.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The fact that the average age of vehicles is increasingly greater.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The fact that over the last 20 years, kilometres travelled have decreased year on year.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "17",
+      "text": "As a general rule, pedestrian movement is prohibited...",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, <strong>pedestrians</strong> are <strong>prohibited</strong> from walking on motorways and dual carriageways. Only <strong>occupants</strong> or attendants of <strong>emergency or special service vehicles</strong> may use them when it is strictly essential and they take appropriate safety measures.</p> <p><strong>Drivers</strong> travelling on motorways or dual carriageways <strong>must disregard</strong> any <strong>requests for lifts</strong> (hitchhiking) they receive on any stretch of them, including the forecourts of toll stations.</p> <p><br>Pedestrians using skateboards, roller skates or similar devices may not travel on the carriageway, unless it is a zone, road or part of a road specially designated for them, and they may only travel at walking pace on pavements or streets that are duly signposted, and in no case shall they be towed by other vehicles.</p> <p>No pedestrian should remain stationary on the carriageway or hard shoulder when there are refuges, pedestrian zones or other suitable spaces available, even if waiting for a vehicle or about to board one. They may only step onto the carriageway when the vehicle is alongside them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.3 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.3 (1-3.1) CP:90002043"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on dual carriageways, but not on motorways.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on motorways and dual carriageways.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on motorways, but not on dual carriageways.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "18",
+      "text": "To turn left on an interurban road where there is no lane specially provided for changing direction, cycle riders must...",
+      "type": "single",
+      "explanation": "<div><div><p>If the <strong>dimensions of the vehicle</strong> or <strong>other justifying circumstances</strong> prevent the change of direction from being carried out by applying the indicated rules, <strong>the driver shall take the necessary precautions</strong> to avoid any danger when doing so.</p> <p>On <strong>interurban</strong> roads, drivers of two-wheeled <strong>cycles and mopeds</strong> intending to change direction to the left, <strong>if there is no lane specially provided</strong> for carrying out the manoeuvre, <strong>must move to the right-hand hard shoulder</strong>, if possible, and begin the manoeuvre from there.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-3 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-3 (2-5.1) CP:100057161"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "keep close to the longitudinal marking separating the directions of travel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "refrain from carrying out the manoeuvre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "position themselves to the right, off the carriageway if possible, and begin the turn from there.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "19",
+      "text": "The driver of the vehicle in the photograph is indicating that they are going to...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A lateral move</strong> and a <strong>change of direction</strong>, both to the <strong>left</strong>, are signalled by:</p> <ul> <li>the <strong>left indicator</strong>, or</li> </ul> <ul> <li>the <strong>left arm</strong> in a <strong>horizontal</strong> position with the <strong>palm</strong> of the hand facing <strong>downward</strong>.</li> </ul> <p>These signals must also be given when carrying out a U-turn manoeuvre.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:85209035"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "brake.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "move to the left.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "move to the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "20",
+      "text": "The tyres are at the correct pressure. After a journey, you find that the pressure has increased. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Poor tyre condition is the primary cause of accidents due to mechanical failure</strong>. For this reason, the driver must pay them the attention they require and carry out appropriate maintenance on a regular basis.</p> <p>Tyre <strong>inflation pressure</strong> should be <strong>checked regularly</strong> (approximately every 15 days). This check must be carried out with the tyres <strong>cold</strong> and using a pressure gauge in good condition. If you check the pressure with the tyres warm, you must not release the pressure increase, as this is normal and the manufacturer accounts for it.</p> <p>Tyres must be at the <strong>pressure recommended by the manufacturer (according to load and road type)</strong>. The <strong>spare</strong> tyre must be kept at <strong>the highest pressure</strong> recommended by the manufacturer.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:320238"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Splash water on the tyres to cool them down.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Do not release air, because the air has warmed up and that is why the pressure is higher.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Release air from the tyres.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "21",
+      "text": "If you see this sign, you should know that you are about to travel on a road...",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers have right of way over animals for their vehicles, except in the following cases where they must <strong>give way</strong> to <strong>animals: </strong></p> <ol> <li>On <strong>duly signposted droving roads (cañadas)</strong>.</li> <li>When turning with their vehicle to <strong>enter another road</strong> and animals are crossing it, even if there is no designated crossing for them.</li> <li>When the vehicle <strong>crosses a hard shoulder</strong> on which animals are travelling and there is no droving road available.</li> </ol> <p><em>For droving roads or livestock crossings to be properly signposted, they must display sign P-23 \"Domestic animals crossing\" and a supplementary panel placed below the sign with the inscription \"Cañada\". This signage must be complemented by the corresponding speed restriction signs.</em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.2 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.2 (1-5.2) CP:90006805"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "where wild animals roaming free may be found.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "designated as a livestock droving route where animals have right of way.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "designated as a livestock droving route where vehicles have right of way.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "22",
+      "text": "Must you mark the load you are carrying if it protrudes from the rear of your car?",
+      "type": "single",
+      "explanation": "<div><div><p>During <strong>daytime</strong> and in clear weather:</p> <ul> <li>From the <strong>front,</strong> marking is <strong>not</strong> required.</li> </ul> <ul> <li>From the <strong>rear,</strong>&nbsp;one or two panels (V-20) shall be fitted. <ul> <li><strong>2 panels</strong> shall be fitted at the extremities of the load <strong>when it protrudes</strong> longitudinally <strong>across the full width of the rear</strong> of the vehicle. The <strong>stripes shall form</strong> an inverted <strong>V shape</strong>.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.5.1 (5-2.5.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.5.1 (5-2.5.1) CP:100057279"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, with a red and white striped panel.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if it is indivisible and protrudes more than 40 centimetres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, marking is not compulsory on a car.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.5.1"
+    },
+    {
+      "id": "23",
+      "text": "The front airbag must be deactivated when in the front passenger seat...",
+      "type": "single",
+      "explanation": "<div><div><p>In vehicles with <strong>up to nine seats</strong>, including the driver, <strong>minors</strong> with a <strong>height of 135 cm or less</strong> must use <strong>approved child restraint systems</strong> properly adapted to their height and weight, and <strong>must be seated in the rear seats</strong>.</p> <p><strong>Exceptionally</strong> they may occupy the <strong>front seat</strong>, provided they use approved child restraint systems properly adapted to their height and weight, in the following cases:</p> <ul> <li>When the vehicle <strong>has no</strong> rear seats.</li> </ul> <ul> <li>When <strong>all</strong> the rear seats are already <strong>occupied</strong> by minors with a height of 135 cm or less.</li> </ul> <ul> <li>When it is <strong>not possible to install</strong> all the child restraint systems in those seats.</li> </ul> <p>If they occupy the front seats and the vehicle has a front airbag, they may only use <strong>rearward-facing restraint systems</strong> if the airbag has been deactivated.</p> <p>Child restraint systems shall always be installed in the vehicle in accordance with the instructions provided by the manufacturer.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:100058415"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a forward-facing child restraint device is installed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a pregnant woman is travelling.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a rearward-facing child restraint device is installed.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    },
+    {
+      "id": "24",
+      "text": "On a road where the general speed limit is 90 km/h, what speed is considered abnormally slow for a car?",
+      "type": "single",
+      "explanation": "<div><div><p>It is <strong>prohibited</strong> to impede the normal progress of another vehicle by <strong>travelling</strong> without justified cause at an <strong>abnormally slow speed</strong>. To this end, it is <strong>prohibited to travel</strong> on any road at a <strong>speed below the minimum</strong> established, <strong>even if no other vehicles are present</strong> (on a <strong>motorway</strong> or <strong>dual carriageway below 60 km/h</strong>, and on <strong>all other roads below half the general maximum speed</strong> for each vehicle).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.5 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.5 (1-4.1) CP:100021858"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Less than 55 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Less than 60 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Less than 45 km/h.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "25",
+      "text": "What is the term for the costs of first aid, care and treatment of the injured, rehabilitation and adaptations resulting from a road traffic accident?",
+      "type": "single",
+      "explanation": "<div><div><p>Road traffic accidents also have an <strong>enormous economic impact that</strong>, directly or indirectly, <strong>is ultimately borne by all</strong> citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:893865"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Healthcare costs.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Administrative costs.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Material costs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "26",
+      "text": "The officer had their arms outstretched horizontally and has lowered them. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>All users approaching the officer from directions that cross the direction indicated by the extended arm(s) are required to stop</strong>, regardless of the direction they are travelling.</p> <p>This signal <strong>remains in force</strong> even after the officer lowers their arm(s), <strong>until they change position or give another signal</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-1 (3-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-1 (3-2.1) CP:90003090"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Remain stopped until they give another type of signal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Obey signs or traffic lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Continue moving.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-3-2.pdf",
+      "manualSection": "3-2.1"
+    },
+    {
+      "id": "27",
+      "text": "In the event of an accident, is there any risk if the seat belt is fastened but too loose or slack?",
+      "type": "single",
+      "explanation": "<div><div><p>For the seat belt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchors and buckles</strong>) and correctly <strong>positioned</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone</strong> <strong>and across</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>lap strap</strong> must rest <strong>across the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>; otherwise, it can cause serious internal injuries.</li> </ul> <ul> <li>Once fastened, pull it upward so that it is <strong>snug against the body</strong>, without slack (neither too tight nor too loose), as in the event of an accident, the body would travel a greater distance and could strike the steering wheel or windscreen. The use of <strong>clips to reduce pressure is prohibited</strong>. Furthermore, you should <strong>avoid</strong> driving in <strong>very bulky clothing</strong>, as this reduces the effectiveness of the belt.</li> </ul> <p>The <strong>submarining effect</strong> is one of the greatest risks caused by incorrect use of the seat belt or seat. This effect <strong>occurs when</strong> the seat belt is unable to adequately restrain the <strong>driver</strong> during the accident and their body <strong>slides under the lap strap</strong>.</p> <p>To avoid this:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc.,&nbsp;can encourage it.</li> </ul> <ul> <li>Adjust the seat and seat belt;&nbsp;<strong>do not recline the seat excessively</strong> or drive lying down.</li> </ul> <p>Furthermore, <strong>during pregnancy</strong> the seat belt <strong>is also effective</strong>. However, <strong>systems exist</strong> that allow the belt to be positioned <strong>below the abdomen</strong>, increasing safety for both mother and foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:85209274"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes; the driver's body may strike the steering wheel or the windscreen.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No; even if it is loose, the seat belt will prevent the body from moving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; there is only a risk if the strap is twisted or if it becomes detached from its anchor.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "28",
+      "text": "If the V-27 virtual triangle signal appears on your vehicle's display, what does it warn you of?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>V-25&nbsp;Environmental badge.&nbsp;</strong>Identifies the environmental classification of the vehicle in the Vehicle Register: 0 emissions, ECO, C and B. No badge is created for category A.</p> <p><strong>V-26 Car-sharing badge.</strong>&nbsp;Identifies the classification of the vehicle in the Vehicle Register as a car-sharing vehicle. If the vehicle has a front windscreen, the badge shall preferably be placed in the upper left corner of the windscreen, on its inner surface. If there is no windscreen, it shall be placed in a clearly visible location.</p> <p><strong>V-27 Virtual triangle.</strong>&nbsp;The signal shall be activated to warn of the presence of a nearby hazard. It will be displayed on the on-board system of those vehicles connected by telematic means, directly or through a service provider, to the National Access Point for Traffic and Mobility Information (NAP).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-4 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 5-4 (5-4) CP:852116074"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a particularly dangerous road section.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of an accident blackspot, requiring speed to be moderated.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The presence of a nearby hazard, provided it has been reported by a user to the DGT connected vehicle platform.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "29",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When travelling on a motorway or dual carriageway...</strong></p> <p><strong>Route confirmation signs ALWAYS</strong> display the <strong>colour of the road</strong> on which you are travelling.</p> <p>The <strong>advance direction sign</strong>, in all cases <strong>maintains the colour of the road</strong> on which you are travelling.</p> <p>Therefore, it serves to <strong>indicate an exit towards any road</strong>.</p> <p>The <strong>immediate exit sign</strong> displays the <strong>colour of the type of road</strong> to which the exit leads. Signs placed on motorways or dual carriageways do include a pictogram.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-4.2 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4.2 (3-5.3.4) CP:852116186"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Immediate exit towards A-42 and A-5.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Immediate exit towards A-4 direction Córdoba.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Immediate exit towards A-3 direction Valencia.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "30",
+      "text": "If you intend to overtake this vehicle, is it permitted to reduce the safe following distance?",
+      "type": "single",
+      "explanation": "<div><div><p>It is sufficient to maintain a <strong>distance sufficient to avoid a collision</strong>:</p> <ul> <li>In <strong>built-up areas</strong>.</li> <li>Where <strong>overtaking is prohibited</strong>.</li> <li>Where there is <strong>more than one lane in the same direction</strong>.</li> <li>When <strong>traffic</strong> is <strong>congested</strong>.</li> <li>When you <strong>intend to overtake</strong>.</li> </ul> <p>The <strong>minimum</strong> separation to be maintained may be indicated by sign (R-300) Minimum separation. This separation <strong>must not be less</strong> than that indicated on the sign, <strong>except when overtaking</strong>. If it appears without a metres indication, remember that you must maintain the safe distance.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7) CP:90006532"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, to make the overtake safer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, because it gives a better view of oncoming traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, the safe following distance must always be maintained.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    }
+  ]
+}

@@ -1,0 +1,998 @@
+{
+  "title": "Driving Licence A - Traffic Signs",
+  "description": "A focused test on traffic signs: identifies and interprets signals given by police officers from vehicles using a red flashing light, manual signals by road workers in works zones, and the application of regulatory signs in real driving situations.",
+  "category": "Driving",
+  "image": "src/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "image": "src/01.png",
+      "text": "What does a police officer indicate if, from their vehicle, they emit a flashing or intermittent red light towards the front?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121943"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That I must stop on the right side, in front of the police vehicle, in a place where I do not create greater risks or inconveniences for other road users.",
+          "value": 1,
+          "feedback": "Correct: You must stop on the right side, in front of the police vehicle, in a safe place where you do not interfere with traffic."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That I must stop on the right side, behind the police vehicle, in a place where I do not create greater risks or inconveniences for other road users.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop in front of the police vehicle, not behind it."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That I must stop on the left side, behind the police vehicle, in a place where I do not create greater risks or inconveniences for other road users.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop on the right side, in front of the police vehicle, not on the left side or behind it."
+        }
+      ]
+    },
+    {
+      "id": "02",
+      "image": "src/02.png",
+      "text": "If a traffic officer, from their vehicle, orders you to stop by activating a flashing red light towards the front, where should you do so?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121943"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On the right side of the road, behind the police vehicle.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop on the right side, in front of the police vehicle, not behind it."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Where you do not create greater risks or inconveniences for other road users.",
+          "value": 1,
+          "feedback": "Correct: You must stop in a safe place where you do not interfere with traffic."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the left side of the road, in front of the police vehicle.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop on the right side, in front of the police vehicle, not on the left side."
+        }
+      ]
+    },
+    {
+      "id": "03",
+      "image": "src/01.png",
+      "text": "If a traffic police vehicle positions itself behind you and activates a flashing red light towards the front, what should you do?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-3 CP:100121945"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop on the left side of the road, in front of the police vehicle.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop on the right side, in front of the police vehicle, not on the left side."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop on the right side and, if applicable, follow the officer's instructions.",
+          "value": 1,
+          "feedback": "Correct: You must stop on the right side, in front of the police vehicle, and follow the officer's instructions if necessary."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reduce speed and move to the right, to allow the overtake.",
+          "value": 0,
+          "feedback": "Incorrect: You must stop on the right side, in front of the police vehicle, not just reduce speed and move aside."
+        }
+      ]
+    },
+    {
+      "id": "04",
+      "image": "src/04.png",
+      "text": "In this roadworks section, must you obey the sign held by the worker to facilitate the entry of the truck coming out from a dirt road?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-5 CP:100121946"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only if the truck has already entered the intersection.",
+          "value": 0,
+          "feedback": "Incorrect: You must obey the worker's signal regardless of whether the truck has entered the intersection or not, as their role is to regulate traffic in the roadworks zone."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because I have priority over vehicles travelling on an unpaved road.",
+          "value": 0,
+          "feedback": "Incorrect: You do not have priority over vehicles travelling on an unpaved road, and you must obey the worker's signal to ensure the safety of all users in the roadworks zone."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, I must obey the instructions of the roadworks personnel.",
+          "value": 1,
+          "feedback": "Correct: You must obey the instructions of the roadworks personnel, as their role is to regulate traffic in the roadworks zone to ensure the safety of all users."
+        }
+      ]
+    },
+    {
+      "id": "05",
+      "image": "src/04.png",
+      "text": "The person assigned to regulate the flow of vehicles in this roadworks section shows you this sign. What should you do?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.2-5 CP:100121947"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Continue moving, as the sign only affects roadworks vehicles.",
+          "value": 0,
+          "feedback": "Incorrect: You must obey the worker's signal, as their role is to regulate traffic in the roadworks zone to ensure the safety of all users."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Continue moving, as they are not an officer and you are not obliged to obey them.",
+          "value": 0,
+          "feedback": "Incorrect: You must obey the worker's signal, as their role is to regulate traffic in the roadworks zone to ensure the safety of all users, regardless of whether they are an officer or not."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop until the roadworks personnel indicate that you may continue.",
+          "value": 1,
+          "feedback": "Correct: You must stop until the roadworks personnel indicate that you may continue, as their role is to regulate traffic in the roadworks zone to ensure the safety of all users."
+        }
+      ]
+    },
+    {
+      "id": "06",
+      "image": "src/06.png",
+      "text": "The traffic lights with the silhouette of a cycle affect...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121948"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "cycles only.",
+          "value": 1,
+          "feedback": "Correct: Traffic lights with the silhouette of a cycle affect cyclists exclusively, regulating their passage at intersections."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "mopeds only.",
+          "value": 0,
+          "feedback": "Incorrect: Traffic lights with the silhouette of a cycle do not affect mopeds, but exclusively cyclists."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "cycles and mopeds.",
+          "value": 0,
+          "feedback": "Incorrect: Traffic lights with the silhouette of a cycle do not affect mopeds, but exclusively cyclists."
+        }
+      ]
+    },
+    {
+      "id": "07",
+      "image": "src/06.png",
+      "text": "Which users must obey this traffic light?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121949"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Drivers of all two-wheeled vehicles.",
+          "value": 0,
+          "feedback": "Incorrect: This traffic light affects cyclists exclusively, not all two-wheeled vehicles."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cycle riders.",
+          "value": 1,
+          "feedback": "Correct: This traffic light affects cyclists exclusively."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cycle riders and moped riders.",
+          "value": 0,
+          "feedback": "Incorrect: This traffic light affects cyclists exclusively, not moped riders."
+        }
+      ]
+    },
+    {
+      "id": "08",
+      "image": "src/08.png",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121950"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Danger due to the proximity of an intersection at a different level.",
+          "value": 0,
+          "feedback": "Incorrect: This sign does not indicate danger due to proximity of an intersection at a different level, but refers to a section with several direct accesses to the road."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a section with several direct accesses to the road.",
+          "value": 1,
+          "feedback": "Correct: This sign indicates danger due to the proximity of a section with several direct accesses to the road, which may increase the risk of accidents."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Intersection where you must give way.",
+          "value": 0,
+          "feedback": "Incorrect: This sign does not indicate an intersection where you must give way, but refers to a section with several direct accesses to the road."
+        }
+      ]
+    },
+    {
+      "id": "09",
+      "image": "src/09.png",
+      "text": "The sign indicates danger due to...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121951"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "an intersection with a mandatory change of direction.",
+          "value": 0,
+          "feedback": "Incorrect: This sign does not indicate an intersection with a mandatory change of direction, but refers to a section with several direct accesses to the road."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "an intersection where you do not have priority.",
+          "value": 0,
+          "feedback": "Incorrect: This sign does not indicate an intersection where you do not have priority, but refers to a section with several direct accesses to the road."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the proximity of a roundabout with traffic in the direction indicated by the arrows.",
+          "value": 1,
+          "feedback": "Correct: This sign indicates danger due to the proximity of a roundabout with traffic in the direction indicated by the arrows, which requires caution when approaching the intersection."
+        }
+      ]
+    },
+    {
+      "id": "10",
+      "image": "src/09.png",
+      "text": "The sign indicates that you are approaching...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121952"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A roundabout with traffic in the direction indicated by the arrows.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "An intersection where vehicles entering from the right have priority.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "An intersection where I have priority.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "11",
+      "image": "src/11.png",
+      "text": "This sign warns of danger due to...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A tram crossing.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A stop for rail vehicles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of a level crossing without barriers.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "12",
+      "image": "src/12.png",
+      "text": "This sign indicates the existence of...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A crossing without priority.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A level crossing, movable bridge or quay at a distance of 200 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A crossing with a tram line.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "13",
+      "image": "src/12.png",
+      "text": "This sign...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.4-4 CP:100121953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Indicates danger due to the proximity of a three-lane road joining.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the right side, indicates danger due to the existence of a level crossing, movable bridge or quay at a distance of 200 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the left side, indicates danger due to the existence of a level crossing, movable bridge or quay at a distance of 200 m.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "14",
+      "image": "src/14.png",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121956"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Proximity of a crossing with a tram line.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The existence of a level crossing, a movable bridge or a quay at a distance of 100 m.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of a level crossing on the right side.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "15",
+      "image": "src/15.png",
+      "text": "The sign indicates...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121957"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Mandatory lane for entering an airport.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a place where aircraft fly at low altitude over the road and may cause unexpected noise.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Access to an airport prohibited.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "16",
+      "image": "src/16.png",
+      "text": "This sign indicates danger due to the proximity of...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121958"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A road section with possible obstruction on the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A speed bump or dip in the road, or a road surface in poor condition.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A road section with ascending and descending gradients.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "17",
+      "image": "src/17.png",
+      "text": "What danger does the sign warn of?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121958"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a speed bump on the road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of a dip on the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of an area where the road surface is in poor condition.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "18",
+      "image": "src/18.png",
+      "text": "The sign indicates...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Danger due to a steep uphill gradient.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to a steep downhill gradient.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Danger due to the existence of a lateral drop along the road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "19",
+      "image": "src/19.png",
+      "text": "This sign warns of the existence of a danger due to...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A steep uphill gradient.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A lateral drop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A steep downhill gradient.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "20",
+      "image": "src/19.png",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A dangerous descent due to a steep gradient.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "An area where rockfalls are frequent.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A dangerous ascent due to a steep gradient.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "21",
+      "image": "src/21.png",
+      "text": "What danger does the sign warn of?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121963"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a place or section with heavy pedestrian traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of a place frequented by children, such as schools, play areas, etc.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of one or more pedestrian crossings.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "22",
+      "image": "src/22.png",
+      "text": "What danger does the sign warn of?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121964"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A reserved and mandatory road for pedestrians.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a place or section with heavy pedestrian traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Danger due to the proximity of one or more pedestrian crossings.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "23",
+      "image": "src/22.png",
+      "text": "What danger does the sign warn of?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121965"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a place or section with heavy pedestrian traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of a place frequented by children, such as schools, play areas, etc.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of an area reserved for pedestrians.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "24",
+      "image": "src/24.png",
+      "text": "What danger does the sign warn of?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121966"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a place or section with heavy pedestrian and cyclist traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of an area reserved for pedestrians and cyclists.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The proximity of a pedestrian crossing attached to or shared with a cyclist crossing.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "25",
+      "image": "src/25.png",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121967"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "An area reserved for pedestrian use.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A coexistence zone.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A place frequented by children, such as schools or play areas.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "26",
+      "image": "src/25.png",
+      "text": "The sign indicates danger due to the proximity of...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121968"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a pedestrian zone.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a place frequented by children.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "one or more pedestrian crossings.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "27",
+      "image": "src/27.png",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121969"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Danger due to the proximity of a place frequented by people with motor or sensory difficulties.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a place frequented by elderly people.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Danger due to the proximity of a place where elderly people have priority.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "28",
+      "image": "src/28.png",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121970"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Entry prohibited for cyclists.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Proximity of a cyclist crossing.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Area reserved for the circulation of bicycles and mopeds.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "29",
+      "image": "src/28.png",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121971"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Mandatory lane for cyclists.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a cyclist crossing.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Prohibits the passage of cyclists.",
+          "value": 0,
+          "feedback": ""
+        }
+      ]
+    },
+    {
+      "id": "30",
+      "image": "src/30.png",
+      "text": "The sign indicates...",
+      "type": "single",
+      "references": "",
+      "topics": [
+        "TC 3.5-3 CP:100121972"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "danger due to the proximity of a cyclist crossing.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "danger due to the proximity of an intersection where cyclists have priority.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "danger due to the proximity of a section with frequent cyclist traffic.",
+          "value": 1,
+          "feedback": ""
+        }
+      ]
+    }
+  ]
+}

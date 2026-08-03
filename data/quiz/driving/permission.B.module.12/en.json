@@ -1,0 +1,1051 @@
+{
+  "title": "Driving Licence A - Module 12",
+  "description": "Covers motorcycle parking rules in urban areas, conditions for carrying minors on a motorcycle, the first action to take at an accident, interpreting lane signals (X and arrow signs), and guidelines for assisting victims.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "On a two-way urban road, on which side will you park your motorcycle?",
+      "type": "single",
+      "explanation": "<div><div><p>You may stop and park <strong>WITHIN the carriageway and the hard shoulder</strong>, even if the hard shoulder is <strong>usable*</strong>, provided that a <strong>free space</strong> of at least <strong>3 m is left</strong> for traffic.</p> <p>In addition, the following rules must be taken into account:</p> <ul> <li>On <strong>one-way roads</strong>, stopping and parking <strong>on both sides</strong> is permitted.</li> </ul> <ul> <li>On <strong>two-way roads</strong>, stopping and parking is only permitted on the <strong>right-hand side</strong>.</li> </ul> <p><em>* The <strong>usable part of the hard shoulder</strong> is the area that certain users may use. Therefore, on <strong>interurban</strong> roads, stopping or parking is only permitted <strong>outside the usable hard shoulder</strong>. If the hard shoulder is <strong>NOT usable</strong>, stopping or parking on it <strong>is permitted</strong>, even if it is paved.</em></p> <p>Tow trucks responding to <strong>breakdown assistance</strong> on urban roads will be permitted to <strong>stop or park</strong> for the <strong>minimum time necessary</strong> to remove broken-down or accident-damaged vehicles, provided no new hazard is created and no obstruction to traffic is caused.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.1 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.1 (2-8.2) CP:90007971"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On the left side.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the right side.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the right or left side indistinctly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "02",
+      "text": "Children over what age may travel on a motorcycle driven by their father, mother, guardian or an adult authorised by them?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>On motorcycles and mopeds</strong>, in addition to the driver and, where applicable, the sidecar occupant, <strong>a maximum of one passenger may travel provided</strong> the following conditions are met:</p> <ul> <li>That it is <strong>stated on the vehicle registration document or licence</strong>.</li> </ul> <ul> <li>That the passenger is <strong>over 12 years old</strong> (under 12 is prohibited). <strong>Exceptionally, children over 7 years old may travel</strong> on motorcycles or mopeds <strong>driven by their father, mother, guardian or adults authorised by them</strong>.</li> </ul> <ul> <li>That the passenger <strong>uses the seat behind the driver</strong> (placing the passenger in an intermediate position between the driver and the handlebars is prohibited).</li> </ul> <ul> <li>That they travel <strong>astride</strong>, with their <strong>feet resting on the side footrests</strong>.</li> </ul> <p>On <strong>cycles</strong> which by construction cannot be occupied by more than one person, <strong>when the driver is an adult, a child up to seven years old may be transported in an approved additional seat</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:6735"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "7 years old.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "5 years old.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "12 years old.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "03",
+      "text": "Immediately after an accident occurs, before attending to the victims, you must...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>At the scene of an accident</strong>, the passage of vehicles is one of the main dangers, so it is <strong>necessary to properly signal</strong> the <strong>obstacle created</strong>.</p> <p>The <strong>measures to protect the accident scene</strong> are:</p> <ul> <li>Activate the <strong>hazard warning lights</strong>, both during the day and at night.</li> </ul> <ul> <li>Leave the <strong>position lights on</strong> when appropriate.</li> </ul> <ul> <li>Place the <strong>yellow autonomous pre-warning light device (V-16 signal)</strong>, which sends the coordinates of the location of the broken-down or accident-damaged vehicle to the Traffic Management System (DGT 3.0) and this, in turn, forwards all data to connected vehicles and the Traffic Incident Management System (LINCE), which relays the information to nearby variable message signs.</li> </ul> <ul> <li><strong>Illuminate the accident scene</strong> if necessary with the vehicle's lights (place it perpendicular to the road and off it).</li> </ul> <ul> <li><strong>Immobilise the</strong> accident-damaged <strong>vehicle and turn off the ignition</strong>.</li> </ul> <ul> <li><strong>Identify whether there are other hazards</strong> (risk of fire, petrol spills, dangerous goods, etc.).</li> </ul> <ul> <li>Do not smoke, light matches or make fire, or allow others to do so.</li> </ul> <ul> <li><strong>In case of fire</strong> on the vehicle, <strong>use a fire extinguisher on the base of the fire</strong>, and if not available, <strong>blankets, earth or sand, but never water</strong>.</li> </ul> <p>By taking these precautions, not only can new accidents be prevented, but more complete information can be given to the emergency services.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-2.1.2 (8-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.1.2 (8-2.1) CP:90007312"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "notify the police.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "organise the emergency services.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "protect and signal the accident scene.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-2.1"
+    },
+    {
+      "id": "04",
+      "text": "You are travelling in the left lane and the red X lights up. What should you do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A green downward-pointing arrow-shaped light</strong>: Indicates that it is permitted to use the lane. However, it does not exempt you from the obligation to stop at a circular red light or to obey any sign or road marking requiring you to stop or give way, or, in their absence, from complying with the general rules on right of way.<br><br><strong>A fixed or flashing white or amber arrow-shaped light pointing downward diagonally</strong> indicates the need to safely merge into the lane towards which the arrow points, as the lane you are in is about to close in a short distance.<br><br><strong>A red X-shaped light</strong> prohibits the use of the indicated lane. Drivers of vehicles travelling in this lane must leave it as soon as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-3 (3-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.4-3 (3-4.3) CP:90005496"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Change lanes quickly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop below the red X.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop at the next junction.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-3-4.pdf",
+      "manualSection": "3-4.3"
+    },
+    {
+      "id": "05",
+      "text": "When assisting the victims of a road accident, should you give them food or drink?",
+      "type": "single",
+      "explanation": "<div><div><p>The third step, providing assistance, is undoubtedly essential. It may seem like a mistake to attend to the injured \"last\", but you must consider that if you act directly, assistance will be delayed and you will be exposed to unnecessary dangers.</p> <p>The person providing assistance has the mission of maintaining the injured person in the best possible condition until medical help arrives.</p> <p>As a general rule, the appropriate behaviour will be:</p> <ul> <li>Act <strong>quickly but without haste</strong>.</li> </ul> <ul> <li>Establish a <strong>safe environment</strong>, reassure the victims and seek the cooperation of other people, ensuring that only those necessary act so as not to hinder the care of accident victims.</li> </ul> <ul> <li>Provide the injured with the assistance most appropriate to the circumstances. Assistance must be extremely careful so as not to worsen their condition. <strong>If in doubt, refrain from acting</strong> on the injured and focus on protecting, calling for help and providing emotional support.</li> </ul> <ul> <li>You should <strong>attend first to unconscious victims, those with serious breathing difficulties or with massive bleeding</strong>.</li> </ul> <ul> <li><strong>Loosen any garments</strong> that may be pressing on the injured person's neck and airways (if necessary cut or tear them so as not to move them).</li> </ul> <ul> <li><strong>Cover the injured lightly</strong> <strong>even in summer</strong>.</li> </ul> <ul> <li>Do not give medications, alcohol, ointments, creams, etc.</li> </ul> <ul> <li>Do not give the injured anything to drink as a general rule, and especially not alcoholic drinks.</li> </ul> <ul> <li>Avoid making the injured walk or walking them.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-2.3 (8-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.3 (8-2.3) CP:852117465"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, whenever they ask for it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No food, but it is advisable to give them something to drink.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-2.3"
+    },
+    {
+      "id": "06",
+      "text": "To drive safely there must be sufficient space...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>To avoid rear-end collisions</strong>, when driving, we must maintain a frontal safety distance from the vehicle ahead of <strong>at least 2 seconds in urban areas and 3 seconds on roads</strong>. However, in certain circumstances we must increase this distance <strong>by at least one more second</strong>.</p> <p>Examples:</p> <ul> <li>Driving in <strong>adverse environmental conditions</strong> (at night, rain, etc.).</li> </ul> <ul> <li>When the <strong>driver's condition</strong> is not adequate (fatigue, drowsiness, etc.).</li> </ul> <ul> <li>When another vehicle <strong>is following too closely behind</strong>.</li> </ul> <p>To know if you are travelling with a good safety distance, you can follow these steps:</p> <ul> <li>Take a fixed reference point on the road (for example, a building, a sign, a post, traffic light, etc.).</li> </ul> <ul> <li>When the rear wheels of the vehicle travelling ahead pass it, mentally say \"one thousand and one, one thousand and two, one thousand and three\".</li> </ul> <ul> <li>If at the exact moment you finish, your vehicle passes the reference point, you are travelling about three seconds behind the vehicle ahead.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.3.1 (10-1.3)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.3.1 (10-1.3) CP:85209460"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "behind, in front and on both sides.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "in front only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only on the sides.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.3"
+    },
+    {
+      "id": "07",
+      "text": "As a general rule, signs apply...",
+      "type": "single",
+      "explanation": "<div><div><p>Signs directed at drivers shall apply to <strong>the full width of the carriageway they may use</strong>, <strong>except</strong>:</p> <ul> <li>When the sign is <strong>within a lane</strong>.</li> </ul> <ul> <li>When it has a <strong>panel that limits its message</strong>.</li> </ul> <p>To facilitate the interpretation of signs, an inscription may be added on a rectangular supplementary panel placed below them or inside a rectangular panel containing the sign.</p> <p><strong>When a sign imposes the obligation to stop</strong>, <strong>travel may not be resumed until the requirement</strong> established by the sign has been complied with.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-3 (3-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-3 (3-1.1) CP:85209412"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "to the entire road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only to the right lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "to the full width of the carriageway.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "08",
+      "text": "During an emergency braking with ABS, if the brake pedal vibrates, you should...",
+      "type": "single",
+      "explanation": "<div><div><p>In an emergency (vehicle with anti-lock braking system ABS); the ABS is designed to <strong>prevent the wheels from locking</strong> in the event of sudden braking. <strong>It acts</strong> by automatically correcting the driver's error, <strong>regulating the braking power of each wheel according to its grip</strong>. This allows the vehicle's trajectory to be controlled and the braking power to be fully utilised.</p> <p>In an <strong>emergency braking</strong> situation, along with the brake pedal, the clutch pedal must be pressed to the floor to prevent the engine from stalling and the ABS from ceasing to function. In addition, a constant pressure must be applied to the brake pedal without releasing it (the system is responsible for modulating the brake fluid pressure, transmitting jolts, vibrations or noises to the pedal).</p> <p>In addition to ABS, there are other technological advances that improve the performance of the braking system during emergency braking. One of them is the <strong>brake assist system (BAS)</strong>, which <strong>detects when</strong> the driver presses <strong>the brake pedal</strong> with the intention of <strong>urgently stopping</strong> the vehicle, and <strong>ensures that all wheels receive maximum braking pressure</strong> without locking.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:85208902"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "release the pedal to avoid locking the wheels.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "press the pedal intermittently.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "keep braking hard.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "09",
+      "text": "What do these road markings indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cyclist crossing marking</strong></p> <p>A marking consisting of two discontinuous and parallel transverse lines on the carriageway indicates a cyclist crossing at which vehicles travelling on it must give way to cyclists.</p> <p>In order to make their presence more noticeable, the road surface at cyclist crossings may be pigmented, preferably red.</p> <p>Cyclist crossings may also be indicated by two discontinuous and parallel transverse lines of half the size, especially when placed alongside pedestrian crossings indicated with the cyclist crossing marking, so as to differentiate the space reserved for each type of user.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:85209387"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A crossing for pedestrians and cyclists.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A cyclist crossing.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A compulsory crossing for two-wheeled vehicles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "10",
+      "text": "The World Health Organisation (WHO) considers that road accidents...",
+      "type": "single",
+      "explanation": "<div><div><p>Road accidents are <strong>one of the main causes of mortality and injuries in our country</strong>. The World Health Organisation (WHO) <strong>considers road accident casualties to be a priority public health problem</strong> worldwide.</p> <p>However, in general, society <strong>does not usually have much information</strong> about the real magnitude of the problem that accidents represent, so the problem is not usually properly appreciated.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:100007986"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "leave no lasting effects either on victims or on their family and friends.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "are a priority public health problem worldwide.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "are not a public health problem but an education problem.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "11",
+      "text": "While driving on flat, uniform terrain, you let go of the steering wheel and notice that the vehicle veers to one side, what could be the cause?",
+      "type": "single",
+      "explanation": "<div><div><p>If it takes a lot of force to move the steering wheel (stiff steering), it may be due to a <strong>power steering</strong> fault and the vehicle will need to be taken to a workshop.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.4 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.4 (7-3.3.1) CP:852115882"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The tyres on the same axle do not have the same air pressure.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The tyres on the front axle and the rear axle are of the same type.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The brake fluid level is below the recommended minimum.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "12",
+      "text": "Does driving at excessive speed affect the driver's ability to anticipate a dangerous situation?",
+      "type": "single",
+      "explanation": "<div><div><p>Driving <strong>at a high speed for a long time</strong> increases <strong>tension</strong>, <strong>accelerates</strong> the onset of <strong>fatigue</strong> and <strong>increases aggressive behaviour</strong>. Furthermore, if we have done so on wide, well-paved roads, it can give us the <strong>sensation of travelling at a lower speed</strong> than we actually are.</p> <p>AN <strong>INCREASE IN SPEED</strong> PRODUCES A <strong>DECREASE</strong>...</p> <ul> <li>in the driver's <strong>visual field</strong> (<strong>tunnel effect</strong>): <ul> <li>only the <strong>centre of the road is perceived clearly,</strong></li> <li>particularly <strong>dangerous at intersections</strong> and lane changes.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to see and analyse</strong> what is happening around: <ul> <li>signs, pedestrians, other vehicles, etc. are <strong>perceived less well</strong>.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to anticipate</strong>: <ul> <li>it is more <strong>difficult to detect the intentions of others and react correctly</strong>, as well as to <strong>control the vehicle</strong> in an emergency situation.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to perceive and react</strong> to traffic events.</li> </ul> <p><em><strong>Excessive speed increases the probability of having an accident.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.1 (7-2.1) CP:881960"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when driving on a congested road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "13",
+      "text": "Traffic density in urban areas creates frequent uncertainty zones, so a motorcycle driver should:",
+      "type": "single",
+      "explanation": "<div><div>When driving, situations frequently arise in which other users <b>invade the lateral space</b> of our vehicle. <br> <br> To drive defensively, you should always <b>avoid the space</b> through which other <b>users may suddenly move</b>, which is known as the <b>uncertainty zone</b>. <br></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-1.3.3 (10-1.3)</div><p></p></div>",
+      "topics": [
+        "TC 10-1.3.3 (10-1.3) CP:320628"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Alert other users to their presence by flashing the high beam.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Anticipate and predict the possible behaviour of other users.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Increase speed to get out of the situation as quickly as possible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-10.pdf",
+      "manualSection": "10-1.3"
+    },
+    {
+      "id": "14",
+      "text": "In case of rain or puddles on the road, why should speed be reduced to allow the tyres to properly clear the water and grip firm ground?",
+      "type": "single",
+      "explanation": "<div><div><p>Aquaplaning or hydroplaning is the phenomenon that occurs <strong>when travelling at excessive speed</strong> <strong>and the tyre tread cannot clear the layer of water</strong> on the road surface. In this situation the tyres <strong>lose</strong> <strong>grip and contact with the road surface</strong>, causing the driver to <strong>lose control</strong> of the vehicle as it does not respond to either steering or braking.</p> <p>The <strong>risk</strong> of aquaplaning <strong>increases</strong>:</p> <ul> <li>When the <strong>tyres</strong> <strong>do not have the correct pressure and tread</strong>.</li> </ul> <ul> <li>The <strong>greater</strong> the <strong>speed</strong>, even with tyres in good condition.</li> </ul> <ul> <li>In <strong>light vehicles with wide tyres</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:884372"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To prevent the brakes from getting wet.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To avoid unnecessary wear on the tyre tread.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To eliminate the risk of aquaplaning.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "15",
+      "text": "The driver of a vehicle wishing to join traffic is obliged to...",
+      "type": "single",
+      "explanation": "<div><div><p>1° <strong>Check</strong>, even following another person's directions, whether the <strong>position</strong>, <strong>distance</strong>, <strong>trajectory</strong> and <strong>speed</strong> of <strong>users</strong> travelling on the road they intend to join allow the <strong>manoeuvre to be performed without impeding or endangering them</strong>. If not, the merge cannot be started, as they have <strong>priority</strong> and must be <strong>given way</strong>.</p> <p><br>2° <strong>Signal</strong> after checking that the manoeuvre can be performed. <strong>Even</strong> if the merge is made <strong>without lateral movement</strong> (in a straight line), the <strong>indicator</strong> or the <strong>arm</strong> in the corresponding position will be used momentarily.</p> <p><em>If traffic density does not allow you to merge, you may signal so that others facilitate the manoeuvre.</em></p> <p><br>3° <strong>Perform</strong> the manoeuvre without impeding other users, paying particular attention to <strong>not suddenly changing</strong> either <strong>position or speed</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:90001070"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "switch on the indicator only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "always follow another person's directions.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "first make sure they can do so safely.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "16",
+      "text": "Regarding the causes of road accidents, inappropriate speed and alcohol are risk factors...",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the probability of having an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, drowsiness, illness, medication, alcohol and drugs.</p> <p><em><strong>Speeding, together with distractions, is responsible for the majority of accidents on all types of roads</strong></em>.</p> <p>But <strong>in addition</strong>, it is also necessary for the driver to do everything possible to <strong>avoid risk factors that depend on the vehicle or the road and its surroundings</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with adequate preventive review and maintenance of the vehicle, <strong>investing in its safety</strong> and following the plan established by the manufacturer.</li> </ul> <p><em><strong>Vehicles over ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to road factors</strong> can be avoided by adapting driving to environmental conditions (<strong>adjusting speed and increasing the safety distance</strong>, taking into account weather conditions, roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving with maximum safety at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high numbers of deaths and injuries in road accidents, the cooperation of all social actors is necessary. <strong>We can contribute by making accident prevention one of our greatest concerns</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90007699"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "that do not influence the severity of injuries.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "for which the driver is never responsible for the accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "present in approximately one in three fatal accidents.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "17",
+      "text": "Of the following factors, which ones encourage distractions while driving; one of the most important causes of road accidents?",
+      "type": "single",
+      "explanation": "<div><div><p>The main cause of distractions is factors related to the psychophysical state and behaviour of the driver, such as:</p> <ul> <li><strong>Fatigue</strong> and <strong>drowsiness</strong>.</li> </ul> <ul> <li><strong>Stress</strong>, <strong>anxiety</strong> or <strong>depression</strong>.</li> </ul> <ul> <li><strong>Advanced age</strong>.</li> </ul> <ul> <li>Consumption of <strong>alcohol</strong>, <strong>drugs</strong> and some <strong>medications</strong>.</li> </ul> <ul> <li><strong>Personality characteristics</strong>.</li> </ul> <ul> <li><strong>Behaviours that require the driver's attention</strong> for too long (interfering behaviours), such as: <ul> <li>Using a <strong>mobile phone</strong> (this is the behaviour that causes the most distractions).</li> <li>Looking at a map, following directions or operating a <strong>GPS</strong> to reach a destination. However, this device is <strong>compatible with constantly paying attention</strong> to driving.</li> <li>Operating the <strong>music player</strong>.</li> <li><strong>Thinking</strong> about things unrelated to traffic that require a lot of concentration.</li> <li>Focusing on a <strong>conversation or arguing</strong> with a passenger.</li> <li><strong>Turning your head</strong> to talk to a passenger.</li> <li><strong>Playing</strong> with a child or passengers.</li> <li>Removing an <strong>insect</strong> from the vehicle.</li> <li><strong>Eating, drinking or smoking</strong> while driving.</li> <li><strong>Looking in the rear-view mirror</strong> or staring at some <strong>object in the road environment</strong>, such as <strong>advertising signs</strong>.</li> <li><strong>Looking</strong> for a place to park or for information on the road, such as a hotel, a restaurant, etc.</li> </ul> </li> </ul> <p><br><strong><em>To drive safely, you must focus all your attention on the task of driving.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:891999"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Looking in the rear-view mirror and driving a vehicle with a manual gearbox.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Lack of experience and carrying a switched-off mobile phone.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stress, alcohol consumption and fatigue.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "18",
+      "text": "If an injured person has a bleeding wound on their arm, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>1.</strong></p> <p>Apply <strong>direct pressure to the bleeding point</strong>. Put a gauze pad, bandage or clean cloth on it, without lifting it <strong>or changing it</strong> even if it becomes soaked, to prevent it from bleeding again. Wearing gloves is advisable.</p> <p><strong>2.</strong></p> <p>If pressure on the wound is not sufficient, <strong>elevate the affected limb</strong> while maintaining pressure. This makes it harder for blood to flow out of the wound.</p> <p><strong>3.</strong></p> <p>If pressure together with elevation of the limb is not sufficient, it will also be necessary to <strong>press the corresponding artery along its section before the wound</strong>.</p> <p><strong>4.</strong></p> <p>As a <strong>last resort</strong>, a <strong>tourniquet</strong> can be applied.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-3.2.4 (8-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.2.4 (8-3.2) CP:100010669"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Apply ointment to the wound.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cover the wound and raise the arm.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Apply a tourniquet, as a general rule.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-3.2"
+    },
+    {
+      "id": "19",
+      "text": "At an intersection with this sign, is it permitted to make a U-turn?",
+      "type": "single",
+      "explanation": "<div><div><p>Mandatory signs are those that indicate a compulsory traffic rule.</p> <p>R-400 b - c - a - e - d<br><strong>MANDATORY DIRECTION </strong><br><br>The arrow <strong>indicates the direction and sense</strong> that vehicles are <strong>obliged</strong> to follow.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-6 (3-5.2.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-6 (3-5.2.5) CP:825874"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.5"
+    },
+    {
+      "id": "20",
+      "text": "On a bend with limited visibility, you should...",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, travel on the <strong>carriageway</strong> and <strong>not</strong> on the <strong>hard shoulder</strong>, <strong>except</strong> in <strong>emergency</strong> situations. In addition, <strong>especially</strong> on <strong>bends</strong> and <strong>crests with reduced visibility</strong>, you must drive:</p> <ul> <li>As close as possible to the <strong>right-hand edge</strong> of the carriageway.</li> </ul> <ul> <li>Maintaining an adequate <strong>lateral separation</strong> from others.</li> </ul> <ul> <li>Leaving the part reserved for <strong>oncoming traffic completely free</strong>.</li> </ul> <p>In addition, the driver of <strong>a special vehicle with a MAM exceeding 3,500 kg or any motor vehicle</strong> must comply with the rules cited in the following sections.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3 (1-2.3) CP:321170"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "brake throughout the bend.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "drive as close as possible to the right-hand edge of the carriageway.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "press the clutch throughout the bend.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "21",
+      "text": "If the manoeuvre can be done safely, is it permitted to overtake the cyclists in the image?",
+      "type": "single",
+      "explanation": "<div><div><p>Even when overtaking is prohibited, the part reserved for <strong>oncoming traffic may be used even if the line is continuous</strong>, to:</p> <ul> <li><strong>Overtake slower and more vulnerable users</strong> (cycles, mopeds, pedestrians, animals and animal-drawn vehicles), when their speed allows the manoeuvre to be performed <strong>without risk</strong> to them or to traffic in general.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-6 (2-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-6 (2-4.4) CP:100010849"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It is only permitted if the lane reserved for oncoming traffic is not used.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, as the continuous line prohibits it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, even if the lane reserved for oncoming traffic must be used.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.4"
+    },
+    {
+      "id": "22",
+      "text": "What should you do when you are about to overtake a cyclist who is carrying a passenger?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles must, to avoid accidents...</p> <ul> <li>When <strong>overtaking</strong>... <ul> <li><strong>not start</strong> or continue an <strong>overtaking manoeuvre if cyclists are coming</strong> in the <strong>opposite direction</strong>.</li> <li>at all times, leave a <strong>lateral safety distance of at least one and a half metres</strong>.</li> </ul> </li> </ul> <ul> <li>Take extra <strong>precautions if it is raining</strong>, <strong>windy or visibility is poor</strong>, as they are <strong>more likely to fall</strong> or move suddenly.</li> </ul> <ul> <li><strong>Avoid acoustic signals</strong> near them; if necessary, do so at a sufficient distance <strong>so as not to startle them</strong>.</li> </ul> <ul> <li><strong>Take extra care in</strong> housing developments, leisure areas and other <strong>places frequented by cyclists</strong>, especially in summer and on public holidays, or when there are parked vehicles or obstacles they need to swerve around.</li> </ul> <ul> <li><strong>Avoid distractions</strong>, as these are directly linked to accidents involving them.</li> </ul> <p>The <strong>most serious injuries</strong> to <strong>cyclists</strong>, when they are victims of a <strong>collision</strong>, are located in the <strong>head</strong>. Wearing a helmet considerably reduces the probability of suffering this type of injury, on any type of road.</p> <p>Never overtake a cyclist without leaving a good lateral clearance, as they may move sideways involuntarily, especially when pedalling uphill, and when overtaking them, they may receive a gust of air that easily destabilises them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.4 (7-1.4) CP:842062"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Increase caution as the bicycle may become destabilised more easily.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Increase speed and drive as close as possible to the right-hand edge of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sound the horn when alongside them to alert them to our presence.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "23",
+      "text": "The car-derived vehicle is intended...",
+      "type": "single",
+      "explanation": "<div><div><p>A motor vehicle intended for <strong>services or </strong>the<strong> exclusive transport of goods,</strong> derived from a car of which it retains the bodywork and has only <strong>one row of seats</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC Def-2.3 (Def-2)</div><p></p></div>",
+      "topics": [
+        "TC Def-2.3 (Def-2) CP:85209025"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "for transporting people.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "for services or the exclusive transport of goods.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "for the simultaneous or non-simultaneous transport of people and goods.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-def.pdf",
+      "manualSection": "Def-2"
+    },
+    {
+      "id": "24",
+      "text": "The driver of a car will wear a high-visibility reflective vest when getting out of the vehicle and occupying...",
+      "type": "single",
+      "explanation": "<div><div><p>High-visibility <strong>reflective vest</strong>:</p> <ul> <li>Must be <strong>approved</strong> and may be yellow, orange-red or red.</li> </ul> <ul> <li>Must be worn when getting out of the vehicle and occupying the carriageway or hard shoulder of interurban roads.</li> </ul> <ul> <li>Must be stored in a place <strong>not exposed to light</strong>, but which is <strong>accessible</strong> and allows you to get out of the vehicle wearing it.</li> </ul> <ul> <li>In the case of performing functions as a pilot protection or escort vehicle, vests must be carried for both the driver and each member of the auxiliary staff.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:100058106"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the carriageway or hard shoulder of all types of roads, both urban and interurban.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the carriageway or hard shoulder of interurban roads.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the carriageway of interurban roads, but not when occupying the hard shoulder.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "25",
+      "text": "What is the purpose of an acceleration lane?",
+      "type": "single",
+      "explanation": "<div><div><p>Acceleration lanes are designed to <strong>facilitate the merging</strong> of vehicles.<br><br>They allow the driver to <strong>accelerate</strong> to reach the <strong>appropriate speed at the end of the lane</strong> and thus <strong>merge safely</strong> onto the main carriageway.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.2 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.2 (1-2.5) CP:320406"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To merge slowly onto the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To merge onto the road at a speed appropriate to the traffic conditions.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To reach 120 km/h before merging onto the road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "26",
+      "text": "Where should you position yourself to turn left on this two-way road with three lanes?",
+      "type": "single",
+      "explanation": "<div><div><p>To <strong>turn</strong> <strong>left</strong> on <strong>TWO-WAY roads</strong> WITH <strong>THREE LANES</strong> separated by dashed lines, you must position yourself in the <strong>CENTRE LANE</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:100041078"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In the centre lane, provided it is free.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Close to the left edge of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Near the right edge of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "27",
+      "text": "You are travelling at 90 kilometres per hour; which lane should you use when you encounter this sign?",
+      "type": "single",
+      "explanation": "<div><div><p>Lane signs indicate a special regulation for one or more lanes of the carriageway.</p> <p>S-50 a - b - c - d - e<br><strong>LANES RESERVED BASED ON SIGNPOSTED SPEED </strong><br><br>Indicates that the lane above which the minimum speed sign is positioned may only be used by vehicles travelling at a speed equal to or greater than that indicated, <strong>although if circumstances allow, they must drive in the right-hand lane</strong>.<br><br>The end of the minimum speed obligation will be indicated by the R-506 sign or the corresponding S-52 sign type.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-2 (3-5.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-2 (3-5.3.2) CP:100121660"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The left lane because I am travelling at more than 70 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The right lane, whenever possible.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Whichever lane is most convenient for my destination.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.2"
+    },
+    {
+      "id": "28",
+      "text": "If a vehicle has a spare tyre and does not have an alternative tyre-changing system, it is compulsory...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Motor vehicles and vehicle combinations in circulation must carry the following accessories, spare parts and tools</strong></p> <p><strong>Cars</strong>, <strong>mixed vehicles</strong> and <strong>motor vehicles</strong> intended for <strong>the transport of goods</strong>, the latter two with a <strong>MAM not exceeding 3,500 kg</strong>, except three-wheeled vehicles and quadricycles, shall carry the following equipment:</p> <ul> <li><strong>The pre-warning light device</strong>. <ul> <li><em><strong>Characteristics</strong>: horizontal field of view of 360 degrees and vertically a minimum of ± 8 degrees upwards and downwards; <strong>Luminous intensity:</strong> at grade 0, between 40 and 700 effective candelas, and at grades ±8 between 25 and 600 candelas. In both cases, this intensity will be maintained for at least 30 minutes; <strong>IP protection grade:</strong> at least IP54; <strong>Flash frequency:</strong> between 0.8 and 2 Hz; <strong>Autonomous power supply</strong> via battery or rechargeable battery in the vehicle itself, guaranteeing its use after 18 months; It must communicate, in any case, its activation, deactivation and geopositioning, to the national access point on traffic and mobility every 100 seconds.</em></li> </ul> </li> </ul> <ul> <li><strong>One high-visibility reflective vest</strong>.</li> </ul> <ul> <li>A complete <strong>spare</strong> <strong>tyre</strong> or a temporary use tyre, <strong>with</strong> the <strong>necessary tools</strong> for tyre changing, <strong>or</strong> an <strong>alternative system</strong> to tyre changing that offers sufficient guarantees for vehicle mobility. In these cases, travel must comply with the specific limitations of each alternative (emergency tyres are generally limited to 80 km/h and distances between 50 and 200 km).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:100056859"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "that the spare tyre has a puncture-resistant tyre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "to carry the necessary tools for tyre changing.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "that the spare tyre is a temporary use tyre.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "29",
+      "text": "If the reversing light is broken, how should you indicate that you are going to reverse?",
+      "type": "single",
+      "explanation": "<div><div><p>1° <strong>Check</strong>, <strong>even by getting out</strong> of the vehicle <strong>or through another person</strong>, that you can do so without impeding or endangering other road users.</p> <p><br>2° <strong>Signal</strong> with the <strong>reversing light</strong>, if the vehicle has one, <strong>or</strong> by extending the <strong>arm</strong> horizontally with the palm of the hand facing backwards.</p> <p><br>3° <strong>Perform</strong> the manoeuvre slowly and with maximum caution, stopping the vehicle quickly when you sense the proximity of another user, or as soon as safety demands it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.7-3 (2-7.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.7-3 (2-7.1) CP:90006524"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "By sounding the horn.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "By moving the arm up and down.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "With the arm extended and the palm of the hand facing backwards.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-2-7.pdf",
+      "manualSection": "2-7.1"
+    },
+    {
+      "id": "30",
+      "text": "Is it advisable for a motorcycle rider to wear boots?",
+      "type": "single",
+      "explanation": "<div><div><p>They must protect the feet, be closed and fitted. The heel provides the rider with appropriate and safe handling of the motorcycle.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.7 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.7 (7-3.3.2) CP:320235"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only in winter.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only in summer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, always.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    }
+  ]
+}

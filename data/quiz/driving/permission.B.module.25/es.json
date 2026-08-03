@@ -1,0 +1,1058 @@
+{
+  "title": "Permiso de Conducción A - Modulo 25",
+  "description": "Examina el adelantamiento en túneles de un carril por sentido, la actuación del conductor detenido en intersección bloqueada, la selección del alumbrado correcto, los trastornos depresivos y su efecto en la conducción, y el adelantamiento a ciclistas en ascensos prolongados.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "¿Puede adelantar en un túnel con un solo carril para cada sentido?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque no exista señal, está <strong> prohibido</strong> adelantar en <strong> túneles, pasos inferiores y tramos con la señal túnel</strong>, si <strong> sólo</strong> tienen <strong> un carril</strong> para <strong> su sentido</strong> de circulación. &nbsp; &nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:100041206"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, en los túneles siempre está prohibido adelantar.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, si en sentido contrario no circule ningún vehículo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, ya que su sentido de la marcha sólo dispone de un carril.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "02",
+      "text": "¿Qué debe hacer el conductor de un vehículo que queda detenido en una intersección regulada por semáforos y está obstaculizando la circulación?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Aun</strong> cuando <strong>goce de prioridad</strong> de paso, <strong> ningún conductor</strong> deberá<strong>&nbsp;penetrar</strong> en una intersección, en un <strong>paso para peatones</strong> o en un&nbsp;<strong>paso para ciclistas</strong>, <strong>si </strong>la situación de la circulación es tal que, previsiblemente <strong>pueda&nbsp;quedar</strong> <strong> detenido</strong>&nbsp;de forma que <strong>impida</strong> u obstruya&nbsp;la <strong>circulación transversal</strong>.<br><br>Si esto ocurre, el&nbsp;conductor que tenga<strong>&nbsp;detenido</strong>&nbsp;su <strong>vehículo </strong>en una <strong>intersección </strong>regulada por <strong>semáforos </strong>y su situación <strong>sea </strong>un&nbsp;<strong>obstáculo </strong>para&nbsp;la circulación, <strong>deberá salir </strong> <strong>de aquélla sin esperar a que se permita&nbsp;la circulación en la dirección que se propone tomar</strong>, siempre que al hacerlo no entorpezca la marcha de los que avancen en sentido permitido.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-2.5 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.5 (1-5.1) CP:6497"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Salir del cruce lo antes posible y sin entorpecer a los usuarios que circulen en el sentido permitido.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Tocar el claxon para advertir a los demás conductores que deben cederle el paso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Quedarse detenido hasta que se permita la circulación en la dirección que se propone tomar.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "03",
+      "text": "Conforme a la situación de la imagen, ¿qué alumbrado debe llevar encendido?",
+      "type": "single",
+      "explanation": "<div><div><p>Todo <strong>vehículo a&nbsp;motor y ciclomotor</strong> debe llevar encendida la luz de corto alcance o cruce, junto con la luz de posición, cuando circule...</p> <p><strong>Entre el ocaso y la salida del sol:</strong></p> <ul> <li>En todas las vías situadas dentro de poblado (vías urbanas, travesías, túneles, etc.), independientemente de su iluminación.</li> </ul> <ul> <li>En las vías situadas fuera de poblado (interurbanas) que estén suficientemente iluminadas.</li> </ul> <p><em><strong>Ante la duda encenderemos las luces.</strong></em></p> <p><strong>A cualquier hora del día:</strong></p> <ul> <li>En túneles, pasos inferiores y tramos afectados por la señal túnel, que estén suficientemente iluminados.</li> </ul> <ul> <li>Cuando existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad.</li> </ul> <ul> <li>Las motocicletas que circulen por las vías públicas.</li> </ul> <ul> <li>También es recomendable utilizarla cuando nuestro vehículo no disponga de luz diurna.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:8509410"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Las luces de posición y las de corto alcance.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Las luces de posición y las de largo alcance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Las luces de posición solamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "04",
+      "text": "Los conductores que sufren un trastorno depresivo, ¿son más propensos, en general, a sufrir trastornos de sueño y a fatigarse con rapidez?",
+      "type": "single",
+      "explanation": "<div><div><p>La depresión es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p> <ul> <li><strong>Aumentan las distracciones</strong>. <ul> <li>El conductor centra toda su atención en sus pensamientos y desatiende el entorno del tráfico.</li> </ul> </li> </ul> <ul> <li><strong>Se pierde información del entorno</strong>. <ul> <li>La búsqueda de información importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li> </ul> </li> </ul> <ul> <li><strong>Se tiene más inseguridad</strong>. <ul> <li>La toma de decisiones es más incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los demás.</li> </ul> </li> </ul> <ul> <li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>. <ul> <li>Es aconsejable <strong> no conducir de noche</strong>, por entornos monótonos o durante muchas horas.</li> </ul> </li> </ul> <ul> <li><strong>Se produce más irritabilidad y ansiedad</strong>. <ul> <li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los demás.</li> </ul> </li> </ul> <p><strong><em>Cuando se padece una depresión, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:100011278"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, por lo que se debe evitar conducir de noche.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, sufren trastornos de sueño, pero la depresión hace que tarde más en aparecer la fatiga.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, la depresión no produce somnolencia ni fatiga.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "05",
+      "text": "Al adelantar a ciclistas en ascensos prolongados, ¿es aconsejable aumentar la separación lateral por encima de la mínima establecida por la norma?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando adelante <strong> fuera de poblado a los usuarios más frágiles</strong> (peatones, animales, vehículos de dos ruedas o de tracción animal), <strong>a vehículos inmovilizados en la vía o a los vehículos de auxilio cuando estén realizando operaciones de auxilio y rescate,</strong>&nbsp;se deberá realizar la maniobra <strong> ocupando parte o la totalidad del carril contiguo </strong> de la calzada, siempre y cuando se den las condiciones necesarias para realizarla; en todo caso, <strong> la separación lateral no será inferior a 1,50 metros. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Adelantamiento a ciclos o ciclomotores)</em></p> <p><em>El conductor de un vehículo que pretenda realizar un <strong>adelantamiento (dentro o fuera de poblado) a un ciclo o ciclomotor</strong>, o conjunto de ellos, <strong>debe realizarlo ocupando parte o la totalidad del carril contiguo o contrario</strong>, en su caso, de la calzada y <strong>guardando una anchura de seguridad de, al menos, 1,5 metros</strong>, <strong>salvo cuando la calzada cuente con más de un carril por sentido, en cuyo caso será obligatorio el cambio completo de carril</strong>. Queda <strong>prohibido adelantar poniendo en peligro o entorpeciendo a ciclistas que circulen en sentido contrario</strong>, incluso si estos ciclistas circulan por el arcén.</em></p> <p><strong>Los</strong> conductores de <strong> vehículos de dos ruedas</strong> que adelanten <strong> fuera de poblado </strong> a otro cualquiera, lo harán de forma que entre aquél y la parte más saliente del vehículo al que adelantan, quede una <strong> separación </strong> lateral que <strong> no</strong> sea <strong> inferior a 1,50 metros.</strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:7454767"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; de hecho, es aconsejable reducir la separación lateral al mínimo posible.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pero solo en vías con más de un carril para cada sentido de la circulación.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, ya que debido al esfuerzo su trayectoria puede ser oscilante.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "06",
+      "text": "El inflado correcto de los neumáticos es...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>El mal estado de los neumáticos es la principal causa de accidente por fallo mecánico</strong>. Es por ello, que el conductor debe prestarles la atención que requieren y realizar sistemáticamente el mantenimiento adecuado.</p> <p><strong>La presión de inflado</strong> de los neumáticos se debe <strong> comprobar periódicamente </strong> (cada 15 días aproximadamente). Esta comprobación debe hacerse con los neumáticos <strong> fríos </strong> y utilizando un manómetro en buen estado. Si comprueba la presión con los neumáticos calientes, no debe quitar el aumento producido, ya que es normal y el fabricante lo prevé.</p> <p>Los neumáticos deben estar a la <strong> presión recomendada por el fabricante (según carga y vía)</strong>. La rueda de <strong> repuesto</strong>, debe ir a <strong> la más alta</strong> de las que&nbsp;recomienda el fabricante.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:881956"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "el recomendado por el fabricante en cada caso.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "el superior al recomendado en un 10%.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "el adecuado a los amortiguadores que lleve el coche.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "07",
+      "text": "La señalización vertical prevalece sobre...",
+      "type": "single",
+      "explanation": "<div><div><p>Existen <strong> 5 grupos de señales</strong>. Por orden de preferencia son:</p> <ol> <li>Señales y órdenes de los <strong>A</strong><strong>gentes</strong> de la autoridad encargados de la vigilancia&nbsp;del tráfico en el ejercicio de las funciones que tengan encomendadas.</li> <li>Señalización y balizamiento<strong> circunstancial</strong> que modifique el régimen normal de utilización de la vía, dispositivos delimitadores&nbsp;y señales de balizamiento.</li> <li><strong>Semáforos</strong>.</li> <li>Señales<strong> </strong><strong> verticales</strong>&nbsp;de circulación.</li> <li><strong>Marcas viales</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.1-1 (3-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-1 (3-1.1) CP:85209375"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "los semáforos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "la señalización horizontal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "las señales de balizamiento.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "08",
+      "text": "¿Cómo hay que colocarse el cinturón de seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Para que el cinturón ofrezca la protección adecuada debe estar en perfecto estado (<strong>revise</strong> periódicamente los <strong>anclajes y cierres</strong>) y correctamente <strong>colocado</strong>:</p> <ul> <li>La <strong>cinta torácica</strong> debe pasar <strong>por la clavícula</strong> <strong>y por</strong> el <strong>centro</strong> del <strong>pecho</strong> (nunca en el hombro).</li> </ul> <ul> <li>La <strong>cinta abdominal</strong> debe estar <strong>sobre la pelvis y los huesos de la cadera</strong>, <strong>siempre</strong> por <strong>debajo</strong> del <strong>abdomen</strong>, en caso contrario, puede provocar graves lesiones internas.</li> </ul> <ul> <li>Cuando se tenga abrochado, se debe estirar hacia arriba para que quede <strong>bien ceñido al cuerpo</strong>, sin holgura (ni apretado ni flojo), ya que en caso de accidente, el cuerpo recorrería mayor distancia y podría impactar contra el volante o el parabrisas. Queda <strong>prohibido el uso de pinzas</strong> para reducir la presión. Además, se debe <strong>evitar</strong> conducir con <strong>ropa muy voluminosa</strong>, ya que reduce la eficacia del cinturón.</li> </ul> <p>El <strong>efecto submarino</strong> es uno de los mayores riesgos que produce un mal uso del cinturón o del asiento. Este efecto <strong>se produce cuando</strong> el cinturón no es capaz de retener adecuadamente al <strong>conductor</strong> durante el accidente y su cuerpo <strong>se desliza por debajo de la banda abdominal</strong>.</p> <p>Para evitarlo:</p> <ul> <li>No coloque <strong>nada sobre el asiento</strong> ya que su tela reduce el deslizamiento. Las toallas, almohadas, fundas, etc,&nbsp;pueden favorecerlo.</li> </ul> <ul> <li>Regule el asiento y el cinturón;&nbsp;<strong>no incline el asiento en exceso</strong> ni conduzca tumbado.</li> </ul> <p>Además, <strong>durante el embarazo</strong> el cinturón <strong>también es eficaz</strong>. No obstante, <strong>existen sistemas</strong> que permiten que el cinturón quede <strong>por debajo del abdomen</strong>, aumentando la seguridad tanto de la madre como del feto.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:100010387"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Muy ajustado, aunque apriete un poco, para que sujete mejor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Flojo y con holgura, para poder llegar a todo el habitáculo del vehículo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Ajustado al cuerpo, ni muy apretado ni flojo, y sin que esté retorcido.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "09",
+      "text": "¿Cómo se debe regular adecuadamente la altura del apoyacabezas?",
+      "type": "single",
+      "explanation": "<div><div><p>Tiene la misión de <strong> evitar el latigazo cervical</strong> que se produce como consecuencia de un accidente (sobre todo <strong> por alcances</strong>).</p> <p>Para que cumpla bien su función debe estar correctamente regulado en:</p> <ul> <li><strong>Altura.</strong>&nbsp;La <strong>parte frontal</strong> del reposacabezas debe quedar <strong>a la altura de los ojos</strong> y <strong>el borde</strong> debe quedar <strong>situado entre ésta y el límite superior de la cabeza</strong>.</li> </ul> <ul> <li><strong>Distancia.</strong>&nbsp;La separación entre la cabeza y el apoyacabezas debe ser la <strong> mínima posible</strong> (<strong>nunca superior a 4 cm</strong>).</li> </ul> <p><em><strong>El latigazo cervical suele provocar entre otros, dolores musculares y de cabeza, disminución de la movilidad del cuello, vértigo o mareos.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.6 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.6 (7-3.3.2) CP:321558"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El borde debe quedar situado entre el límite inferior de la cabeza y la altura de los ojos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "En función de la comodidad del conductor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El borde debe quedar situado entre el límite superior de la cabeza y la altura de los ojos.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "10",
+      "text": "Circula a 80 kilómetros por hora, ¿por qué carril debe hacerlo?",
+      "type": "single",
+      "explanation": "<div><div><p>Las señales de carriles indican una reglamentación especial para uno o más carriles de la calzada.</p> <p>S-50 a - b - c - d - e<br><strong>CARRILES RESERVADOS EN FUNCIÓN DE LA VELOCIDAD SEÑALIZADA&nbsp;</strong><br><br>Indica que el carril sobre el que está situada la señal de velocidad mínima sólo puede ser utilizado por los vehículos que circulen a velocidad igual o superior a la indicada, <strong>aunque si las circunstancias lo permiten deben circular por el carril de la derecha</strong>.<br><br>El final de la obligatoriedad de la velocidad mínima vendrá establecido por la señal R-506 o el tipo de señal S-52 correspondiente.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-2 (3-5.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-2 (3-5.3.2) CP:85208063"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Por el central, utilizando el derecho para facilitar los adelantamientos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Por cualquiera de ellos, ya que mi velocidad es superior a 70 kilómetros por hora.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Por el derecho, utilizando el resto cuando las circunstancias del tráfico o de la vía lo aconsejen.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.2"
+    },
+    {
+      "id": "11",
+      "text": "¿Qué vehículos deberán circular por el arcén si no existe una zona específica para ellos o no dispone la vía de una parte acondicionada para poder circular por ella?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando <strong> no exista una vía o parte</strong><strong> </strong> de ella que les esté especialmente <strong> destinada</strong>, deberán circular <strong> por el arcén de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p> <ul> <li><strong>Ciclos </strong> y <strong> ciclomotores</strong>.</li> <li>Vehículos de <strong> tracción animal</strong>.</li> <li><strong>Vehículos especiales </strong> con MMA <strong> hasta 3.500 kg</strong>.</li> <li>Vehículos para personas de <strong> movilidad reducida</strong>.</li> <li>Vehículos en <strong> seguimiento de ciclistas</strong>.<br>&nbsp;</li> </ul> <p>No obstante, en los descensos prolongados con curvas, cuando las razones de seguridad lo permitan, los conductores de bicicletas podrán abandonar el arcén y circular por la parte derecha de la calzada que necesiten.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:8515176"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Los vehículos para personas de movilidad reducida.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Los turismos con remolque.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cualquier vehículo cuando el tráfico sea denso.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "12",
+      "text": "¿Es necesario revisar con frecuencia el nivel del líquido de frenos?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Comprobar el <strong> nivel de líquido de frenos</strong> (debe estar entre las marcas de <strong> máximo y mínimo</strong> que hay en el depósito).</li> </ul> <ul> <li>Los <strong> latiguillos</strong> deben estar limpios, sin grietas y sin fugas.</li> </ul> <ul> <li><strong>Sustituir</strong> el <strong> líquido</strong> de frenos, <strong> pastillas</strong>, <strong> discos</strong>, etc,&nbsp;<strong>según</strong> el <strong> fabricante</strong>.</li> </ul> <p>Además, para garantizar un correcto funcionamiento del sistema y evitar desgastes prematuros, se deberán utilizar evitando el calentamiento excesivo, ya que entre otras averías, podría ocasionar:</p> <ul> <li>La <strong>pérdida de eficacia</strong> al calentarse sus elementos y el líquido de frenos.</li> </ul> <ul> <li>El endurecimiento de las pastillas o zapatas (se <strong>cristalizan</strong>).</li> </ul> <ul> <li>La <strong>deformación de los tambores</strong> si se utiliza el freno de estacionamiento cuando los frenos estén muy calientes.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:321667"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, aunque no es necesario sustituirlo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, ya que no se gasta con el uso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, y sustituirlo en los plazos indicados por el fabricante.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "13",
+      "text": "Fuera de poblado, ¿cómo puede advertir su intención de adelantar?",
+      "type": "single",
+      "explanation": "<div><div><p>Antes de iniciar un adelantamiento que requiera desplazamiento lateral, el conductor que se proponga adelantar deberá <strong>señalizarlo con suficiente antelación&nbsp;</strong>utilizando la señalización <strong>óptica o en su defecto el brazo</strong>. Lo que se señaliza es el desplazamiento lateral, por lo que se debe quitar la señalización una vez que el vehículo se encuentre en su posición adecuada.</p> <p><br><strong>Excepcionalmente, para advertir el propósito de adelantar</strong> al conductor del vehículo que va delante se utilizará las señales luminosas en forma de <strong>destellos (tanto dentro como fuera de poblado) o</strong> las señales <strong>acústicas (solo fuera de poblado)</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-3.2 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.2 (2-4.1) CP:884145"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Con señales ópticas y acústicas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Con señales acústicas, exclusivamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Con luces de corto o de largo alcance, únicamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "14",
+      "text": "En los vehículos comerciales y pesados, ¿es obligatorio colocar la señal de advertencia de peligro de ángulos muertos para advertir del riesgo a los usuarios vulnerables?",
+      "type": "single",
+      "explanation": "<div><div><p>La <strong>finalidad </strong>de esta señal es que los <strong>usuarios vulnerables puedan advertir el peligro</strong> cuando se aproximen a los vehículos señalizados. La colocación de la señal de advertencia de peligro de ángulos muertos es de <strong>carácter voluntario</strong> para los siguientes vehículos:</p> <ul> <li><strong>Autocares </strong>de categoría M2 y M3. (Transporte de viajeros de más de 9 plazas, incluido el conductor).</li> </ul> <ul> <li>Vehículos de <strong>transporte de mercancías</strong> de las categorías N1, N2 y N3. (Ligeros y pesados).</li> </ul> <ul> <li><strong>Transporte de residuos</strong> en el ámbito urbano. (Categorías N2 y N3).</li> </ul> <p>Esta señal <strong>no es de aplicación</strong> para vehículos <strong>agrícolas o forestales</strong>, vehículos de <strong>mantenimiento </strong>de carreteras o de operaciones de <strong>vialidad invernal</strong> ni para <strong>vehículos </strong>a motor y vehículos remolcados <strong>en los que esté demostrada la imposibilidad</strong> estructural para colocar las marcas (vehículos portacontenedores, portacoches, tractores para semirremolques, vehículos cisterna, vehículos con plataforma y plataformas rodantes).</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-4 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 5-4 (5-4) CP:100086785"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; es obligatoria para los vehículos pesados, pero es voluntaria para los comerciales.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí; es obligatoria su colocación para poder circular.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; es una señal que se colocará de forma voluntaria en algunos de ellos.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "15",
+      "text": "Si conduce una motocicleta con un pasajero, ¿qué debe tener en cuenta?",
+      "type": "single",
+      "explanation": "<div><div><p>En condiciones normales el conductor debe frenar:</p> <ul> <li>Con la máxima <strong> antelación</strong> posible (utilice el freno motor).</li> </ul> <ul> <li>Teniendo en cuenta las condiciones de adherencia (<strong>con poca adherencia</strong>, debe frenar con <strong> más suavidad y anticipación</strong>).</li> </ul> <ul> <li>Pisando el pedal <strong> suave y progresivamente.</strong></li> </ul> <p><strong>Al frenar</strong>, el peso del vehículo se desplaza <strong>hacia delante</strong> con una fuerza que depende de lo fuerte que se frene y de la velocidad. Este desplazamiento produce una <strong> inclinación de la carrocería</strong> que <strong> dificulta</strong> el <strong> manejo</strong> de la <strong> dirección</strong> <strong> y deteriora</strong> la <strong> suspensión</strong> (se agacha la parte delantera y se eleva la parte trasera). Además, con ello <strong> aumenta</strong> la posibilidad de <strong> bloquear las ruedas traseras y</strong><strong> </strong> el consiguiente<strong> derrape, especialmente en curvas. Por todo ello se debe frenar evitando los frenazos bruscos.</strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:90007866"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que aumentará el tiempo de reacción.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que la distancia de frenado será menor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que será más difícil que, al frenar, la rueda trasera se quede bloqueada.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "16",
+      "text": "¿Qué puede hacer para evitar el aquaplaning?",
+      "type": "single",
+      "explanation": "<div><div><p>El aquaplaning o hidroplaning es el fenómeno que se produce <strong> cuando se circula a velocidad excesiva</strong> <strong> y el dibujo</strong> de los <strong> neumáticos no puede desalojar la capa de agua </strong> que<strong> </strong> existe en la calzada. En esta situación los neumáticos <strong> pierden </strong> la <strong> adherencia y el contacto con el pavimento</strong>, haciendo que el conductor <strong> pierda el control</strong> del vehículo al no obedecer ni a la dirección, ni el freno.</p> <p><strong>El riesgo</strong> de sufrir aquaplaning <strong> aumenta</strong>:</p> <ul> <li>Cuando los <strong> neumáticos</strong> <strong> no tienen la presión y dibujo adecuado</strong>.</li> </ul> <ul> <li>Cuanto <strong> mayor</strong> es la <strong> velocidad,&nbsp;</strong>incluso con los neumáticos en buen estado.</li> </ul> <ul> <li>En los <strong> vehículos ligeros con neumáticos anchos</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:100024881"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Circular con unos neumáticos inflados adecuadamente y una suficiente profundidad en el dibujo de la banda de rodadura.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Acelerar para pasar cuanto antes sobre el agua embalsada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No conducir por los surcos que van dejando los vehículos que van delante.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "17",
+      "text": "Esta señal obliga a todo conductor a...",
+      "type": "single",
+      "explanation": "<div><div><p>Las señales de prioridad están destinadas a poner en conocimiento de los usuarios de la vía reglas especiales&nbsp;de prioridad en las intersecciones o en los pasos estrechos.</p> <p>R-1<br><strong>CEDA EL PASO </strong><br><br><strong>Obligación</strong> para todo conductor <strong>de ceder el paso</strong> en la próxima intersección a los vehículos que circulen por la vía a la que se aproxime o al carril al que pretende incorporarse.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-2 (3-5.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-2 (3-5.2.1) CP:90007857"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "detener su vehículo y ceder el paso a los vehículos de la vía a la que se aproxime.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "ceder el paso a los vehículos de la vía a la que se aproxime.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "ceder el paso únicamente a los vehículos que se aproximen por su derecha.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.1"
+    },
+    {
+      "id": "18",
+      "text": "La marca de paso para peatones, ¿concede a éstos preferencia de paso?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marca de paso para peatones</strong></p> <p>Una serie de líneas dispuestas en bandas paralelas al eje de la calzada, formando un conjunto transversal a esta, indica un paso para peatones en el cual los conductores de vehículos o animales deben dejarles paso. Podrá suprimirse la parte central de una línea por cada carril de circulación. En pasos para peatones regulados por semáforo, podrá utilizarse la marca constituida por dos líneas transversales discontinuas y paralelas. No podrán utilizarse líneas de otros colores que alternen con las blancas.</p> <p><br>Podrá utilizarse la marca de \"paso para ciclistas\" en pasos de peatones regulados por semáforos.</p> <p><br>Se considera fundamental que las personas conductoras que se aproximan al paso para peatones dispongan de una visibilidad suficiente que les permita anticipar si algún peatón se dispone a cruzar la calzada y deberán por tanto detener la marcha. Para ello, no se permitirá el aparcamiento de automóviles en al menos los 6 m anteriores al paso de peatones si la acera está alineada con el límite exterior de la banda de estacionamiento (es decir, con el límite más alejado de los carriles de circulación), o en los 3 m anteriores si la acera está alineada con el límite interior de la banda de estacionamiento (es decir, con el límite del carril de circulación). En cualquier caso, deberá quedar garantizada la visibilidad de los peatones por parte de los conductores, especialmente de las personas más vulnerables, teniendo en cuento que estas son precisamente las de menor estatura (niñas y niños, personas mayores y personas con movilidad reducida).</p> <p><br>Asimismo, con el fin de aumentar la seguridad y el confort de los peatones, cuando previamente al paso de peatonal se disponga marca transversal de detención, esta se situará tan alejada del paso como la geometría de la vía lo permita, hasta un máximo de 4 m y en ningún caso a menos de 0,5 m.</p> <p>Cuando el paso para peatones se ejecute sobreelevado, se utilizará un triángulo como prolongación de cada una de las franjas.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:90007918"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, siempre.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sólo cuando el paso para peatones está regulado por un semáforo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, nunca.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "19",
+      "text": "Estas señales de balizamiento indican que...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Panel direccional provisional</strong></p> <p>Prohíbe el paso e informa sobre el sentido de circulación.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.3-2.1 (3-3)</div><p></p></div>",
+      "topics": [
+        "TC 3.3-2.1 (3-3) CP:321033"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "hay que tomar obligatoriamente la salida inmediata que está a la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "solamente es utilizable el carril derecho.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "la próxima curva es especialmente peligrosa.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-3-3.pdf",
+      "manualSection": "3-3"
+    },
+    {
+      "id": "20",
+      "text": "Cuando exista nieve en la calzada, ¿cómo se debe circular por una pendiente ascendente?",
+      "type": "single",
+      "explanation": "<div><div><p>La nieve es <strong> especialmente deslizante</strong> cuando caen los <strong> primeros copos</strong> <strong> o</strong> está <strong> recién caída y blanda</strong>. Cuando está <strong> endurecida</strong> (congelada), es <strong> igual que el hielo.</strong></p> <p>Para <strong> evitar</strong> que el <strong> vehículo</strong> pierda adherencia y <strong> patine</strong>, el conductor <strong> debe</strong>:</p> <ul> <li>Utilizar la <strong> marcha</strong> más <strong> alta</strong> posible (<strong>2ª ó 3ª</strong>) para <strong> iniciar</strong> la marcha, <strong> circular</strong>, en <strong> curvas</strong> y en <strong> pendientes ascendentes</strong>.</li> </ul> <ul> <li>Utilizar la <strong> marcha</strong> más <strong> corta</strong> posible, en las pendientes <strong> descendentes</strong>.</li> </ul> <ul> <li>Utilizar los mandos del vehículo con <strong> antelación y suavidad</strong>.</li> </ul> <ul> <li>Circular a <strong> velocidad reducida y aumentar la distancia</strong> de seguridad.</li> </ul> <ul> <li>Circular <strong> por los surcos</strong> de los demás vehículos <strong> si hay mucha nieve</strong>.</li> </ul> <ul> <li>Eliminar la nieve que queda acumulada en los pasos de rueda.</li> </ul> <ul> <li><strong>Utilizar cadenas o neumáticos especiales</strong>.</li> </ul> <p>Además, si viaja hacia alguna zona en la que pueda nevar, por si se queda bloqueado, es aconsejable llevar el depósito de combustible lleno, ropa de abrigo, agua y comida, linternas, etc.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.5 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.5 (7-4.4) CP:826725"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Lentamente y a velocidad sostenida para evitar que patinen las ruedas motrices.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A velocidad elevada, porque si el vehículo se detiene será difícil reanudar la marcha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Con la relación de marchas más corta posible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "21",
+      "text": "Esta señal, ¿prohíbe proseguir la marcha si no dispone de cadenas para nieve?",
+      "type": "single",
+      "explanation": "<div><div><p>R-412<br><strong>CADENAS PARA NIEVE </strong><br><br>Obligación de no proseguir la marcha sin cadenas para nieve u otros dispositivos antideslizantes autorizados que actúen al menos en una rueda a cada lado del mismo eje motor, o neumáticos especiales de nieve.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-6 (3-5.2.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-6 (3-5.2.5) CP:85209437"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, en cualquier caso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, a no ser que disponga de otros dispositivos autorizados, igual de eficaces.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, ya que esta señal sólo recomienda la utilización de cadenas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.5"
+    },
+    {
+      "id": "22",
+      "text": "Un vehículo de tres ruedas, ¿puede arrastrar un remolque?",
+      "type": "single",
+      "explanation": "<div><div><p>Las motocicletas, vehículos de tres ruedas, ciclomotores y ciclos (incluidas las bicicletas), <strong>podrán arrastrar un remolque o semirremolque, cuya masa no supere el 50% de la masa en vacío del vehículo tractor y</strong> se <strong>cumplan</strong> las siguientes condiciones:</p> <ul> <li>Que <strong>circulen de día</strong> y <strong>en condiciones que no disminuyan la visibilidad</strong>.</li> </ul> <ul> <li>Que <strong>la velocidad quede reducida en un 10%</strong> respecto a las velocidades genéricas que se establecen para estos vehículos en vías fuera de poblado.</li> </ul> <ul> <li>Que <strong>en ningún caso transporten personas en el vehículo remolcado</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.6 (5-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.6 (5-2.6) CP:824599"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, nunca.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sólo remolques cuya masa máxima autorizada no supere los 50 kilos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, cumpliendo determinadas condiciones.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.6"
+    },
+    {
+      "id": "23",
+      "text": "Esta señal, ¿qué indica?",
+      "type": "single",
+      "explanation": "<div><div><p>S-7<br><strong>VELOCIDAD MÁXIMA ACONSEJADA&nbsp;</strong><br><br>Recomienda una velocidad de circulación, en kilómetros por hora, que se aconseja no sobrepasar aunque las condiciones meteorológicas y ambientales de la vía y de la circulación sean favorables. Cuando está colocada bajo una señal de advertencia de peligro, la recomendación se refiere al tramo en que dicho peligro subsista.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:320230"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La velocidad máxima que se aconseja no sobrepasar, aunque las circunstancias meteorológicas sean favorables.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La velocidad mínima a la que debemos circular.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La velocidad máxima a la que podemos circular.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "24",
+      "text": "El vehículo estacionado le dificulta la visibilidad, ¿puede no detenerse antes de la línea transversal de detención y hacerlo un poco después de la misma?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marca transversal continua</strong></p> <p>Una línea continua dispuesta a lo ancho de uno o varios carriles es una línea de detención que indica que ningún vehículo o animal ni su carga debe franquearla en cumplimiento de la obligación impuesta por cualquiera de las siguientes señales o elementos:</p> <ul> <li>señal de detención obligatoria,</li> <li>una marca vial de STOP,</li> <li>una señal de prohibición de pasar sin detenerse (R-200),</li> <li>un paso para peatones indicado por una marca vial,</li> <li>un semáforo,</li> <li>una señal de detención efectuada por un agente de la circulación,&nbsp;</li> <li>o la existencia de un paso a nivel o un puente móvil.</li> </ul> <p>Si desde el lugar donde se ha efectuado la detención no existe visibilidad suficiente, la persona conductora deberá detenerse de nuevo en el lugar desde donde tenga visibilidad, sin poner en peligro a ninguna persona usuaria de la vía.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:100057968"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, debo detenerme primero antes de la línea de detención.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, puedo detenerme directamente en un lugar desde el que hay visibilidad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, y puedo cruzar sin detenerme si no circulan vehículos en la vía transversal.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "25",
+      "text": "En esta intersección, ¿se puede adelantar?",
+      "type": "single",
+      "explanation": "<div><div><p>Aunque no exista señal, está <strong> prohibido</strong> adelantar en las <strong> intersecciones </strong> y en sus proximidades, <strong> salvo</strong> que adelante:<br>&nbsp;</p> <ul> <li><strong>Por la derecha</strong>, según lo comentado en el punto 3.3.</li> </ul> <ul> <li>En <strong>intersecciones </strong>en las que tenga&nbsp;<strong>prioridad y exista señal</strong>&nbsp;que lo indique.</li> </ul> <ul> <li>A <strong> vehículos de dos&nbsp;ruedas</strong>.</li> </ul> <ul> <li>En <strong> glorietas y en plazas</strong> de circulación giratoria.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:85209033"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pero sólo a un vehículo de dos ruedas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, si las circunstancias del tráfico lo permiten.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "26",
+      "text": "¿Está permitido circular sobre una marca longitudinal discontinua si circula por una calzada con carriles de menos de 3 metros de anchura?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marca longitudinal discontinua</strong></p> <p>Una marca longitudinal discontinua está destinada a delimitar los carriles con el fin de guiar la circulación, y significa que ningún conductor debe circular con su vehículo o animal sobre ella, salvo cuando, debido a la anchura de los carriles, sea necesario y la seguridad de la circulación lo permita. Estas marcas podrán ser atravesadas para realizar ciertas maniobras permitidas, como giros o cambios de carril, respetando en cualquier caso la prioridad del vehículo que circula por el carril que se pretende ocupar.</p> <p><br>Determinadas marcas longitudinales discontinuas pueden también tener las siguientes funciones:</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:320967"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, siempre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, nunca.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, siempre que sea necesario y la seguridad de la circulación lo permita.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "27",
+      "text": "Durante un viaje comprueba que la presión de los neumáticos, estando calientes, es superior a la recomendada; ¿qué debe hacer?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>El mal estado de los neumáticos es la principal causa de accidente por fallo mecánico</strong>. Es por ello, que el conductor debe prestarles la atención que requieren y realizar sistemáticamente el mantenimiento adecuado.</p> <p><strong>La presión de inflado</strong> de los neumáticos se debe <strong> comprobar periódicamente </strong> (cada 15 días aproximadamente). Esta comprobación debe hacerse con los neumáticos <strong> fríos </strong> y utilizando un manómetro en buen estado. Si comprueba la presión con los neumáticos calientes, no debe quitar el aumento producido, ya que es normal y el fabricante lo prevé.</p> <p>Los neumáticos deben estar a la <strong> presión recomendada por el fabricante (según carga y vía)</strong>. La rueda de <strong> repuesto</strong>, debe ir a <strong> la más alta</strong> de las que&nbsp;recomienda el fabricante.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:884486"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Quitar aire de los neumáticos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Nada, porque el aire está caliente lo que aumenta la presión.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Echar agua a los neumáticos para que se enfríen y evitar un reventón.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "28",
+      "text": "Un conjunto de vehículos de más de 7 metros de longitud que circula por una vía con tres carriles para el mismo sentido, ¿qué carriles puede utilizar, además del derecho?",
+      "type": "single",
+      "explanation": "<div><div><p>Con&nbsp;<strong>tres o más carriles</strong> en el mismo sentido, los <strong>camiones,</strong>&nbsp;los&nbsp;<strong>furgones,</strong>&nbsp;los&nbsp;<strong>vehículos especiales&nbsp;</strong>con MMA&nbsp;superior a 3.500 kg, y los <strong>conjuntos de vehículos</strong> de <strong>más de siete metros</strong> de longitud, circularán por el situado más a su derecha, pudiendo utilizar excepcionalmente el carril inmediato, pero nunca los restantes.</p> <p><br>Estos vehículos podrán abandonar el carril derecho <strong> cuando las circunstancias</strong> del tráfico o la vía <strong> lo aconsejen</strong> y a<strong> </strong> condición de que <strong> no entorpezcan</strong> la marcha de los vehículos que le sigan.</p> <p>Los <strong> demás automóviles</strong> circularán por la derecha y <strong> podrán utilizar el resto</strong> de carriles<strong>. </strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-3.2 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.2 (1-2.3) CP:85207971"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El inmediato cuando las circunstancias del tráfico o de la vía lo aconsejen.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Ninguno, sólo puede circular por el carril de la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cualquier carril.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "29",
+      "text": "En general, un conductor fatigado...",
+      "type": "single",
+      "explanation": "<div><div><p>Si conducimos muchas horas sin descansar, antes o después nuestro rendimiento empezará a disminuir y, sin apenas notarlo, la conducción se irá volviendo cada vez más peligrosa. Por ello, es vital que conozcamos los <strong> efectos</strong> que tiene la fatiga en el conductor y que sepamos reconocer a tiempo la aparición de sus <strong> síntomas</strong>.</p> <p>Entre los <strong> efectos de la fatiga</strong>, podemos destacar las siguientes alteraciones:</p> <ul> <li>La <strong> visión</strong> puede volverse <strong> borrosa </strong> y la <strong> sensibilidad auditiva</strong> puede disminuir.</li> </ul> <ul> <li>Aumenta la sensación de pesadez y <strong> agarrotamiento muscular</strong>, los <strong> dolores de nuca y espalda</strong>, las migrañas, los calambres y otras sensaciones molestas.</li> </ul> <ul> <li><strong>Disminuye la capacidad de concentración</strong> del conductor, por lo que <strong> se distrae con más facilidad</strong> y en mayor número de ocasiones.</li> </ul> <ul> <li>Se <strong> reduce</strong> el número de <strong> correcciones</strong> en la trayectoria y los <strong> movimientos </strong> son<strong> más lentos y menos precisos</strong>, por lo que las maniobras resultarán menos eficaces y con un aumento considerable de los errores.</li> </ul> <ul> <li>Aparecen movimientos indicadores de fatiga, como <strong> cambios de postura frecuentes </strong> para<strong> acomodarse</strong>, <strong> estiramientos</strong>, <strong> bostezos</strong>, <strong> parpadeos</strong>, etc.</li> </ul> <ul> <li>Se <strong> conduce de manera mucho más pasiva</strong> (de forma automatizada).</li> </ul> <ul> <li><strong>Se asumen más riesgos</strong> y aumentan las conductas hostiles o agresivas hacia los demás usuarios.</li> </ul> <ul> <li>Disminuye la cantidad y la calidad de la información que se recoge del entorno.</li> </ul> <ul> <li>Aumentan los errores en la toma de decisiones.</li> </ul> <ul> <li><strong>Disminuye la capacidad de reacción</strong>, por lo que el<strong> tiempo de reacción es mayor</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>La fatiga altera la percepción, la atención, la movilidad, el comportamiento y la toma de decisiones.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:90013040"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "tiene un sentimiento de euforia.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "sufre un agarrotamiento muscular, ya que los músculos no están relajados.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "presta más atención al tráfico y a su entorno, captando mejor las señales.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "30",
+      "text": "De las siguientes situaciones, ¿cuál favorece la fatiga en el conductor?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>El <strong> mal estado de conservación</strong>, como los defectos en la dirección, suspensión, etc.</li> </ul> <ul> <li>Conducir de noche con una <strong> iluminación deficiente</strong>.</li> </ul> <ul> <li>Una <strong> mala ventilación </strong> o una <strong> temperatura elevada </strong> en el interior del vehículo (para prevenir la fatiga, mantén una temperatura <strong> entre 20 y 23 °C</strong>).</li> </ul> <ul> <li>El <strong> mal diseño del asiento o de otros elementos</strong> interiores del vehículo (poco ergonómicos).</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Estas circunstancias pueden hacer más incómoda y difícil la conducción.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:115876"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Circular por una vía con el firme en buen estado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Conducir de noche con una iluminación deficiente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Mantener adecuadamente ventilado el interior del vehículo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    }
+  ]
+}

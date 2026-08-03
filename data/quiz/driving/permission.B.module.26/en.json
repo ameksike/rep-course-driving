@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence A - Module 26",
+  "description": "Covers circulation around islands and roundabouts, wind hazards for motorcycle stability, action to take after a tyre blowout, speed limits for 125 cc motorcycles, and the obligations of drivers involved in an accident.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "On a road with one direction of traffic, there is an island in the centre. Where can you drive?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When</strong> there are refuges, islands or guiding devices that <strong> separate</strong> two <strong> directions</strong> of traffic, <strong> you must drive</strong> <strong> on</strong> the part of the road that is to the <strong> right</strong> of them, <strong> leaving them on the left. </strong><br><br>When these elements are <strong> on</strong> a <strong> one-way road or within</strong> the part corresponding to <strong> one direction</strong>, you can drive <strong> on either the right or the left</strong> (they can be left on either side).<br><br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-4 (1-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-4 (1-2.4) CP:893261"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On the right or on the left, indistinctly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only on the right side of the island.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only on the left side of the island.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.4"
+    },
+    {
+      "id": "02",
+      "text": "In what situation does wind pose the greatest danger when riding a motorcycle?",
+      "type": "single",
+      "explanation": "<div><div><p>Wind poses a <strong> danger when it blows from the side</strong> of the vehicle, as it <strong> can alter its course and even overturn it.</strong></p> <p>You can detect it by looking at the trees along the road. However, places where it blows frequently are marked with the danger sign (P-29), and even with a <strong> windsock</strong> that <strong> indicates the side from which the wind is blowing</strong> <strong> and its intensity</strong>.</p> <p><strong>To reduce the effects of side wind</strong> you should:</p> <ul> <li><strong>Reduce speed</strong> and drive in lower gears so that deviations are less violent.</li> </ul> <ul> <li><strong>Hold the steering wheel firmly</strong><strong> </strong> but without rigidity<strong>, and steer into the wind</strong> to correct deviations and maintain course.</li> </ul> <p>The <strong> danger increases</strong> when the wind blows in <strong> gusts or squalls</strong>. It also increases <strong> when</strong> the vehicle <strong> passes by</strong> some <strong> obstacle that acts as a windbreak</strong> (buildings, large vehicles, mountains, ravines, tunnels, etc), as <strong> the vehicle's course can change suddenly</strong> because <strong> the driver was turning the wheel</strong> to counteract the wind.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.2 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.2 (7-4.4) CP:320585"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When it blows from the front.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When it blows from the side and in gusts.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When it blows from behind.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "../manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "03",
+      "text": "What should you do in the event of a tyre blowout?",
+      "type": "single",
+      "explanation": "<div><div><p>Controlling a vehicle when a tyre blows out is a difficult task. However, the correct behaviour in the event of a blowout is:<br> &nbsp;</p> <ul> <li>Stay calm, <strong> grip the steering wheel firmly and correct</strong> any possible <strong> deviations</strong>.</li> </ul> <ul> <li><strong>Do not release the accelerator abruptly</strong>.</li> </ul> <ul> <li><strong>Brake as little as possible and very gently</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:6903"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Keep the direction as straight as possible and reduce speed progressively.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Brake sharply.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Turn the steering wheel quickly to the right and switch on the hazard lights.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "04",
+      "text": "With a motorcycle of up to 125 cubic centimetres, what is the maximum speed at which you can travel on a dual carriageway?",
+      "type": "single",
+      "explanation": "<div><div><p>Although the Traffic Law establishes speed limits and the cases in which speed must be moderated, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting the speed limits, it may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the upper <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the lower <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <p>The <strong>road authorities will set, through the use of the corresponding signage</strong>, <strong>the specific speed limitations that apply</strong> in accordance with the characteristics of the road section. In the absence of specific signage, the generic limits established for each road type will apply.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of traffic, <strong>the road authority may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:90007815"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At 90 kilometres per hour.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At 80 kilometres per hour.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At 120 kilometres per hour.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "05",
+      "text": "As far as possible, every road user involved in a traffic accident must...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Road users</strong> who find themselves <strong>involved in a traffic</strong> accident, or who, without being involved, <strong>witness it or become aware</strong> of it, are <strong>obliged to</strong> take the necessary measures to:</p> <ul> <li><strong>Assist or request assistance</strong> to attend to the victims, if any.</li> </ul> <ul> <li><strong>Provide their cooperation</strong> to avoid dangers, <strong>restore</strong> as far as possible <strong>traffic safety</strong>, clarify the facts and cooperate with the Authority or its agents.</li> </ul> <p><strong>If</strong> in the accident <strong>a person has died or been seriously injured</strong>, or the Authority or its agents have been notified, <strong>modification of the state of things</strong> and of tracks or other evidence that may be useful for determining liability <strong>shall be avoided</strong>, <strong>unless not doing so would endanger the safety</strong> of the injured or of traffic.</p> <p><strong>Uninvolved</strong> users <strong>are not obliged</strong> to comply with these measures <strong>when</strong>:</p> <ul> <li>The <strong>Authority</strong> or its agents are <strong>already present</strong> at the scene.</li> </ul> <ul> <li>Their cooperation is <strong>clearly not necessary</strong>.</li> </ul> <p>In these cases it is advisable to continue and move away from the scene, avoiding curiosity that might hinder traffic and aid measures. If agents are present, their instructions must be followed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-1 (8-1)</div><p></p></div>",
+      "topics": [
+        "TC 8-1 (8-1) CP:100057402"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "transport the injured in their vehicle before medical help arrives.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "strive to restore or maintain traffic safety.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "conceal their vehicle details from other persons involved in the accident.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "../manuals/tc-8.pdf",
+      "manualSection": "8-1"
+    },
+    {
+      "id": "06",
+      "text": "The arrow painted on the right-hand lane, what does it indicate when you are driving in that lane?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Direction or lane selection arrow</strong></p> <p>Indicates the movement or movements permitted or required of vehicles travelling in the lane in which the arrow is located. Arrows that include the straight-ahead direction do not prevent a lane change, provided the direction of travel is maintained and the longitudinal markings allow it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.3 (3-6.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.3 (3-6.3) CP:90011799"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It requires you to follow the direction of the arrow.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "It requires you to follow the direction of the arrow, although it allows you to go in another direction if there is no danger.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It is not compulsory, it only informs of the direction to follow.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.3"
+    },
+    {
+      "id": "07",
+      "text": "Is it permitted to use sun curtains on the rear windows of a car?",
+      "type": "single",
+      "explanation": "<div><div><p>For this<strong>&nbsp;observation </strong>to be <strong> effective</strong>, the <strong> windows must</strong>&nbsp;allow the driver clear visibility of the road on which they are travelling, so they must be kept clean&nbsp;and <strong> free of films or stickers</strong>&nbsp;, <strong>except</strong> those provided for in current regulations placed in a way that does not hinder visibility.</p> <p><br><strong>Only</strong> sun <strong>adhesive films or curtains</strong> are <strong>permitted</strong>, <strong>on </strong>the <strong>rear windows&nbsp;</strong>of vehicles that <strong>have two exterior rear-view mirrors</strong>. It is&nbsp;<strong>prohibited </strong>to fit <strong>tinted </strong>or <strong>coloured NON-approved glazing</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:100057028"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is completely prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the vehicle has two exterior rear-view mirrors.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in any case.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "08",
+      "text": "On a dual carriageway, what is the maximum speed at which a car can travel?",
+      "type": "single",
+      "explanation": "<div><div><p>Although the Traffic Law establishes speed limits and the cases in which speed must be moderated, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting the speed limits, it may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the upper <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the lower <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <p>The <strong>road authorities will set, through the use of the corresponding signage</strong>, <strong>the specific speed limitations that apply</strong> in accordance with the characteristics of the road section. In the absence of specific signage, the generic limits established for each road type will apply.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of traffic, <strong>the road authority may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:320210"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At 120 km/h and 140 km/h for overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At 120 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At 100 km/h and 120 km/h for overtaking.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "09",
+      "text": "Is it considered overtaking to travel in an acceleration lane at a higher speed than those travelling in the normal traffic lanes?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>It is also</strong> <strong> not considered</strong> <strong> overtaking</strong> to <strong> travel</strong> <strong> in</strong> <strong> lanes or parts</strong> of the road<strong> intended</strong> for the traffic of <strong> certain vehicles</strong> or<strong> </strong> certain <strong> manoeuvres</strong>, <strong> faster</strong> than in the normal traffic lanes, <strong> or vice versa</strong>.<br><br>Some of these lanes are: <strong>acceleration</strong>, <strong>deceleration</strong>, <strong>waiting</strong>, <strong>bus-taxi</strong> lanes.</p> <p>Overtaking shall not be considered when it occurs between cyclists travelling in a group.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-2 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-2 (2-4.1) CP:100055441"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if I then join the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "10",
+      "text": "What is the maximum speed permitted for a pick-up truck on a dual carriageway?",
+      "type": "single",
+      "explanation": "<div><div><p>Although the Traffic Law establishes speed limits and the cases in which speed must be moderated, drivers must adapt their speed to the different situations in which traffic develops, since despite respecting the speed limits, it may be inappropriate for those conditions.</p> <ul> <li><strong>Maximum speed</strong>: the upper <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <ul> <li><strong>Minimum speed</strong>: the lower <strong>limit </strong>of speed permitted to travel on a road.</li> </ul> <p>The <strong>road authorities will set, through the use of the corresponding signage</strong>, <strong>the specific speed limitations that apply</strong> in accordance with the characteristics of the road section. In the absence of specific signage, the generic limits established for each road type will apply.</p> <p>Furthermore, on<strong> conventional roads with physical separation</strong> of the two directions of traffic, <strong>the road authority may set </strong>(by sign)<strong> a maximum limit of 100 km/h</strong> for cars, motorcycles and motorhomes with a maximum authorised mass equal to or less than 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.1 (1-4.1) CP:7509007"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At 100 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At 120 km/h.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At 90 km/h.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "../manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "11",
+      "text": "Is livestock, isolated or in herds, permitted to travel on a conventional road?",
+      "type": "single",
+      "explanation": "<div><div><p>It is only <strong>permitted to travel </strong>on <strong>public roads</strong> with <strong>livestock</strong>, <strong>draught animals</strong>, <strong>pack or saddle animals</strong>, when <strong>no practicable route</strong> exists <strong>along a livestock trail</strong> and provided they are <strong>led</strong> by at least <strong>one person aged</strong> 18 or over, capable of controlling them and complying with the rules established for vehicle drivers that may affect them. Such transit <strong>shall be carried out</strong> along the alternative road with the <strong>lowest traffic intensity</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-2.1 (1-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-2.1 (1-3.2) CP:100057340"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only when there is no practicable livestock trail.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, although they must always travel as a herd.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "../manuals/tc-1-3.pdf",
+      "manualSection": "1-3.2"
+    },
+    {
+      "id": "12",
+      "text": "Is it permitted to have sun curtains on the rear window of a car?",
+      "type": "single",
+      "explanation": "<div><div><p>For this<strong>&nbsp;observation </strong>to be <strong> effective</strong>, the <strong> windows must</strong>&nbsp;allow the driver clear visibility of the road on which they are travelling, so they must be kept clean&nbsp;and <strong> free of films or stickers</strong>&nbsp;, <strong>except</strong> those provided for in current regulations placed in a way that does not hinder visibility.</p> <p><br><strong>Only</strong> sun <strong>adhesive films or curtains</strong> are <strong>permitted</strong>, <strong>on </strong>the <strong>rear windows&nbsp;</strong>of vehicles that <strong>have two exterior rear-view mirrors</strong>. It is&nbsp;<strong>prohibited </strong>to fit <strong>tinted </strong>or <strong>coloured NON-approved glazing</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:852116612"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the interior mirror is panoramic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the car has an exterior rear-view mirror on the left side and another on the right.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, the installation of sun curtains is completely prohibited.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "13",
+      "text": "If you sell your vehicle, must you notify the Traffic Authority?",
+      "type": "single",
+      "explanation": "<div><div><p>It is the <strong>document that authorises the circulation of vehicles</strong>. This document is <strong>issued by the Provincial</strong> Traffic Authority, after verifying that the vehicle meets the appropriate conditions for circulation. It <strong>contains</strong> the <strong>identifying details</strong> of the vehicle, such as: registration number, make, model, service for which it is intended, number of seats, MAM, date of registration and holder's details, among others. In the case of vehicles equipped with an automated driving system, also its characteristics, both in terms of degree of automation and operational environment of use.</p> <p>The circulation permit is <strong>compulsory</strong><strong> </strong>for all <strong>motor vehicles</strong>, as well as for <strong>trailers and semi-trailers</strong><strong> </strong>with a <strong>MAM</strong><strong> of more than 750 kg</strong><strong>.</strong></p> <p>The holder of a vehicle whose circulation permit or licence has been <strong>stolen, damaged or lost</strong>,&nbsp;<strong>may request a duplicate</strong>. Its issue will by itself determine the cancellation of the original. Consequently, should the <strong>original</strong> be subsequently <strong>recovered</strong>, it shall be immediately <strong>destroyed</strong>.</p> <p>When there is any <strong>change in any of the data</strong> recorded in the Vehicle Register, the vehicle <strong>holder </strong>shall have a period of <strong>15 days from the date of the change to notify it</strong>. In any case, a new circulation permit or licence will be issued if the data change notified affects the data that must be recorded in that document.</p> <p>In the event of <strong>vehicle transfer</strong>, the <strong>seller must notify</strong> the Traffic Authority of the transfer <strong>within a maximum of 10 days</strong>. The <strong>buyer must apply for renewal</strong> of the circulation permit <strong>within 30 days of the acquisition</strong>; otherwise, the vehicle may not circulate. <strong>The Traffic Authority</strong> to which the application has been submitted <strong>shall carry out the change of ownership</strong> in the Vehicle Register if this has not already been done at the seller's request, <strong>and shall issue a new permit</strong> or circulation licence in their name.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.1 (6-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.1 (6-2.1) CP:852114018"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is the new owner who has to notify the purchase.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the new owner does not have their residence in Spain.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, within 10 days.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "../manuals/tc-6.pdf",
+      "manualSection": "6-2.1"
+    },
+    {
+      "id": "14",
+      "text": "What must every driver do to drive safely?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Observation</strong> via the <strong>mirrors</strong> provides <strong>information</strong> about what is happening at the <strong>rear and sides of the vehicle</strong>. This information is <strong>ESSENTIAL to</strong> drive and carry out different manoeuvres with the <strong>necessary safety</strong>. Therefore, they should be observed <strong>frequently but briefly</strong>, in such a way that the driver does not stop seeing what is happening at the front of the vehicle.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (2-1) CP:852116579"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Constantly observe what is happening on the road.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Always look ahead, using mirrors only when stationary.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Place a cushion on the seat to delay the onset of fatigue.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "15",
+      "text": "At a narrowing, without a priority sign, a car meets an animal-drawn vehicle. In doubt about who arrived first, who has priority?",
+      "type": "single",
+      "explanation": "<div><div><p>In the event of <strong> doubt </strong> about who entered first, the vehicle with <strong> the greatest difficulty in manoeuvring</strong> will have <strong> priority</strong>, according to the order of priority indicated.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-5.2 (1-5-4)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-5.2 (1-5-4) CP:90007976"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The animal-drawn vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The car.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The one that has to reverse the greater distance.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "../manuals/tc-1-5.pdf",
+      "manualSection": "1-5-4"
+    },
+    {
+      "id": "16",
+      "text": "At what inflation pressure should a vehicle's tyres be kept?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Poor tyre condition is the main cause of accidents due to mechanical failure</strong>. It is therefore important that the driver pays them the attention they require and carries out regular appropriate maintenance.</p> <p><strong>Tyre inflation pressure</strong> should be <strong> checked periodically </strong> (approximately every 15 days). This check should be done with <strong> cold</strong> tyres using a gauge in good condition. If you check the pressure with warm tyres, you should not release the increased pressure produced, as this is normal and the manufacturer anticipates it.</p> <p>Tyres must be at the <strong> pressure recommended by the manufacturer (depending on load and road)</strong>. The <strong> spare</strong> tyre should be inflated to <strong> the highest</strong> pressure&nbsp;recommended by the manufacturer.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:100058422"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At the pressure recommended in each case by the vehicle manufacturer.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "10% above the pressure recommended by the vehicle manufacturer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "15% below the pressure recommended by the vehicle manufacturer.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "../manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "17",
+      "text": "When riding a moped, can you wear your helmet unfastened?",
+      "type": "single",
+      "explanation": "<div><div><p>Furthermore, <strong>the use of a correctly fastened approved protective helmet is compulsory</strong> for <strong>drivers and passengers</strong> of:</p> <ul> <li>motorcycles with or without sidecar,</li> </ul> <ul> <li>three-wheeled vehicles and quadricycles,</li> </ul> <ul> <li>mopeds and,</li> </ul> <ul> <li>special vehicles of the «quad» type.</li> </ul> <p><em><strong>The responsibility for the passenger not wearing a helmet lies with the driver.</strong></em></p> <p><strong>Traffic enforcement agents</strong> may <strong>immobilise the vehicle when the driver or passenger does not use a protective helmet</strong>.</p> <p>However, <strong>when these vehicles have self-protection structures, seat belts and this is recorded on their technical inspection card</strong>, their occupants <strong>shall be exempt from using a helmet</strong>, <strong>and must use the seat belt</strong>.</p> <p>If <strong>the helmet does not have a protective visor</strong>, it is <strong>advisable to use protective goggles</strong> to avoid eye problems.</p> <p>Drivers and, where applicable, <strong>occupants of bicycles and cycles</strong> in general <strong>shall be obliged to use a protective helmet</strong> <strong>on urban roads, interurban roads and through-roads</strong>, in the cases and under the <strong>conditions to be determined by regulations</strong>, <strong>being compulsory for those under sixteen years of age</strong>, <strong>and also for those travelling on interurban roads</strong>.</p> <p><strong>Cyclists are exempt</strong> from wearing a helmet <strong>when travelling on prolonged uphill slopes or in extreme heat conditions</strong>.</p> <p>The driver of a <strong>personal mobility vehicle</strong> shall also be <strong>obliged</strong> to use a <strong>protective helmet</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:8510136"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only on urban roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "18",
+      "text": "On this bend with no visibility on a two-way road, are you permitted to overtake the red vehicle in front with your car?",
+      "type": "single",
+      "explanation": "<div><div><p>Even if there is no sign, overtaking is prohibited <strong> when there is not sufficient visibility</strong> to carry out the manoeuvre safely or to abandon it once started, such as:</p> <ol> <li>On <strong> bends and crests with reduced visibility</strong>.</li> <li>When there are <strong> meteorological or environmental conditions</strong> that reduce visibility.</li> <li><strong>Behind another vehicle</strong> if it blocks visibility of the front of the road.</li> </ol> <p>In these cases, <strong>overtaking is permitted if the two directions are</strong> clearly&nbsp;<strong>delineated and it is</strong>&nbsp;not necessary to <strong>encroach on the oncoming lane</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:836045"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if you do not fully encroach on the opposing lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, provided you can carry out the manoeuvre safely.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, under no circumstances.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "19",
+      "text": "A police vehicle signals to the driver of a car travelling ahead to stop. What should the car driver do?",
+      "type": "single",
+      "explanation": "<div><div><p>Agents may give orders or instructions to users, while using the light signal (V-1), via loudspeaker or by any other means, including the following:</p> <ul> <li><strong>Flashing or blinking red light towards the front</strong>.</li> </ul> <p>Flashing or blinking red light towards the front: the agent in a vehicle instructs the driver of the vehicle ahead to stop the vehicle on the right side, in front of the police vehicle, in a place that does not create greater risks or inconvenience for other users, following the instructions given by the agent via loudspeaker.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-3 (3-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-3 (3-2.3) CP:100121650"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop behind the police vehicle and remain inside the car.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop on the right side of the road and get out of the car.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop in front of the police vehicle and remain inside the car.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "../manuals/tc-3-2.pdf",
+      "manualSection": "3-2.3"
+    },
+    {
+      "id": "20",
+      "text": "The letters \"P\" and \"N\" painted on the road, one on each side of an X-shape, what do they indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Level crossing marking</strong></p> <p>Indicates the proximity of a level crossing over a railway or tram line, at which vehicles travelling on the road must give way when a train or tram approaches.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.4 (3-6.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.4 (3-6.4) CP:826471"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a level crossing with or without barriers.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Danger due to the proximity of a level crossing with barriers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Danger due to the proximity of a level crossing without barriers.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.4"
+    },
+    {
+      "id": "21",
+      "text": "When you feel fatigue at the wheel, you should bear in mind that...",
+      "type": "single",
+      "explanation": "<div><div><p>Fatigue and drowsiness are <strong> among the most frequent causes of accidents</strong>, especially among professional drivers. <br><strong> <br></strong> It is important to note that<strong> fatigue and drowsiness </strong> tend to appear<strong> together</strong> <strong>very</strong> <strong>frequently</strong>, since driving tired generates drowsiness and, in the same way, driving drowsy promotes the appearance and intensity of fatigue.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2 (7-2.2) CP:320221"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "sleepiness can appear at any moment.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "effects similar to a blood alcohol level of 0.5 grams per litre of blood are produced.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "glare is constant.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "../manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "22",
+      "text": "To leave a motorway, you must join the deceleration lane...",
+      "type": "single",
+      "explanation": "<div><div><p>When leaving a road using a <strong> deceleration lane</strong><strong>, you must</strong>:</p> <ul> <li><strong>Signal </strong> the manoeuvre in advance.</li> </ul> <ul> <li><strong>Position yourself</strong> in the lane <strong>closest to the deceleration lane</strong> (without impeding others), and <strong>enter</strong> it <strong>as soon as possible.</strong> Once <strong>inside, progressively reduce speed.</strong></li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:90007835"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "at the end of it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "anywhere along it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "as soon as possible.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "../manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "23",
+      "text": "Should the battery terminals be kept clean?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>1.- Check the electrolyte level</strong></p> <ul> <li>The <strong>liquid must cover the plates</strong> inside the cells. If not, <strong>add ONLY distilled water</strong>.</li> </ul> <p><strong>2- Clean the terminals of any sulphation</strong></p> <ul> <li>Once <strong>clean, cover them with petroleum jelly or soft grease</strong> to prevent it from forming again.</li> </ul> <p><strong>3.- Keep the plug holes clean</strong></p> <ul> <li>These holes <strong>allow the gases</strong> produced inside the battery during charging and discharging <strong>to escape</strong>.</li> </ul> <p><strong>Note:</strong> Avoid placing tools on the battery, as if the terminals are connected to each other or to the metal parts of the vehicle, a short circuit may occur.</p> <p>Currently, there are <strong>low-maintenance</strong> batteries (the fluid should be checked every six months) and <strong>maintenance-free</strong> batteries (the level is not checked).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-3.1.1 (9-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 9-3.1.1 (9-3.1) CP:90003056"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, only in maintenance-free batteries.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, only in batteries that require maintenance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in all batteries.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "../manuals/tc-9.pdf",
+      "manualSection": "9-3.1"
+    },
+    {
+      "id": "24",
+      "text": "When overtaking cyclists, when is it compulsory to occupy the entire adjacent lane, making a complete lane change?",
+      "type": "single",
+      "explanation": "<div><div><p>When overtaking <strong> outside built-up areas the most vulnerable users</strong> (pedestrians, animals, two-wheeled or animal-drawn vehicles), <strong>vehicles immobilised on the road or assistance vehicles when they are carrying out assistance and rescue operations,</strong>&nbsp;the manoeuvre must be carried out <strong> occupying part or all of the adjacent lane </strong> of the road, provided the necessary conditions exist to carry it out; in any case, <strong> the lateral separation must not be less than 1.50 metres. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Overtaking cycles or mopeds)</em></p> <p><em>The driver of a vehicle intending to <strong>overtake (inside or outside a built-up area) a cycle or moped</strong>, or a group of them, <strong>must do so by occupying part or all of the adjacent or opposing lane</strong>, as the case may be, of the road and <strong>maintaining a safety width of at least 1.5 metres</strong>, <strong>except when the road has more than one lane per direction, in which case a complete lane change is compulsory</strong>. It is <strong>prohibited to overtake in a manner that endangers or obstructs cyclists travelling in the opposite direction</strong>, even if those cyclists are travelling on the hard shoulder.</em></p> <p><strong>Drivers</strong> of <strong> two-wheeled vehicles</strong> overtaking <strong> outside a built-up area </strong> any other vehicle shall do so in such a way that between that vehicle and the most projecting part of the vehicle being overtaken, there is a lateral <strong> separation</strong> of <strong> not less than 1.50 metres.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:1222"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Always.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When the road has more than one lane per direction.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When the road has one lane per direction of travel.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "25",
+      "text": "On this motorway with three lanes in the same direction, which lane or lanes should a car normally use?",
+      "type": "single",
+      "explanation": "<div><div><p>With&nbsp;<strong>three or more lanes</strong> in the same direction, <strong>lorries,</strong>&nbsp;<strong>vans,</strong>&nbsp;<strong>special vehicles&nbsp;</strong>with a MAM exceeding 3,500 kg, and <strong>vehicle combinations</strong> of <strong>more than seven metres</strong> in length, shall travel in the rightmost lane, and may exceptionally use the immediately adjacent lane, but never the remaining ones.</p> <p><br>These vehicles may leave the right-hand lane <strong> when traffic or road conditions</strong> <strong> advise it</strong> and on the condition that they do <strong> not impede</strong> the progress of vehicles following them.</p> <p><strong>Other motor vehicles</strong> shall keep to the right and <strong> may use the remaining</strong> lanes<strong>. </strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.2 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.2 (1-2.3) CP:320111"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Any lane, as long as it is the most convenient for their destination.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The right-hand one.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The central lane, to facilitate the joining of vehicles from the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "../manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "26",
+      "text": "Which motorcycles must have at least two rear-view mirrors installed, one on each side, in order to circulate?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>compulsory rear-view mirrors </strong>on <strong>cars </strong>(M1) and on <strong>lorries </strong>and <strong>vans </strong>with a MAM of up to 2 t are:</p> <ul> <li>An <strong>exterior left-hand</strong> mirror (class III).</li> <li>An <strong>interior </strong>mirror (class I) that allows at least a part of the flat and horizontal road to be seen from the horizon to 60 m behind the vehicle and across a width of 20 m.</li> <li>If the interior mirror does not allow the view of the road indicated (when towing a trailer, using sun curtains, etc), an exterior right-hand mirror will be compulsory (in other cases it will be optional).</li> </ul> <p>Motorcycles, with or without sidecar, shall carry rear-view mirrors (class L):</p> <ul> <li>At least <strong>one</strong> on the <strong>left</strong>, if their maximum speed <strong> does not exceed 100 km/h</strong>.</li> <li>One on the <strong>left </strong>and another on the <strong>right</strong>, <strong> if they exceed 100 km/h</strong>.</li> </ul> <p>Two-wheeled <strong>mopeds</strong>&nbsp;shall carry at least one rear-view mirror <strong>on the left</strong>.</p> <p><strong>Three-wheeled mopeds, light quadricycles, three-wheeled vehicles and quadricycles</strong>, if <strong>equipped with bodywork</strong> that fully or partially covers the driver, shall be <strong>obliged </strong>to carry the <strong>same </strong>mirrors as if they were a <strong>car</strong>.</p> <p><strong>Three-wheeled vehicles and quadricycles</strong> that are <strong>NOT equipped </strong>with <strong>bodywork </strong>that fully or partially covers the driver <strong>must</strong> carry the <strong>left </strong>and <strong>right</strong> rear-view mirrors.</p> <p><strong>Types of mirrors</strong></p> <ul> <li><strong>Convex</strong> mirrors;&nbsp;offer a wider field of vision but make the image smaller and further away (false sense of distance).</li> <li><strong>Flat</strong> mirrors;&nbsp;offer a true image.</li> <li><strong>Panoramic</strong>&nbsp;mirrors;&nbsp;offer a wider image but do NOT replace exterior rear-view mirrors.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.1 (7-3.3.3) CP:100057927"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Those with an engine displacement greater than 50 cubic centimetres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Those that reach a maximum speed equal to or less than 100 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Those that reach a maximum speed greater than 100 km/h.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "../manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "27",
+      "text": "There is a lot of traffic on the motorway. Vehicles in the right-hand lane are travelling faster than those in the left-hand lane. Is this permitted?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>It is not</strong> considered overtaking to <strong> travel faster</strong> <strong> than </strong> the <strong> vehicles </strong> travelling in the <strong> adjacent lane</strong>, <strong>when</strong>:</p> <ul> <li>traffic is so <strong> dense</strong> that vehicles occupy the full width of the road and,</li> <li>it is <strong>only </strong>possible to <strong> travel at</strong> the <strong> speed</strong> of the vehicle <strong> ahead</strong> (preceding vehicle).<br> &nbsp;</li> </ul> <p>In this situation, no driver should change lane to overtake or to carry out any other manoeuvre other than preparing to turn right or left, leave the road or take a specific direction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-2 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-2 (2-4.1) CP:90007313"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, only for priority vehicles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because overtaking on the right is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because when all lanes are occupied it does not constitute overtaking.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "../manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "28",
+      "text": "Is it permitted to drive a vehicle whose licence plates have obstructions that prevent or hinder their reading and identification?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong> load transported</strong> in the vehicle and the accessories used for its securing and protection must be positioned so that they <strong> cannot:</strong></p> <ul> <li><strong><strong>Compromise</strong> <strong> stability,</strong></strong> as well as negatively affect acceleration and braking.</li> </ul> <ul> <li><strong>Obscure the lighting devices</strong>, number plates or distinctive marks and driver warnings.</li> </ul> <ul> <li><strong>Drag, fall or shift</strong> in a dangerous manner.</li> </ul> <ul> <li><strong>Produce noise, dust or other nuisances </strong> that can be avoided (if it produces dust or could fall <strong>it must be fully and effectively covered</strong>).</li> </ul> <p>It is <strong> prohibited to drive </strong> a vehicle whose <strong> load has fallen </strong> onto the road due to <strong> poor securing,</strong> creating serious danger.<br>&nbsp;</p> <p>In <strong> cars</strong>, the <strong> load</strong> must go in the <strong> boot</strong>, distributing its weight evenly. If this is not possible, you should know that:</p> <ul> <li><strong>Loose objects</strong> should not be placed in the passenger compartment, as they can be thrown around and injure the occupants.</li> </ul> <ul> <li>Placing <strong> heavy</strong> <strong> and bulky objects on the roof rack</strong> can compromise the stability of the vehicle and even <strong> overturn it. </strong> It also <strong> increases</strong> fuel <strong> consumption</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.2 (5-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.2 (5-2.2) CP:6199"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; the driver must ensure that the number plates can be read correctly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, provided the front number plate can be read correctly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, provided the vehicle only travels on urban roads and through-roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.2"
+    },
+    {
+      "id": "29",
+      "text": "What can a longitudinal broken line with very closely-spaced dashes indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Discontinuous longitudinal marking</strong></p> <p>A discontinuous longitudinal marking is intended to delineate lanes in order to guide traffic, and means that no driver should drive their vehicle or animal on it, except when, due to the width of the lanes, it is necessary and traffic safety permits. These markings may be crossed to carry out certain permitted manoeuvres, such as turns or lane changes, while respecting in all cases the priority of the vehicle travelling in the lane that is about to be occupied.</p> <p><br>Certain discontinuous longitudinal markings may also have the following functions:</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:100058260"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a road section that presents a special risk.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A special lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The start of the broken line.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "../manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "30",
+      "text": "On an urban road, loading and unloading operations shall be carried out...",
+      "type": "single",
+      "explanation": "<div><div><p>As a <strong>general rule</strong>, <strong>loading and unloading</strong> operations must be carried out <strong>off the road</strong>. Exceptionally, when it is essential to carry them out on the road, the following rules <strong>must be observed</strong>:</p> <ul> <li>If possible <strong>they shall be carried out on the side</strong> of the vehicle <strong>closest to the edge of the carriageway</strong>.</li> </ul> <ul> <li><strong>The rules</strong> on stopping and parking must be <strong>respected</strong>, <strong>and</strong> in built-up areas, also <strong>those dictated by the municipal authority</strong> regarding times and places.</li> </ul> <ul> <li><strong>Immobilise</strong> the vehicle properly.</li> </ul> <ul> <li>It is <strong>prohibited to deposit goods on the carriageway, hard shoulder and pedestrian areas</strong>.</li> </ul> <ul> <li>The necessary means shall be used to carry this out quickly, avoiding unnecessary dangers, noise and nuisance to other users.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.1 (5-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.1 (5-2.1) CP:100057115"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "depositing goods on the carriageway or in pedestrian areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "respecting the regulations dictated by the municipal authorities.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "on the side of the vehicle furthest from the edge of the carriageway.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "../manuals/tc-5.pdf",
+      "manualSection": "5-2.1"
+    }
+  ]
+}

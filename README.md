@@ -1,4 +1,4 @@
-# rep-course-driving — Open Coach content pack
+# rep-course-driving. Open Coach content pack
 
 Reference **content pack** for [Open Coach](https://github.com/ameksike/coach). It is the canonical
 fixture used to exercise remote repository registration, install, update, rollback and uninstall.
@@ -11,15 +11,20 @@ fixture used to exercise remote repository registration, install, update, rollba
 | `@ameksike/course/driving-b` | course | `data/course/driving` | 2.0.1 |
 | `@ameksike/theme/dark-driving` | theme | `data/theme/dark-driving` | 1.0.0 |
 
-The manifest is [`coach.json`](coach.json) (schema v1). `metadata.json` is kept **only** as a legacy
-fixture so Open Coach can exercise its backwards-compatibility fallback; it is not maintained.
+The manifest is [`coach.json`](coach.json) (schema v1). It states only what is worth stating:
+everything else has a default, so a pack of your own can start at six lines. See
+[PACK.spec.md](../../doc/spec/PACK.spec.md) for what may be omitted and what each omission resolves
+to. Run `npm run pack:manifest` in this directory to recompute `integrity` and `size`.
+
+The `course` package declares `"branch": "develop"`, which is how one manifest publishes content
+living on more than one branch.
 
 ## Branches
 
 | Branch | Purpose |
 |---|---|
-| `main` | stable channel — the versions listed above |
-| `develop` | next channel — `politics-global` bumped to 1.2.0, used to test *check-updates* and *update* |
+| `main` | stable channel: the versions listed above |
+| `develop` | next channel: `politics-global` bumped to 1.2.0, used to test *check-updates* and *update* |
 
 ## Consuming it from Open Coach
 

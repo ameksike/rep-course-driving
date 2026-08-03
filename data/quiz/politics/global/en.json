@@ -10,9 +10,9 @@
       "topics": ["united-nations", "institutions"],
       "explanation": "<p>The Security Council has <strong>five permanent members</strong> (China, France, Russia, the United Kingdom and the United States), each holding a veto, plus ten non-permanent members elected for two-year terms.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Five", "value": 1, "feedback": "Correct — the P5: China, France, Russia, the UK and the US." },
-        { "id": "b", "type": "text", "content": "Ten", "value": 0, "feedback": "Incorrect — ten is the number of non-permanent members." },
-        { "id": "c", "type": "text", "content": "Fifteen", "value": 0, "feedback": "Incorrect — fifteen is the total membership of the Council." },
+        { "id": "a", "type": "text", "content": "Five", "value": 1, "feedback": "Correct, the P5: China, France, Russia, the UK and the US." },
+        { "id": "b", "type": "text", "content": "Ten", "value": 0, "feedback": "Incorrect, ten is the number of non-permanent members." },
+        { "id": "c", "type": "text", "content": "Fifteen", "value": 0, "feedback": "Incorrect, fifteen is the total membership of the Council." },
         { "id": "d", "type": "text", "content": "Seven", "value": 0, "feedback": "Incorrect." }
       ]
     },
@@ -23,10 +23,10 @@
       "topics": ["nato", "security", "treaties"],
       "explanation": "<p><strong>Article 5</strong> states that an armed attack against one member is considered an attack against all. It has been invoked once, after the attacks of 11 September 2001.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Article 5", "value": 1, "feedback": "Correct — collective defence." },
-        { "id": "b", "type": "text", "content": "Article 4", "value": 0, "feedback": "Incorrect — Article 4 provides for consultation when a member feels threatened." },
-        { "id": "c", "type": "text", "content": "Article 1", "value": 0, "feedback": "Incorrect — Article 1 concerns the peaceful settlement of disputes." },
-        { "id": "d", "type": "text", "content": "Article 10", "value": 0, "feedback": "Incorrect — Article 10 covers enlargement." }
+        { "id": "a", "type": "text", "content": "Article 5", "value": 1, "feedback": "Correct, collective defence." },
+        { "id": "b", "type": "text", "content": "Article 4", "value": 0, "feedback": "Incorrect. Article 4 provides for consultation when a member feels threatened." },
+        { "id": "c", "type": "text", "content": "Article 1", "value": 0, "feedback": "Incorrect. Article 1 concerns the peaceful settlement of disputes." },
+        { "id": "d", "type": "text", "content": "Article 10", "value": 0, "feedback": "Incorrect. Article 10 covers enlargement." }
       ]
     },
     {
@@ -36,10 +36,10 @@
       "topics": ["brics", "emerging-powers"],
       "explanation": "<p>BRIC was formed by <strong>Brazil, Russia, India and China</strong> in 2009; South Africa joined in 2010, turning the acronym into BRICS. Later enlargements added further members.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Brazil", "value": 1, "feedback": "Correct — the B in BRIC." },
-        { "id": "b", "type": "text", "content": "India", "value": 1, "feedback": "Correct — the I in BRIC." },
-        { "id": "c", "type": "text", "content": "Mexico", "value": 0, "feedback": "Incorrect — Mexico has never been a BRICS member." },
-        { "id": "d", "type": "text", "content": "China", "value": 1, "feedback": "Correct — the C in BRIC." }
+        { "id": "a", "type": "text", "content": "Brazil", "value": 1, "feedback": "Correct, the B in BRIC." },
+        { "id": "b", "type": "text", "content": "India", "value": 1, "feedback": "Correct, the I in BRIC." },
+        { "id": "c", "type": "text", "content": "Mexico", "value": 0, "feedback": "Incorrect. Mexico has never been a BRICS member." },
+        { "id": "d", "type": "text", "content": "China", "value": 1, "feedback": "Correct, the C in BRIC." }
       ]
     },
     {
@@ -50,9 +50,9 @@
       "explanation": "<p>It is the world's most important <strong>oil chokepoint</strong>: roughly a fifth of global petroleum consumption transits it, which makes any disruption an immediate global price event.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "It is the main maritime chokepoint for oil exports from the Persian Gulf", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "It connects the Atlantic and the Pacific", "value": 0, "feedback": "Incorrect — that describes the Panama Canal." },
-        { "id": "c", "type": "text", "content": "It is the world's busiest container route", "value": 0, "feedback": "Incorrect — that is closer to the Strait of Malacca." },
-        { "id": "d", "type": "text", "content": "It is an internal waterway of a single state", "value": 0, "feedback": "Incorrect — it borders Iran, Oman and the UAE." }
+        { "id": "b", "type": "text", "content": "It connects the Atlantic and the Pacific", "value": 0, "feedback": "Incorrect, that describes the Panama Canal." },
+        { "id": "c", "type": "text", "content": "It is the world's busiest container route", "value": 0, "feedback": "Incorrect, that is closer to the Strait of Malacca." },
+        { "id": "d", "type": "text", "content": "It is an internal waterway of a single state", "value": 0, "feedback": "Incorrect, it borders Iran, Oman and the UAE." }
       ]
     },
     {
@@ -63,9 +63,9 @@
       "explanation": "<p>The <strong>International Monetary Fund</strong> provides conditional financing to members with balance-of-payments problems. The World Bank, by contrast, finances development projects.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The International Monetary Fund (IMF)", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The World Trade Organization (WTO)", "value": 0, "feedback": "Incorrect — the WTO governs trade rules, it does not lend." },
-        { "id": "c", "type": "text", "content": "The World Bank", "value": 0, "feedback": "Incorrect — the World Bank finances development, not liquidity crises." },
-        { "id": "d", "type": "text", "content": "The OECD", "value": 0, "feedback": "Incorrect — the OECD is a policy forum, not a lender." }
+        { "id": "b", "type": "text", "content": "The World Trade Organization (WTO)", "value": 0, "feedback": "Incorrect, the WTO governs trade rules, it does not lend." },
+        { "id": "c", "type": "text", "content": "The World Bank", "value": 0, "feedback": "Incorrect, the World Bank finances development, not liquidity crises." },
+        { "id": "d", "type": "text", "content": "The OECD", "value": 0, "feedback": "Incorrect, the OECD is a policy forum, not a lender." }
       ]
     },
     {
@@ -73,12 +73,12 @@
       "text": "In geopolitics, what does 'soft power' mean?",
       "type": "single",
       "topics": ["concepts", "theory"],
-      "explanation": "<p>Coined by Joseph Nye, <strong>soft power</strong> is the ability to obtain preferred outcomes through attraction and persuasion — culture, values, diplomacy — rather than coercion or payment.</p>",
+      "explanation": "<p>Coined by Joseph Nye, <strong>soft power</strong> is the ability to obtain preferred outcomes through attraction and persuasion, culture, values, diplomacy, rather than coercion or payment.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The ability to influence others through attraction and persuasion rather than coercion", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The use of economic sanctions", "value": 0, "feedback": "Incorrect — sanctions are a coercive, hard-power instrument." },
-        { "id": "c", "type": "text", "content": "The size of a state's conventional armed forces", "value": 0, "feedback": "Incorrect — that is hard power." },
-        { "id": "d", "type": "text", "content": "Control over strategic natural resources", "value": 0, "feedback": "Incorrect — that is a form of structural or hard power." }
+        { "id": "b", "type": "text", "content": "The use of economic sanctions", "value": 0, "feedback": "Incorrect, sanctions are a coercive, hard-power instrument." },
+        { "id": "c", "type": "text", "content": "The size of a state's conventional armed forces", "value": 0, "feedback": "Incorrect, that is hard power." },
+        { "id": "d", "type": "text", "content": "Control over strategic natural resources", "value": 0, "feedback": "Incorrect, that is a form of structural or hard power." }
       ]
     },
     {
@@ -86,12 +86,12 @@
       "text": "Which treaty is considered the origin of the modern system of sovereign states?",
       "type": "single",
       "topics": ["history", "sovereignty", "treaties"],
-      "explanation": "<p>The <strong>Peace of Westphalia (1648)</strong> ended the Thirty Years' War and consolidated the principles of territorial sovereignty and non-interference — hence the term 'Westphalian system'.</p>",
+      "explanation": "<p>The <strong>Peace of Westphalia (1648)</strong> ended the Thirty Years' War and consolidated the principles of territorial sovereignty and non-interference, hence the term 'Westphalian system'.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The Peace of Westphalia (1648)", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The Treaty of Versailles (1919)", "value": 0, "feedback": "Incorrect — Versailles ended the First World War." },
-        { "id": "c", "type": "text", "content": "The Congress of Vienna (1815)", "value": 0, "feedback": "Incorrect — Vienna reorganised Europe after Napoleon." },
-        { "id": "d", "type": "text", "content": "The UN Charter (1945)", "value": 0, "feedback": "Incorrect — the Charter codified an already existing state system." }
+        { "id": "b", "type": "text", "content": "The Treaty of Versailles (1919)", "value": 0, "feedback": "Incorrect. Versailles ended the First World War." },
+        { "id": "c", "type": "text", "content": "The Congress of Vienna (1815)", "value": 0, "feedback": "Incorrect. Vienna reorganised Europe after Napoleon." },
+        { "id": "d", "type": "text", "content": "The UN Charter (1945)", "value": 0, "feedback": "Incorrect, the Charter codified an already existing state system." }
       ]
     },
     {
@@ -103,7 +103,7 @@
       "answers": [
         { "id": "a", "type": "text", "content": "Japan", "value": 1, "feedback": "Correct." },
         { "id": "b", "type": "text", "content": "Canada", "value": 1, "feedback": "Correct." },
-        { "id": "c", "type": "text", "content": "Russia", "value": 0, "feedback": "Incorrect — Russia was suspended from the then-G8 in 2014." },
+        { "id": "c", "type": "text", "content": "Russia", "value": 0, "feedback": "Incorrect. Russia was suspended from the then-G8 in 2014." },
         { "id": "d", "type": "text", "content": "Italy", "value": 1, "feedback": "Correct." }
       ]
     },
@@ -115,9 +115,9 @@
       "explanation": "<p>The WTO administers multilateral trade agreements and provides a <strong>dispute settlement</strong> mechanism between members. It does not set tariffs unilaterally.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "To administer trade rules and settle disputes between members", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "To set a common external tariff for all countries", "value": 0, "feedback": "Incorrect — that is a customs-union feature, not a WTO power." },
-        { "id": "c", "type": "text", "content": "To lend money to countries in deficit", "value": 0, "feedback": "Incorrect — that is the IMF." },
-        { "id": "d", "type": "text", "content": "To fix global commodity prices", "value": 0, "feedback": "Incorrect — no WTO body sets prices." }
+        { "id": "b", "type": "text", "content": "To set a common external tariff for all countries", "value": 0, "feedback": "Incorrect, that is a customs-union feature, not a WTO power." },
+        { "id": "c", "type": "text", "content": "To lend money to countries in deficit", "value": 0, "feedback": "Incorrect, that is the IMF." },
+        { "id": "d", "type": "text", "content": "To fix global commodity prices", "value": 0, "feedback": "Incorrect, no WTO body sets prices." }
       ]
     },
     {
@@ -129,8 +129,8 @@
       "answers": [
         { "id": "a", "type": "text", "content": "The tendency towards conflict when a rising power challenges an established one", "value": 1, "feedback": "Correct." },
         { "id": "b", "type": "text", "content": "The paralysis of an international organisation by veto", "value": 0, "feedback": "Incorrect." },
-        { "id": "c", "type": "text", "content": "The dependence of an economy on a single export commodity", "value": 0, "feedback": "Incorrect — that is closer to the 'resource curse'." },
-        { "id": "d", "type": "text", "content": "The impossibility of enforcing international law without a world government", "value": 0, "feedback": "Incorrect — that is the problem of anarchy in the international system." }
+        { "id": "c", "type": "text", "content": "The dependence of an economy on a single export commodity", "value": 0, "feedback": "Incorrect, that is closer to the 'resource curse'." },
+        { "id": "d", "type": "text", "content": "The impossibility of enforcing international law without a world government", "value": 0, "feedback": "Incorrect, that is the problem of anarchy in the international system." }
       ]
     },
     {
@@ -140,10 +140,10 @@
       "topics": ["chokepoints", "geography"],
       "explanation": "<p>Malacca, Bab el-Mandeb and the Bosporus concentrate enormous volumes of trade or energy in narrow passages, which makes them classic chokepoints.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Strait of Malacca", "value": 1, "feedback": "Correct — the main Asia–Europe container and energy route." },
-        { "id": "b", "type": "text", "content": "Bab el-Mandeb", "value": 1, "feedback": "Correct — the gateway to the Red Sea and the Suez Canal." },
-        { "id": "c", "type": "text", "content": "Lake Baikal", "value": 0, "feedback": "Incorrect — it is an inland lake, not a transit route." },
-        { "id": "d", "type": "text", "content": "The Bosporus", "value": 1, "feedback": "Correct — the only outlet from the Black Sea." }
+        { "id": "a", "type": "text", "content": "Strait of Malacca", "value": 1, "feedback": "Correct, the main Asia–Europe container and energy route." },
+        { "id": "b", "type": "text", "content": "Bab el-Mandeb", "value": 1, "feedback": "Correct, the gateway to the Red Sea and the Suez Canal." },
+        { "id": "c", "type": "text", "content": "Lake Baikal", "value": 0, "feedback": "Incorrect, it is an inland lake, not a transit route." },
+        { "id": "d", "type": "text", "content": "The Bosporus", "value": 1, "feedback": "Correct, the only outlet from the Black Sea." }
       ]
     },
     {
@@ -154,9 +154,9 @@
       "explanation": "<p>A free-trade area removes internal tariffs but each member keeps its own external tariff. A <strong>customs union</strong> adds a <strong>common external tariff</strong>.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The customs union applies a common external tariff; the free-trade area does not", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The free-trade area requires a single currency", "value": 0, "feedback": "Incorrect — a single currency belongs to a monetary union." },
-        { "id": "c", "type": "text", "content": "The customs union allows free movement of workers", "value": 0, "feedback": "Incorrect — that is a common market." },
-        { "id": "d", "type": "text", "content": "There is no practical difference", "value": 0, "feedback": "Incorrect — the difference is the external tariff." }
+        { "id": "b", "type": "text", "content": "The free-trade area requires a single currency", "value": 0, "feedback": "Incorrect, a single currency belongs to a monetary union." },
+        { "id": "c", "type": "text", "content": "The customs union allows free movement of workers", "value": 0, "feedback": "Incorrect, that is a common market." },
+        { "id": "d", "type": "text", "content": "There is no practical difference", "value": 0, "feedback": "Incorrect, the difference is the external tariff." }
       ]
     },
     {
@@ -169,7 +169,7 @@
         { "id": "a", "type": "text", "content": "Two years", "value": 1, "feedback": "Correct." },
         { "id": "b", "type": "text", "content": "One year", "value": 0, "feedback": "Incorrect." },
         { "id": "c", "type": "text", "content": "Five years", "value": 0, "feedback": "Incorrect." },
-        { "id": "d", "type": "text", "content": "Indefinite", "value": 0, "feedback": "Incorrect — only the P5 hold permanent seats." }
+        { "id": "d", "type": "text", "content": "Indefinite", "value": 0, "feedback": "Incorrect, only the P5 hold permanent seats." }
       ]
     },
     {
@@ -180,7 +180,7 @@
       "explanation": "<p>Mackinder identified the interior of Eurasia as the <strong>pivot of world history</strong>: whoever controls the Heartland commands the World-Island, and thus the world.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The central landmass of Eurasia, inaccessible to sea power", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The coastal fringe of Asia", "value": 0, "feedback": "Incorrect — that is Spykman's 'Rimland'." },
+        { "id": "b", "type": "text", "content": "The coastal fringe of Asia", "value": 0, "feedback": "Incorrect, that is Spykman's 'Rimland'." },
         { "id": "c", "type": "text", "content": "The North Atlantic", "value": 0, "feedback": "Incorrect." },
         { "id": "d", "type": "text", "content": "Sub-Saharan Africa", "value": 0, "feedback": "Incorrect." }
       ]
@@ -193,8 +193,8 @@
       "explanation": "<p>The Charter establishes six principal organs, among them the General Assembly, the Security Council and the International Court of Justice. NATO is an entirely separate alliance.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "The General Assembly", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The International Court of Justice", "value": 1, "feedback": "Correct — the UN's principal judicial organ." },
-        { "id": "c", "type": "text", "content": "NATO", "value": 0, "feedback": "Incorrect — NATO is a military alliance outside the UN system." },
+        { "id": "b", "type": "text", "content": "The International Court of Justice", "value": 1, "feedback": "Correct, the UN's principal judicial organ." },
+        { "id": "c", "type": "text", "content": "NATO", "value": 0, "feedback": "Incorrect. NATO is a military alliance outside the UN system." },
         { "id": "d", "type": "text", "content": "The Secretariat", "value": 1, "feedback": "Correct." }
       ]
     },
@@ -206,9 +206,9 @@
       "explanation": "<p>Schengen abolishes <strong>internal border controls</strong> between participating states and moves checks to the common external border. It is not the same as the euro area or the EU itself.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "To abolish checks at internal borders between participating states", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "To establish a single currency", "value": 0, "feedback": "Incorrect — that is the euro area." },
-        { "id": "c", "type": "text", "content": "To coordinate the defence of the European Union", "value": 0, "feedback": "Incorrect — defence is handled by other frameworks." },
-        { "id": "d", "type": "text", "content": "To harmonise income tax", "value": 0, "feedback": "Incorrect — direct taxation stays national." }
+        { "id": "b", "type": "text", "content": "To establish a single currency", "value": 0, "feedback": "Incorrect, that is the euro area." },
+        { "id": "c", "type": "text", "content": "To coordinate the defence of the European Union", "value": 0, "feedback": "Incorrect, defence is handled by other frameworks." },
+        { "id": "d", "type": "text", "content": "To harmonise income tax", "value": 0, "feedback": "Incorrect, direct taxation stays national." }
       ]
     },
     {
@@ -219,9 +219,9 @@
       "explanation": "<p>A state whose institutions have lost the effective monopoly on legitimate force and the capacity to deliver basic public goods across its territory.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "A state that has lost effective control of its territory and the ability to provide basic services", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "A state that has defaulted on its sovereign debt", "value": 0, "feedback": "Incorrect — default is an economic event, not a loss of statehood." },
-        { "id": "c", "type": "text", "content": "A state not recognised by the United Nations", "value": 0, "feedback": "Incorrect — that describes limited recognition, a different problem." },
-        { "id": "d", "type": "text", "content": "A state without armed forces", "value": 0, "feedback": "Incorrect — several stable states have no army." }
+        { "id": "b", "type": "text", "content": "A state that has defaulted on its sovereign debt", "value": 0, "feedback": "Incorrect, default is an economic event, not a loss of statehood." },
+        { "id": "c", "type": "text", "content": "A state not recognised by the United Nations", "value": 0, "feedback": "Incorrect, that describes limited recognition, a different problem." },
+        { "id": "d", "type": "text", "content": "A state without armed forces", "value": 0, "feedback": "Incorrect, several stable states have no army." }
       ]
     },
     {
@@ -233,7 +233,7 @@
       "answers": [
         { "id": "a", "type": "text", "content": "It forbids returning a person to a country where they would face persecution", "value": 1, "feedback": "Correct." },
         { "id": "b", "type": "text", "content": "It guarantees the right to acquire any nationality", "value": 0, "feedback": "Incorrect." },
-        { "id": "c", "type": "text", "content": "It protects diplomatic immunity", "value": 0, "feedback": "Incorrect — that comes from the Vienna Convention." },
+        { "id": "c", "type": "text", "content": "It protects diplomatic immunity", "value": 0, "feedback": "Incorrect, that comes from the Vienna Convention." },
         { "id": "d", "type": "text", "content": "It bans the expulsion of foreign investors", "value": 0, "feedback": "Incorrect." }
       ]
     },
@@ -245,9 +245,9 @@
       "explanation": "<p>Only the five permanent members hold the veto, and it applies to substantive resolutions, not procedural ones. An abstention does not count as a veto.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "Only the five permanent members hold it", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "An abstention by a permanent member blocks the resolution", "value": 0, "feedback": "Incorrect — in practice abstention does not block adoption." },
+        { "id": "b", "type": "text", "content": "An abstention by a permanent member blocks the resolution", "value": 0, "feedback": "Incorrect, in practice abstention does not block adoption." },
         { "id": "c", "type": "text", "content": "It does not apply to procedural questions", "value": 1, "feedback": "Correct." },
-        { "id": "d", "type": "text", "content": "The General Assembly can override it directly", "value": 0, "feedback": "Incorrect — the Assembly can only issue non-binding recommendations." }
+        { "id": "d", "type": "text", "content": "The General Assembly can override it directly", "value": 0, "feedback": "Incorrect, the Assembly can only issue non-binding recommendations." }
       ]
     },
     {
@@ -258,9 +258,9 @@
       "explanation": "<p>UNCLOS grants the coastal state sovereign rights over the resources of the water column and the seabed up to <strong>200 nautical miles</strong>, without conferring full territorial sovereignty.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "A zone up to 200 nautical miles where the coastal state holds sovereign rights over resources", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "A 12-mile belt of full territorial sovereignty", "value": 0, "feedback": "Incorrect — that is the territorial sea." },
-        { "id": "c", "type": "text", "content": "International waters open to all", "value": 0, "feedback": "Incorrect — that is the high seas." },
-        { "id": "d", "type": "text", "content": "A demilitarised maritime area", "value": 0, "feedback": "Incorrect — an EEZ is not demilitarised by definition." }
+        { "id": "b", "type": "text", "content": "A 12-mile belt of full territorial sovereignty", "value": 0, "feedback": "Incorrect, that is the territorial sea." },
+        { "id": "c", "type": "text", "content": "International waters open to all", "value": 0, "feedback": "Incorrect, that is the high seas." },
+        { "id": "d", "type": "text", "content": "A demilitarised maritime area", "value": 0, "feedback": "Incorrect, an EEZ is not demilitarised by definition." }
       ]
     },
     {
@@ -271,9 +271,9 @@
       "explanation": "<p>A distribution of power in which <strong>three or more</strong> centres hold comparable capabilities, as opposed to bipolarity (two) or unipolarity (one).</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "Three or more power centres with comparable capabilities", "value": 1, "feedback": "Correct." },
-        { "id": "b", "type": "text", "content": "The dominance of a single superpower", "value": 0, "feedback": "Incorrect — that is unipolarity." },
+        { "id": "b", "type": "text", "content": "The dominance of a single superpower", "value": 0, "feedback": "Incorrect, that is unipolarity." },
         { "id": "c", "type": "text", "content": "The absence of states in the system", "value": 0, "feedback": "Incorrect." },
-        { "id": "d", "type": "text", "content": "The division of the world into two blocs", "value": 0, "feedback": "Incorrect — that is bipolarity." }
+        { "id": "d", "type": "text", "content": "The division of the world into two blocs", "value": 0, "feedback": "Incorrect, that is bipolarity." }
       ]
     },
     {
@@ -285,7 +285,7 @@
       "answers": [
         { "id": "a", "type": "text", "content": "Financial sanctions", "value": 1, "feedback": "Correct." },
         { "id": "b", "type": "text", "content": "Export controls on sensitive technology", "value": 1, "feedback": "Correct." },
-        { "id": "c", "type": "text", "content": "Invoking collective defence", "value": 0, "feedback": "Incorrect — that is a military-political instrument." },
+        { "id": "c", "type": "text", "content": "Invoking collective defence", "value": 0, "feedback": "Incorrect, that is a military-political instrument." },
         { "id": "d", "type": "text", "content": "Punitive tariffs", "value": 1, "feedback": "Correct." }
       ]
     }

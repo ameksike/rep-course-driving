@@ -10,7 +10,7 @@
       "topics": ["united-nations", "institutions"],
       "explanation": "<p>El Consejo de Seguridad tiene <strong>cinco miembros permanentes</strong> (China, Francia, Rusia, el Reino Unido y Estados Unidos), cada uno con derecho de veto, más diez miembros no permanentes elegidos por dos años.</p>",
       "answers": [
-        { "id": "a", "type": "text", "content": "Cinco", "value": 1, "feedback": "Correcto: los P5 — China, Francia, Rusia, Reino Unido y Estados Unidos." },
+        { "id": "a", "type": "text", "content": "Cinco", "value": 1, "feedback": "Correcto: los P5. China, Francia, Rusia, Reino Unido y Estados Unidos." },
         { "id": "b", "type": "text", "content": "Diez", "value": 0, "feedback": "Incorrecto: diez es el número de miembros no permanentes." },
         { "id": "c", "type": "text", "content": "Quince", "value": 0, "feedback": "Incorrecto: quince es el total de miembros del Consejo." },
         { "id": "d", "type": "text", "content": "Siete", "value": 0, "feedback": "Incorrecto." }
@@ -73,7 +73,7 @@
       "text": "En geopolítica, ¿qué significa «poder blando» (soft power)?",
       "type": "single",
       "topics": ["concepts", "theory"],
-      "explanation": "<p>Acuñado por Joseph Nye, el <strong>poder blando</strong> es la capacidad de obtener los resultados deseados mediante la atracción y la persuasión —cultura, valores, diplomacia— en lugar de la coerción o el pago.</p>",
+      "explanation": "<p>Acuñado por Joseph Nye, el <strong>poder blando</strong> es la capacidad de obtener los resultados deseados mediante la atracción y la persuasión, cultura, valores, diplomacia, en lugar de la coerción o el pago.</p>",
       "answers": [
         { "id": "a", "type": "text", "content": "La capacidad de influir mediante la atracción y la persuasión en vez de la coerción", "value": 1, "feedback": "Correcto." },
         { "id": "b", "type": "text", "content": "El uso de sanciones económicas", "value": 0, "feedback": "Incorrecto: las sanciones son un instrumento coercitivo, de poder duro." },

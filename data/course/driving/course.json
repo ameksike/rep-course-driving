@@ -2,8 +2,8 @@
   "specVersion": 1,
   "id": "driving-b",
   "title": {
-    "en": "Driving Licence B — Full Course",
-    "es": "Permiso de conducir B — Curso completo"
+    "en": "Driving Licence B. Full Course",
+    "es": "Permiso de conducir B. Curso completo"
   },
   "description": {
     "en": "Twelve units covering signage, priority rules, safety and the geopolitical context of road regulation, mixing readings and assessed quizzes.",
@@ -98,7 +98,7 @@
       "order": 9,
       "title": { "en": "Accidents: what to do first", "es": "Accidentes: qué hacer primero" },
       "content": {
-        "en": "# PAS protocol\n\n**Protect** the scene, **Alert** the emergency services, **Save** — assist the injured without moving them unless there is imminent danger.",
+        "en": "# PAS protocol\n\n**Protect** the scene, **Alert** the emergency services, **Save**, assist the injured without moving them unless there is imminent danger.",
         "es": "# Protocolo PAS\n\n**Proteger** el lugar, **Avisar** a los servicios de emergencia y **Socorrer**: asistir a los heridos sin moverlos salvo peligro inminente."
       }
     },

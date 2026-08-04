@@ -38,7 +38,7 @@
           "feedback": "Correcto: Estos elementos forman parte de los sistemas de seguridad pasiva."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.2"
     },
     {
@@ -73,7 +73,7 @@
           "feedback": "Incorrecto: Al mojarse los frenos, la distancia de frenado aumenta, no se reduce, debido a la pérdida de adherencia."
         }
       ],
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -108,7 +108,7 @@
           "feedback": "Incorrecto: Circular a velocidad adecuada por una vía en buen estado reduce el nivel de alerta y estrés, por lo que no favorece la fatiga."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.2"
     },
     {
@@ -143,7 +143,7 @@
           "feedback": "Incorrecto: El tercer retrovisor exterior derecho solo es obligatorio cuando la visibilidad trasera es insuficiente, no como mínimo general."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "7-3.3.3"
     },
     {
@@ -178,7 +178,7 @@
           "feedback": "Incorrecto: Los jóvenes suelen pecar de exceso de confianza, no de falta de confianza."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -213,7 +213,7 @@
           "feedback": "Incorrecto: El impacto económico no afecta solo a los conductores; repercute en el conjunto de la sociedad."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.1"
     },
     {
@@ -248,7 +248,7 @@
           "feedback": "Incorrecto: Solo la antiniebla trasera es obligatoria en caso de niebla espesa; la delantera es de uso facultativo."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.3"
     },
     {
@@ -283,7 +283,7 @@
           "feedback": "Incorrecto: El reposacabezas es un elemento de seguridad pasiva para colisiones traseras, no un remedio contra la fatiga."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.2"
     },
     {
@@ -318,7 +318,7 @@
           "feedback": "Incorrecto: Esa función corresponde al AEB (Frenado de Emergencia Autónomo), no al sistema LDW."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.4"
     },
     {
@@ -353,7 +353,7 @@
           "feedback": "Correcto: Está prohibido que la carga transportada en el interior de un turismo sobresalga por las ventanillas laterales bajo ningún concepto."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-2.4"
     },
     {
@@ -388,7 +388,7 @@
           "feedback": "Incorrecto: La señal prohíbe el paso solo cuando la masa por eje es SUPERIOR a la indicada; si es igual, el vehículo puede pasar."
         }
       ],
-      "manual": "../manuals/tc-3-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
       "manualSection": "3-5.2.3"
     },
     {
@@ -423,7 +423,7 @@
           "feedback": "Incorrecto: La señalización vial siempre tiene prioridad sobre las instrucciones del GPS. El conductor debe obedecer las señales de tráfico."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -458,7 +458,7 @@
           "feedback": "Incorrecto: Los menores heridos son víctimas de accidente, pero los grupos vulnerables se definen por su mayor probabilidad de sufrir un accidente, no por haber sufrido uno ya."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -493,7 +493,7 @@
           "feedback": "Correcto: En una carretera convencional con arcén transitable, el ciclomotor debe circular obligatoriamente por el arcén derecho, según el RGC."
         }
       ],
-      "manual": "../manuals/tc-1-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
       "manualSection": "1-2.6"
     },
     {
@@ -528,7 +528,7 @@
           "feedback": "Incorrecto: Circular por el carril contrario durante un adelantamiento no autoriza en ningún caso a superar la velocidad máxima permitida."
         }
       ],
-      "manual": "../manuals/tc-1-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
       "manualSection": "1-4.1"
     },
     {
@@ -563,7 +563,7 @@
           "feedback": "Correcto: En un estrechamiento sin señalizar y en terreno llano, el vehículo de mayor longitud (turismo) tiene preferencia de paso; el ciclomotor, al ser más corto y maniobrable, debe ceder el paso."
         }
       ],
-      "manual": "../manuals/tc-1-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
       "manualSection": "1-5.4"
     },
     {
@@ -598,7 +598,7 @@
           "feedback": "Correcto: Todo implicado en un accidente de tráfico tiene la obligación legal de identificarse ante cualquier otra persona implicada que lo solicite."
         }
       ],
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-5"
     },
     {
@@ -633,7 +633,7 @@
           "feedback": "Incorrecto: Las personas en silla de ruedas sí pueden circular por el arcén cuando no existe espacio reservado para peatones, según el RGC."
         }
       ],
-      "manual": "../manuals/tc-1-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
       "manualSection": "1-3.1"
     },
     {
@@ -668,7 +668,7 @@
           "feedback": "Correcto: Una línea continua en el eje de la calzada prohíbe cruzarla o invadirla, por lo que está prohibido girar a la izquierda."
         }
       ],
-      "manual": "../manuals/tc-2-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
       "manualSection": "2-5.2"
     },
     {
@@ -703,7 +703,7 @@
           "feedback": "Correcto: Para señalizar un giro a la izquierda con el brazo izquierdo, se extiende el brazo horizontalmente con la palma de la mano orientada hacia abajo."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "2-1"
     },
     {
@@ -738,7 +738,7 @@
           "feedback": "Incorrecto: Los trazos muy juntos no señalizan un carril especial; esa función corresponde a otro tipo de marcas viales."
         }
       ],
-      "manual": "../manuals/tc-3-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.1"
     },
     {
@@ -773,7 +773,7 @@
           "feedback": "Incorrecto: Un mayor peso aumenta la distancia de detención, no la reduce; la motocicleta necesita más espacio para frenar por la mayor inercia."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -808,7 +808,7 @@
           "feedback": "Correcto: El pasajero menor de edad debe ir sentado en el asiento habilitado para ello, ubicado detrás del conductor."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-1.1.3"
     },
     {
@@ -843,7 +843,7 @@
           "feedback": "Incorrecto: La obligación de ceder el paso aplica a todos los vehículos que circulen por la vía, independientemente de su dirección de procedencia."
         }
       ],
-      "manual": "../manuals/tc-2-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
       "manualSection": "2-2.1"
     },
     {
@@ -878,7 +878,7 @@
           "feedback": "Incorrecto: La contratación y mantenimiento del seguro de responsabilidad civil es una obligación del propietario o titular del vehículo."
         }
       ],
-      "manual": "../manuals/tc-1-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
       "manualSection": "1-1"
     },
     {
@@ -913,7 +913,7 @@
           "feedback": "Incorrecto: La responsabilidad del conductor sobre el uso del casco del acompañante aplica en todo tipo de vías, no solo en vías interurbanas."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-1.1.3"
     },
     {
@@ -948,7 +948,7 @@
           "feedback": "Incorrecto: Si bien la infracción es muy grave, la pérdida de puntos asociada es de 6 puntos, no de 8."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.8"
     },
     {
@@ -983,7 +983,7 @@
           "feedback": "Incorrecto: Dos retrovisores (izquierdo y derecho) son obligatorios en vehículos de tres ruedas y cuadriciclos sin carrocería, y en motocicletas que superen los 100 km/h. Para ciclomotores de dos ruedas solo es obligatorio el izquierdo."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "7-3.3.3"
     },
     {
@@ -1018,7 +1018,7 @@
           "feedback": "Correcto: La señal indica una rampa o zona de emergencia habilitada para detener el vehículo en caso de fallo de los frenos."
         }
       ],
-      "manual": "../manuals/tc-3-7.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
       "manualSection": "3-5.3.1"
     },
     {
@@ -1053,7 +1053,7 @@
           "feedback": "Incorrecto: La salida de vía es un tipo de accidente más frecuente en vías interurbanas; en zonas urbanas predominan las colisiones laterales."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.5"
     }
   ]

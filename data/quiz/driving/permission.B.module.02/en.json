@@ -36,7 +36,7 @@
           "feedback": "Incorrect. At crests with reduced visibility, both stopping and parking are prohibited."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.2"
     },
     {
@@ -71,7 +71,7 @@
           "feedback": "Correct. The use of main beam headlights is prohibited within built-up areas, without exception."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.2.1"
     },
     {
@@ -106,7 +106,7 @@
           "feedback": "Incorrect. Any use of a mobile phone while driving is dangerous and prohibited, whether calls or messages."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -141,7 +141,7 @@
           "feedback": "Correct. Outside built-up areas on insufficiently lit roads, main beam headlights are valid provided they do not dazzle other road users."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.2.1"
     },
     {
@@ -176,7 +176,7 @@
           "feedback": "Incorrect. This technique is not recommended for moving off on snow; the correct approach is to use a high gear to reduce wheelspin."
         }
       ],
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -211,7 +211,7 @@
           "feedback": "Incorrect. Vertex delineator posts mark the edges of the road, but they are not barrier devices prohibiting passage."
         }
       ],
-      "manual": "../manuals/tc-3-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-3.pdf",
       "manualSection": "3-3"
     },
     {
@@ -246,7 +246,7 @@
           "feedback": "Incorrect. The absence of a hard shoulder does not prohibit overtaking cyclists; what matters is maintaining the required lateral clearance without risk."
         }
       ],
-      "manual": "../manuals/tc-2-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
       "manualSection": "2-4.4"
     },
     {
@@ -281,7 +281,7 @@
           "feedback": "Incorrect. This age group has a higher accident rate as drivers, but does not lead the statistics for pedestrians killed."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -316,7 +316,7 @@
           "feedback": "Incorrect. Dangerous goods are identified by orange panels with Kemler and UN numbers, not by red and white stripes."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-4"
     },
     {
@@ -351,7 +351,7 @@
           "feedback": "Incorrect. On the contrary: eco-driving increases safety by requiring anticipation, awareness and space management."
         }
       ],
-      "manual": "../manuals/tc-10.pdf",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
       "manualSection": "10-2"
     },
     {
@@ -386,7 +386,7 @@
           "feedback": "Incorrect. The presence of pedestrians does not authorise crossing without stopping if there is an obligation to stop imposed by a sign or traffic lights."
         }
       ],
-      "manual": "../manuals/tc-3-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.2"
     },
     {
@@ -421,7 +421,7 @@
           "feedback": "Incorrect. The lane traffic light (green arrow) does not override stop or give way signs; both elements must be obeyed."
         }
       ],
-      "manual": "../manuals/tc-3-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-4.pdf",
       "manualSection": "3-4.3"
     },
     {
@@ -456,7 +456,7 @@
           "feedback": "Incorrect. Available space is not relevant; U-turns in tunnels are always prohibited for safety reasons."
         }
       ],
-      "manual": "../manuals/tc-2-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
       "manualSection": "2-6.2"
     },
     {
@@ -491,7 +491,7 @@
           "feedback": "Incorrect. The sign on the left applies to those going straight on or turning left, not to those turning right."
         }
       ],
-      "manual": "../manuals/tc-3-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
       "manualSection": "3-1.1"
     },
     {
@@ -526,7 +526,7 @@
           "feedback": "Incorrect. Parking lights may only replace sidelights in specific cases of parking on through-roads, not on any hard shoulder."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-1.1.1"
     },
     {
@@ -561,7 +561,7 @@
           "feedback": "Incorrect. Adequate risk perception reduces accidents. Young accident-prone drivers are characterised precisely by low risk perception."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -596,7 +596,7 @@
           "feedback": "Incorrect. The submarining effect (sliding under the seatbelt) is prevented by the seatbelt with a pretensioner, not by the frontal airbag."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.2"
     },
     {
@@ -631,7 +631,7 @@
           "feedback": "Incorrect. The R-307 sign only applies to the side of the carriageway on which it is positioned. For both sides, the R-307a sign is used."
         }
       ],
-      "manual": "../manuals/tc-3-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
       "manualSection": "3-5.2.4"
     },
     {
@@ -666,7 +666,7 @@
           "feedback": "Incorrect. The noise causes distraction for the driver regardless of whether the children are using an approved restraint system."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -701,7 +701,7 @@
           "feedback": "Incorrect. In this case the traffic light belongs to a group of signs with higher hierarchy; the green light allows movement to continue."
         }
       ],
-      "manual": "../manuals/tc-3-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
       "manualSection": "3-1.1"
     },
     {
@@ -736,7 +736,7 @@
           "feedback": "Correct. Lanes reserved for certain road users, such as bus lanes, expressly prohibit both stopping and parking by other vehicles."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.2"
     },
     {
@@ -771,7 +771,7 @@
           "feedback": "Incorrect. Taking medication without medical prescription before driving can be dangerous and illegal; moreover, it may impair the driver's faculties."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -806,7 +806,7 @@
           "feedback": "Incorrect. Excessive speed does not improve traffic flow; it causes more accidents that increase congestion and risk for everyone."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -841,7 +841,7 @@
           "feedback": "Incorrect. Pedestrians must cross without stopping or obstructing traffic. Stopping in the middle of the carriageway unnecessarily is dangerous."
         }
       ],
-      "manual": "../manuals/tc-1-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
       "manualSection": "1-3.1"
     },
     {
@@ -876,7 +876,7 @@
           "feedback": "Incorrect. Cars offer greater protection than two-wheeled vehicles thanks to the bodywork, airbags and restraint systems."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -911,7 +911,7 @@
           "feedback": "Incorrect. The hazard pre-warning device is always mandatory, regardless of visibility conditions or time of day."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.1"
     },
     {
@@ -946,7 +946,7 @@
           "feedback": "Incorrect. A dry carriageway provides greater grip, which reduces the braking distance compared with a wet carriageway."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -981,7 +981,7 @@
           "feedback": "Incorrect as a first option. Immobilising near the edge is a last resort; you must first try to exit the tunnel or reach the emergency area."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.1"
     },
     {
@@ -1016,7 +1016,7 @@
           "feedback": "Incorrect. A first aid kit is only mandatory for certain transport vehicles, not for cars or vehicles with up to nine seats."
         }
       ],
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-7"
     },
     {
@@ -1051,7 +1051,7 @@
           "feedback": "Incorrect. Material damage (vehicles, infrastructure) is one of the most obvious components of the economic impact of accidents."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.1"
     }
   ]

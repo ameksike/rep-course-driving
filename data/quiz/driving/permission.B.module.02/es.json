@@ -36,7 +36,7 @@
           "feedback": "Incorrecto. En los cambios de rasante de visibilidad reducida están prohibidos tanto parar como estacionar."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.2"
     },
     {
@@ -71,7 +71,7 @@
           "feedback": "Correcto. El uso de la luz de largo alcance está prohibido dentro de poblado, sin excepciones."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.2.1"
     },
     {
@@ -106,7 +106,7 @@
           "feedback": "Incorrecto. Cualquier uso del teléfono móvil mientras se conduce es peligroso y está prohibido, sean llamadas o mensajes."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -141,7 +141,7 @@
           "feedback": "Correcto. Fuera de poblado y en vías insuficientemente iluminadas, el largo alcance es válido siempre que no deslumbre a otros usuarios."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.2.1"
     },
     {
@@ -176,7 +176,7 @@
           "feedback": "Incorrecto. Esta técnica no está indicada para iniciar la marcha en nieve; lo correcto es usar una marcha larga para reducir el patinaje."
         }
       ],
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -211,7 +211,7 @@
           "feedback": "Incorrecto. Los hitos de vértice señalizan los bordes de la vía, pero no son dispositivos de barrera que prohíban el paso."
         }
       ],
-      "manual": "../manuals/tc-3-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-3.pdf",
       "manualSection": "3-3"
     },
     {
@@ -246,7 +246,7 @@
           "feedback": "Incorrecto. La ausencia de arcén no prohíbe el adelantamiento a ciclistas; lo esencial es realizarlo con la separación lateral reglamentaria y sin riesgo."
         }
       ],
-      "manual": "../manuals/tc-2-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
       "manualSection": "2-4.4"
     },
     {
@@ -281,7 +281,7 @@
           "feedback": "Incorrecto. Este grupo presenta mayor accidentalidad como conductores, pero no lidera las estadísticas de peatones fallecidos."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -316,7 +316,7 @@
           "feedback": "Incorrecto. Las mercancías peligrosas se identifican con paneles naranja con números Kemler y ONU, no con franjas rojas y blancas."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-4"
     },
     {
@@ -351,7 +351,7 @@
           "feedback": "Incorrecto. Todo lo contrario: la conducción eficiente aumenta la seguridad al requerir anticipación, visión y gestión del espacio."
         }
       ],
-      "manual": "../manuals/tc-10.pdf",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
       "manualSection": "10-2"
     },
     {
@@ -386,7 +386,7 @@
           "feedback": "Incorrecto. La presencia de peatones no autoriza cruzar sin detenerse si existe obligación de hacerlo impuesta por señal o semáforo."
         }
       ],
-      "manual": "../manuals/tc-3-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.2"
     },
     {
@@ -421,7 +421,7 @@
           "feedback": "Incorrecto. El semáforo de carril (flecha verde) no anula las señales de stop ni de ceda el paso; ambos elementos deben obedecerse."
         }
       ],
-      "manual": "../manuals/tc-3-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-4.pdf",
       "manualSection": "3-4.3"
     },
     {
@@ -456,7 +456,7 @@
           "feedback": "Incorrecto. El espacio disponible no es relevante; el cambio de sentido en túneles está siempre prohibido por razones de seguridad."
         }
       ],
-      "manual": "../manuals/tc-2-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
       "manualSection": "2-6.2"
     },
     {
@@ -491,7 +491,7 @@
           "feedback": "Incorrecto. La señal de la izquierda aplica a quienes siguen de frente o giran a la izquierda, no a los que giran a la derecha."
         }
       ],
-      "manual": "../manuals/tc-3-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
       "manualSection": "3-1.1"
     },
     {
@@ -526,7 +526,7 @@
           "feedback": "Incorrecto. La luz de estacionamiento solo puede sustituir a la de posición en casos específicos de estacionamiento en travesías, no en cualquier arcén."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-1.1.1"
     },
     {
@@ -561,7 +561,7 @@
           "feedback": "Incorrecto. Una adecuada percepción del riesgo reduce los accidentes. Los jóvenes accidentados se caracterizan precisamente por una baja percepción del riesgo."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -596,7 +596,7 @@
           "feedback": "Incorrecto. El efecto submarino (deslizarse bajo el cinturón) lo previene el cinturón de seguridad con pretensor, no el airbag frontal."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.2"
     },
     {
@@ -631,7 +631,7 @@
           "feedback": "Incorrecto. La señal R-307 afecta únicamente al lado de la calzada donde está colocada. Para ambos lados existe la señal R-307a."
         }
       ],
-      "manual": "../manuals/tc-3-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
       "manualSection": "3-5.2.4"
     },
     {
@@ -666,7 +666,7 @@
           "feedback": "Incorrecto. El alboroto distrae al conductor independientemente de si los niños llevan o no sistema de retención homologado."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -701,7 +701,7 @@
           "feedback": "Incorrecto. El semáforo pertenece a un grupo de señales de mayor jerarquía en este caso; el verde permite continuar la marcha."
         }
       ],
-      "manual": "../manuals/tc-3-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
       "manualSection": "3-1.1"
     },
     {
@@ -736,7 +736,7 @@
           "feedback": "Correcto. Los carriles reservados a determinados usuarios como el carril bus prohíben expresamente tanto la parada como el estacionamiento a otros vehículos."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.2"
     },
     {
@@ -771,7 +771,7 @@
           "feedback": "Incorrecto. Tomar medicamentos sin prescripción médica antes de conducir puede ser peligroso e ilegal; además, pueden afectar a las facultades del conductor."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -806,7 +806,7 @@
           "feedback": "Incorrecto. La velocidad excesiva no mejora el flujo del tráfico; provoca más accidentes que aumentan la congestión y los riesgos para todos."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -841,7 +841,7 @@
           "feedback": "Incorrecto. Los peatones deben cruzar sin detenerse ni entorpecer el tráfico. Parar en medio de la calzada sin necesidad es peligroso."
         }
       ],
-      "manual": "../manuals/tc-1-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
       "manualSection": "1-3.1"
     },
     {
@@ -876,7 +876,7 @@
           "feedback": "Incorrecto. Los turismos ofrecen mayor protección que los vehículos de dos ruedas gracias a la carrocería, airbags y sistemas de retención."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -911,7 +911,7 @@
           "feedback": "Incorrecto. El dispositivo de preseñalización es obligatorio siempre, independientemente de las condiciones de visibilidad o del momento del día."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.1"
     },
     {
@@ -946,7 +946,7 @@
           "feedback": "Incorrecto. La calzada seca proporciona mayor adherencia, lo que reduce la distancia de frenado respecto a una calzada mojada."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -981,7 +981,7 @@
           "feedback": "Incorrecto como primera opción. Inmovilizar cerca del borde es el último recurso; primero se debe intentar salir del túnel o llegar a la zona de emergencia."
         }
       ],
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.1"
     },
     {
@@ -1016,7 +1016,7 @@
           "feedback": "Incorrecto. El botiquín solo es obligatorio para determinados vehículos de transporte, no para turismos ni vehículos de hasta nueve plazas."
         }
       ],
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-7"
     },
     {
@@ -1051,7 +1051,7 @@
           "feedback": "Incorrecto. Los daños materiales (vehículos, infraestructuras) son uno de los componentes más evidentes del impacto económico de los accidentes."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.1"
     }
   ]

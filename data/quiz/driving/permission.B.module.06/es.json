@@ -36,7 +36,7 @@
         }
       ],
       "image": "rsc/01.png",
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -71,7 +71,7 @@
         }
       ],
       "image": "rsc/02.png",
-      "manual": "../manuals/tc-3-7.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
       "manualSection": "3-5.3.5"
     },
     {
@@ -106,7 +106,7 @@
         }
       ],
       "image": "rsc/03.png",
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.3"
     },
     {
@@ -141,7 +141,7 @@
         }
       ],
       "image": "rsc/04.png",
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-1.1.3"
     },
     {
@@ -176,7 +176,7 @@
         }
       ],
       "image": "rsc/05.png",
-      "manual": "../manuals/tc-10.pdf",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
       "manualSection": "10-2.5"
     },
     {
@@ -211,7 +211,7 @@
         }
       ],
       "image": "rsc/06.png",
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-4.2"
     },
     {
@@ -246,7 +246,7 @@
         }
       ],
       "image": "rsc/07.png",
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -281,7 +281,7 @@
         }
       ],
       "image": "rsc/08.png",
-      "manual": "../manuals/tc-def.pdf",
+      "manual": "pack:permission-b-manuals/tc-def.pdf",
       "manualSection": "Def-2"
     },
     {
@@ -316,7 +316,7 @@
         }
       ],
       "image": "rsc/09.png",
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-1"
     },
     {
@@ -351,7 +351,7 @@
         }
       ],
       "image": "rsc/10.png",
-      "manual": "../manuals/tc-10.pdf",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
       "manualSection": "10-1"
     },
     {
@@ -386,7 +386,7 @@
         }
       ],
       "image": "rsc/11.png",
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.1"
     },
     {
@@ -421,7 +421,7 @@
         }
       ],
       "image": "rsc/12.png",
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -456,7 +456,7 @@
         }
       ],
       "image": "rsc/13.png",
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -491,7 +491,7 @@
         }
       ],
       "image": "rsc/14.png",
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-3.1"
     },
     {
@@ -526,7 +526,7 @@
         }
       ],
       "image": "rsc/15.png",
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-2.4"
     },
     {
@@ -561,7 +561,7 @@
         }
       ],
       "image": "rsc/16.png",
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.6"
     },
     {
@@ -596,7 +596,7 @@
         }
       ],
       "image": "rsc/17.png",
-      "manual": "../manuals/tc-1-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
       "manualSection": "1-2.7"
     },
     {
@@ -631,7 +631,7 @@
         }
       ],
       "image": "rsc/18.png",
-      "manual": "../manuals/tc-2-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
       "manualSection": "2-2.2"
     },
     {
@@ -666,7 +666,7 @@
         }
       ],
       "image": "rsc/19.png",
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.2"
     },
     {
@@ -701,7 +701,7 @@
         }
       ],
       "image": "rsc/20.png",
-      "manual": "../manuals/tc-2-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
       "manualSection": "2-8.2"
     },
     {
@@ -736,7 +736,7 @@
         }
       ],
       "image": "rsc/21.png",
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -771,7 +771,7 @@
         }
       ],
       "image": "rsc/22.png",
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.1"
     },
     {
@@ -806,7 +806,7 @@
         }
       ],
       "image": "rsc/23.png",
-      "manual": "../manuals/tc-1-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
       "manualSection": "1-1"
     },
     {
@@ -841,7 +841,7 @@
         }
       ],
       "image": "rsc/24.png",
-      "manual": "../manuals/tc-3-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.5"
     },
     {
@@ -876,7 +876,7 @@
         }
       ],
       "image": "rsc/25.png",
-      "manual": "../manuals/tc-1-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
       "manualSection": "1-4.1"
     },
     {
@@ -911,7 +911,7 @@
         }
       ],
       "image": "rsc/26.png",
-      "manual": "../manuals/tc-1-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
       "manualSection": "1-4.1"
     },
     {
@@ -946,7 +946,7 @@
         }
       ],
       "image": "rsc/27.png",
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -981,7 +981,7 @@
         }
       ],
       "image": "rsc/28.png",
-      "manual": "../manuals/tc-2-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
       "manualSection": "2-2.2"
     },
     {
@@ -1016,7 +1016,7 @@
         }
       ],
       "image": "rsc/29.png",
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.1"
     },
     {
@@ -1051,7 +1051,7 @@
         }
       ],
       "image": "rsc/30.png",
-      "manual": "../manuals/tc-3-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
       "manualSection": "3-5.2.3"
     }
   ]

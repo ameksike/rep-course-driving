@@ -38,7 +38,7 @@
           "feedback": "Correct: These elements form part of the passive safety systems."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.3.2"
     },
     {
@@ -73,7 +73,7 @@
           "feedback": "Incorrect: When brakes get wet, the braking distance increases, not decreases, due to the loss of grip."
         }
       ],
-      "manual": "../manuals/tc-7-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
     },
     {
@@ -108,7 +108,7 @@
           "feedback": "Incorrect: Driving at an appropriate speed on a road in good condition reduces the level of alertness and stress, and therefore does not promote fatigue."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.2"
     },
     {
@@ -143,7 +143,7 @@
           "feedback": "Incorrect: The right exterior mirror is only mandatory when rear visibility is insufficient, not as a general minimum requirement."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "7-3.3.3"
     },
     {
@@ -178,7 +178,7 @@
           "feedback": "Incorrect: Young people tend to suffer from overconfidence, not lack of confidence."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -213,7 +213,7 @@
           "feedback": "Incorrect: The economic impact does not affect only drivers; it has repercussions across the whole of society."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.1"
     },
     {
@@ -248,7 +248,7 @@
           "feedback": "Incorrect: Only the rear fog light is mandatory in dense fog; the front fog light is optional."
         }
       ],
-      "manual": "../manuals/tc-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
       "manualSection": "4-2.3"
     },
     {
@@ -283,7 +283,7 @@
           "feedback": "Incorrect: The headrest is a passive safety element for rear-end collisions, not a remedy for fatigue."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.2"
     },
     {
@@ -318,7 +318,7 @@
           "feedback": "Incorrect: That function corresponds to the AEB (Autonomous Emergency Braking) system, not the LDW system."
         }
       ],
-      "manual": "../manuals/tc-7-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
       "manualSection": "7-3.4"
     },
     {
@@ -353,7 +353,7 @@
           "feedback": "Correct: It is prohibited for any load carried inside a car to protrude through the side windows under any circumstances."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-2.4"
     },
     {
@@ -388,7 +388,7 @@
           "feedback": "Incorrect: The sign only prohibits passage when the axle weight is GREATER than indicated; if it is equal, the vehicle may pass."
         }
       ],
-      "manual": "../manuals/tc-3-6.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
       "manualSection": "3-5.2.3"
     },
     {
@@ -423,7 +423,7 @@
           "feedback": "Incorrect: Road signs always take priority over GPS instructions. The driver must obey traffic signs."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.5"
     },
     {
@@ -458,7 +458,7 @@
           "feedback": "Incorrect: Injured minors are road accident victims, but vulnerable groups are defined by their greater likelihood of being involved in an accident, not by having already been involved in one."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.4"
     },
     {
@@ -493,7 +493,7 @@
           "feedback": "Correct: On a conventional road with a usable hard shoulder, the moped must ride on the right-hand hard shoulder, in accordance with the Highway Code."
         }
       ],
-      "manual": "../manuals/tc-1-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
       "manualSection": "1-2.6"
     },
     {
@@ -528,7 +528,7 @@
           "feedback": "Incorrect: Travelling in the oncoming lane during an overtaking manoeuvre does not in any way authorise exceeding the maximum permitted speed."
         }
       ],
-      "manual": "../manuals/tc-1-4.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
       "manualSection": "1-4.1"
     },
     {
@@ -563,7 +563,7 @@
           "feedback": "Correct: At an unsignalled narrowing on level ground, the longer vehicle (car) has priority of passage; the moped, being shorter and more manoeuvrable, must give way."
         }
       ],
-      "manual": "../manuals/tc-1-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
       "manualSection": "1-5.4"
     },
     {
@@ -598,7 +598,7 @@
           "feedback": "Correct: Every person involved in a road accident has a legal obligation to identify themselves to any other person involved who requests it."
         }
       ],
-      "manual": "../manuals/tc-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
       "manualSection": "8-5"
     },
     {
@@ -633,7 +633,7 @@
           "feedback": "Incorrect: Wheelchair users are permitted to travel on the hard shoulder when there is no pedestrian area, in accordance with the Highway Code."
         }
       ],
-      "manual": "../manuals/tc-1-3.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
       "manualSection": "1-3.1"
     },
     {
@@ -668,7 +668,7 @@
           "feedback": "Correct: A continuous line along the centre of the carriageway prohibits crossing or straddling it, so turning left is forbidden."
         }
       ],
-      "manual": "../manuals/tc-2-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
       "manualSection": "2-5.2"
     },
     {
@@ -703,7 +703,7 @@
           "feedback": "Correct: To signal a left turn using the left arm, the arm is extended horizontally with the palm of the hand facing downwards."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "2-1"
     },
     {
@@ -738,7 +738,7 @@
           "feedback": "Incorrect: Closely spaced dashes do not indicate a special lane; that function is fulfilled by other types of road markings."
         }
       ],
-      "manual": "../manuals/tc-3-8.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.1"
     },
     {
@@ -773,7 +773,7 @@
           "feedback": "Incorrect: Greater weight increases the stopping distance, not reduces it; the motorcycle needs more space to brake due to greater inertia."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.1"
     },
     {
@@ -808,7 +808,7 @@
           "feedback": "Correct: The minor passenger must be seated in the seat provided for that purpose, located behind the rider."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-1.1.3"
     },
     {
@@ -843,7 +843,7 @@
           "feedback": "Incorrect: The obligation to give way applies to all vehicles travelling on the road, regardless of the direction from which they are approaching."
         }
       ],
-      "manual": "../manuals/tc-2-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
       "manualSection": "2-2.1"
     },
     {
@@ -878,7 +878,7 @@
           "feedback": "Incorrect: Taking out and maintaining civil liability insurance is an obligation of the vehicle's owner or registered keeper."
         }
       ],
-      "manual": "../manuals/tc-1-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
       "manualSection": "1-1"
     },
     {
@@ -913,7 +913,7 @@
           "feedback": "Incorrect: The rider's responsibility for the passenger's helmet use applies on all types of roads, not only on interurban roads."
         }
       ],
-      "manual": "../manuals/tc-5.pdf",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
       "manualSection": "5-1.1.3"
     },
     {
@@ -948,7 +948,7 @@
           "feedback": "Incorrect: Although the infringement is very serious, the associated loss of points is 6, not 8."
         }
       ],
-      "manual": "../manuals/tc-7-2.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
       "manualSection": "7-2.8"
     },
     {
@@ -983,7 +983,7 @@
           "feedback": "Incorrect: Two mirrors (left and right) are mandatory on three-wheeled vehicles and quadricycles without bodywork, and on motorcycles exceeding 100 km/h. For two-wheeled mopeds, only the left-hand mirror is mandatory."
         }
       ],
-      "manual": "../manuals/tc-2-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
       "manualSection": "7-3.3.3"
     },
     {
@@ -1018,7 +1018,7 @@
           "feedback": "Correct: The sign indicates a runaway vehicle escape ramp or emergency zone provided to stop a vehicle in the event of brake failure."
         }
       ],
-      "manual": "../manuals/tc-3-7.pdf",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
       "manualSection": "3-5.3.1"
     },
     {
@@ -1053,7 +1053,7 @@
           "feedback": "Incorrect: Running off the road is a more frequent type of accident on interurban roads; in urban areas, lateral collisions predominate."
         }
       ],
-      "manual": "../manuals/tc-7-1.pdf",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
       "manualSection": "7-1.5"
     }
   ]

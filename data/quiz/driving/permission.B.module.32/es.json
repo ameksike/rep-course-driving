@@ -385,9 +385,7 @@
           "feedback": ""
         }
       ],
-      "image": "rsc/11.png",
-      "manual": "pack:permission-b-manuals/tc.pdf",
-      "manualSection": null
+      "image": "rsc/11.png"
     },
     {
       "id": "12",

@@ -1,6 +1,6 @@
 {
   "composite": {
-    "sources": ["permission.A.*"],
+    "sources": ["permission.B.module.*"],
     "distribution": "balanced"
   },
   "limit": 300,

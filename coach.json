@@ -3,7 +3,7 @@
   "id": "ameksike.driving",
   "name": "Driving & Politics content pack",
   "description": "Reference pack: the full permission B driving quiz set (44 modules, a traffic-signs test and a general composite exam), a geopolitics quiz, a twelve-unit driving course and a dark theme.",
-  "version": "1.5.0",
+  "version": "1.5.2",
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "homepage": "https://github.com/ameksike/rep-course-driving",
@@ -136,7 +136,7 @@
         "en": "General exam combining random questions from every permission B module.",
         "es": "Examen general que combina preguntas aleatorias de todos los módulos del permiso B."
       },
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.general",
       "category": "driving",
       "branch": "v1.0.0",
@@ -192,14 +192,14 @@
         "driving-b-module-43",
         "driving-b-module-44"
       ],
-      "integrity": "sha256-rKlUlzfy/6VM9ksRHOjInKj/07DnzLuN5D3o9b6KdfU=",
+      "integrity": "sha256-+CgRYj0YGPYkGw/2DHeIYyVHPBfO4s5zHJqw9Lb67j0=",
       "locales": [
         "en",
         "es"
       ],
       "size": {
         "questions": 0,
-        "bytes": 513,
+        "bytes": 520,
         "files": 3
       }
     },
@@ -860,7 +860,7 @@
         "en": "Covers per-lane speed signs, informational road signs, conditions for overtaking on two-lane roads, the circulation of different vehicles on hard shoulders, and fog lights in heavy snowfall.",
         "es": "Examina las señales de velocidad por carril, las señales informativas de carretera, las condiciones para adelantar en vías de doble carril, la circulación de diferentes vehículos por arcenes y el alumbrado antiniebla en nevada intensa."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.20",
       "category": "driving",
       "branch": "v1.0.0",
@@ -869,14 +869,14 @@
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-HEHwoco2E9+6HwE43+ShTP09kFQMW4XWtvCLlMOXHJA=",
+      "integrity": "sha256-sjwxt27TrXKkq/pe4naLBoGHvSUKrunBKirMRMU3q1E=",
       "locales": [
         "en",
         "es"
       ],
       "size": {
         "questions": 30,
-        "bytes": 1507134,
+        "bytes": 1506972,
         "files": 33
       },
       "requires": [
@@ -1098,7 +1098,7 @@
         "en": "Covers the checks required before overtaking, distraction caused by complex traffic, how the ABS system works, precautions near market areas, and the prohibition on overtaking at level crossings.",
         "es": "Cubre las comprobaciones obligatorias antes de adelantar, la distracción producida por el tráfico complejo, el funcionamiento del sistema ABS, las precauciones en zonas de mercado y la prohibición de adelantar en pasos a nivel."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.27",
       "category": "driving",
       "branch": "v1.0.0",
@@ -1107,14 +1107,14 @@
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-R6462D7ta0XaiDsfXyjlHdlBN+J4CIceTOP01U9sc3g=",
+      "integrity": "sha256-sLK06jsz1/F9vdlqmgWdXw4G2bZcmGPkMOG8cYi6AbE=",
       "locales": [
         "en",
         "es"
       ],
       "size": {
         "questions": 30,
-        "bytes": 1712426,
+        "bytes": 1712264,
         "files": 33
       },
       "requires": [
@@ -1268,7 +1268,7 @@
         "en": "Covers lane selection on one-way urban roads, rules for carrying passengers on a motorcycle, safety distances by road type, vulnerable road user groups, and right-of-way at unmarked narrowings.",
         "es": "Evalúa la selección de carril en vías urbanas de sentido único, las normas de transporte de pasajeros en motocicleta, las distancias de seguridad según tipo de vía, los grupos de usuarios vulnerables en el tráfico y la prioridad ante estrechamientos no señalizados."
       },
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.32",
       "category": "driving",
       "branch": "v1.0.0",
@@ -1277,14 +1277,14 @@
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-mpaQnVipGYTlk6VF/Woxxoa7MG1J93MeS2kPc27hCO8=",
+      "integrity": "sha256-ntb2dMawfwMXohcbwIKJy/cb0qo4w4hP4q59atYHs9Q=",
       "locales": [
         "en",
         "es"
       ],
       "size": {
         "questions": 30,
-        "bytes": 1561761,
+        "bytes": 1561599,
         "files": 33
       },
       "requires": [
@@ -1731,6 +1731,6 @@
       }
     }
   ],
-  "generatedAt": "2026-08-04T13:47:08.827Z",
+  "generatedAt": "2026-08-06T13:05:16.370Z",
   "generatedBy": "coach-pack-cli/0.1.0"
 }

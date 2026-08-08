@@ -80,11 +80,11 @@
           "politics"
         ]
       },
-      "integrity": "sha256-S5qTguHgAsQNqcqqFIx7zyZQspx0QAlIZpzoczCVAr0=",
+      "integrity": "sha256-dUL5wei1sP6rjbsrPY6NcBlaUuLLiI37QjiBDgQlop0=",
       "size": {
         "questions": 22,
-        "bytes": 45888,
-        "files": 3
+        "bytes": 49698,
+        "files": 4
       },
       "locales": [
         "en",
@@ -1731,6 +1731,6 @@
       }
     }
   ],
-  "generatedAt": "2026-08-06T13:05:16.370Z",
+  "generatedAt": "2026-08-08T16:00:32.767Z",
   "generatedBy": "coach-pack-cli/0.1.0"
 }

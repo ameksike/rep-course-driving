@@ -1052,6 +1052,41 @@
       "image": "rsc/30.png",
       "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
+    },
+    {
+      "id": "31",
+      "text": "Can mopeds use an HOV lane?",
+      "type": "single",
+      "explanation": "<div><div><p>The designation or reservation of one or more lanes for HOV (high-occupancy vehicle) traffic may be <strong>permanent or temporary</strong>, with <strong>fixed hours</strong> or <strong>depending on traffic conditions</strong>.</p> <p><strong>HOV</strong> vehicles are understood to be <strong>motor vehicles</strong> intended exclusively for the <strong>transport of persons</strong>, with a maximum authorised mass not exceeding 3,500 kg and <strong>occupied by the number of persons</strong> specified for each section.</p> <p>Use of the <strong>HOV lane is limited to:</strong></p> <ul> <li><strong>Motorcycles.</strong></li> </ul> <ul> <li><strong>Cars.</strong></li> </ul> <ul> <li>Adaptable mixed-use vehicles.</li> </ul> <p>The following may also use it, <strong>even when occupied by the driver only</strong>:<br>&nbsp;</p> <ul> <li>All the vehicles listed above if they display the <strong>V-15 sign</strong> (<em>disabled</em>).</li> </ul> <ul> <li><strong>Buses</strong> with a maximum authorised mass exceeding 3,500 kg, articulated buses and taxis.</li> </ul> <ul> <li>Two-wheeled <strong>motorcycles</strong> and motor tricycles (&lt;600 mm between wheels on the same axle).</li> </ul> <ul> <li>Cars with the <strong>V-25</strong> environmental badge «<strong>0 emissions</strong>», «<strong>ECO</strong>», «<strong>C</strong>» or «<strong>B</strong>», only when indicated on variable message signs at the access point.</li> </ul> <p>Priority vehicles on emergency service and road maintenance teams may use the reserved lanes.</p> <p>All other vehicles and vehicle combinations are <strong>prohibited</strong> from using it, including <strong>cars with trailers, lorries, vans,</strong> as well as <strong>pedestrians</strong>, <strong>cycles, etc</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.1 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.1 (1-2.5) CP:320337"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only if occupied by one person.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, at a moderate speed.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
     }
   ]
 }

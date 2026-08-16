@@ -3,7 +3,7 @@
   "id": "ameksike.driving",
   "name": "Driving & Politics content pack",
   "description": "Reference pack: the full permission B driving quiz set (44 modules, a traffic-signs test and a general composite exam), a geopolitics quiz, a twelve-unit driving course and a dark theme.",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "homepage": "https://github.com/ameksike/rep-course-driving",
@@ -41,18 +41,22 @@
         "en": "The official study manuals the permission B questions cite, shared by every module so they are downloaded and stored once.",
         "es": "Los manuales oficiales de estudio que citan las preguntas del permiso B, compartidos por todos los módulos para descargarlos y almacenarlos una sola vez."
       },
-      "version": "1.0.0",
       "path": "data/quiz/driving/permission.B.manuals",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "manual",
         "reference"
       ],
-      "integrity": "sha256-M6T2v6kN7Q4GMdhxkldMVeU1wo2SJt6lUY+NJaOrsPw=",
-      "size": {
-        "bytes": 26687968,
-        "files": 33
+      "versions": {
+        "1.0.0": {
+          "integrity": "sha256-M6T2v6kN7Q4GMdhxkldMVeU1wo2SJt6lUY+NJaOrsPw=",
+          "size": {
+            "bytes": 26687968,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
       }
     },
     {
@@ -66,7 +70,6 @@
         "en": "International organisations, treaties, strategic chokepoints and the core concepts of contemporary geopolitics.",
         "es": "Organizaciones internacionales, tratados, puntos de estrangulamiento estratégicos y conceptos fundamentales de la geopolítica contemporánea."
       },
-      "version": "1.1.0",
       "path": "data/quiz/politics/global",
       "category": "politics",
       "tags": [
@@ -80,16 +83,21 @@
           "politics"
         ]
       },
-      "integrity": "sha256-S5qTguHgAsQNqcqqFIx7zyZQspx0QAlIZpzoczCVAr0=",
-      "size": {
-        "questions": 22,
-        "bytes": 45888,
-        "files": 3
-      },
       "locales": [
         "en",
         "es"
-      ]
+      ],
+      "versions": {
+        "1.1.0": {
+          "integrity": "sha256-S5qTguHgAsQNqcqqFIx7zyZQspx0QAlIZpzoczCVAr0=",
+          "size": {
+            "questions": 22,
+            "bytes": 45888,
+            "files": 3
+          },
+          "date": "2026-08-16"
+        }
+      }
     },
     {
       "type": "course",
@@ -98,17 +106,21 @@
         "en": "Driving licence B",
         "es": "Permiso de conducir B"
       },
-      "version": "2.0.1",
       "path": "data/course/driving",
       "category": "driving",
-      "branch": "develop",
       "recommended": true,
-      "integrity": "sha256-CyHnJ8qky/z+RD+Nb7M2BeNoC/gVweoxU2WGtRLjJd8=",
-      "size": {
-        "bytes": 6863,
-        "files": 1
-      },
-      "units": 12
+      "units": 12,
+      "versions": {
+        "2.0.1": {
+          "integrity": "sha256-CyHnJ8qky/z+RD+Nb7M2BeNoC/gVweoxU2WGtRLjJd8=",
+          "size": {
+            "bytes": 6863,
+            "files": 1
+          },
+          "date": "2026-08-16",
+          "branch": "develop"
+        }
+      }
     },
     {
       "type": "theme",
@@ -117,12 +129,16 @@
         "en": "Dark driving",
         "es": "Conducción oscura"
       },
-      "version": "1.0.0",
       "path": "data/theme/dark-driving",
-      "integrity": "sha256-Keu1c9c81olQQMwOSePEE0m/6xYZ1c1WRmuvQljFXPY=",
-      "size": {
-        "bytes": 1276,
-        "files": 2
+      "versions": {
+        "1.0.0": {
+          "integrity": "sha256-Keu1c9c81olQQMwOSePEE0m/6xYZ1c1WRmuvQljFXPY=",
+          "size": {
+            "bytes": 1276,
+            "files": 2
+          },
+          "date": "2026-08-16"
+        }
       }
     },
     {
@@ -136,10 +152,8 @@
         "en": "General exam combining random questions from every permission B module.",
         "es": "Examen general que combina preguntas aleatorias de todos los módulos del permiso B."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.general",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "exam",
@@ -192,15 +206,21 @@
         "driving-b-module-43",
         "driving-b-module-44"
       ],
-      "integrity": "sha256-+CgRYj0YGPYkGw/2DHeIYyVHPBfO4s5zHJqw9Lb67j0=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 0,
-        "bytes": 520,
-        "files": 3
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-+CgRYj0YGPYkGw/2DHeIYyVHPBfO4s5zHJqw9Lb67j0=",
+          "size": {
+            "questions": 0,
+            "bytes": 520,
+            "files": 3
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.1"
+        }
       }
     },
     {
@@ -214,28 +234,32 @@
         "en": "Covers active and passive vehicle safety systems, driving on wet road surfaces, the effects of fatigue while driving, and the correct use of fog lights and rear-view mirrors.",
         "es": "Evalúa los sistemas de seguridad activa y pasiva del vehículo, la conducción sobre pavimento mojado, los efectos de la fatiga al volante y el uso del alumbrado antiniebla y los retrovisores."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.01",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-LikXP1htZUXXcdttd/TWEf6khI6HIKWeDfHzcp6YAX4=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1683450,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-LikXP1htZUXXcdttd/TWEf6khI6HIKWeDfHzcp6YAX4=",
+          "size": {
+            "questions": 30,
+            "bytes": 1683450,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -248,28 +272,32 @@
         "en": "Covers night-time lighting and its limitations, driving on snow-covered roads, stopping and parking rules at crests, the dangers of mobile phones, and behaviour when facing traffic signs.",
         "es": "Cubre el alumbrado nocturno y sus limitaciones, la conducción con nieve en calzada, las normas de parada y estacionamiento en cambios de rasante, el peligro del teléfono móvil y el comportamiento ante señales de tráfico."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.02",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-32yE5916JXk9Lm5GnMKRwFL8ngxsDruv6ieuVvrishQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1722451,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-32yE5916JXk9Lm5GnMKRwFL8ngxsDruv6ieuVvrishQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1722451,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -282,28 +310,32 @@
         "en": "Covers the vehicle suspension system, riding a motorcycle in cold and rainy conditions, danger signs warning of cyclists, safety distances in the rain, and no-parking road markings.",
         "es": "Aborda el funcionamiento del sistema de suspensión, la conducción en frío y lluvia en motocicleta, las señales de peligro por proximidad de ciclistas, las distancias de seguridad en lluvia y las señales de prohibición de estacionamiento."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.03",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-EkAdLfy1aLbteGMjWBJgiu4MFfRNGz8fx5yInKPPbF4=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1622265,
-        "files": 35
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-EkAdLfy1aLbteGMjWBJgiu4MFfRNGz8fx5yInKPPbF4=",
+          "size": {
+            "questions": 30,
+            "bytes": 1622265,
+            "files": 35
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -316,28 +348,32 @@
         "en": "Covers protecting cyclists in adverse weather, specific risks for elderly pedestrians, mandatory equipment for passenger cars, motorway rules, and the effects of heat on driving.",
         "es": "Trata la protección de ciclistas en condiciones adversas, los problemas específicos de los peatones mayores, el equipamiento obligatorio del turismo, las normas en autopista y los efectos del calor en la conducción."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.04",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-0nnomt0dOHh7D3bZZNpNbaoUZtf2rFEDG2DRNPErfYI=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1490484,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-0nnomt0dOHh7D3bZZNpNbaoUZtf2rFEDG2DRNPErfYI=",
+          "size": {
+            "questions": 30,
+            "bytes": 1490484,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -350,28 +386,32 @@
         "en": "Covers mandatory vehicle equipment, the concept of inappropriate speed, pedestrian fatality statistics by age group, action to take in vehicle fires, and lighting use in low-visibility conditions.",
         "es": "Examina el equipamiento obligatorio de los vehículos, el concepto de velocidad inadecuada, la estadística de atropellos según grupo de edad, la actuación ante incendios en vehículos y el uso del alumbrado en baja visibilidad."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.05",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-Js1xOd2x7OIfNj7X1Jprt5VK8BgI1ErKvuPpJLAGRzY=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1897672,
-        "files": 34
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-Js1xOd2x7OIfNj7X1Jprt5VK8BgI1ErKvuPpJLAGRzY=",
+          "size": {
+            "questions": 30,
+            "bytes": 1897672,
+            "files": 34
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -384,28 +424,32 @@
         "en": "Covers the risks of rain on road surfaces, the use of front fog lights, priority road signs, the powers of traffic officers, and the basic principles of defensive driving.",
         "es": "Profundiza en los riesgos de la lluvia sobre el firme, el uso del alumbrado antiniebla delantero, las señales de vía prioritaria, las potestades de los agentes de tráfico y los principios básicos de conducción preventiva."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.06",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-Ta7wLyvnHCFIrpDKaqIw4WnJ7hmUv+JR8pT7L2Dqlx0=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1598420,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-Ta7wLyvnHCFIrpDKaqIw4WnJ7hmUv+JR8pT7L2Dqlx0=",
+          "size": {
+            "questions": 30,
+            "bytes": 1598420,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -418,28 +462,32 @@
         "en": "Covers bicycle circulation rules in urban areas, the maximum alcohol limit for novice drivers, the safe opening of vehicle doors, overtaking cyclists on narrow roads, and safety precautions while refuelling.",
         "es": "Examina las normas de circulación de bicicletas en ciudad, la tasa máxima de alcohol para conductores noveles, la apertura segura de puertas, el adelantamiento a ciclistas en vías estrechas y las precauciones durante el repostaje."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.07",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-5kxLedJNnC0i2RF2I2a7CCjSWExGq3EeppigtpeSGCo=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1531584,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-5kxLedJNnC0i2RF2I2a7CCjSWExGq3EeppigtpeSGCo=",
+          "size": {
+            "questions": 30,
+            "bytes": 1531584,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -452,28 +500,32 @@
         "en": "Covers how to check the engine oil level, preventing collisions with cyclists, the use of acoustic signals, action to take as a witness at an accident, the social cost of road accidents, and rear fog lights.",
         "es": "Cubre la comprobación del nivel de aceite del motor, la prevención de atropellos a ciclistas, el uso de señales acústicas, la actuación como testigo en un accidente, los costes sociales de los accidentes y las señales antiniebla traseras."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.08",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-BmxxOlYa+G/Mkdc07UJZdmZ6MBb7QYuFHgFV8wNfarQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1712802,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-BmxxOlYa+G/Mkdc07UJZdmZ6MBb7QYuFHgFV8wNfarQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1712802,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -486,28 +538,36 @@
         "en": "Covers safety distances in rain, the type of road with the highest cyclist fatality rate, the effects of heat while driving, driver signalling obligations, motorcycle parking, and medicines that affect driving.",
         "es": "Aborda las distancias de seguridad bajo lluvia, el tipo de vía con mayor mortalidad de ciclistas, los efectos del calor al volante, las obligaciones de señalización del conductor, el estacionamiento de motos y los medicamentos que afectan a la conducción."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.09",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-eOnjrdydH9YLjnZ+rBmNo+7GlwKSqiJPP6rMBGrywMQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1690240,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-eOnjrdydH9YLjnZ+rBmNo+7GlwKSqiJPP6rMBGrywMQ=",
+          "size": {
+            "questions": 31,
+            "bytes": 1752400,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.1"
+        },
+        "1.0.0": {
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -520,28 +580,32 @@
         "en": "Covers special road markings (yellow zigzag), the effects of poor damping on bends, driver hand signals, tractor use of the hard shoulder, reversible lanes, and the vehicle classification by driving licence category.",
         "es": "Trata las marcas viales especiales (zig-zag amarillo), los efectos de la amortiguación deficiente en curvas, las señales manuales del conductor, la circulación de tractores por arcén, los carriles reversibles y la clasificación de vehículos por permiso de conducción."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.10",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-feDzV0Jn4ii23ArPckCXZgwYD0fqPEOTSMuSB/nzm80=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1564562,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-feDzV0Jn4ii23ArPckCXZgwYD0fqPEOTSMuSB/nzm80=",
+          "size": {
+            "questions": 30,
+            "bytes": 1564562,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -554,28 +618,32 @@
         "en": "Covers the frequency of vehicle technical inspections (ITV) by age, mandatory reflective equipment for night-time pedestrians, mandatory insurance coverage, correct seatbelt use, and overtaking restrictions.",
         "es": "Evalúa la periodicidad de la ITV por antigüedad del vehículo, los elementos reflectantes obligatorios para peatones nocturnos, las coberturas del seguro obligatorio, el uso correcto del cinturón de seguridad y las restricciones de adelantamiento."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.11",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-vcuTwBkEHXkiIgcQnAQzJf/+6V/PQV5zmAG8Gi2+vjQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1816559,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-vcuTwBkEHXkiIgcQnAQzJf/+6V/PQV5zmAG8Gi2+vjQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1816559,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -588,28 +656,32 @@
         "en": "Covers motorcycle parking rules in urban areas, conditions for carrying minors on a motorcycle, the first action to take at an accident, interpreting lane signals (X and arrow signs), and guidelines for assisting victims.",
         "es": "Cubre las normas de estacionamiento de motos en vía urbana, las condiciones para transportar menores en motocicleta, la primera actuación al llegar a un accidente, la interpretación de señales de carril (aspas y flechas) y las pautas de auxilio a víctimas."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.12",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-0Eg8syf7ZMYhsUeNUWIc+SdygB/6mssxmOzu7jOITqY=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1811472,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-0Eg8syf7ZMYhsUeNUWIc+SdygB/6mssxmOzu7jOITqY=",
+          "size": {
+            "questions": 30,
+            "bytes": 1811472,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -622,28 +694,32 @@
         "en": "Covers medicines with unknown effects on driving, the correct placement of a portable GPS, factors for calculating the safety distance, the elimination of alcohol from the blood, and documentation requirements after vehicle inspection.",
         "es": "Aborda los medicamentos de efectos desconocidos sobre la conducción, la colocación correcta del GPS portátil, los factores para calcular la distancia de seguridad, la eliminación del alcohol en sangre y los requisitos documentales tras la ITV."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.13",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-x53Ni87hRSZjj1JijxpvWIdaM7wglWoeZ+PC3u5OQkM=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1681488,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-x53Ni87hRSZjj1JijxpvWIdaM7wglWoeZ+PC3u5OQkM=",
+          "size": {
+            "questions": 30,
+            "bytes": 1681488,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -656,28 +732,32 @@
         "en": "Covers the minimum permitted speed on motorways, the document authorising a vehicle to circulate, moped use on interurban roads, the factors affecting stopping distance, and contraflow lanes.",
         "es": "Examina la velocidad mínima permitida en autopistas, la documentación que acredita la circulación del vehículo, la circulación de ciclomotores en vías interurbanas, los factores de la distancia de detención y los carriles habilitados en sentido contrario."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.14",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-2lZexJc0pfLx638RPkgyhwIypK6QP5zomGx7/raORsQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1502385,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-2lZexJc0pfLx638RPkgyhwIypK6QP5zomGx7/raORsQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1502385,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -690,28 +770,32 @@
         "en": "Covers the principles of defensive driving, mandatory safety distances as indicated by signs, the effects of medicines before driving, returning to the lane after overtaking, and the most common accident types on interurban roads.",
         "es": "Cubre los principios de la conducción preventiva, las distancias de seguridad obligatorias según señalización, los efectos de los medicamentos antes de conducir, la maniobra de vuelta al carril tras adelantar y los tipos de accidentes más frecuentes en vías interurbanas."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.15",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-p6MJDlpJkm3NPWwRxstbaMO0nt89ZgvI/0bFjnZ3bgw=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1553991,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-p6MJDlpJkm3NPWwRxstbaMO0nt89ZgvI/0bFjnZ3bgw=",
+          "size": {
+            "questions": 30,
+            "bytes": 1553991,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -724,28 +808,32 @@
         "en": "Covers the effects of illegal drugs on risk perception, rules for using the hard shoulder on dual carriageways, cargo overhang limits for motorcycles, child pedestrian accident patterns, and everyday illnesses that affect driving ability.",
         "es": "Trata los efectos de las drogas ilegales en la percepción del riesgo, las normas de circulación por arcenes en autovías, los límites de sobresaliente de carga en motos, los patrones de atropello a niños y las enfermedades cotidianas que afectan a la capacidad de conducir."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.16",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-uNBEbf8JLZjeVgeDpARhwQrJk1K1036nWZaZ05+6my0=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1632157,
-        "files": 34
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-uNBEbf8JLZjeVgeDpARhwQrJk1K1036nWZaZ05+6my0=",
+          "size": {
+            "questions": 30,
+            "bytes": 1632157,
+            "files": 34
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -758,28 +846,32 @@
         "en": "Covers action to take when cargo falls on the road, items to check in a preventive maintenance, restricted parking zones, alcohol limits for novice drivers, and the consequences of refusing a breathalyser test.",
         "es": "Examina la actuación ante caída de carga en calzada, los elementos a revisar en un mantenimiento preventivo, las zonas de estacionamiento restringido, las restricciones de alcohol para conductores noveles y las consecuencias de negarse a la prueba de alcoholemia."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.17",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-T9lqZXjXuP1iE/K5l912cKO2AO6gbiAOjph0UXLcg/s=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1646221,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-T9lqZXjXuP1iE/K5l912cKO2AO6gbiAOjph0UXLcg/s=",
+          "size": {
+            "questions": 30,
+            "bytes": 1646221,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -792,28 +884,32 @@
         "en": "Covers the time for alcohol to be eliminated, additional vehicles permitted with a Class B licence, increased risk for motorcycles in adverse weather, the functions of the seatbelt, and the use of hands-free phone devices.",
         "es": "Aborda el tiempo de eliminación del alcohol, los vehículos adicionales permitidos con el carné B, el aumento del riesgo en motos bajo condiciones meteorológicas adversas, las funciones del cinturón de seguridad y el uso del teléfono manos libres."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.18",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-szlxe41qqQoewJ8D3p+JoAclFNzspQH6c+j4cYW8Nyk=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1659159,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-szlxe41qqQoewJ8D3p+JoAclFNzspQH6c+j4cYW8Nyk=",
+          "size": {
+            "questions": 30,
+            "bytes": 1659159,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -826,28 +922,32 @@
         "en": "Covers the documents required on a motorcycle, the environmental classification of vehicles (ECO labels), signalling of rear-protruding cargo, efficient acceleration techniques, and preventive maintenance schedules.",
         "es": "Cubre la documentación obligatoria en motocicletas, la clasificación medioambiental de vehículos (etiquetas ECO), la señalización de carga saliente trasera, las técnicas de aceleración eficiente y la periodicidad del mantenimiento preventivo."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.19",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-VyPlRGMLfOIFLVIlQzxNOFzCup5prQDXDD5+V42mlvo=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1590708,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-VyPlRGMLfOIFLVIlQzxNOFzCup5prQDXDD5+V42mlvo=",
+          "size": {
+            "questions": 30,
+            "bytes": 1590708,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -860,28 +960,32 @@
         "en": "Covers per-lane speed signs, informational road signs, conditions for overtaking on two-lane roads, the circulation of different vehicles on hard shoulders, and fog lights in heavy snowfall.",
         "es": "Examina las señales de velocidad por carril, las señales informativas de carretera, las condiciones para adelantar en vías de doble carril, la circulación de diferentes vehículos por arcenes y el alumbrado antiniebla en nevada intensa."
       },
-      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.20",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-sjwxt27TrXKkq/pe4naLBoGHvSUKrunBKirMRMU3q1E=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1506972,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.2": {
+          "integrity": "sha256-sjwxt27TrXKkq/pe4naLBoGHvSUKrunBKirMRMU3q1E=",
+          "size": {
+            "questions": 30,
+            "bytes": 1506972,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -894,28 +998,32 @@
         "en": "Covers the effects of monotony and reduced attention on long journeys, precautions on slippery surfaces on a motorcycle, interpreting end-of-restriction signs, scenarios where high-beam headlights are prohibited, and ECO environmental labels.",
         "es": "Trata los efectos de la monotonía y la pérdida de atención en viajes largos, las precauciones en superficies deslizantes en moto, la interpretación de señales de fin de restricción, los escenarios de prohibición de luz larga y las etiquetas medioambientales ECO."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.21",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-QEfxKdZLWl6DaCqlReOWKu/kClY0EdKDDIB86oeAOdc=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1596714,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-QEfxKdZLWl6DaCqlReOWKu/kClY0EdKDDIB86oeAOdc=",
+          "size": {
+            "questions": 30,
+            "bytes": 1596714,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -928,28 +1036,32 @@
         "en": "Covers the effects of narcotic analgesics on driving, braking on snow-covered roads, emergency services (112), parking rules at urban intersections, and reversible lane signs.",
         "es": "Evalúa los efectos de los analgésicos narcóticos en la conducción, el frenado sobre calzada con nieve, los servicios de emergencia (112), las normas de parada en intersecciones urbanas y la señalización de carriles reversibles."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.22",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-nDGdjakteaX4laPSoCcWZU61sGF/VnszzJV7dpD7A0w=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1564096,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-nDGdjakteaX4laPSoCcWZU61sGF/VnszzJV7dpD7A0w=",
+          "size": {
+            "questions": 30,
+            "bytes": 1564096,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -962,28 +1074,32 @@
         "en": "Covers battery maintenance, mandatory rear-view mirrors, lane arrow markings, U-turns at intersections, the lateral safety distance from cyclists, and the limits of the reversing manoeuvre.",
         "es": "Aborda el mantenimiento de la batería, los retrovisores de uso obligatorio, las marcas de flecha para orientación de carril, los cambios de sentido en intersecciones, la distancia lateral de seguridad con ciclistas y los límites de la maniobra de marcha atrás."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.23",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-vxYFqK+hWDlW5twtlmNM9weJwEIEIlC3/M+JGX3/wdc=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1811384,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-vxYFqK+hWDlW5twtlmNM9weJwEIEIlC3/M+JGX3/wdc=",
+          "size": {
+            "questions": 30,
+            "bytes": 1811384,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -996,28 +1112,32 @@
         "en": "Covers informational signs for dead-end roads and direction changes, the use of fog lights in dust or smoke clouds, the impact of ageing on driving abilities, tyre pressure, and age requirements for motorcycle passengers.",
         "es": "Cubre las señales informativas de vía sin salida y cambio de sentido, el uso del alumbrado antiniebla con polvo o nubes de humo, la influencia del envejecimiento en las capacidades de conducción, la presión de neumáticos y los requisitos de edad para pasajeros en moto."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.24",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-T8oVMS98HYNxhM6HluGHAvuh8KR2g1Bu19LuphSi1+4=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1599832,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-T8oVMS98HYNxhM6HluGHAvuh8KR2g1Bu19LuphSi1+4=",
+          "size": {
+            "questions": 30,
+            "bytes": 1599832,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1030,28 +1150,32 @@
         "en": "Covers overtaking in single-lane tunnels, action to take when stopped at a blocked intersection, selecting the correct headlights, the effect of depressive disorders on driving, and overtaking cyclists on long ascents.",
         "es": "Examina el adelantamiento en túneles de un carril por sentido, la actuación del conductor detenido en intersección bloqueada, la selección del alumbrado correcto, los trastornos depresivos y su efecto en la conducción, y el adelantamiento a ciclistas en ascensos prolongados."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.25",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-G64KrrcNb/+qK+hqROmZmX8ZF29wUx7Lk8bI4FK054k=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1490684,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-G64KrrcNb/+qK+hqROmZmX8ZF29wUx7Lk8bI4FK054k=",
+          "size": {
+            "questions": 30,
+            "bytes": 1490684,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1064,28 +1188,32 @@
         "en": "Covers circulation around islands and roundabouts, wind hazards for motorcycle stability, action to take after a tyre blowout, speed limits for 125 cc motorcycles, and the obligations of drivers involved in an accident.",
         "es": "Trata la circulación alrededor de isletas y glorietas, los peligros del viento para la estabilidad de la moto, la actuación ante un reventón de neumático, los límites de velocidad de las motos de 125 cc y las obligaciones del conductor involucrado en un accidente."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.26",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-jcEjzlE/2LMYVQ0ttNyvoXGSyQ+acNDhIanZ11U6lCE=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1705336,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-jcEjzlE/2LMYVQ0ttNyvoXGSyQ+acNDhIanZ11U6lCE=",
+          "size": {
+            "questions": 30,
+            "bytes": 1705336,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1098,28 +1226,32 @@
         "en": "Covers the checks required before overtaking, distraction caused by complex traffic, how the ABS system works, precautions near market areas, and the prohibition on overtaking at level crossings.",
         "es": "Cubre las comprobaciones obligatorias antes de adelantar, la distracción producida por el tráfico complejo, el funcionamiento del sistema ABS, las precauciones en zonas de mercado y la prohibición de adelantar en pasos a nivel."
       },
-      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.27",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-sLK06jsz1/F9vdlqmgWdXw4G2bZcmGPkMOG8cYi6AbE=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1712264,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.2": {
+          "integrity": "sha256-sLK06jsz1/F9vdlqmgWdXw4G2bZcmGPkMOG8cYi6AbE=",
+          "size": {
+            "questions": 30,
+            "bytes": 1712264,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1132,28 +1264,32 @@
         "en": "Covers the obligations when completing an overtaking manoeuvre, rules at moveable bridges and level crossings, traffic officer arm signals, minimum-speed lane signs, and changing headlights when overtaking.",
         "es": "Evalúa las obligaciones al finalizar un adelantamiento, las normas ante puentes móviles y pasos a nivel, las señales de los agentes de circulación con los brazos, las señales de velocidad mínima por carril y el cambio de luces al adelantar."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.28",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-AAiFBs2U3jNu/d3t4PvmTAgzZTAIQwSumqBQA8mlssc=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1595734,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-AAiFBs2U3jNu/d3t4PvmTAgzZTAIQwSumqBQA8mlssc=",
+          "size": {
+            "questions": 30,
+            "bytes": 1595734,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1166,28 +1302,32 @@
         "en": "Covers informational signs about road types and directions, the correct use of fog lights in dense fog, whether traffic accidents are preventable, and the hierarchy between different types of traffic signs.",
         "es": "Aborda las señales informativas sobre tipos y sentidos de las vías, el uso correcto del alumbrado antiniebla en niebla espesa, la evitabilidad de los accidentes de tráfico y la jerarquía entre los distintos tipos de señales de circulación."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.29",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-l2MBCsCtRcj8B7p6mKDbRQ7Zz2DBph/nyH7bz3frcnk=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1465757,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-l2MBCsCtRcj8B7p6mKDbRQ7Zz2DBph/nyH7bz3frcnk=",
+          "size": {
+            "questions": 30,
+            "bytes": 1465757,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1200,28 +1340,32 @@
         "en": "Covers no-left-turn prohibition signs, the safest blood alcohol level for driving, precautions in torrential rain, roadside service station signs, and the mandatory reflective equipment that must be carried in the vehicle.",
         "es": "Examina las señales de prohibición de giro a la izquierda, la tasa de alcoholemia más segura para conducir, las precauciones ante lluvia torrencial, las señales informativas de servicios en carretera y el equipamiento reflectante obligatorio en el vehículo."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.30",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-mU1cz8YlzJR3SnjMG1VyLi6ToBwpI+RH908dohl3XJE=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1529517,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-mU1cz8YlzJR3SnjMG1VyLi6ToBwpI+RH908dohl3XJE=",
+          "size": {
+            "questions": 30,
+            "bytes": 1529517,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1234,28 +1378,32 @@
         "en": "A mixed review test covering passive vehicle safety, driving in the rain, minimum safety distances, rules for stopping at intersections, mobile phone distraction, reaction time, and STOP signs.",
         "es": "Test mixto que abarca la seguridad pasiva del vehículo, la conducción bajo lluvia, las distancias de seguridad mínimas, las normas de parada en intersecciones, la distracción por el uso del móvil, el tiempo de reacción y las señales de STOP."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.31",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-8wjwg7FRuZLHZdcFtoccYrVxK3meYsOB9yEKIB8FPTE=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1576780,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-8wjwg7FRuZLHZdcFtoccYrVxK3meYsOB9yEKIB8FPTE=",
+          "size": {
+            "questions": 30,
+            "bytes": 1576780,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1268,28 +1416,32 @@
         "en": "Covers lane selection on one-way urban roads, rules for carrying passengers on a motorcycle, safety distances by road type, vulnerable road user groups, and right-of-way at unmarked narrowings.",
         "es": "Evalúa la selección de carril en vías urbanas de sentido único, las normas de transporte de pasajeros en motocicleta, las distancias de seguridad según tipo de vía, los grupos de usuarios vulnerables en el tráfico y la prioridad ante estrechamientos no señalizados."
       },
-      "version": "1.0.2",
       "path": "data/quiz/driving/permission.B.module.32",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-ntb2dMawfwMXohcbwIKJy/cb0qo4w4hP4q59atYHs9Q=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1561599,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.2": {
+          "integrity": "sha256-ntb2dMawfwMXohcbwIKJy/cb0qo4w4hP4q59atYHs9Q=",
+          "size": {
+            "questions": 30,
+            "bytes": 1561599,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1302,28 +1454,32 @@
         "en": "Covers prevention of pedestrian accidents, the limits of the reversing manoeuvre when parking, the minimum age to ride on a motorcycle, active safety systems, vehicle documentation, and the effects of insomnia and heat on long journeys.",
         "es": "Trata la prevención de atropellos a peatones, los límites de la maniobra de marcha atrás para estacionar, la edad mínima para viajar en moto, los sistemas de seguridad activa, la documentación del vehículo y los efectos del insomnio y el calor en viajes largos."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.33",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-J68ZHn+WGG4bEVOcj9Vy3fITxhB5/6ZSF+clBu2nqqQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1776431,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-J68ZHn+WGG4bEVOcj9Vy3fITxhB5/6ZSF+clBu2nqqQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1776431,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1336,28 +1492,32 @@
         "en": "Covers the meaning of parking zone road marking colours, danger signs, the use of high-visibility clothing by agents and road workers, carrying passengers on a bicycle, and rotating lights on special vehicles.",
         "es": "Cubre el significado de los colores de las marcas viales de estacionamiento, las señales de peligro, el uso de prendas reflectantes por agentes y operarios en obras, el transporte de pasajeros en bicicleta y las luces giratorias de los vehículos especiales."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.34",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-sqFgRQ7gcOzSWR+7lHsx9NZx1/2dWE2knNE2GwaSh3s=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1743304,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-sqFgRQ7gcOzSWR+7lHsx9NZx1/2dWE2knNE2GwaSh3s=",
+          "size": {
+            "questions": 30,
+            "bytes": 1743304,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1370,28 +1530,32 @@
         "en": "Covers the functions of the handbrake, mandatory daytime running lights for motorcycles, the cardiopulmonary resuscitation procedure, mixed longitudinal road markings, parking on a downhill slope, and the effects of depression on driving.",
         "es": "Examina las funciones del freno de estacionamiento, el alumbrado diurno obligatorio en motocicletas, el procedimiento de reanimación cardiopulmonar, las marcas longitudinales mixtas, las normas de estacionamiento en pendiente y los efectos de la depresión en la conducción."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.35",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-4FgT7iObCvUaZfKlcTtFKrzY6WM1f1btgKLt4EbyNjw=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1704945,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-4FgT7iObCvUaZfKlcTtFKrzY6WM1f1btgKLt4EbyNjw=",
+          "size": {
+            "questions": 30,
+            "bytes": 1704945,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1404,28 +1568,32 @@
         "en": "Covers the obligation to wear a reflective vest for motorcyclists, overtaking on bends with limited visibility, blue informational signs, the relationship between gear and engine power, the risks of a switched-on mobile phone, and moped road use.",
         "es": "Aborda la obligación del chaleco reflectante para motoristas, el adelantamiento en curvas de visibilidad reducida, las señales azules informativas, la relación entre marcha y fuerza del motor, los riesgos del móvil encendido y la circulación de ciclomotores en calzada."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.36",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-pRIEdZgI9C7jroDOs/fpyAGUihoCgC4pTHVb9EPc5vQ=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1535555,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-pRIEdZgI9C7jroDOs/fpyAGUihoCgC4pTHVb9EPc5vQ=",
+          "size": {
+            "questions": 30,
+            "bytes": 1535555,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1438,28 +1606,32 @@
         "en": "Covers the definition and weight of light trailers, driving in heavy snow or fog, the use of headlight flashes with dipped beams, fatal night-time pedestrian accidents, the distinction between reaction distance and braking distance, and wiper blade maintenance.",
         "es": "Trata la definición y peso de los remolques ligeros, la conducción con nieve intensa o niebla, el uso de ráfagas con luz de corto alcance, los atropellos mortales nocturnos, la distinción entre distancia de reacción y de frenado y el mantenimiento de limpiaparabrisas."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.37",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-la/Oo9eIVnxALRoiFSfzTIZtPlSEQ0KMlWVQO2rPsa4=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 2038853,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-la/Oo9eIVnxALRoiFSfzTIZtPlSEQ0KMlWVQO2rPsa4=",
+          "size": {
+            "questions": 30,
+            "bytes": 2038853,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1472,28 +1644,32 @@
         "en": "Covers action to take during a tunnel fire, the use of horns in populated areas, provisional directional panels in roadworks, merging onto a motorway via an acceleration lane, cargo overhang on motorcycles, and respiratory allergies while driving.",
         "es": "Evalúa la actuación ante un incendio en túnel, el uso de señales acústicas en poblado, los paneles de dirección provisional en obras, la incorporación a autopistas por carril de aceleración, el sobresaliente de carga en motos y las alergias respiratorias al conducir."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.38",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-bBB/qwIBa7wnXIuu3SWqE9XPlzfEZfDZZnSVjp91DTE=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1726292,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-bBB/qwIBa7wnXIuu3SWqE9XPlzfEZfDZZnSVjp91DTE=",
+          "size": {
+            "questions": 30,
+            "bytes": 1726292,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1506,28 +1682,32 @@
         "en": "Covers the function of the ABS system, the effect of overloading on brakes, speed signs imposed by the road authority, circulation in town sections with multiple lanes per direction, the eCall emergency system, and the priority between traffic lights and cone markings.",
         "es": "Cubre la función del sistema ABS, el efecto de la sobrecarga en los frenos, las señales de velocidad impuestas por el titular de la vía, la circulación en travesías con varios carriles por sentido, el sistema eCall de emergencia y la prioridad entre semáforos y balizamiento."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.39",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-y3plVztyvyFDgD9sTbRB+25frpuK6NQo9D+7ov380zg=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1829850,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-y3plVztyvyFDgD9sTbRB+25frpuK6NQo9D+7ov380zg=",
+          "size": {
+            "questions": 30,
+            "bytes": 1829850,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1540,28 +1720,32 @@
         "en": "Covers speed limits for special vehicles, ineffective measures to reduce blood alcohol, the risks of uneven tyre pressure, correct seatbelt use, tunnel convoy rules, and environmental labels.",
         "es": "Examina los límites de velocidad de los vehículos especiales, las medidas ineficaces para reducir el alcohol en sangre, los riesgos de la presión de neumáticos descompensada, el uso correcto del cinturón de seguridad y la circulación en túneles en convoy."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.40",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-slNKSBpryVNMr99CFSxQfd6cT9U0jTLMeaFBAZ30zFw=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1530754,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-slNKSBpryVNMr99CFSxQfd6cT9U0jTLMeaFBAZ30zFw=",
+          "size": {
+            "questions": 30,
+            "bytes": 1530754,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1574,28 +1758,32 @@
         "en": "Covers the vulnerability of children aged 6-10 as pedestrians, the maximum speed of vans on motorways, early symptoms of fatigue, pre-overtaking checks, driving in rain with cyclists nearby, and vehicles for people with reduced mobility.",
         "es": "Trata la vulnerabilidad de los niños de 6-10 años como peatones, la velocidad máxima de furgones en autopista, los síntomas iniciales de la fatiga, las comprobaciones previas al adelantamiento, la conducción bajo lluvia con ciclistas y los vehículos para personas con movilidad reducida."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.41",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-kz3NivdYP4CV4w6vE60GUqGjEK0VogsypL8N/bBb6rg=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1866385,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-kz3NivdYP4CV4w6vE60GUqGjEK0VogsypL8N/bBb6rg=",
+          "size": {
+            "questions": 30,
+            "bytes": 1866385,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1608,28 +1796,32 @@
         "en": "Covers the hierarchy of contradictory signs, signs that prohibit the use of the horn, precautions in rain, contraflow lanes in roadworks, the safety distance from an airbag, and the effects of increased speed on driving.",
         "es": "Aborda la jerarquía entre señales contradictorias, las señales que prohíben el uso del claxon, las precauciones en lluvia, los carriles en obras de sentido contrario, la distancia de seguridad respecto al airbag y los efectos del aumento de velocidad en la conducción."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.42",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-bdUqqFeeEgYi5X1E6NrmsJBDFaSSNk08piXIdzK2Pio=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1512122,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-bdUqqFeeEgYi5X1E6NrmsJBDFaSSNk08piXIdzK2Pio=",
+          "size": {
+            "questions": 30,
+            "bytes": 1512122,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1642,28 +1834,32 @@
         "en": "Covers the most common pedestrian risk behaviours, danger signs for nearby obstacles, the use of the motorway hard shoulder, the meaning of white and red road markings, orange road works markings, and mandatory insurance coverage.",
         "es": "Evalúa las conductas de riesgo más comunes de los peatones, las señales de peligro por obstáculos próximos, el uso del arcén en autopista, el significado de las marcas viales blancas y rojas, la señalización de obras en color naranja y las coberturas del seguro obligatorio."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.43",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-IbzuMbQtOxLEaiHaXCIR3fbqJjoR5PVkj9oDN0BpvHs=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1562288,
-        "files": 32
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-IbzuMbQtOxLEaiHaXCIR3fbqJjoR5PVkj9oDN0BpvHs=",
+          "size": {
+            "questions": 30,
+            "bytes": 1562288,
+            "files": 32
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1676,28 +1872,32 @@
         "en": "Covers the obligations of the overtaken vehicle once overtaking is complete, whether traffic accidents are preventable, mandatory daytime lighting in specific circumstances, the legal definition of a vehicle, accident mortality statistics, and the scope of the Class B driving licence.",
         "es": "Cubre las obligaciones del vehículo adelantado al completarse el adelantamiento, la evitabilidad de los accidentes, el alumbrado obligatorio de día en circunstancias específicas, la definición legal de vehículo, la mortalidad por accidentes y el ámbito del permiso de conducción clase B."
       },
-      "version": "1.0.1",
       "path": "data/quiz/driving/permission.B.module.44",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-9dpyoWkz5uSt2X2xrDOyg7XW1VgRO3g2tJQaGJ1nq38=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 1770305,
-        "files": 33
-      },
       "requires": [
         "permission-b-manuals"
-      ]
+      ],
+      "versions": {
+        "1.0.1": {
+          "integrity": "sha256-9dpyoWkz5uSt2X2xrDOyg7XW1VgRO3g2tJQaGJ1nq38=",
+          "size": {
+            "questions": 30,
+            "bytes": 1770305,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
+      }
     },
     {
       "type": "quiz",
@@ -1710,27 +1910,31 @@
         "en": "A focused test on traffic signs: identifies and interprets signals given by police officers from vehicles using a red flashing light, manual signals by road workers in works zones, and the application of regulatory signs in real driving situations.",
         "es": "Test específico sobre señales de tráfico: identifica e interpreta las indicaciones de agentes de autoridad desde vehículos policiales con luz roja, las señales manuales de operarios en zonas de obras y la aplicación de las señales reglamentarias en situaciones reales de conducción."
       },
-      "version": "1.0.0",
       "path": "data/quiz/driving/permission.B.signals",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
       ],
       "recommended": false,
-      "integrity": "sha256-p/s+UM59CaIkuTYCZoY4ZegwiLvVZjslUVU8LvW+gyU=",
       "locales": [
         "en",
         "es"
       ],
-      "size": {
-        "questions": 30,
-        "bytes": 732644,
-        "files": 24
+      "versions": {
+        "1.0.0": {
+          "integrity": "sha256-p/s+UM59CaIkuTYCZoY4ZegwiLvVZjslUVU8LvW+gyU=",
+          "size": {
+            "questions": 30,
+            "bytes": 732644,
+            "files": 24
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
+        }
       }
     }
   ],
-  "generatedAt": "2026-08-06T13:05:16.370Z",
+  "generatedAt": "2026-08-16T15:04:57.681Z",
   "generatedBy": "coach-pack-cli/0.1.0"
 }

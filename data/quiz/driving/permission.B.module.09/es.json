@@ -1052,6 +1052,41 @@
       "image": "rsc/30.png",
       "manual": "pack:permission-b-manuals/tc-7-4.pdf",
       "manualSection": "7-4.4"
+    },
+    {
+      "id": "31",
+      "text": "Los ciclomotores, ¿pueden utilizar un carril VAO?",
+      "type": "single",
+      "explanation": "<div><div><p>La habilitación o reserva de uno o varios carriles para la circulación de vehículos VAO podrá ser <strong>permanente o temporal</strong>, con <strong>horario fijo </strong>o <strong>en función del estado de la circulación</strong>.</p> <p>Se entenderá por vehículos <strong>VAO</strong>, aquellos <strong>automóviles </strong>destinados exclusivamente al <strong>transporte de personas</strong>, cuya MMA no exceda de 3.500 kg y estén <strong>ocupados por el número de personas</strong> que se fije para cada tramo.</p> <p>La <strong> utilización</strong> del carril VAO&nbsp;queda <strong> limitada a: </strong></p> <ul> <li><strong>Motocicletas.</strong></li> </ul> <ul> <li><strong>Turismos.</strong></li> </ul> <ul> <li>Vehículos mixtos&nbsp;adaptables.</li> </ul> <p>Podrán ser utilizados, también, <strong>aun cuando sólo lo ocupe su conductor</strong>, por:<br>&nbsp;</p> <ul> <li>Todos los vehículos citados anteriormente si ostentan la <strong>señal V-15 </strong>(<em>minusválido</em>).</li> </ul> <ul> <li><strong>Autobuses </strong>con MMA superior a 3.500 kg, autobuses articulados y taxis.</li> </ul> <ul> <li><strong>Motocicletas </strong>de dos ruedas y triciclos de motor (&lt;600 mm entre ruedas del mismo eje).</li> </ul> <ul> <li>Turismos con <strong>señal V-25 </strong>de distintivo ambiental&nbsp;«<strong>0 emisiones</strong>»,&nbsp;«<strong>ECO</strong>», «<strong>C</strong>» o «<strong>B</strong>», solamente cuando&nbsp;se indique en los paneles de mensaje variable de acceso.</li> </ul> <p>Los vehículos prioritarios en servicio urgente y equipos de mantenimiento de la vía podrán utilizar los carriles reservados.</p> <p>Tienen <strong>prohibido </strong>utilizarlo el resto de vehículos y&nbsp;conjuntos de vehículos, incluidos los <strong>turismos con remolque, camiones, furgones,&nbsp;</strong>así como los <strong>peatones</strong>,<strong> ciclos, etc</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-5.1 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.1 (1-2.5) CP:320337"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, pero solo si va ocupado por una persona.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, moderando la velocidad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
     }
   ]
 }

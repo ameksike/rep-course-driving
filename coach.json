@@ -3,7 +3,7 @@
   "id": "ameksike.driving",
   "name": "Driving & Politics content pack",
   "description": "Reference pack: the full permission B driving quiz set (44 modules, a traffic-signs test and a general composite exam), a geopolitics quiz, a twelve-unit driving course and a dark theme.",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "license": "Apache-2.0",
   "licenseFile": "LICENSE",
   "homepage": "https://github.com/ameksike/rep-course-driving",
@@ -42,7 +42,6 @@
         "es": "Los manuales oficiales de estudio que citan las preguntas del permiso B, compartidos por todos los módulos para descargarlos y almacenarlos una sola vez."
       },
       "path": "data/quiz/driving/permission.B.manuals",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "manual",
@@ -54,7 +53,9 @@
           "size": {
             "bytes": 26687968,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -86,16 +87,15 @@
         "en",
         "es"
       ],
-      "date": "2026-08-09",
       "versions": {
         "1.1.0": {
-          "date": "2026-08-09",
-          "integrity": "sha256-cUJZuDfTtX18qZJxXHy+uMCmWEsA0OvYUF9eZrBuAaU=",
+          "integrity": "sha256-S5qTguHgAsQNqcqqFIx7zyZQspx0QAlIZpzoczCVAr0=",
           "size": {
             "questions": 22,
-            "bytes": 49720,
-            "files": 4
-          }
+            "bytes": 45888,
+            "files": 3
+          },
+          "date": "2026-08-16"
         }
       }
     },
@@ -108,18 +108,17 @@
       },
       "path": "data/course/driving",
       "category": "driving",
-      "branch": "develop",
       "recommended": true,
       "units": 12,
-      "date": "2026-08-09",
       "versions": {
         "2.0.1": {
-          "date": "2026-08-09",
-          "integrity": "sha256-SULGuKuPwEJLIJdl3t1jeJ+onprnvXnGhGA9Rzurkss=",
+          "integrity": "sha256-CyHnJ8qky/z+RD+Nb7M2BeNoC/gVweoxU2WGtRLjJd8=",
           "size": {
-            "bytes": 7199,
+            "bytes": 6863,
             "files": 1
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "develop"
         }
       }
     },
@@ -131,15 +130,14 @@
         "es": "Conducción oscura"
       },
       "path": "data/theme/dark-driving",
-      "date": "2026-08-09",
       "versions": {
         "1.0.0": {
-          "date": "2026-08-09",
-          "integrity": "sha256-fA6ILWxBXq/2jetBqZwO4oQS/HWrxq8GXZEa9dGj18A=",
+          "integrity": "sha256-Keu1c9c81olQQMwOSePEE0m/6xYZ1c1WRmuvQljFXPY=",
           "size": {
-            "bytes": 1322,
+            "bytes": 1276,
             "files": 2
-          }
+          },
+          "date": "2026-08-16"
         }
       }
     },
@@ -156,7 +154,6 @@
       },
       "path": "data/quiz/driving/permission.B.general",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "exam",
@@ -220,7 +217,9 @@
             "questions": 0,
             "bytes": 520,
             "files": 3
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.1"
         }
       }
     },
@@ -237,7 +236,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.01",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -257,7 +255,9 @@
             "questions": 30,
             "bytes": 1683450,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -274,7 +274,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.02",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -294,7 +293,9 @@
             "questions": 30,
             "bytes": 1722451,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -311,7 +312,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.03",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -331,7 +331,9 @@
             "questions": 30,
             "bytes": 1622265,
             "files": 35
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -348,7 +350,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.04",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -368,7 +369,9 @@
             "questions": 30,
             "bytes": 1490484,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -385,7 +388,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.05",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -405,7 +407,9 @@
             "questions": 30,
             "bytes": 1897672,
             "files": 34
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -422,7 +426,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.06",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -442,7 +445,9 @@
             "questions": 30,
             "bytes": 1598420,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -459,7 +464,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.07",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -479,7 +483,9 @@
             "questions": 30,
             "bytes": 1531584,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -496,7 +502,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.08",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -516,7 +521,9 @@
             "questions": 30,
             "bytes": 1712802,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -533,7 +540,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.09",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -550,10 +556,16 @@
         "1.0.1": {
           "integrity": "sha256-eOnjrdydH9YLjnZ+rBmNo+7GlwKSqiJPP6rMBGrywMQ=",
           "size": {
-            "questions": 30,
-            "bytes": 1690240,
-            "files": 32
-          }
+            "questions": 31,
+            "bytes": 1752400,
+            "files": 33
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.1"
+        },
+        "1.0.0": {
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -570,7 +582,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.10",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -590,7 +601,9 @@
             "questions": 30,
             "bytes": 1564562,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -607,7 +620,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.11",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -627,7 +639,9 @@
             "questions": 30,
             "bytes": 1816559,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -644,7 +658,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.12",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -664,7 +677,9 @@
             "questions": 30,
             "bytes": 1811472,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -681,7 +696,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.13",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -701,7 +715,9 @@
             "questions": 30,
             "bytes": 1681488,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -718,7 +734,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.14",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -738,7 +753,9 @@
             "questions": 30,
             "bytes": 1502385,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -755,7 +772,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.15",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -775,7 +791,9 @@
             "questions": 30,
             "bytes": 1553991,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -792,7 +810,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.16",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -812,7 +829,9 @@
             "questions": 30,
             "bytes": 1632157,
             "files": 34
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -829,7 +848,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.17",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -849,7 +867,9 @@
             "questions": 30,
             "bytes": 1646221,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -866,7 +886,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.18",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -886,7 +905,9 @@
             "questions": 30,
             "bytes": 1659159,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -903,7 +924,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.19",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -923,7 +943,9 @@
             "questions": 30,
             "bytes": 1590708,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -940,7 +962,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.20",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -960,7 +981,9 @@
             "questions": 30,
             "bytes": 1506972,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -977,7 +1000,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.21",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -997,7 +1019,9 @@
             "questions": 30,
             "bytes": 1596714,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1014,7 +1038,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.22",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1034,7 +1057,9 @@
             "questions": 30,
             "bytes": 1564096,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1051,7 +1076,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.23",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1071,7 +1095,9 @@
             "questions": 30,
             "bytes": 1811384,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1088,7 +1114,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.24",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1108,7 +1133,9 @@
             "questions": 30,
             "bytes": 1599832,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1125,7 +1152,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.25",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1145,7 +1171,9 @@
             "questions": 30,
             "bytes": 1490684,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1162,7 +1190,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.26",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1182,7 +1209,9 @@
             "questions": 30,
             "bytes": 1705336,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1199,7 +1228,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.27",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1219,7 +1247,9 @@
             "questions": 30,
             "bytes": 1712264,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1236,7 +1266,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.28",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1256,7 +1285,9 @@
             "questions": 30,
             "bytes": 1595734,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1273,7 +1304,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.29",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1293,7 +1323,9 @@
             "questions": 30,
             "bytes": 1465757,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1310,7 +1342,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.30",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1330,7 +1361,9 @@
             "questions": 30,
             "bytes": 1529517,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1347,7 +1380,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.31",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1367,7 +1399,9 @@
             "questions": 30,
             "bytes": 1576780,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1384,7 +1418,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.32",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1404,7 +1437,9 @@
             "questions": 30,
             "bytes": 1561599,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1421,7 +1456,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.33",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1441,7 +1475,9 @@
             "questions": 30,
             "bytes": 1776431,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1458,7 +1494,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.34",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1478,7 +1513,9 @@
             "questions": 30,
             "bytes": 1743304,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1495,7 +1532,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.35",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1515,7 +1551,9 @@
             "questions": 30,
             "bytes": 1704945,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1532,7 +1570,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.36",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1552,7 +1589,9 @@
             "questions": 30,
             "bytes": 1535555,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1569,7 +1608,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.37",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1589,7 +1627,9 @@
             "questions": 30,
             "bytes": 2038853,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1606,7 +1646,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.38",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1626,7 +1665,9 @@
             "questions": 30,
             "bytes": 1726292,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1643,7 +1684,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.39",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1663,7 +1703,9 @@
             "questions": 30,
             "bytes": 1829850,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1680,7 +1722,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.40",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1700,7 +1741,9 @@
             "questions": 30,
             "bytes": 1530754,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1717,7 +1760,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.41",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1737,7 +1779,9 @@
             "questions": 30,
             "bytes": 1866385,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1754,7 +1798,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.42",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1774,7 +1817,9 @@
             "questions": 30,
             "bytes": 1512122,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1791,7 +1836,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.43",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1811,7 +1855,9 @@
             "questions": 30,
             "bytes": 1562288,
             "files": 32
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1828,7 +1874,6 @@
       },
       "path": "data/quiz/driving/permission.B.module.44",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1848,7 +1893,9 @@
             "questions": 30,
             "bytes": 1770305,
             "files": 33
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     },
@@ -1865,7 +1912,6 @@
       },
       "path": "data/quiz/driving/permission.B.signals",
       "category": "driving",
-      "branch": "v1.0.0",
       "tags": [
         "driving",
         "permission-b"
@@ -1882,11 +1928,13 @@
             "questions": 30,
             "bytes": 732644,
             "files": 24
-          }
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.0"
         }
       }
     }
   ],
-  "generatedAt": "2026-08-09T17:03:37.473Z",
+  "generatedAt": "2026-08-16T15:04:57.681Z",
   "generatedBy": "coach-pack-cli/0.1.0"
 }

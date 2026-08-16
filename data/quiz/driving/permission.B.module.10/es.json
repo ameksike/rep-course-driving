@@ -1053,6 +1053,41 @@
       "image": "rsc/30.png",
       "manual": "pack:permission-b-manuals/tc-3-8.pdf",
       "manualSection": "3-6.2"
+    },
+    {
+      "id": "31",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>S-2c</strong><br><strong>FIN DE CARRETERA 2+1</strong></p><p>Indica el final de una carretera 2+1.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:100057918"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El principio de una carretera 2+1.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El final de una carretera 2+1.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El final de una carretera multicarril.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/31.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
     }
   ]
 }

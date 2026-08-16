@@ -596,13 +596,23 @@
       ],
       "versions": {
         "1.0.1": {
+          "integrity": "sha256-E37urTFycTT30jk8gXOZaAyFB3SFz5XIo7nER9KZ1f0=",
+          "size": {
+            "questions": 31,
+            "bytes": 1601750,
+            "files": 34
+          },
+          "date": "2026-08-16",
+          "branch": "v1.0.1"
+        },
+        "1.0.0": {
           "integrity": "sha256-feDzV0Jn4ii23ArPckCXZgwYD0fqPEOTSMuSB/nzm80=",
           "size": {
             "questions": 30,
             "bytes": 1564562,
             "files": 33
           },
-          "date": "2026-08-16",
+          "date": "2026-07-16",
           "branch": "v1.0.0"
         }
       }

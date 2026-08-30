@@ -1053,6 +1053,76 @@
       "image": "rsc/30.png",
       "manual": "pack:permission-b-manuals/tc-6.pdf",
       "manualSection": "6-3.2"
+    },
+    {
+      "id": "31",
+      "text": "En esta v\u00eda de doble sentido, \u00bfqu\u00e9 veh\u00edculos deben guardar una separaci\u00f3n m\u00ednima de 50 metros con el veh\u00edculo de delante cuando no pretendan adelantar?",
+      "type": "single",
+      "explanation": "<div><div><p>En las v\u00edas de doble sentido, cuando no pretendan adelantar, deben guardar una <strong>separaci\u00f3n m\u00ednima de 50 metros</strong> con el veh\u00edculo que circula delante los conductores de:</p><ul><li>veh\u00edculos de <strong>m\u00e1s de 3.500 kg de MMA</strong>, y</li><li>veh\u00edculos y conjuntos de veh\u00edculos de <strong>m\u00e1s de 10 metros de longitud</strong>.</li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Todos los camiones, con independencia de su MMA.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Los conjuntos de veh\u00edculos de m\u00e1s de 10 metros de longitud.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Los turismos.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/31.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    },
+    {
+      "id": "32",
+      "text": "\u00bfCu\u00e1ndo se producen la mayor\u00eda de los atropellos a peatones?",
+      "type": "single",
+      "explanation": "<div><div><p>Los peatones son especialmente vulnerables al tr\u00e1fico, en particular los ni\u00f1os y las personas mayores.</p><p>La mayor\u00eda de los atropellos a peatones se producen <strong>durante el d\u00eda</strong>. En v\u00edas urbanas ocurren m\u00e1s atropellos que en las interurbanas, aunque en estas \u00faltimas la proporci\u00f3n de fallecidos es mayor por las velocidades de circulaci\u00f3n m\u00e1s elevadas.</p><p>Entre los escenarios frecuentes est\u00e1n los atropellos diurnos y con buen tiempo, especialmente cuando el peat\u00f3n repara un veh\u00edculo averiado o trabaja en auxilio en carretera u obras. La distracci\u00f3n del conductor es un factor habitual.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Durante el d\u00eda.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Durante el atardecer o el amanecer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "De noche, entre la puesta y la salida del sol.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/31.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
     }
   ]
 }

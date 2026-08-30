@@ -1053,6 +1053,76 @@
       "image": "rsc/30.png",
       "manual": "pack:permission-b-manuals/tc-6.pdf",
       "manualSection": "6-3.2"
+    },
+    {
+      "id": "31",
+      "text": "On this two-way road, which vehicles must keep a minimum distance of 50 metres from the vehicle in front when they do not intend to overtake?",
+      "type": "single",
+      "explanation": "<div><div><p>On two-way roads, when they do not intend to overtake, drivers of the following must keep a <strong>minimum distance of 50 metres</strong> from the vehicle in front:</p><ul><li>vehicles with a <strong>gross vehicle weight of more than 3,500 kg</strong>, and</li><li>vehicles and combinations of vehicles <strong>more than 10 metres long</strong>.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-7 (1-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-7 (1-2.7)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "All lorries, regardless of their gross vehicle weight.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Combinations of vehicles more than 10 metres long.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Passenger cars.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.7"
+    },
+    {
+      "id": "32",
+      "text": "When do most pedestrian collisions occur?",
+      "type": "single",
+      "explanation": "<div><div><p>Pedestrians are especially vulnerable in traffic, particularly children and older people.</p><p>Most pedestrian collisions occur <strong>during the day</strong>. More collisions occur on urban roads than on interurban roads, although the proportion of fatalities is higher on the latter because of higher vehicle speeds.</p><p>Frequent situations include daytime collisions in good weather, especially when a pedestrian is repairing a broken-down vehicle or working in roadside assistance or roadworks. Driver distraction is a common contributing factor.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "During the day.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At dusk or dawn.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "At night, between sunset and sunrise.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/31.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
     }
   ]
 }

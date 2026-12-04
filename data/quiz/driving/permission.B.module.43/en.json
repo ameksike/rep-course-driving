@@ -1,0 +1,1057 @@
+{
+  "title": "Driving Licence B - Module 43",
+  "description": "Covers the most common pedestrian risk behaviours, danger signs for nearby obstacles, the use of the motorway hard shoulder, the meaning of white and red road markings, orange road works markings, and mandatory insurance coverage.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "Among the most common risky behaviours committed by pedestrians is...",
+      "type": "single",
+      "explanation": "<div><div><p>The most common <strong>violations</strong> and risky behaviour by <strong>pedestrians</strong> are:</p> <ul> <li>Stepping onto or <strong>crossing</strong> the road in a non-compliant manner.</li> </ul> <ul> <li><strong>Not positioning themselves correctly</strong> on carriageways or hard shoulders.</li> </ul> <ul> <li><strong>Not using</strong> <strong>pedestrian crossings</strong> or not respecting <strong>traffic lights.</strong></li> </ul> <ul> <li><strong>Getting out of a vehicle without checking if another is coming.</strong></li> </ul> <p>The <strong>violations</strong> by <strong>drivers</strong> that most frequently endanger pedestrians are:</p> <ul> <li>Failing to comply with <strong>traffic light</strong> indications on amber or red.</li> </ul> <ul> <li><strong>Not respecting the</strong> <strong>right of way</strong> of pedestrians.</li> </ul> <ul> <li><strong>Parking</strong> on the <strong>pavement</strong> or on <strong>pedestrian crossings</strong>.</li> </ul> <ul> <li><strong>Not reducing speed</strong> at pedestrian crossings.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:85208883"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "crossing the road in a compliant manner.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "respecting traffic lights but not pedestrian crossings.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "not positioning themselves correctly on carriageways or hard shoulders.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "02",
+      "text": "These signs indicate danger due to the proximity of...",
+      "type": "single",
+      "explanation": "<div><div><p>P-13 b <br><strong> DANGEROUS BEND TO THE LEFT </strong><strong><br><br></strong> Danger due to the proximity of a dangerous bend to the left. <br>&#x1F4D6;</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:85209395"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a narrowing.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a bend to the left.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "bends and the prohibition on overtaking.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "03",
+      "text": "On this motorway, when can you travel on the hard shoulder?",
+      "type": "single",
+      "explanation": "<div><div><p>Drivers of <strong>vehicles</strong> whose <strong>MAM does not exceed 3,500 kg</strong> must also travel on the <strong>right-hand hard shoulder</strong>, or use the indispensable part of the carriageway, when they travel in an <strong>emergency</strong> at a speed <strong>below the minimum</strong> required (abnormally reduced), <strong>seriously disrupting traffic. </strong><br><br><strong>If they do not seriously disrupt</strong> traffic, they shall <strong>travel in the right-hand lane</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:85209515"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Never.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When there are many vehicles on the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When travelling at an abnormally reduced speed due to an emergency or breakdown.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "04",
+      "text": "White and red road markings, what do they indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Access marking to a runaway truck ramp</strong></p> <p>A chequerboard pattern of white and red squares indicates the point where an emergency braking zone begins, prohibiting stopping, parking or the use of this surface for other purposes.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-2.3 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-2.3 (3-6.5) CP:320313"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "An area reserved for lorry parking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "An area reserved for the start of car races.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "An area reserved for emergency braking, where I cannot stop or park.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "05",
+      "text": "Of the following, which is a characteristic symptom of the onset of fatigue while driving?",
+      "type": "single",
+      "explanation": "<div><div><p>If we drive many hours without resting, sooner or later our performance will start to decrease and, almost without noticing it, driving will become increasingly more dangerous. For this reason, it is vital that we know the <strong>effects</strong> that fatigue has on the driver and that we know how to recognise the onset of its <strong>symptoms</strong> in time.</p> <p>Among the <strong>effects of fatigue</strong>, we can highlight the following alterations:</p> <ul> <li><strong>Vision</strong> may become <strong>blurred</strong> and <strong>auditory sensitivity</strong> may decrease.</li> </ul> <ul> <li>The feeling of heaviness and <strong>muscle stiffness</strong> increases, as well as <strong>neck and back pain</strong>, migraines, cramps and other unpleasant sensations.</li> </ul> <ul> <li><strong>The driver's ability to concentrate decreases</strong>, so they <strong>become distracted more easily</strong> and on more occasions.</li> </ul> <ul> <li><strong>The number of trajectory corrections decreases</strong> and <strong>movements</strong> are <strong>slower and less precise</strong>, so manoeuvres will be less effective with a considerable increase in errors.</li> </ul> <ul> <li>Movements indicating fatigue appear, such as <strong>frequent changes of posture</strong> to <strong>get comfortable</strong>, <strong>stretching</strong>, <strong>yawning</strong>, <strong>blinking</strong>, etc.</li> </ul> <ul> <li>Driving becomes <strong>much more passive</strong> (automated).</li> </ul> <ul> <li><strong>More risks are taken</strong> and hostile or aggressive behaviour towards other users increases.</li> </ul> <ul> <li>The quantity and quality of information gathered from the environment decreases.</li> </ul> <ul> <li>Errors in decision-making increase.</li> </ul> <ul> <li><strong>Reaction capacity decreases</strong>, so <strong>reaction time is longer</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Fatigue alters perception, attention, mobility, behaviour and decision-making.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:825519"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Relevant information is better distinguished from irrelevant information.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A decrease in the number of steering corrections.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "An increase in visual acuity.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "06",
+      "text": "In a roadworks area, horizontal road markings are coloured...",
+      "type": "single",
+      "explanation": "<div><div><p>Roadworks that obstruct traffic must be signposted both by day and by night and lit with beacons during night-time hours or when weather or environmental conditions require it.</p> <p>On sections where <strong>roadworks</strong> are being carried out, <strong>road markings and the background of some warning signs</strong> for danger, regulatory signs <strong>and all lane and directional signs shall be yellow</strong> (their <strong>meaning shall be the same</strong> as those used when there are no roadworks).</p> <p>During repair works, vehicles, horses and livestock shall travel where indicated. Furthermore, vehicles that find another waiting in their direction must position themselves behind it, close to the right edge, and wait for it to advance.</p> <p>Carrying out roadworks without the corresponding authorisation, as well as cases of removal, concealment, alteration or deterioration of permanent or occasional signage, shall be considered very serious violations.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-4 (3-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-4 (3-1.2) CP:321631"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "yellow.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "red.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "white.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.2"
+    },
+    {
+      "id": "07",
+      "text": "On interurban roads with three or more lanes in the same direction of travel, may a vehicle combination of more than 7 metres use the lane immediately to the right?",
+      "type": "single",
+      "explanation": "<div><div><p>With <strong>three or more lanes</strong> in the same direction, <strong>lorries</strong>, <strong>vans</strong>, <strong>special vehicles</strong> with MAM exceeding 3,500 kg, and <strong>vehicle combinations</strong> of <strong>more than seven metres</strong> in length, shall travel in the rightmost lane, being able exceptionally to use the next lane, but never the remaining ones.</p> <p><br>These vehicles may leave the right-hand lane <strong>when traffic or road circumstances</strong> <strong>advise</strong> it and on condition that they <strong>do not hinder</strong> the movement of vehicles following them.</p> <p><strong>Other motor vehicles</strong> shall travel on the right and <strong>may use the other</strong> lanes<strong>. </strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.2 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.2 (1-2.3) CP:321284"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, if traffic or road circumstances advise it and it does not hinder the movement of another vehicle following it.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it can only travel in the right-hand lane.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in all cases.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "08",
+      "text": "What damages does the mandatory insurance cover for the person who causes an accident?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>The following damages caused are covered</strong></p> <ul> <li>To <strong>persons</strong>, <strong>except</strong>: <ul> <li>damages due solely to the <strong>conduct</strong> or <strong>negligence</strong> of the injured party, or</li> <li>to force majeure unrelated to the driving or operation of the vehicle; defects or breakdowns of the vehicle shall not be considered cases of force majeure.</li> </ul> </li> </ul> <ul> <li>To the <strong>property</strong> of <strong>third parties</strong> when <strong>civil liability arises</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong>The following damages are not covered:</strong></p> <ul> <li><strong>Personal injuries to the driver of the vehicle that caused the accident.</strong></li> </ul> <ul> <li>Damages suffered by the insured vehicle, the goods transported in it, and assets belonging to the policyholder, the insured, the owner or the driver, as well as those of their spouse or relatives up to the third degree of consanguinity or affinity.</li> </ul> <ul> <li>Personal and material damages if the vehicle responsible for the accident was <strong>stolen</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.3.2 (6-2.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.3.2 (6-2.3.2) CP:320318"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Damages to the vehicle of the person who caused the accident.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Damages to the other vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Damages to both vehicles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-6.pdf",
+      "manualSection": "6-2.3.2"
+    },
+    {
+      "id": "09",
+      "text": "What does this sign mean?",
+      "type": "single",
+      "explanation": "<div><div><p>S-11</p> <p><strong>ONE-WAY SINGLE-LANE CARRIAGEWAY</strong></p> <p><strong>&nbsp;</strong></p> <p>Indicates that on the single-lane carriageway that continues in the direction of the arrow, vehicles must travel in the direction indicated by it, and that travelling in the opposite direction is prohibited.</p> <p>&nbsp;</p> <p>S-11a</p> <p><strong>ONE-WAY TWO-LANE CARRIAGEWAY</strong></p> <p><strong>&nbsp;</strong></p> <p>Indicates that on the two-lane carriageway that continues in the direction of the arrows, vehicles must travel in the direction indicated by them, and that travelling in the opposite direction is prohibited.</p> <p>&nbsp;</p> <p>S-11b</p> <p><strong>ONE-WAY THREE-LANE CARRIAGEWAY</strong></p> <p><strong>&nbsp;</strong></p> <p>Indicates that on the three-lane carriageway that continues in the direction of the arrows, vehicles must travel in the direction indicated by them, and that travelling in the opposite direction is prohibited. If there are more lanes, the number of arrows will be adjusted accordingly.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:320304"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A carriageway with three lanes in which lateral movement is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A carriageway with three lanes in which changing direction is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A one-way carriageway with three lanes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "10",
+      "text": "As a general rule, which side of the vehicle should passengers exit from?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, <strong>passengers shall enter and exit</strong> the vehicle <strong>through</strong> the door on the <strong>side closest to the edge of the road</strong>.</p> <p>It is <strong>prohibited to travel with the vehicle's doors open</strong>, to <strong>open them before the vehicle has completely stopped and to open them</strong> or alight from the vehicle <strong>without first ensuring that doing so does not pose a danger</strong> or inconvenience to other users, especially riders of two-wheeled vehicles.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-3 (5-3)</div><p></p></div>",
+      "topics": [
+        "TC 5-3 (5-3) CP:824121"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "From the right or left side, depending on where they are seated.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Always from the right side.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "From the side closest to the edge of the road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-3"
+    },
+    {
+      "id": "11",
+      "text": "Driver fatigue is a risk factor linked to traffic accidents. What is most likely to cause or increase driver fatigue?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Poor maintenance condition</strong>, such as defects in the steering, suspension, etc.</li> </ul> <ul> <li>Driving at night with <strong>poor lighting</strong>.</li> </ul> <ul> <li><strong>Poor ventilation</strong> or a <strong>high temperature</strong> inside the vehicle (to prevent fatigue, maintain a temperature <strong>between 20 and 23 °C</strong>).</li> </ul> <ul> <li><strong>Poor design of the seat or other interior elements</strong> of the vehicle (not ergonomic).</li> </ul> <p><br>&nbsp;</p> <p><strong><em>These circumstances can make driving more uncomfortable and difficult.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:6779"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Consuming water, juices or soft drinks to stay hydrated.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Resting frequently on long journeys.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Poor ventilation or a high temperature in the passenger compartment.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "12",
+      "text": "Outside built-up areas, the following must always travel on their right...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>On urban roads</strong>, they shall travel on the <strong>right or on the left</strong>, depending on traffic, road or visibility conditions.</li> </ul> <ul> <li><strong>Outside built-up areas and on through roads</strong>, as a general rule they shall travel <strong>on the left</strong>, and may travel on the right when it is safer.</li> </ul> <ul> <li>Those <strong>pushing or pulling</strong> a two-wheeled cycle or moped, handcarts or similar devices, people travelling in wheelchairs, and <strong>groups of pedestrians</strong> led by a person or forming a procession must travel on their <strong>right</strong>. Furthermore, they must obey the <strong>signs</strong> of drivers applicable to them (officers and traffic lights always).</li> </ul> <p>Except when forming a procession, pedestrians must walk one behind the other, especially in cases of poor visibility or heavy vehicle traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.1.2 (1.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.1.2 (1.3.1) CP:320054"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "any group of pedestrians led by a person.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "pedestrians, but in built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "all pedestrians.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1.3.1"
+    },
+    {
+      "id": "13",
+      "text": "The driver of the yellow car...",
+      "type": "single",
+      "explanation": "<div><div><p>When on a two-way road there are <strong>double dashed lines marking a lane</strong> on both sides, they <strong>indicate that</strong> it <strong>is reversible</strong>, meaning that traffic in it may be regulated in <strong>either direction</strong> using <strong>lane traffic lights</strong> (square) or other means.</p> <p>Drivers travelling on them <strong>must</strong> have <strong>at least</strong> the <strong>dipped headlights</strong> on both by day and by night. Furthermore, they <strong>must not</strong> <strong>invade</strong> the <strong>lane</strong> to their <strong>left</strong>.</p> <p>The maximum speed of these lanes is not limited, so travel at the <strong>maximum road speed</strong> is permitted. <strong>There is also no restriction on use</strong>, so all drivers may use them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.3 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.3 (1-2.5) CP:100041097"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "is travelling on a reversible lane.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "cannot use the lane they are travelling in.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "must have at least two occupants to use the lane they are travelling in.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "14",
+      "text": "If you are about to overtake and the vehicle ahead has turned on the left indicator, indicating its intention to overtake, who has priority to overtake?",
+      "type": "single",
+      "explanation": "<div><div><p>3rd. <strong>Check</strong> that:</p> <ul> <li>The driver of the vehicle <strong>you intend to overtake has not indicated their intention to move</strong> to the same side, as if they have they will have priority. However, if after a prudent period of time this driver has not started the move, they may be overtaken by first warning them with acoustic or optical signals.</li> </ul> <ul> <li>The drivers of the <strong>vehicles following</strong> you in the same lane, <strong>have not started the manoeuvre</strong> of overtaking your vehicle.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.1 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.1 (2-4.1) CP:320591"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The driver of the vehicle that has already turned on the indicator.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The one travelling at the highest speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The one who starts the lateral move first.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "15",
+      "text": "Are inappropriate speed, alcohol and illnesses considered risk factors?",
+      "type": "single",
+      "explanation": "<div><div><p>Therefore, the key to reducing the probability of having an accident is to avoid risk factors, especially those that depend on the driver themselves, such as inappropriate speed, distractions, fatigue, sleepiness, illnesses, medicines, alcohol and drugs.</p> <p><em><strong>Speeding along with distractions are responsible for most accidents on all types of roads</strong></em>.</p> <p>But <strong>additionally</strong>, it is also necessary for the driver to do everything in their power to <strong>avoid risk factors that depend on the vehicle or the road and its environment</strong>:</p> <ul> <li>Most <strong>accidents caused by mechanical failure</strong> can be avoided with adequate preventive inspection and maintenance of the vehicle, <strong>investing in its safety</strong> and following the schedule established by the manufacturer.</li> </ul> <p><em><strong>Vehicles more than ten years old tend to be involved in more accidents.</strong></em></p> <ul> <li><strong>Accidents due to the road factor</strong> can be avoided by adapting driving to environmental conditions (<strong>adjusting speed and increasing safety distance</strong>, taking into account weather conditions and roadworks).</li> </ul> <p><em><strong>We can avoid accidents by driving as safely as possible at all times, which depends on the driver and the good condition of the vehicle.</strong></em></p> <p>To reduce the high numbers of deaths and injuries in road accidents, the collaboration of all social agents is necessary. <strong>We can contribute by making accident prevention one of our greatest concerns</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:85208125"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Inappropriate speed and alcohol yes, but not illnesses.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "16",
+      "text": "If you see through the rear-view mirror the police vehicle shown in the photograph, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Officers may give orders or instructions to users while using the luminous signal (V-1), through the public address system or by any other means, among which is the following:</p> <ul> <li><strong>Flashing or intermittent red light facing forward</strong>.</li> </ul> <p>Flashing or intermittent red light facing forward: the officer from a vehicle indicates to the driver ahead that they must stop the vehicle on the right side, in front of the police vehicle, in a place that does not create greater risks or inconvenience for other users, and following the instructions given by the officer through the public address system.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-3 (3-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-3 (3-2.3) CP:826489"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop the vehicle immediately.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Increase speed, as it is indicating that I am going too slowly.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop the vehicle on the right side, in front of the police vehicle, without posing risks to other users.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-3-2.pdf",
+      "manualSection": "3-2.3"
+    },
+    {
+      "id": "17",
+      "text": "An officer with both arms extended horizontally...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Requires all users approaching the officer to stop</strong>, from the directions that cross the one indicated by the extended arm(s), regardless of their direction of travel.</p> <p>This signal <strong>remains in force</strong> even if the officer lowers their arm(s), <strong>until they change position or give another signal</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-1 (3-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-1 (3-2.1) CP:320778"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "prohibits passage for all road users, except those already inside the intersection.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "signals stop only to vehicles approaching the officer from the front.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "signals stop to vehicles whose trajectory crosses the one indicated by the arms.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-3-2.pdf",
+      "manualSection": "3-2.1"
+    },
+    {
+      "id": "18",
+      "text": "Does speed affect the driver's visual field?",
+      "type": "single",
+      "explanation": "<div><div><p>Driving at <strong>high speed for a long time</strong> increases <strong>tension</strong>, <strong>accelerates</strong> the onset of <strong>fatigue</strong> and <strong>increases aggressive behaviour</strong>. Furthermore, if we have been doing so on wide, well-surfaced roads, it may give us the <strong>impression that we are travelling at a lower speed</strong> than we actually are.</p> <p>AN <strong>INCREASE IN SPEED</strong> PRODUCES A <strong>DECREASE</strong>...</p> <ul> <li>in the <strong>driver's visual field</strong> (<strong>tunnel effect</strong>): <ul> <li>only the <strong>centre of the road is perceived sharply</strong>,</li> <li>especially <strong>dangerous at intersections</strong> and lane changes.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to see and analyse</strong> what is happening around: <ul> <li>signs, pedestrians, other vehicles, etc. are <strong>perceived more poorly</strong>.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to anticipate</strong>: <ul> <li>it is more <strong>difficult to detect the intentions of others and react correctly</strong>, as well as to <strong>control the vehicle</strong> in an emergency situation.</li> </ul> </li> </ul> <ul> <li>in the <strong>ability to perceive and react</strong> to traffic events.</li> </ul> <p><em><strong>Excessive speed increases the probability of having an accident.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.1 (7-2.1) CP:852114793"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, the visual field decreases as speed increases.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, the visual field increases as speed increases.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "19",
+      "text": "In general, under the effects of cocaine...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Competitive, aggressive</strong> and <strong>impulsive</strong> behaviour.</li> </ul> <ul> <li><strong>Overestimation</strong> of ability. Decreased perception of risk. Higher accepted level of risk.</li> </ul> <ul> <li><strong>Dangerous</strong> driving. More <strong>violations.</strong></li> </ul> <ul> <li>Altered <strong>perception.</strong></li> </ul> <ul> <li><strong>Decreased ability to concentrate</strong>. Distractions increase.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-7 (7-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-7 (7-2.7) CP:822818"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the driver's ability to concentrate increases.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the driver's ability to concentrate decreases.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the environment is perceived more clearly and safer decisions are made.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.7"
+    },
+    {
+      "id": "20",
+      "text": "The reversing manoeuvre must be carried out...",
+      "type": "single",
+      "explanation": "<div><div><p>1st <strong>Check</strong>, <strong>even by getting out</strong> of the vehicle <strong>or through another person</strong>, that you can do so without obstructing or endangering other road users.</p> <p><br>2nd <strong>Signal</strong> with the <strong>reversing light</strong>, if the vehicle has one, <strong>or</strong> by extending the <strong>arm</strong> horizontally with the palm of the hand facing backwards.</p> <p><br>3rd <strong>Carry out</strong> the manoeuvre slowly and with the utmost care, stopping the vehicle quickly when you sense the proximity of another user, or as soon as safety requires.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.7-3 (2-7.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.7-3 (2-7.1) CP:320760"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "with the utmost care.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "by first warning with the hazard signal.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "as quickly as possible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-2-7.pdf",
+      "manualSection": "2-7.1"
+    },
+    {
+      "id": "21",
+      "text": "Are traffic accidents one of the main causes of injuries?",
+      "type": "single",
+      "explanation": "<div><div><p>Traffic accidents are <strong>one of the main causes of mortality and injuries in our country</strong>. The World Health Organisation (WHO) <strong>considers road accident rates to be a priority public health problem</strong> throughout the world.</p> <p>However, in general, society <strong>does not usually have much information</strong> about the true magnitude of the problem that accidents represent, so the problem is usually not evaluated adequately.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:90008193"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, but they are one of the main causes of mortality.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, and they are also one of the main causes of mortality.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, and they are not one of the main causes of mortality either.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "22",
+      "text": "A beacon signal consisting of a steady red light indicates that...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Steady red light</strong></p> <p>Indicates that the carriageway is completely closed to traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.3-2.1 (3-3)</div><p></p></div>",
+      "topics": [
+        "TC 3.3-2.1 (3-3) CP:85210415"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "from this point, speed must be reduced.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the carriageway is completely closed to traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "you must stop until the green light comes on.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-3-3.pdf",
+      "manualSection": "3-3"
+    },
+    {
+      "id": "23",
+      "text": "A driver who drives their vehicle under the influence of drugs...",
+      "type": "single",
+      "explanation": "<div><div><p>Like alcohol and some medications, illegal drugs can also seriously impair the ability to drive safely.</p> <p><strong><em>A large proportion of the most serious traffic accidents is related to the consumption of illegal drugs.</em></strong></p> <p>The Law <strong>prohibits driving</strong> on public roads by drivers of any vehicle <strong>with the presence of drugs</strong> in their system, excluding those substances used under medical prescription and for therapeutic purposes, provided that the vehicle is operated in compliance with the obligation of diligence, caution and non-distraction established by the Law.</p> <p><strong><em>People who drive under the influence of drugs or psychoactive substances put everyone around them at serious risk of an accident.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-7 (7-2.7)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-7 (7-2.7) CP:8509369"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "puts the road users around them at risk.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "puts only their own life at risk.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "takes fewer risks than a driver who does not consume drugs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.7"
+    },
+    {
+      "id": "24",
+      "text": "When suffering from a respiratory allergy and having a sneezing fit, the driver's ability to maintain concentration on traffic...",
+      "type": "single",
+      "explanation": "<div><div><p>The symptoms of this illness tend to be very similar to those of a common cold: watery eyes, blurred vision, the constant need to blow one's nose, sneezing, fatigue, headaches, etc., and they <strong>can produce</strong> <strong>errors</strong> in <strong>judging distances</strong> and a <strong>reduced ability to maintain concentration</strong> on traffic, in addition to the drowsiness that antihistamines used to relieve symptoms may cause.</p> <p><strong><em>An untreated respiratory illness (cold, allergy, etc.) can cause the driver drowsiness, loss of attention and concentration.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:85209673"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "is the same as when not sneezing.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "increases.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "decreases.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "25",
+      "text": "If you are riding a motorcycle in heavy rain, is there a risk of aquaplaning?",
+      "type": "single",
+      "explanation": "<div><div><p>Aquaplaning or hydroplaning is the phenomenon that occurs <strong>when travelling at excessive speed</strong> <strong>and the tyre tread cannot displace the layer of water</strong> on the road surface. In this situation the tyres <strong>lose</strong> <strong>grip and contact with the road surface</strong>, causing the driver to <strong>lose control</strong> of the vehicle as neither the steering nor the brakes respond.</p> <p><strong>The risk</strong> of aquaplaning <strong>increases</strong>:</p> <ul> <li>When the <strong>tyres do not have the correct pressure and tread</strong>.</li> </ul> <ul> <li>The <strong>higher</strong> the <strong>speed</strong>, even with tyres in good condition.</li> </ul> <ul> <li>On <strong>light vehicles with wide tyres</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:90001045"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, this phenomenon only occurs when driving private cars.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the brakes overheat.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, especially if travelling at high speed.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "26",
+      "text": "Does the driver of a private car have to comply with this sign?",
+      "type": "single",
+      "explanation": "<div><div><p>Roadworks that obstruct traffic must be signposted both by day and by night and lit with beacons during night-time hours or when weather or environmental conditions require it.</p> <p>On sections where <strong>roadworks</strong> are being carried out, <strong>road markings and the background of some warning signs</strong> for danger, regulatory signs <strong>and all lane and directional signs shall be yellow</strong> (their <strong>meaning shall be the same</strong> as those used when there are no roadworks).</p> <p>During repair works, vehicles, horses and livestock shall travel where indicated. Furthermore, vehicles that find another waiting in their direction must position themselves behind it, close to the right edge, and wait for it to advance.</p> <p>Carrying out roadworks without the corresponding authorisation, as well as cases of removal, concealment, alteration or deterioration of permanent or occasional signage, shall be considered very serious violations.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-4 (3-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-4 (3-1.2) CP:893289"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because it is not a fixed sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, even if there are no workers working on this section of roadworks.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only when there are workers working on this section of roadworks.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.2"
+    },
+    {
+      "id": "27",
+      "text": "Can you overtake the white vehicle on the right?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, overtaking is done <strong>on the left</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.3 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.3 (2-4.1) CP:321327"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because it is a dual carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, because it is travelling incorrectly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "28",
+      "text": "How should you join a public road from an exclusively private track?",
+      "type": "single",
+      "explanation": "<div><div><p>When joining a public road <strong>from inside a building or</strong> from an exclusively <strong>private track</strong> <strong>or from an unpaved road</strong>, drivers must travel at a <strong>speed</strong> that <strong>allows them to stop instantly</strong> in order to <strong>give way</strong> to <strong>vehicles and pedestrians</strong> approaching both from the right and from the left.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:100057007"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "At a speed that allows you to stop instantly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "At the maximum speed permitted on the road you are joining.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Slowly, giving way only to vehicles approaching from the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "29",
+      "text": "How must the load carried in a vehicle be positioned?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>load carried</strong> in the vehicle and the accessories used for its conditioning and protection must be placed so that they <strong>cannot:</strong></p> <ul> <li><strong>Compromise</strong> <strong>stability</strong>, as well as negatively influence acceleration and braking.</li> </ul> <ul> <li><strong>Conceal lighting devices</strong>, plates or badges and driver warnings.</li> </ul> <ul> <li><strong>Drag, fall or shift</strong> dangerously.</li> </ul> <ul> <li><strong>Produce noise, dust or other inconveniences</strong> that can be avoided (if it produces dust or may fall, <strong>it must be completely and effectively covered</strong>).</li> </ul> <p>It is <strong>prohibited to drive</strong> a vehicle whose <strong>load has fallen</strong> onto the road, due to <strong>poor securing</strong>, creating serious danger.<br>&nbsp;</p> <p>In <strong>private cars</strong>, the <strong>load</strong> must go in the <strong>boot</strong>, distributing its weight evenly. If this is not possible, you should know that:</p> <ul> <li><strong>Loose objects</strong> must not be placed in the passenger compartment, as they can be thrown out and injure the occupants.</li> </ul> <ul> <li>If you place <strong>heavy and bulky objects on the roof rack</strong>, they can compromise the stability of the vehicle and even <strong>overturn it.</strong> Furthermore, <strong>fuel consumption increases</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.2 (5-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.2 (5-2.2) CP:823600"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Loose, so that it moves around inside the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Concealing the vehicle's lighting devices.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "In a way that does not compromise the vehicle's stability.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-2.2"
+    },
+    {
+      "id": "30",
+      "text": "The driver of a vehicle stopped in an underpass for more than two minutes is required to...",
+      "type": "single",
+      "explanation": "<div><div><p>If due to <strong>traffic requirements</strong> you need to <strong>stop your vehicle inside</strong> a <strong>tunnel</strong> or underpass, you must:</p> <ul> <li><strong>Stop as far as possible from the vehicle</strong> ahead.</li> </ul> <ul> <li><strong>Switch off the engine</strong> until you can resume travel; <strong><em>if forced to remain stopped for more than 2 minutes</em></strong>, you <strong>must comply with this requirement in any enclosed space</strong>.</li> </ul> <ul> <li>Keep <strong>the sidelights on and temporarily activate the hazard lights</strong> to warn those travelling behind.</li> </ul> <p>No user should enter a tunnel or underpass if a traffic light at its entrance does not permit entry, with the exception of emergency, breakdown and road maintenance service crews.</p> <p>At all times, drivers and users travelling through a tunnel or underpass must obey the indications of traffic lights and variable message panels, and follow the instructions they receive through the public address system or any other means.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.3 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.3 (2-8.1) CP:8509355"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "switch off the engine and keep the sidelights on.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "keep both the engine and the sidelights on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "switch off the sidelights and keep the engine on.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    }
+  ]
+}

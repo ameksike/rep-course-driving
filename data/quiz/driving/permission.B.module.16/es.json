@@ -1,0 +1,1093 @@
+{
+  "title": "Permiso de Conducción B - Modulo 16",
+  "description": "Trata los efectos de las drogas ilegales en la percepción del riesgo, las normas de circulación por arcenes en autovías, los límites de sobresaliente de carga en motos, los patrones de atropello a niños y las enfermedades cotidianas que afectan a la capacidad de conducir.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "El consumo de drogas de abuso o ilegales, ¿puede alterar la percepción del riesgo?",
+      "type": "single",
+      "explanation": "<div><div><p>El alcohol <strong>es un importante factor de riesgo</strong> al volante, <strong>responsable de muchos muertos y heridos</strong> cada año en todo el mundo. <strong>A</strong><strong>ltera gravemente la capacidad</strong> para conducir con seguridad, <strong> incluso tomando pequeñas cantidades</strong>.</p> <p><strong>Efectos&nbsp;y alteraciones que produce en el conductor</strong>...</p> <p><strong>Comportamiento:</strong></p> <ul> <li>Tiene una <strong>falsa seguridad en sí mismo</strong>, por lo que <strong>asume más riesgos</strong>.</li> </ul> <ul> <li>Suele ser <strong>menos prudente</strong> y <strong>comete</strong> más <strong>infracciones</strong>.</li> </ul> <ul> <li>Puede responder de una forma <strong> impulsiva, agresiva o descortés</strong> ante los demás.</li> </ul> <p><strong>Percepción del entorno:</strong></p> <ul> <li>Se<strong> aprecian </strong> de forma<strong> incorrecta </strong> las<strong> distancias y </strong> las<strong> velocidades</strong> a las que circulan los demás conductores.</li> </ul> <ul> <li>Se <strong> reduce el campo visual</strong> (<strong>visión túnel</strong>).</li> </ul> <ul> <li><strong>Percibe peor</strong> las señales y las luces de los semáforos o de los otros vehículos.</li> </ul> <ul> <li>Es <strong> más</strong> sensible a los <strong> deslumbramientos</strong>.</li> </ul> <p><strong>Atención:</strong></p> <ul> <li><strong>Aumentan las distracciones</strong> al volante, especialmente en situaciones complejas.</li> </ul> <p><strong>Psicomotricidad:</strong></p> <ul> <li>Se <strong>reduce la precisión</strong> y es más <strong>difícil que coordine</strong> correctamente sus <strong>movimientos</strong>.</li> </ul> <p><strong>Proceso de toma de decisiones:</strong></p> <ul> <li><strong>Aumenta el tiempo de reacción</strong>.</li> </ul> <ul> <li>Se cometen más errores.</li> </ul> <p><strong><em>Los conductores que circulan con frecuencia bajo los efectos del alcohol, tienen mayor probabilidad de terminar sufriendo o causando un accidente.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100010385"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, aumenta y el conductor percibe mejor las situaciones de riesgo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, disminuye y el conductor percibe peor las situaciones de riesgo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, el consumo de drogas no altera la percepción del riesgo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "02",
+      "text": "¿Cuándo se debe circular por el arcén en una autovía?",
+      "type": "single",
+      "explanation": "<div><div><p>También deben circular por el <strong> arcén de la derecha</strong>, o utilizar la parte imprescindible de la calzada, los conductores de <strong> vehículos</strong> cuya <strong> MMA no exceda de 3.500 kg</strong> cuando circulen <strong> por emergencia</strong> a una <strong> velocidad inferior a la mínima</strong> exigida (anormalmente reducida), <strong> perturbando gravemente la circulación. </strong><br><br><strong>Si no perturban</strong> gravemente la circulación <strong> circularán por el carril de la derecha</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:90007909"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cuando se vaya a salir de la misma.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cuando por avería o emergencia se circule a menos de 60 km/h y se entorpezca la circulación de otros usuarios.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cuando la circulación sea muy densa.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "03",
+      "text": "En una motocicleta de anchura inferior a 1 metro, la carga no debe sobresalir...",
+      "type": "single",
+      "explanation": "<div><div><p>En los vehículos de <strong> anchura inferior a un metro</strong> (motos, ciclomotores, etc.), la carga podrá sobresalir:</p> <ul> <li><strong>0,25</strong> metros por la parte <strong> trasera</strong>.</li> </ul> <ul> <li><strong>0,50</strong> metros a <strong> cada lado</strong> de su eje longitudinal.</li> </ul> <p>En estos vehículos <strong>la carga no podrá sobresalir por la parte delantera</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.4 (5-2.4)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.4 (5-2.4) CP:835954"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "más de 0,25 metros a cada lado de su eje longitudinal.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "más de 0,50 metros a cada lado de su eje longitudinal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "más de 0,20 metros por la parte posterior.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "04",
+      "text": "La mayoría de los atropellos a niños se produce...",
+      "type": "single",
+      "explanation": "<div><div><p>Las <strong> principales causas </strong> de los atropellos a niños son las <strong> imprudencias, el desconocimiento de la normativa y sus limitaciones</strong> perceptivas y cognitivas, entre las cuales destacan las siguientes:<br>&nbsp;</p> <ul> <li><strong>Su campo visual es limitado. </strong> Debido a su <strong> baja estatura</strong>, los niños tiene un campo visual <strong> menor que el de los adultos</strong>.</li> </ul> <ul> <li><strong>Problemas en la audición. </strong> Los menores de siete años no son totalmente capaces de localizar la dirección de un vehículo que se aproxima sólo por el sonido.</li> </ul> <ul> <li><strong>Bajo control de la atención. </strong> Los menores de diez años no suelen prestar la atención suficiente para ir seguros, por lo que pueden distraerse con facilidad.<strong> </strong></li> </ul> <ul> <li><strong>Suelen confundir \"ver\" con \"ser visto\". </strong> Cuando ven un coche, pueden pensar automáticamente que el conductor también les ha visto a ellos.</li> </ul> <ul> <li><strong>Desconocen la normativa de tráfico. </strong> No suelen conocer todas las <strong> señales</strong> <strong> y los comportamientos adecuados para circular</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>La mayoría de los atropellos a niños se produce al término de la jornada escolar.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.2 (7-1.4) CP:85209685"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "al término de la jornada escolar.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "al inicio de la jornada escolar.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "durante los fines de semana.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "05",
+      "text": "Los síntomas de las enfermedades más comunes, como gripes, resfriados o alergias, ¿pueden afectar a las capacidades para conducir con seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Los síntomas de esta enfermedad suelen ser muy similares a los de un simple resfriado: ojos llorosos, visión borrosa, necesidad de sonarse constantemente, estornudos, fatiga, dolores de cabeza, etc, y&nbsp;<strong>pueden producir</strong> <strong> errores</strong> en el <strong> cálculo de las distancias</strong> y una<strong> menor capacidad para mantener la concentración </strong> en el tráfico, además de la somnolencia que puede provocar los antihistamínicos utilizados para aliviar los síntomas.</p> <p><strong><em>Una enfermedad respiratoria sin el debido tratamiento (resfriado, alergia, etc), puede causar en el conductor somnolencia, pérdida de atención y de concentración.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:100058465"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, y resultan tan familiares que a veces se olvidan sus síntomas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pero no es necesario tomar ninguna precaución.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, sus síntomas no afectan a las capacidades para conducir.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "06",
+      "text": "¿En cuál de las siguientes situaciones es de gran ayuda para el conductor contar en su vehículo con el sistema de alerta de tráfico cruzado o RCTA?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>RCTA - Alerta de tráfico cruzado</strong></p> <p>El sistema supervisa el tráfico trasero en sentido transversal al salir marcha atrás de un hueco de aparcamiento en batería. Si detecta un vehículo aproximándose y el tiempo estimado de colisión entre ambos es de 2 a 3,5 segundos en base al cálculo de la distancia relativa/velocidad relativa, se emitirá un aviso sonoro y/o visual en la pantalla multifunción del vehículo o en los propios espejos retrovisores exteriores. (Algunos fabricantes, si el conductor no reacciona ante el aviso, llegan a intervenir en los frenos con la máxima fuerza en caso de colisión inminente, siempre que se circule a una velocidad inferior a 15 km/h).</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.4 (7-3.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.4 (7-3.4) CP:6746"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Al incorporarse a la circulación desde un estacionamiento en batería sin dar marcha atrás.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Al arrancar el vehículo en una pendiente ascendente, especialmente si es en curva.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Al incorporarse a la circulación dando marcha atrás cuando la visibilidad es reducida.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "07",
+      "text": "Al salir de un garaje, ¿debe ceder el paso?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando se salga a una vía pública <strong> desde el interior de un inmueble o</strong><strong> </strong> desde un <strong> camino</strong><strong> </strong> exclusivamente <strong> privado&nbsp;</strong><strong>o desde una vía sin pavimentar</strong>, los conductores deberán circular a una <strong> velocidad</strong><strong> </strong> que les <strong> permita detenerse en el acto</strong><strong> </strong> para <strong> ceder el paso</strong><strong> </strong> a los <strong> vehículos y a los peatones</strong><strong> </strong> que se aproximen tanto por la derecha como por la izquierda.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.2-2 (2-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.2-2 (2-2.1) CP:320351"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, a los peatones y a los vehículos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pero sólo a los peatones que van por la acera.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No es obligatorio.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "08",
+      "text": "Un vehículo lleva más carga que la Masa Máxima Autorizada (MMA). ¿Está permitido circular así?",
+      "type": "single",
+      "explanation": "<div><div><p>Además de la obligación que tiene <strong>el conductor</strong> de estar en todo momento en condiciones de controlar su vehículo, también está <strong>obligado a mantener la posición adecuada, cuidar que la mantengan el resto de los pasajeros y colocar adecuadamente los objetos y animales transportados</strong>, para que no haya interferencia entre el conductor y cualquiera de ellos.</p> <p><strong>El número de personas</strong> transportadas <strong>no debe ser superior al número de plazas</strong> (cada persona ocupa una plaza independientemente de su edad).</p> <p><strong>Tampoco</strong> se puede <strong>superar la masa máxima autorizada</strong> del vehículo (MMA), por lo que se deberá tener en cuenta el peso de las personas transportadas y su equipaje.</p> <p>En un turismo, tanto <strong>el número de plazas</strong> (o asientos), <strong>como la MMA</strong>, se encuentran <strong>anotados</strong> tanto <strong>en la tarjeta de inspección técnica como en el permiso de circulación</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-1 (5-1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1 (5-1) CP:320746"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, cuando es un vehículo de transporte de mercancías.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque es peligroso.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, pero solamente cuando transporta equipaje y personas dentro de poblado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1"
+    },
+    {
+      "id": "09",
+      "text": "La tasa máxima de alcohol en aire espirado permitida a un conductor novel mayor de edad es de...",
+      "type": "single",
+      "explanation": "<div><div><p>La <strong>tasa de alcoholemia es la cantidad de alcohol que existe en la sangre</strong>, se mide por la:</p> <ul> <li>Cantidad de <strong>gramos</strong> de alcohol que hay en un litro de <strong>sangre</strong> <strong> (g/l).</strong></li> </ul> <ul> <li>Cantidad de <strong>miligramos</strong> de alcohol que hay en un litro de <strong>aire espirado</strong> <strong> (mg/l).</strong></li> </ul> <p><br>Por debajo de las tasas permitidas, también es posible tener un accidente debido a los efectos del alcohol.</p> <p><em><strong>La única tasa realmente segura es 0,0 g/l.</strong></em></p> <p>Los <strong>efectos del alcohol son mayores en los conductores con poca experiencia</strong> al volante. Por eso, a los conductores noveles se les aplica una tasa de alcoholemia menor.</p> <p>La tasa máxima de alcoholemia según el tipo de conductor es la siguiente:</p> <ul> <li><strong>Menor de edad:</strong> 0 mg/l en aire espirado y 0 g/l en sangre.<br>&nbsp;</li> <li><strong>Novel </strong><em>(durante los 2 años siguientes a la obtención del primer permiso o licencia de conducción)</em><strong> y Profesional </strong><em>(transporte de mercancías en camiones y furgones de MMA mayor de 3,5 t, viajeros en autobús de más de 9 plazas,&nbsp;o servicio público, transporte escolar y de menores, mercancías peligrosas, transportes especiales o servicio de urgencia)</em><strong>:</strong> 0,15 mg/l en aire espirado y 0,3 g/l en sangre.</li> </ul> <ul> <li><strong>Resto de conductores, incluidos los de Bicicletas y Vehículos de Movilidad Personal:</strong> 0,25 mg/l en aire espirado y 0,5 g/l en sangre.</li> </ul> <p>Solo se contará la antigüedad de la licencia de conducción cuando se conduzca algún vehículo de los que autoriza a conducir dicha licencia.</p> <p><strong>A partir de julio de 2022, los autobuses</strong> de más de 9 plazas incluido el conductor con <strong>interface para alcoholímetros antiarranque</strong> deberán disponer de ellos y <strong>su uso será obligatorio</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100058262"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "0,30 miligramos por litro durante los dos primeros años.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "0,25 miligramos por litro durante el primer año.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "0,15 miligramos por litro durante los dos primeros años.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "10",
+      "text": "Si durante la conducción aparecen síntomas de sueño o de fatiga, lo más aconsejable para evitar un accidente es...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Presta mucha atención a los signos y <strong> síntomas del sueño y de la fatiga</strong>.</li> </ul> <ul> <li>Si te encuentras cansado o tienes sueño, lo mejor es <strong> parar a descansar </strong> en un lugar adecuado y<strong> dormir</strong> <strong> el tiempo que necesites</strong> (20-30 minutos suelen ser suficientes). Una buena forma de recuperarse de la fatiga, es parar y dar un pequeño paseo para tomar aire y estirar las piernas.</li> </ul> <ul> <li>Descansa al menos <strong> 20-30 minutos cada 2 horas o cada 200 kilómetros </strong> como máximo. No obstante, debes descansar con <strong> más frecuencia </strong> si te encuentras en alguna de las <strong> circunstancias que favorecen la aparición</strong> de estos factores de riesgo.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Antes de iniciar un viaje, es aconsejable planificar los descansos que se van a realizar.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.3 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.3 (7-2.2) CP:85211812"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "parar a descansar en un lugar adecuado y dormir un rato si fuera preciso.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "aumentar la velocidad para llegar antes al destino final.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "circular por vías interurbanas para que la conducción sea menos monótona.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "11",
+      "text": "En vías interurbanas, los ciclos y ciclomotores de dos ruedas, ¿dónde deben situarse para girar a la izquierda?",
+      "type": "single",
+      "explanation": "<div><div><p>Si las <strong>dimensiones del vehículo</strong> u <strong>otras circunstancias</strong> que lo justificaran, impiden realizar el cambio de dirección aplicando las normas indicadas, <strong>el conductor adoptará las precauciones necesarias</strong> para evitar todo peligro al llevarlo a cabo.</p> <p>En vías <strong>interurbanas</strong>, los conductores de <strong>ciclos y ciclomotores</strong> de dos ruedas que pretendan cambiar de dirección a la izquierda, <strong>si no existe un carril</strong> especialmente <strong>acondicionado</strong> para realizar la maniobra, <strong>deberán colocarse en el arcén de la derecha</strong>, si es posible, e iniciarlo desde ese lugar.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.5-3 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-3 (2-5.1) CP:7508582"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A la derecha, fuera de la calzada si es posible, e iniciarlo desde ese lugar.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "En el centro, sin invadir el sentido contrario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "En el carril izquierdo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "12",
+      "text": "Muchos atropellos a peatones se producen...",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Extremar la atención y disminuir&nbsp;la velocidad</strong>, si procede: <ul> <li>Al aproximarse a un <strong> autobús parado</strong>, sobre todo si es de transporte escolar, ya que se <strong> pueden cruzar peatones ocultos</strong> por el propio autobús.</li> <li>Al acercarse a <strong> pasos para peatones</strong>, zonas escolares o <strong> aglomeraciones.</strong></li> <li>Al <strong> salir de un garaje</strong>, especialmente en las rampas.</li> <li>Cuando un <strong> vehículo se detenga delante</strong>. Los ocupantes pueden abrir la puerta y bajar sin fijarse.</li> <li>Cuando los peatones van <strong> hablando </strong> por el <strong> móvil</strong>. En ocasiones no están atentos y debemos <strong> prestarles más atención</strong>.</li> <li>Cuando se circula&nbsp;por <strong> carreteras próximas a poblaciones y lugares de ocio</strong>, <strong> especialmente en </strong> los meses de <strong> verano</strong>.</li> <li>Cuando las <strong> condiciones meteorológicas </strong> son <strong> adversas</strong>, como por ejemplo los días de <strong> lluvia</strong>. Los peatones suelen realizar <strong> mayores conductas de riesgo </strong> en esos días.</li> </ul> </li> </ul> <ul> <li><strong>No hacer&nbsp;señales para que crucen la calzada</strong>. Los demás conductores pueden no haberse dado cuenta de su presencia y el peatón, confiado, puede ser atropellado.</li> </ul> <ul> <li><strong>Tener cuidado con la marcha atrás</strong>. Muchos atropellos se producen porque el conductor no ha visto al peatón.</li> </ul> <ul> <li><strong>No aparcar encima de la acera </strong> ya que obliga al peatón a invadir la calzada.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:321006"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "en autopistas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "cuando los vehículos circulan marcha atrás.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "durante la noche.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "13",
+      "text": "Intentar expulsar un insecto del vehículo mientras se conduce, ¿es peligroso?",
+      "type": "single",
+      "explanation": "<div><div><p>La principal causa de distracciones son los factores relacionados con el estado psicofísico y el&nbsp;comportamiento del conductor, como:</p> <ul> <li>La<strong> fatiga </strong> y la<strong> somnolencia</strong>.</li> </ul> <ul> <li>El<strong> estrés</strong>, la<strong> ansiedad </strong> o la<strong> depresión</strong>.</li> </ul> <ul> <li>La <strong> edad avanzada</strong>.</li> </ul> <ul> <li>El consumo de<strong> alcohol</strong>,<strong> drogas</strong> y algunos <strong> fármacos</strong>.</li> </ul> <ul> <li><strong>Características de su personalidad</strong>.</li> </ul> <ul> <li><strong>Comportamientos que requieren la atención</strong> del conductor<strong> </strong> durante demasiado tiempo (conductas interferentes), como por ejemplo: <ul> <li>Usar el <strong> teléfono móvil </strong> (es la conducta que produce más distracciones).</li> <li>Mirar un mapa, seguir indicaciones o manipular un<strong>&nbsp;GPS</strong>&nbsp;para llegar a un destino. No obtante, este dispositivo es <strong>compatible con la atención permanente</strong>&nbsp;a la conducción.</li> <li>Manipular el <strong> aparato de música.</strong></li> <li><strong>Pensar </strong> en cosas ajenas al tráfico que requieran mucha concentración.</li> <li>Concentrar la atención en una <strong> conversación o discutir</strong> con un acompañante.</li> <li><strong>Girar la cabeza </strong> para hablar con un pasajero.</li> <li><strong>Jugar </strong> con un niño o con los acompañantes.</li> <li>Expulsar a un <strong> insecto </strong> del vehículo.</li> <li><strong>Comer, beber o fumar </strong> conduciendo.</li> <li><strong>Mirarse en el espejo</strong> retrovisor o quedarse mirando a algún <strong> objeto del entorno de la vía</strong>,<strong> </strong> como por ejemplo, los <strong> carteles publicitarios</strong>.</li> <li><strong>Buscar </strong> un lugar para estacionar o<strong> </strong> informaciones en la vía, como un hotel, un restaurante, etc.</li> </ul> </li> </ul> <p><br><strong><em>Para conducir de forma segura, debe centrar toda su atención en la tarea de la conducción.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:100010851"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, porque puede distraer al conductor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sólo si el insecto es una abeja o una avispa.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, porque se tarda menos de un segundo en expulsarlo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "14",
+      "text": "Cuando un neumático tiene mucho aire, ¿qué ocurre?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando la <strong> presión de inflado</strong><strong> </strong> de los neumáticos<strong> </strong> es <strong> inferior</strong> a la necesaria:</p> <ul> <li><strong>Se deforman más los flancos</strong>, <strong> y se calientan</strong> excesivamente.</li> </ul> <ul> <li>Se<strong> desgastan más</strong> y más deprisa por<strong> los bordes</strong> de la banda de rodadura (hombros).</li> </ul> <ul> <li>Aumenta el <strong> riesgo de reventón</strong>.</li> </ul> <ul> <li><strong>Disminuye la adherencia</strong> lo que es especialmente peligroso con pavimento deslizante. Además aumenta el riesgo de aquaplaning.</li> </ul> <ul> <li>El vehículo <strong> pierde estabilidad</strong> y <strong> aumenta el consumo</strong> de carburante (la rueda desinflada ofrece más resistencia a la rodadura).</li> </ul> <p>Si la <strong> presión</strong> de inflado de los neumáticos es <strong> superior</strong> a la necesaria:</p> <ul> <li><strong>Disminuye la zona de contacto</strong> con el pavimento y con ello la adherencia.</li> </ul> <ul> <li>Se <strong> desgastan más</strong> y más deprisa <strong> por el centro</strong> de la banda de rodadura.</li> </ul> <ul> <li><strong>No absorben</strong> bien las <strong> irregularidades</strong> del terreno, por lo que el vehículo <strong> vibra más</strong> y se <strong> deterioran</strong> los órganos de la <strong> suspensión</strong>.</li> </ul> <p>Si la <strong> presión</strong> entre ruedas del mismo eje está <strong> descompensada (más peligroso)</strong>:</p> <ul> <li><strong>Cada rueda</strong> tendrá un <strong> agarre y</strong> un <strong> rozamiento distinto</strong> al previsto.</li> </ul> <ul> <li>El vehículo tenderá a irse <strong> hacia el lado de la rueda más desinflada</strong>.</li> </ul> <ul> <li>La <strong> frenada</strong><strong> </strong> será más<strong> irregular </strong> (<strong>se acentúa la desviación</strong><strong> </strong> indicada).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.1 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.1 (7-3.3.1) CP:85208843"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Se agarra mejor a la calzada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Se agarra peor a la calzada.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Se desgasta más por los lados.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "15",
+      "text": "Si no existe posibilidad de producir deslumbramiento a otros usuarios, en un túnel, ¿puede circular con la luz de largo alcance encendida?",
+      "type": "single",
+      "explanation": "<div><div><p>Los vehículos equipados con ella deben utilizarla cuando circulen a <strong> más de 40 km/h</strong>:</p> <ul> <li><strong>Entre</strong><strong> </strong>la<strong>&nbsp;puesta&nbsp;y </strong> la<strong> salida </strong> del<strong> sol, </strong>por vías <strong>fuera de poblado</strong>&nbsp;(interurbanas),&nbsp;<strong>insuficientemente</strong><strong> iluminadas</strong>.</li> </ul> <ul> <li>A <strong>cualquier hora</strong> del día,<strong> </strong> por <strong> túneles, pasos inferiores y</strong><strong> </strong><strong>tramos </strong> de vía<strong> </strong> afectados por la <strong> señal \"túnel\", insuficientemente iluminados.</strong></li> </ul> <p><br>&nbsp;</p> <p><strong>No obstante, utilizarán</strong><strong> </strong> la<strong> luz de </strong> corto alcance o<strong> cruce:</strong></p> <ul> <li><strong>Los</strong><strong> </strong> vehículos<strong> que no tengan </strong> luz de <strong> largo alcance</strong>.</li> </ul> <ul> <li><strong>Cuando</strong> se circule con la luz de largo alcance y <strong>exista la posibilidad de deslumbrar&nbsp;</strong>a otros usuarios.</li> </ul> <p><strong>Cuando</strong> se circule a una <strong> velocidad no superior a 40 km/h</strong>, se <strong>podrá utilizar</strong> tanto <strong>la luz de corto</strong> alcance como <strong>la de largo alcance</strong> (cualquiera de las dos).</p> <p>Queda <strong>prohibido utilizar la luz de largo alcance</strong> cuando el vehículo esté <strong>parado o estacionado</strong>, o cuando circule por vías situadas <strong>dentro de poblado</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.2.1 (4-2.2.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.2.1 (4-2.2.1) CP:836413"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está prohibido utilizar el alumbrado de largo alcance en los túneles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pero sólo en túneles insuficientemente iluminados.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, aunque el túnel esté suficientemente iluminado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.2.1"
+    },
+    {
+      "id": "16",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "explanation": "<div><div><p>P-31<br><strong>CONGESTIÓN </strong><br><br>Peligro por la proximidad de un tramo en el que frecuentemente la circulación se encuentra detenida o dificultada por congestión del tráfico.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:321510"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Proximidad de un tramo en el que la circulación se encuentra detenida o dificultada por congestión de tráfico.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Proximidad de un tramo en el que sólo está permitida la circulación de turismos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Prohibición de circular en paralelo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "17",
+      "text": "¿Qué indica la señal?",
+      "type": "single",
+      "explanation": "<div><div><p>S-24<br><strong>FIN DE OBLIGACIÓN DE ALUMBRADO DE CORTO ALCANCE (CRUCE) </strong><br><br>Indica el final de un tramo en el que es obligatorio el alumbrado al menos de cruce o corto alcance y recuerda la posibilidad de prescindir de este, siempre que no venga impuesto por circunstancias de visibilidad, horario o iluminación de la vía.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:881955"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Precaución, túnel o tramo de escasa visibilidad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Fin de obligación de alumbrado de corto alcance.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Alumbrado de corto alcance obligatorio.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "18",
+      "text": "Al conductor de una motocicleta, ¿le está permitido utilizar el teléfono móvil mientras conduce manteniéndolo ajustado entre la cabeza y el casco?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Infracciones graves</strong>:</p> <ul> <li>Efectuar el <strong>cambio de sentido</strong> incumpliendo las disposiciones recogidas en la Ley de Tráfico y en los términos establecidos reglamentariamente.</li> </ul> <ul> <li>Conducir utilizando cualquier tipo de <strong>casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atención permanente</strong> a la conducción, o manteniendo ajustado <strong>entre el casco y la cabeza del usuario dispositivos de telefonía móvil</strong> mientras se conduce, o <strong>utilizando manualmente navegadores o cualquier otro medio o sistema de comunicación</strong>, así como <strong>dispositivos de telefonía móvil</strong>.</li> </ul> <ul> <li>Conducir vehículos que lleven mecanismos de <strong>detección de radares o cinemómetros</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 6-3.2 (6-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-3.2 (6-3.2) CP:892056"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; es una infracción grave que supone la pérdida de 3 puntos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, mientras no utilice las manos para sujetar el teléfono.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, es un delito contra la seguridad vial contemplado en el Código Penal.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-6.pdf",
+      "manualSection": "6-3.2"
+    },
+    {
+      "id": "19",
+      "text": "Circulando en un turismo, ¿se puede prescindir en algún momento del cinturón de seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Están <strong>exentos de utilizar el cinturón</strong> de seguridad <strong>u otros sistemas de retención, en cualquier vía</strong>:</p> <ul> <li>Los <strong>conductores</strong> que <strong>circulen marcha atrás o estacionen</strong>.</li> </ul> <ul> <li>Las <strong>personas</strong> que tengan un <strong>certificado de exención por razones médicas</strong> graves o discapacitadas (deberán mostrárselo a los agentes que se lo pidan).</li> </ul> <p>Además, <strong>no están obligados a utilizarlo</strong> cuando circulen <strong>en poblado</strong>, <strong>salvo en autopistas, autovías o carreteras convencionales que atraviesen la población</strong>:</p> <ul> <li>Los <strong>distribuidores de mercancías</strong>, cuando se <strong>desplacen</strong> en lugares de <strong>corta distancia</strong> para realizar <strong>operaciones de carga y descarga</strong>.</li> </ul> <ul> <li>Los <strong>conductores y pasajeros</strong> de los vehículos <strong>en servicios de urgencia</strong>.</li> </ul> <ul> <li>Los <strong>conductores de taxis</strong> cuando <strong>estén de servicio</strong>. Así mismo, cuando circulen en tráfico <strong>urbano o áreas urbanas</strong> de grandes ciudades, <strong>podrán transportar a personas cuya estatura no alcance los 135 cm sin utilizar</strong> su correspondiente <strong>dispositivo de retención homologado</strong> y adaptado a su talla y peso, <strong>siempre que ocupen un asiento trasero</strong>.</li> </ul> <ul> <li>Las <strong>personas que acompañen a un alumno</strong> o aprendiz <strong>durante su aprendizaje o en las pruebas de aptitud y estén a cargo de los mandos adicionales</strong> del vehículo, responsabilizándose de la seguridad de la circulación.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-1.1.2 (5-1.1.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.2 (5-1.1.2) CP:885021"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El conductor no, pero sí los pasajeros que viajen en los asientos traseros.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, excepto el conductor y cuando esté realizando la maniobra de marcha atrás o de estacionamiento.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, circulando por vías urbanas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.2"
+    },
+    {
+      "id": "20",
+      "text": "Ante una frenada de emergencia, ¿cómo debe actuar?",
+      "type": "single",
+      "explanation": "<div><div><p>En caso de emergencia (vehículo con sistema de frenado antibloqueo ABS); el ABS tiene la misión de <strong> evitar el bloqueo de las ruedas</strong> en caso de frenada brusca. <strong> Actúa</strong> corrigiendo automáticamente el fallo del conductor, <strong> regulando la potencia de frenado de cada rueda en función su adherencia</strong>. De esta forma permite controlar la trayectoria del vehículo y aprovechar al máximo la potencia de frenado.</p> <p>Ante una <strong>frenada de emergencia</strong>, junto con el pedal de freno, debe pisarse a fondo el pedal del embrague para evitar que el motor se pare y el ABS deje de actuar. Además, se debe ejercer una presión constante sobre el pedal de freno sin soltarlo (el sistema se encarga de modular la presión del líquido de frenos, transmitiendo al pedal golpeteo, vibraciones o ruidos).</p> <p>Además del ABS, existen otros avances tecnológicos que mejoran el funcionamiento del sistema de frenado ante una frenada de emergencia. Uno de ellos es el <strong>sistema de asistencia a la frenada (BAS)</strong>, el cual <strong>detecta cuando</strong> el conductor pisa <strong>el pedal del freno</strong> con la intención de detener <strong>urgentemente</strong> el vehículo, y <strong>asegura que todas las ruedas reciben la máxima presión de frenado</strong> sin llegar a bloquearlas.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:85208797"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De igual manera si mi vehículo tiene frenos convencionales o dispone de ABS.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "De diferente manera si mi vehículo tiene frenos convencionales o dispone de ABS.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No pisando el embrague en ningún momento de la frenada, en cualquier caso.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "21",
+      "text": "Tras ingerir medicamentos tranquilizantes, el tiempo de reacción...",
+      "type": "single",
+      "explanation": "<div><div><p>El <strong> tiempo de reacción, y</strong>&nbsp;por tanto&nbsp;la <strong> distancia de reacción</strong>, <strong> aumentan</strong> por...</p> <ul> <li>El <strong> mal estado del conductor</strong>: <ul> <li>La <strong> edad avanzada</strong>.</li> <li>La <strong> fatiga</strong>, el <strong> sueño </strong> y algunas <strong> enfermedades</strong>.</li> <li>El consumo de <strong> alcohol</strong>, <strong> drogas</strong> y determinados<strong> medicamentos </strong> (tranquilizantes entre otros).</li> <li>El estado de <strong>ánimo</strong>, por ejemplo después de una fuerte discusión.</li> </ul> </li> </ul> <ul> <li>Las <strong> temperaturas</strong> elevadas en el interior del vehículo.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:90005529"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "no varía.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "aumenta.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "disminuye.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "22",
+      "text": "¿Debe identificarse a los servicios de emergencia cuando avise de un accidente?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>¿Qué información debe dar cuando llama al 112?</strong></p> <ul> <li>Localización del <strong>lugar del accidente</strong> (vía, número, punto kilométrico, localidad, etc.).</li> </ul> <ul> <li><strong>Número y estado de los heridos, vehículos</strong> implicados y toda la información que se pueda dar sobre ellos.</li> </ul> <ul> <li><strong>Características del accidente</strong> (personas atrapadas, peligro de caída, etc.).</li> </ul> <ul> <li><strong>Su identidad</strong>;&nbsp;nombre, teléfono, DNI, para que puedan verificar los datos y pedir más información si fuera necesario (no cuelgue hasta que le den la conformidad).</li> </ul> <p>Además, <strong>deberá</strong> avisar a la Autoridad o a sus agentes y <strong>permanecer o volver al lugar del accidente</strong> hasta su llegada, a menos que éstos le autoricen a abandonar el lugar, debiera prestar auxilio a los heridos o ser él mismo atendido:</p> <ul> <li>Si <strong>aparentemente hubiera resultado herida o muerta alguna persona</strong>.</li> </ul> <ul> <li>Cuando sea <strong>necesario para restablecer la seguridad</strong> de la circulación.</li> </ul> <ul> <li><strong>Cuando alguna de las personas</strong> implicadas en el accidente <strong>lo solicite</strong>.</li> </ul> <p><strong>No será necesario</strong> avisarles, ni permanecer en el lugar del hecho, <strong>si sólo se han producido heridas claramente leves</strong>, la seguridad de la circulación está restablecida <strong>y ninguna de las personas implicadas en el accidente lo solicita</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 8-2.2 (8-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-2.2 (8-2.2) CP:320391"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No es necesario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, con sus datos personales.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, con su número de matrícula.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-2.2"
+    },
+    {
+      "id": "23",
+      "text": "En esta intersección sin señalizar, ¿qué vehículo pasará primero?",
+      "type": "single",
+      "explanation": "<div><div><p>Como norma general, en los casos en los que <strong> NO EXISTAN SEÑALES</strong> que regulen la preferencia de paso, el conductor<strong> </strong> está <strong> obligado a CEDER EL PASO</strong> a los <strong> vehículos</strong> que se <strong> aproximen por su DERECHA</strong>, independientemente del vehículo que sea.<br><br>Para cumplir con esta obligación sin crear molestias o peligros innecesarios, el conductor debe identificar las intersecciones con la máxima antelación y sobre todo, las que puedan aproximarse vehículos por la derecha.<br><br>&nbsp;</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-2.2 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.2 (1-5.1) CP:100057253"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El turismo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El camión.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El ciclomotor.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "24",
+      "text": "¿En cuál de las siguientes situaciones, los peatones tienen preferencia de paso sobre los conductores?",
+      "type": "single",
+      "explanation": "<div><div><p>Los conductores tienen prioridad de paso para sus vehículos, respecto a los peatones, salvo en los siguientes casos en los&nbsp;que deben&nbsp;<strong>ceder el paso a los peatones</strong>:</p> <ol> <li>En los <strong>pasos para peatones</strong>, en las <strong>aceras</strong> y en las demás <strong>zonas peatonales</strong>.</li> <li>Cuando giren con su vehículo para <strong> entrar en otra vía </strong> y haya peatones cruzándola, aunque <strong> no exista paso</strong> para éstos.</li> <li>Cuando el vehículo <strong> cruce un arcén</strong> por el que estén circulando peatones que no dispongan de zona peatonal.</li> <li>Cuando <strong> crucen las zonas peatonales</strong> por los pasos habilitados al efecto.</li> <li>Cuando vayan a&nbsp;subir&nbsp;o hayan bajado&nbsp;de un vehículo de transporte colectivo de viajeros, en una parada señalizada, y estén entre el&nbsp;vehículo y la zona peatonal o refugio más cercano.</li> <li>Cuando los peatones constituyan&nbsp;<strong>una tropa en formación</strong>, una fila escolar o una comitiva organizada.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-3.2 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.2 (1-5.2) CP:847513"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cuando el conductor circule por una zona peatonal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cuando el conductor circule por las proximidades de centros escolares.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cuando el conductor circule cerca de recintos deportivos en día de especial afluencia.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "25",
+      "text": "Durmiendo un poco, ¿se acelera la eliminación del alcohol en la sangre y se recupera más rápidamente las capacidades afectadas por su consumo?",
+      "type": "single",
+      "explanation": "<div><div><p>Los principales <strong> factores que influyen en la tasa</strong> <strong> de alcoholemia</strong> son:</p> <ul> <li><strong>El peso del conductor</strong>. <ul> <li>Las personas <strong>delgadas pueden obtener una mayor tasa</strong> de alcoholemia habiendo ingerido lo mismo que una persona más gruesa.</li> </ul> </li> </ul> <ul> <li><strong>El sexo</strong>. <ul> <li>En general, el alcohol <strong>afecta más a las mujeres</strong>, por lo que es probable que obtengan una tasa de alcoholemia más elevada que los hombres del mismo peso y que haya bebido lo mismo.</li> </ul> </li> </ul> <ul> <li><strong>La edad</strong>. <ul> <li>Las personas <strong> menores de 18 años </strong> y los <strong> mayores de 65 son más sensibles</strong> a los efectos del alcohol.</li> </ul> </li> </ul> <ul> <li><strong>Las circunstancias personales</strong>. <ul> <li>La fatiga, la somnolencia, la ansiedad, el estrés u otras enfermedades, pueden influir en la alcoholemia y sus efectos sobre el organismo.</li> </ul> </li> </ul> <ul> <li><strong>La cantidad de alcohol que se ha bebido</strong> (es el factor más importante).</li> </ul> <ul> <li><strong>El tiempo que haya pasado desde el consumo</strong>. <ul> <li>Se puede <strong>detectar</strong> en la sangre <strong>a los 5 minutos</strong>, aunque <strong>su máximo nivel se alcanza entre los 30-90 minutos</strong> siguientes. Después, comienza a desaparecer muy lentamente hasta su completa eliminación varias horas después.</li> </ul> </li> </ul> <p><em><strong>Como término medio, podemos decir que la cantidad de alcohol en sangre, empieza a bajar una hora después de dejar de beber.</strong></em></p> <ul> <li><strong>La rapidez con la que se beba</strong>. <ul> <li>Si dejamos pasar bastante tiempo entre las bebidas que tomamos, el cuerpo habrá eliminado una parte del alcohol antes de recibir la siguiente dosis.</li> </ul> </li> </ul> <ul> <li><strong>La hora del día</strong>. <ul> <li>El alcohol <strong>se elimina más despacio</strong> <strong>durante</strong> las horas de <strong>sueño</strong>.</li> </ul> </li> </ul> <ul> <li><strong>El tipo de bebida</strong>. <ul> <li>El alcohol de las <strong>bebidas fermentadas</strong> (cerveza, vino, etc) <strong>se absorben más lentamente</strong> que el de las destiladas (ginebra, ron, whisky, etc). Las <strong>bebidas gaseosas o calientes</strong>, también <strong>hacen que</strong> la alcoholemia <strong>aparezca más rapidamente</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Tener el estómago vacío o lleno</strong>. <ul> <li>El alcohol tomado junto con la comida, pasa a la sangre más lentamente que cuando el estómago y el intestino están vacíos.</li> </ul> </li> </ul> <p><strong><em>Las bebidas alcohólicas no afectan a todas las personas por igual.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:668368"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, basta con dormir un par de horas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo si el sueño es reparador.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "26",
+      "text": "Cuando se produce un accidente de tráfico, una actuación rápida y eficaz supone...",
+      "type": "single",
+      "explanation": "<div><div><p>Cualquier persona que se disponga a auxiliar a otra en un accidente debe:</p> <p><strong>1.</strong></p> <p>Hacerse una idea de las circunstancias y consecuencias del accidente (composición de lugar), para establecer un orden de preferencias que garantice la seguridad y el auxilio correcto.</p> <p><strong>2.</strong></p> <p>Después, como norma general debe Proteger, Avisar y Socorrer (PAS). Con el esquema de actuación “PAS” es fácil recordar los pasos que se deben seguir. Es fundamental no precipitarse y mantener la calma, porque el nerviosismo sólo puede contribuir a incrementar la confusión e impedir que se actúe correctamente.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 8-2 (8-2)</div><p></p></div>",
+      "topics": [
+        "TC 8-2 (8-2) CP:884957"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "trasladar a los heridos rápidamente a un centro sanitario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "minimizar los daños al máximo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "poner en práctica nuestros conocimientos sobre primeros auxilios.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-2"
+    },
+    {
+      "id": "27",
+      "text": "Se detiene en un carril esperando para realizar un cambio de sentido, ¿está permitido?",
+      "type": "single",
+      "explanation": "<div><div><p>1°<strong> Observar</strong> que se puede realizar sin entorpecer ni poner en peligro a los demás usuarios, absteniéndose de realizar la maniobra de no darse estas circunstancias.</p> <p><br>2°<strong> Señalizar </strong> la intención de frenar la marcha y los desplazamientos laterales, con los dispositivos luminosos o el brazo.</p> <p><br>3° <strong> Realizar </strong> la maniobra teniendo en cuenta que:</p> <ul> <li>Se debe <strong>elegir un lugar adecuado</strong> para hacer el cambio de sentido de forma que se intercepte la vía el menor tiempo posible asegurándose de que no se va a poner en peligro u obstaculizar a otros usuarios.</li> </ul> <ul> <li><strong>Cuando</strong> su permanencia <strong>en la calzada impida continuar la marcha de los vehículos que circulan detrás del suyo</strong>, <strong>deberá salir de ella por su lado derecho</strong>, si fuera posible, hasta que las condiciones de la circulación le permitan efectuarlo. <ul> <li>Si no puede salir al arcén, busque otro lugar en el que no dificulte la circulación.</li> </ul> </li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.6-2 (2-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-2 (2-6.1) CP:887451"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, siempre que no obstaculice a los vehículos que circulen detrás.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, debe salir siempre a la derecha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, en ningún caso.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
+      "manualSection": "2-6.1"
+    },
+    {
+      "id": "28",
+      "text": "En un trayecto largo, ¿qué se puede hacer para evitar que aparezcan los síntomas de la fatiga?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Presta mucha atención a los signos y <strong> síntomas del sueño y de la fatiga</strong>.</li> </ul> <ul> <li>Si te encuentras cansado o tienes sueño, lo mejor es <strong> parar a descansar </strong> en un lugar adecuado y<strong> dormir</strong> <strong> el tiempo que necesites</strong> (20-30 minutos suelen ser suficientes). Una buena forma de recuperarse de la fatiga, es parar y dar un pequeño paseo para tomar aire y estirar las piernas.</li> </ul> <ul> <li>Descansa al menos <strong> 20-30 minutos cada 2 horas o cada 200 kilómetros </strong> como máximo. No obstante, debes descansar con <strong> más frecuencia </strong> si te encuentras en alguna de las <strong> circunstancias que favorecen la aparición</strong> de estos factores de riesgo.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Antes de iniciar un viaje, es aconsejable planificar los descansos que se van a realizar.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.3 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.3 (7-2.2) CP:100058410"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sustituir las pausas en la conducción por café o bebidas energéticas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Realizar descansos suficientemente largos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Poner música o una emisora de radio a un volumen bastante elevado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "29",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "explanation": "<div><div><p>S-810 <br><strong> LONGITUD DEL TRAMO PELIGROSO O SUJETO A PRESCRIPCIÓN </strong><strong><br></strong> <br>Indica la longitud en la que existe el peligro o en la que se aplica la prescripción.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-5 (3-5.3.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-5 (3-5.3.5) CP:6886"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La distancia que falta para llegar a un stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La longitud en la que existe el peligro.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que a 800 metros hay un peligro.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.5"
+    },
+    {
+      "id": "30",
+      "text": "¿Cómo se tiene que colocar la carga en un vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>La <strong> carga transportada</strong> en el vehículo y los accesorios utilizados para su acondicionamiento y protección, deben estar colocados de forma que <strong> no puedan:</strong></p> <ul> <li><strong><strong>Comprometer</strong> la <strong> estabilidad,</strong></strong> así como influir negativamente en la aceleración y el frenado.</li> </ul> <ul> <li><strong>Ocultar los dispositivos luminosos</strong>, las placas o distintivos y las advertencias de sus conductores.</li> </ul> <ul> <li><strong>Arrastrar, caer o desplazarse</strong> de forma peligrosa.</li> </ul> <ul> <li><strong>Producir ruido, polvo u otras molestias </strong> que puedan ser evitadas (si produce polvo o puede caer <strong>debe cubrirse total y eficazmente</strong>).</li> </ul> <p>Está <strong> prohibido circular </strong> con un vehículo cuya <strong> carga ha caído </strong> a la vía, por su <strong> mal acondicionamiento,</strong> creando grave peligro.<br>&nbsp;</p> <p>En los <strong> turismos</strong>, la <strong> carga</strong> debe ir en el <strong> maletero</strong>, distribuyendo su peso uniformemente. Si no es posible, debe saber que:</p> <ul> <li>No se deben colocar <strong> objetos sueltos</strong> en el habitáculo, ya que pueden salir despedidos y dañar a los ocupantes.</li> </ul> <ul> <li>Si coloca objetos <strong> pesados</strong> <strong> y voluminosos en la baca</strong> pueden comprometer la estabilidad del vehículo e incluso <strong> volcarlo. </strong> Además, <strong> aumenta</strong> el consumo de <strong> combustible</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.2 (5-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 5-2.2 (5-2.2) CP:8509338"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "De forma que no arrastre, que no pueda caerse ni desplazarse de forma peligrosa.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sin comprometer la estabilidad del vehículo aunque para ello oculte los dispositivos de alumbrado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Cubierta total o parcialmente cuando la carga produzca polvo o se trate de sustancias nocivas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-2.2"
+    },
+    {
+      "id": "31",
+      "text": "La fatiga, ¿puede alterar el tiempo de reacción del conductor?",
+      "type": "single",
+      "explanation": "<div><div><p>El <strong> tiempo de reacción, y</strong>&nbsp;por tanto&nbsp;la <strong> distancia de reacción</strong>, <strong> aumentan</strong> por...</p> <ul> <li>El <strong> mal estado del conductor</strong>: <ul> <li>La <strong> edad avanzada</strong>.</li> <li>La <strong> fatiga</strong>, el <strong> sueño </strong> y algunas <strong> enfermedades</strong>.</li> <li>El consumo de <strong> alcohol</strong>, <strong> drogas</strong> y determinados<strong> medicamentos </strong> (tranquilizantes entre otros).</li> <li>El estado de <strong>ánimo</strong>, por ejemplo después de una fuerte discusión.</li> </ul> </li> </ul> <ul> <li>Las <strong> temperaturas</strong> elevadas en el interior del vehículo.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-1.3.1 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.1 (7-2.1) CP:100058388"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, aumenta el tiempo de reacción.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, disminuye el tiempo de reacción.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, la fatiga no altera el tiempo de reacción.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/31.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    }
+  ]
+}

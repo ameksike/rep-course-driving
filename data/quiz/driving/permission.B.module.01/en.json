@@ -1,0 +1,1060 @@
+{
+  "title": "Driving Licence B - Module 01",
+  "description": "Covers active and passive vehicle safety systems, driving on wet road surfaces, the effects of fatigue while driving, and the correct use of fog lights and rear-view mirrors.",
+  "category": "Driving",
+  "image": "src/01.png",
+  "timeless": false,
+  "questions": [
+    {
+      "id": "01",
+      "image": "src/01.png",
+      "text": "Passive safety systems include...",
+      "type": "multiple",
+      "explanation": "<div><div><p>These are <strong>devices</strong> with which the vehicle is equipped <strong>to minimise</strong> as far as possible <strong>injury</strong> to occupants <strong>at the moment the accident occurs</strong>, with the aim of reducing its consequences.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2 (7-3.3.2)</div><p></p></div>",
+      "references": "",
+      "topics": [
+        " 7.3-3.2 (7-3.3.2) (7-3.3.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "lighting, tyres, brakes and suspension.",
+          "value": 0,
+          "feedback": "Incorrect: Passive safety systems do not include lighting or suspension."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "brakes, tyres, airbags and seatbelts.",
+          "value": 0,
+          "feedback": "Incorrect: Brakes and tyres belong to the active safety systems."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "seatbelts, airbags, headrests and helmets.",
+          "value": 1,
+          "feedback": "Correct: These elements form part of the passive safety systems."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "02",
+      "image": "src/02.png",
+      "text": "What can happen if the brakes get wet when driving through a puddle?",
+      "type": "single",
+      "explanation": "<div><div><p>Special <strong>attention must be paid to speed bumps</strong> and areas where puddles can form, since when driving through one, the tyres must displace the water on the road surface. <strong>If the speed is excessive, the water can slow the vehicle</strong> and cause loss of control, so whenever possible they should be avoided.</p><p>However, <strong>if you are forced</strong> to cross one, it is recommended to:</p><ul><li><strong>Reduce speed even further</strong>.</li></ul><ul><li><strong>Cross it with all four wheels,</strong> as crossing with only one side's wheels may cause loss of vehicle control.</li></ul><p>Furthermore, if you need to pass through <strong>a section</strong> that is <strong>flooded</strong> with water, you should:</p><ul><li>Drive <strong>in first gear slowly and at a sustained speed and acceleration&nbsp;</strong>, if you stop accelerating or accelerate excessively, water can enter the engine and destroy it immediately.</li></ul><ul><li><strong>Test</strong> the <strong>effectiveness</strong> of the <strong>brakes</strong> after passing the flooded section; remember that if they get wet you must <strong>brake several times to dry them</strong>.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "7.4-4.3 (7-4.4) (7-4.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "They may temporarily lose their effectiveness.",
+          "value": 1,
+          "feedback": "Correct: When brakes get wet, they may temporarily lose effectiveness, increasing the braking distance until they dry out."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "They break down and the brake shoes or pads must be replaced.",
+          "value": 0,
+          "feedback": "Incorrect: Brakes do not necessarily break down when wet; the effect is temporary and disappears once they dry."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The braking distance is reduced.",
+          "value": 0,
+          "feedback": "Incorrect: When brakes get wet, the braking distance increases, not decreases, due to the loss of grip."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "03",
+      "image": "src/03.png",
+      "text": "Of the following factors, which one promotes the onset of driver fatigue?",
+      "type": "single",
+      "explanation": "<div ng-if='currentTest.texts' ng-bind-html='currentTest.texts' class='ng-scope ng-binding'><ul><li><strong>Poor mechanical condition</strong>, such as faults in the steering, suspension, etc.</li></ul><ul><li>Driving at night with <strong>poor lighting</strong>.</li></ul><ul><li><strong>Poor ventilation</strong> or a <strong>high temperature</strong> inside the vehicle (to prevent fatigue, maintain a temperature <strong>between 20 and 23 °C</strong>).</li></ul><ul><li><strong>Poor design of the seat or other interior elements</strong> of the vehicle (low ergonomics).</li></ul><p><br>&nbsp;</p><p><strong><em>These circumstances can make driving more uncomfortable and difficult.</em></strong></p></div>",
+      "topics": [
+        "7.2-2.1 (7-2.2) (7-2.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Driving a vehicle with faults in the steering or suspension.",
+          "value": 1,
+          "feedback": "Correct: Faults in the steering or suspension generate greater stress and physical effort for the driver, promoting the onset of fatigue."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Driving a vehicle with a well-designed instrument panel.",
+          "value": 0,
+          "feedback": "Incorrect: An ergonomic instrument panel reduces the driver's cognitive effort and therefore delays the onset of fatigue."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Travelling at an appropriate speed on a road in good condition.",
+          "value": 0,
+          "feedback": "Incorrect: Driving at an appropriate speed on a road in good condition reduces the level of alertness and stress, and therefore does not promote fatigue."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "04",
+      "image": "src/04.png",
+      "text": "What is the minimum number of rear-view mirrors a car must carry?",
+      "type": "single",
+      "explanation": "<div><p>The <strong>mandatory rear-view mirrors</strong> on <strong>cars</strong> (M1) and on <strong>lorries</strong> and <strong>vans</strong> with a MAM of up to 2 t are:</p><ul><li>A <strong>left exterior</strong> mirror (class III).</li><li>An <strong>interior</strong> mirror (class I) that allows the driver to see at least part of the flat, horizontal road from the horizon to 60 m behind the vehicle and across a width of 20 m.</li><li>If the interior mirror does not allow the required view of the road (when towing a trailer, using sun curtains, etc.), a right exterior mirror becomes mandatory (in all other cases it is optional).</li></ul><p>Motorcycles, with or without sidecar, shall carry rear-view mirrors (class L):</p><ul><li>At least <strong>one</strong> on the <strong>left</strong>, if the maximum speed <strong>does not exceed 100 km/h</strong>.</li><li>One on the <strong>left</strong> and one on the <strong>right</strong>, <strong>if they exceed 100 km/h</strong>.</li></ul><p><strong>Two-wheeled mopeds</strong>&nbsp;shall carry at least one rear-view mirror <strong>on the left</strong>.</p><p><strong>Three-wheeled mopeds, light quadricycles, three-wheeled vehicles and quadricycles</strong>, if they are <strong>fitted with bodywork</strong> that fully or partially covers the driver, shall be <strong>required</strong> to carry the <strong>same</strong> mirrors as a <strong>car</strong>.</p><p><strong>Three-wheeled vehicles and quadricycles</strong> that are <strong>NOT fitted</strong> with <strong>bodywork</strong> fully or partially covering the driver <strong>shall</strong> carry both the <strong>left</strong> and the <strong>right</strong> rear-view mirror.</p><p><strong>Types of mirrors</strong></p><ul><li><strong>Convex</strong> mirrors:&nbsp;they provide a wider visual angle but make images appear smaller and more distant (false sense of distance).</li><li><strong>Flat</strong> mirrors:&nbsp;they provide a true image.</li><li><strong>Panoramic</strong> mirrors:&nbsp;they offer a wider image but do NOT replace the exterior rear-view mirrors.</li></ul></div> ",
+      "topics": [
+        "2.1-2.1 (7-3.3.3) (7-3.3.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "4.",
+          "value": 0,
+          "feedback": "Incorrect: The regulations do not require 4 mirrors. A car needs a minimum of one interior and one left exterior mirror."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "2.",
+          "value": 1,
+          "feedback": "Correct: A car must carry a minimum of 2 rear-view mirrors: one interior (class I) and one left exterior (class III), in accordance with the General Vehicle Regulations."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "3.",
+          "value": 0,
+          "feedback": "Incorrect: The right exterior mirror is only mandatory when rear visibility is insufficient, not as a general minimum requirement."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "05",
+      "image": "src/05.png",
+      "text": "One of the main causes of accidents among young people is...",
+      "type": "single",
+      "explanation": "<div><p>The <strong>main causes</strong> are:</p><ul><li><strong>Excessive</strong> <strong>speed.</strong></li></ul><ul><li>Consumption of <strong>alcohol</strong> and <strong>drugs.</strong></li></ul><ul><li><strong>Failure to observe</strong> the rules of the road.</li></ul><ul><li><strong>Lack of driving <strong>experience</strong></strong>.</li></ul><ul><li><strong>Taking</strong> excessive <strong>risks</strong> while driving.</li></ul><p>Among the <strong>personal characteristics</strong> of <strong>the most accident-prone</strong> are:</p><ul><li><strong>They overestimate their driving ability,</strong> and therefore do not consider it necessary to take safety precautions.</li></ul><ul><li><strong>They perceive less risk,</strong> so they <strong>do not correctly assess</strong> situations and <strong>take too many risks</strong> while driving.</li></ul><ul><li><strong>They have an excessive need for self-assertion,</strong> which makes them more competitive and more willing to disobey the rules.</li></ul><ul><li><strong>They behave in a show-off manner in groups,</strong> which leads them to perform risky manoeuvres when accompanied.</li></ul><ul><li><strong>They are heavily influenced by advertising,</strong> particularly by those adverts that clearly encourage risk-taking.</li></ul></div> ",
+      "topics": [
+        "7.1-4.1 (7-1.4) (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "lack of reflexes.",
+          "value": 0,
+          "feedback": "Incorrect: Young people generally have good reflexes. Lack of reflexes is not the main cause of their accidents."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "excessive speed.",
+          "value": 1,
+          "feedback": "Correct: Excessive speed is one of the main causes of accidents among young people, according to DGT data."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "lack of confidence in their driving ability.",
+          "value": 0,
+          "feedback": "Incorrect: Young people tend to suffer from overconfidence, not lack of confidence."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "06",
+      "image": "src/06.png",
+      "text": "The enormous economic impact of road accidents, which accounts for 2% of Gross Domestic Product...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Road accidents also represent an <strong>enormous economic impact that</strong>, directly or indirectly, <strong>is ultimately borne by all</strong> citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>  ",
+      "topics": [
+        "7.1-1 (7-1.1) (7-1.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "affects the whole of society.",
+          "value": 1,
+          "feedback": "Correct: The economic cost of accidents (healthcare expenses, loss of productivity, insurance, etc.) falls on the whole of society, not only on those directly involved."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "affects only the victims of the accidents.",
+          "value": 0,
+          "feedback": "Incorrect: The economic impact affects the whole of society through the healthcare system, insurance and loss of productivity."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "affects only the drivers.",
+          "value": 0,
+          "feedback": "Incorrect: The economic impact does not affect only drivers; it has repercussions across the whole of society."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "07",
+      "image": "src/07.png",
+      "text": "In dense fog, which lights must a car have switched on in order to drive?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>The rear fog light <strong>may only be switched on when</strong> the <strong>dipped headlights, main beam headlights or front fog lights</strong> are on.</p><p>It shall be used when there are <strong>particularly adverse meteorological</strong> or environmental <strong>conditions</strong>, such as:</p><ul><li><strong>dense</strong> fog,</li></ul><ul><li><strong>very heavy</strong> rain,</li></ul><ul><li><strong>heavy</strong> snowfall or</li></ul><ul><li><strong>dense</strong> clouds of dust or smoke.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.3.2 (4-2.3)</div><p></p></div>  ",
+      "topics": [
+        "4-2.3.2 (4-2.3) (4-2.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sidelights, dipped headlights and rear fog light.",
+          "value": 1,
+          "feedback": "Correct: In dense fog it is mandatory to have sidelights, dipped headlights and the rear fog light switched on. The front fog light is optional."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sidelights, dipped headlights and front fog light.",
+          "value": 0,
+          "feedback": "Incorrect: The front fog light is not mandatory in dense fog; it is the rear fog light that is mandatory."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sidelights, dipped headlights and both the front and rear fog lights.",
+          "value": 0,
+          "feedback": "Incorrect: Only the rear fog light is mandatory in dense fog; the front fog light is optional."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "08",
+      "image": "src/08.png",
+      "text": "The best strategy to combat fatigue is...",
+      "type": "single",
+      "topics": [
+        "7.2-2.3 (7-2.2) (7-2.2)"
+      ],
+      "explanation": "<div style='display: block;'><div><ul><li>Pay close attention to the signs and <strong>symptoms of drowsiness and fatigue</strong>.</li></ul><ul><li>If you feel tired or drowsy, the best course of action is to <strong>stop and rest</strong> in a suitable place and <strong>sleep</strong> <strong>for as long as you need</strong> (20–30 minutes is usually sufficient). A good way to recover from fatigue is to stop and take a short walk to get some fresh air and stretch your legs.</li></ul><ul><li>Rest for at least <strong>20–30 minutes every 2 hours or every 200 kilometres</strong> at most. However, you should rest <strong>more frequently</strong> if you find yourself in any of the <strong>circumstances that promote the onset</strong> of these risk factors.</li></ul><p></p><p><strong><em>Before beginning a journey, it is advisable to plan the rest stops you intend to make.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.3 (7-2.2)</div><p></p></div>  ",
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "driving with all the vehicle's windows open.",
+          "value": 0,
+          "feedback": "Incorrect: Opening the windows may momentarily relieve fatigue, but it is not an effective or safe strategy."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "stopping the vehicle, resting and, if necessary, sleeping for a while.",
+          "value": 1,
+          "feedback": "Correct: The only effective strategy to combat fatigue is to stop the vehicle in a safe place and rest, sleeping if necessary."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "driving with the back of your head resting against the headrest.",
+          "value": 0,
+          "feedback": "Incorrect: The headrest is a passive safety element for rear-end collisions, not a remedy for fatigue."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "09",
+      "image": "src/09.png",
+      "text": "Regarding advanced driver assistance systems or ADAS, how does the LDW or \"side assist\" system work?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>LDW - Lane Departure Warning system.</strong></p><p>A system that monitors the vehicle's position within the lane and warns the driver by visual, audible or tactile means (vibration) if it detects that the vehicle has unintentionally crossed out of the lane without the indicator having been used beforehand. If the system is faulty, the driver will receive a warning that the camera cannot perform its function correctly.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.4 (7-3.4)</div><p></p></div>  ",
+      "topics": [
+        "7.3-3.4 (7-3.4) (7-3.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It automatically maintains a constant distance from the vehicle ahead.",
+          "value": 0,
+          "feedback": "Incorrect: That function corresponds to the ACC (Adaptive Cruise Control), not the LDW system."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "It alerts and can even correct the trajectory when it detects a lane change caused by distraction.",
+          "value": 1,
+          "feedback": "Correct: The LDW (Lane Departure Warning) system detects unintentional lane changes and alerts the driver, and in advanced versions can correct the trajectory."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It analyses objects ahead and, if there is a risk of collision, applies the brakes.",
+          "value": 0,
+          "feedback": "Incorrect: That function corresponds to the AEB (Autonomous Emergency Braking) system, not the LDW system."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "10",
+      "image": "src/10.png",
+      "text": "Are you permitted to drive a car if a load carried inside the vehicle, such as a ladder, protrudes through the side windows?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>In vehicles <strong>NOT</strong> intended exclusively for the transport of <strong>goods</strong> (cars, motorhomes, multipurpose vehicles), the load may <strong>protrude</strong> from the <strong>rear</strong>:</p><ul><li><strong>Up to</strong> <strong>10%</strong> of the vehicle's length, if the load is <strong>divisible</strong>.</li></ul><ul><li><strong>Up to</strong> <strong>15%</strong> of the vehicle's length, if it is <strong>indivisible</strong>.</li></ul><p>In these vehicles, the load may protrude from the top provided it complies with the rules indicated in the <em>dimensions</em> section, with <strong>protrusion from the front and sides being prohibited</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-2.4 (5-2.4)</div><p></p></div>  ",
+      "topics": [
+        "5-2.4 (5-2.4) (5-2.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the load is properly signalled.",
+          "value": 0,
+          "feedback": "Incorrect: It is not permitted for a load to protrude through the side windows of a car, even if it is signalled."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if the load does not protrude more than 30 centimetres.",
+          "value": 0,
+          "feedback": "Incorrect: There is no exception in terms of centimetres that permits a load to protrude through the side windows of a car."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": "Correct: It is prohibited for any load carried inside a car to protrude through the side windows under any circumstances."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "11",
+      "image": "src/11.png",
+      "text": "This sign prohibits passage to vehicles whose mass supported by any of their axles exceeds...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>R-202<br><strong>AXLE WEIGHT LIMIT</strong><br><br><strong>Prohibition of passage</strong> to vehicles whose <strong>axle weight</strong> transmitted by all the wheels coupled to any axle exceeds the figure shown on the sign.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-4 (3-5.2.3)</div><p></p></div> ",
+      "topics": [
+        "3.6-4 (3-5.2.3) (3-5.2.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "less than the figure shown on the sign.",
+          "value": 0,
+          "feedback": "Incorrect: The axle weight limit sign prohibits passage to vehicles whose load per axle is GREATER than the figure shown."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "greater than the figure shown on the sign.",
+          "value": 1,
+          "feedback": "Correct: This prohibitory sign prevents passage to vehicles whose mass supported by any axle exceeds the figure shown on the sign."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "equal to the figure shown on the sign.",
+          "value": 0,
+          "feedback": "Incorrect: The sign only prohibits passage when the axle weight is GREATER than indicated; if it is equal, the vehicle may pass."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.3"
+    },
+    {
+      "id": "12",
+      "image": "src/12.png",
+      "text": "If the GPS navigation system is portable, what must the driver do?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Sat-nav devices can be a great help to the driver, but they can also be <strong>a significant source of distraction</strong> if not used correctly. By following the recommendations detailed below, the likelihood of having an accident due to their use is reduced...</p><ul><li><strong>Programme the GPS before starting the journey</strong> (route, speed limits, etc.). Operating a GPS while driving is very dangerous, as it distracts us from driving.</li></ul><p><strong><em>Although the navigation system can help us monitor speed, the primary source of information should always be the speedometer.</em></strong></p><ul><li><strong>Listen to the voice instructions and avoid looking at the screen.</strong></li></ul><ul><li><strong>Pay attention to road signs, road conditions and traffic</strong>. Although the sat-nav usually recommends the most appropriate route at any given time, <strong>the driver's judgement must always take precedence.</strong></li></ul><ul><li>If the sat-nav is <strong>portable</strong>:<ul><li>Use the <strong>appropriate mount</strong> for the device.</li><li>Position it at the <strong>correct height</strong>, <strong>without obstructing the view</strong> of the road, and in a location that allows it to be consulted <strong>without having to look away</strong> from driving. The GPS must <strong>never be positioned near an airbag</strong>, as it can impede its deployment and endanger the vehicle's occupants.</li><li>Route <strong>the cables</strong> in such a way that they do <strong>not interfere</strong> with driving, particularly with the operation of the steering wheel and gear lever.</li></ul></li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>  ",
+      "topics": [
+        "7.2-5.1 (7-2.5) (7-2.5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Drive in the right-hand lane at reduced speed to enter the destination data.",
+          "value": 0,
+          "feedback": "Incorrect: Operating the GPS whilst moving is dangerous and prohibited; data must be entered with the vehicle stationary."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Position it at the correct height and without obstructing the view of the road.",
+          "value": 1,
+          "feedback": "Correct: A portable GPS must be mounted in a way that does not obstruct the driver's field of view and is positioned at an appropriate height."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Always follow its instructions, even if they contradict road signs.",
+          "value": 0,
+          "feedback": "Incorrect: Road signs always take priority over GPS instructions. The driver must obey traffic signs."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "13",
+      "image": "src/13.png",
+      "text": "In the context of road traffic, what are referred to as vulnerable groups?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>There are certain <strong>groups within the population</strong> who, due to their characteristics, are more prone to being involved in an accident or are more susceptible to its negative consequences, and are therefore known as vulnerable groups.</p><p>The main ones are <strong>children, young people and older persons</strong> both as drivers and as pedestrians, though we must also consider <strong>cyclists</strong> and riders of <strong>motorcycles and mopeds</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4 (7-1.4)</div><p></p></div>  ",
+      "topics": [
+        "7.1-4 (7-1.4) (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "People who die in road accidents without being drivers.",
+          "value": 0,
+          "feedback": "Incorrect: That description refers to non-driver fatalities, not to the definition of vulnerable groups."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Groups of people with a greater likelihood of being involved in an accident.",
+          "value": 1,
+          "feedback": "Correct: Vulnerable groups are those with a greater likelihood of being involved in a road accident or of suffering more serious consequences, such as pedestrians, cyclists, motorcyclists and older persons."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Minors who sustain serious injuries in a road accident.",
+          "value": 0,
+          "feedback": "Incorrect: Injured minors are road accident victims, but vulnerable groups are defined by their greater likelihood of being involved in an accident, not by having already been involved in one."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "14",
+      "image": "src/14.png",
+      "text": "On this conventional road with a usable hard shoulder, where must a moped ride?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>When <strong>no road or part of it</strong> has been <strong>specifically designated</strong> for them, the following drivers must ride <strong>on the right-hand hard shoulder</strong>, if it is passable and wide enough, and if it is not, using the minimum necessary part of the carriageway:</p><ul><li><strong>Cycles</strong> and <strong>mopeds</strong>.</li><li><strong>Animal-drawn</strong> vehicles.</li><li><strong>Special vehicles</strong> with a MAM of <strong>up to 3,500 kg</strong>.</li><li>Vehicles for persons with <strong>reduced mobility</strong>.</li><li>Vehicles <strong>accompanying cyclists</strong>.</li></ul><p>However, on prolonged descents with bends, where safety permits, cyclists may leave the hard shoulder and ride on the right-hand portion of the carriageway as needed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-6 (1-2.6)</div><p></p></div>  ",
+      "topics": [
+        "1.2-6 (1-2.6) (1-2.6)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "In the centre of the carriageway or on the right-hand hard shoulder.",
+          "value": 0,
+          "feedback": "Incorrect: When a usable hard shoulder exists, the moped is required to use it; it cannot choose to ride in the centre of the carriageway."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On the carriageway, as close as possible to the right-hand edge.",
+          "value": 0,
+          "feedback": "Incorrect: This rule applies when there is no usable hard shoulder; if the hard shoulder is practicable, the moped must use it without exception."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On the right-hand hard shoulder.",
+          "value": 1,
+          "feedback": "Correct: On a conventional road with a usable hard shoulder, the moped must ride on the right-hand hard shoulder, in accordance with the Highway Code."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "15",
+      "image": "src/15.png",
+      "text": "When overtaking, may car drivers exceed the maximum speed permitted on the section of road they are travelling on?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Example</p><p>May you increase your speed to overtake another vehicle?</p><p>No, due to the existence of a maximum speed limit.</p><p>However, <strong>overtaking without exceeding the speed indicated</strong> by the sign is permitted. If there is no sign, the maximum speed permitted for that road, based on the type of vehicle being driven, shall apply.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.1 (1-4.1)</div><p></p></div>  ",
+      "topics": [
+        "1.4-1.1 (1-4.1) (1-4.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, when travelling on a conventional road outside a built-up area.",
+          "value": 0,
+          "feedback": "Incorrect: Exceeding the maximum speed in order to overtake is prohibited on any type of road, including conventional roads outside built-up areas."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": "Correct: It is absolutely prohibited to exceed the maximum speed permitted on a section of road during an overtaking manoeuvre, regardless of the type of road."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, whenever they have to travel in the oncoming lane.",
+          "value": 0,
+          "feedback": "Incorrect: Travelling in the oncoming lane during an overtaking manoeuvre does not in any way authorise exceeding the maximum permitted speed."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "16",
+      "image": "src/16.png",
+      "text": "A moped and a car arrive at the same time at a narrowing where priority of passage is not signalled. Which vehicle goes first?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>In cases of <strong>doubt</strong> as to which vehicle entered first, the vehicle with the <strong>greatest difficulty in manoeuvring</strong> shall have <strong>priority</strong>, in accordance with the order of precedence indicated.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-5.2 (1-5.4)</div><p></p></div>  ",
+      "topics": [
+        "1.5-5.2 (1-5.4) (1-5.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The moped.",
+          "value": 0,
+          "feedback": "Incorrect: On level ground and without signalling, at a symmetrical narrowing, priority is given to the longest vehicle, which in this case is the car."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The one with the lower maximum authorised mass.",
+          "value": 0,
+          "feedback": "Incorrect: Priority at narrowings is not determined by lower mass, but by road signs or, in their absence, by the greater length of the vehicle."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The car.",
+          "value": 1,
+          "feedback": "Correct: At an unsignalled narrowing on level ground, the longer vehicle (car) has priority of passage; the moped, being shorter and more manoeuvrable, must give way."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4"
+    },
+    {
+      "id": "17",
+      "image": "src/17.png",
+      "text": "As far as possible, every road user involved in a road accident must...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>The <strong>persons required</strong> to <strong>provide assistance</strong> must <strong>disclose their identity</strong> and that of the <strong>vehicle</strong> (registration number, insurance details, etc.) to the <strong>persons involved who request it</strong>.</p><p>If only minor material damage has been caused, the best course of action is for those involved to reach an agreement and notify their insurance companies as soon as possible.</p><p>When only material damage has been caused and an affected party is not present, the party responsible must take appropriate steps to provide them, as quickly as possible, with their name and address, either directly or, failing that, through the Traffic Authorities.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-5 (8-5)</div><p></p></div>  ",
+      "topics": [
+        "8-5 (8-5) (8-5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "transport the injured in their vehicle before emergency services arrive.",
+          "value": 0,
+          "feedback": "Incorrect: Moving the injured may worsen their injuries; it should only be done if there is an imminent threat to their safety."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "move objects that may help determine liability.",
+          "value": 0,
+          "feedback": "Incorrect: Moving objects from the scene of the accident may hinder the investigation and alter the determination of liability."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "disclose their identity to the persons involved in the accident who request it.",
+          "value": 1,
+          "feedback": "Correct: Every person involved in a road accident has a legal obligation to identify themselves to any other person involved who requests it."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-5"
+    },
+    {
+      "id": "18",
+      "image": "src/18.png",
+      "text": "If there is no pedestrian area, may wheelchair users travel on the hard shoulder?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>When the pedestrian area is <strong>not passable</strong> <strong>or does not exist</strong>, pedestrians may use the <strong>hard shoulder</strong> or, if there is none, the <strong>carriageway</strong>. In these cases they shall proceed with caution, keeping close to the outer edge and without unnecessarily obstructing traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.1.2 (1-3.1)</div><p></p></div> ",
+      "topics": [
+        "1.3-1.1.2 (1-3.1) (1-3.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": "Correct: Under the General Traffic Regulations, wheelchair users may travel on the hard shoulder when there is no pedestrian area."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only in urban areas.",
+          "value": 0,
+          "feedback": "Incorrect: This rule is not limited to urban roads; wheelchair users may use the hard shoulder on any type of road when there is no pedestrian area."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": "Incorrect: Wheelchair users are permitted to travel on the hard shoulder when there is no pedestrian area, in accordance with the Highway Code."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "19",
+      "image": "src/19.png",
+      "text": "On a carriageway with traffic in both directions separated by a continuous line, is turning left permitted?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>When <strong>road markings</strong> prohibit it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.5-4 (2-5.2)</div><p></p></div>  ",
+      "topics": [
+        "2.5-4 (2-5.2) (2-5.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, when it does not compromise the safety of any road user.",
+          "value": 0,
+          "feedback": "Incorrect: A continuous line must not be crossed or straddled under any circumstances, regardless of traffic conditions."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only within a built-up area.",
+          "value": 0,
+          "feedback": "Incorrect: A continuous line prohibits crossing both within and outside a built-up area."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": "Correct: A continuous line along the centre of the carriageway prohibits crossing or straddling it, so turning left is forbidden."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
+      "manualSection": "2-5.2"
+    },
+    {
+      "id": "20",
+      "image": "src/20.png",
+      "text": "When a motorcycle rider about to turn left signals the manoeuvre using the left arm, how should they signal?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>A <strong>lateral movement</strong> <strong>and</strong> a <strong>change</strong> of <strong>direction</strong>, both to the <strong>left</strong>, are signalled by:</p><ul><li>the <strong>left indicator</strong>, or</li></ul><ul><li>the <strong>left arm</strong> held <strong>horizontally</strong> with the <strong>palm</strong> of the hand facing <strong>downwards</strong>.</li></ul><p>These signals must also be given when performing a U-turn manoeuvre.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>  ",
+      "topics": [
+        "2.1-2.2 (2-1) (2-1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "With the arm extended horizontally and the palm of the hand facing upwards.",
+          "value": 0,
+          "feedback": "Incorrect: The arm held horizontal with the palm facing upwards is not the standardised signal for indicating a left turn."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "With the arm extended horizontally and the palm of the hand facing rearwards.",
+          "value": 0,
+          "feedback": "Incorrect: The arm held horizontal with the palm facing rearwards does not correspond to the established signal for indicating a left turn."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "With the arm extended horizontally and the palm of the hand facing downwards.",
+          "value": 1,
+          "feedback": "Correct: To signal a left turn using the left arm, the arm is extended horizontally with the palm of the hand facing downwards."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "21",
+      "image": "src/21.png",
+      "text": "What does a broken line with very closely spaced dashes indicate?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>Broken longitudinal line</strong></p><p>A broken longitudinal line is intended to define lanes in order to guide traffic flow, and means that no driver shall drive their vehicle or animal over it, except when, due to the width of the lanes, it is necessary and traffic safety permits. These markings may be crossed to perform certain permitted manoeuvres, such as turning or changing lanes, while always respecting the priority of the vehicle travelling in the lane about to be occupied.</p><p>Certain broken longitudinal lines may also have the following functions:</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.1 (3-6.1)</div><p></p></div>  ",
+      "topics": [
+        "2.5-3 (2-5.1) (2-5.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The proximity of a slow traffic lane.",
+          "value": 0,
+          "feedback": "Incorrect: Closely spaced dashes do not indicate the proximity of a slow traffic lane."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The proximity of a hazardous section.",
+          "value": 1,
+          "feedback": "Correct: A broken line with very closely spaced dashes (hazard warning line) indicates the proximity of a dangerous section or a zone where overtaking is prohibited."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A special lane.",
+          "value": 0,
+          "feedback": "Incorrect: Closely spaced dashes do not indicate a special lane; that function is fulfilled by other types of road markings."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "22",
+      "image": "src/22.png",
+      "text": "What must you bear in mind when riding a motorcycle with a passenger?",
+      "type": "single",
+      "explanation": "<div style='margin-top: 50px;'><div style='display: block;'><div><p>The <strong>braking distance</strong> is the distance the vehicle travels <strong>from the moment the driver applies the brakes until it comes to a complete stop</strong>. This distance is determined by:</p><ul><li><strong>Speed.</strong> As speed increases, the braking distance also increases, and it does so in greater proportion than the increase in speed.</li></ul><ul><li>The <strong>mass</strong> of the vehicle, the <strong>load</strong> and its <strong>distribution</strong>. The greater the weight of the vehicle, the longer the braking distance.</li></ul><ul><li>The <strong>driving technique</strong> (experience, training, etc.).</li></ul><ul><li>The <strong>condition of the vehicle</strong>, particularly the <strong>tyres</strong>, <strong>brakes</strong> and <strong>suspension</strong>, and the presence of electronic braking assistance devices.</li></ul><ul><li>The <strong>condition of the road</strong> (wet, dry, smooth or rough surface) and <strong>weather conditions</strong> (rain, snow or ice).</li></ul><p></p><p><strong><em>When carrying a passenger on a motorcycle, it must be borne in mind that the braking distance will increase.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.2 (7-2.1)</div><p></p></div><div style='text-align: center; display: none;'><iframe id='vimeovideo' src='' style='height: 460.8px; width: 819.2px;'></iframe></div><div style='display:none; text-align: center; width: 100%;'><iframe id='chat-frame' src='' style='width: 100%; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; display: none;'></iframe></div></div>  ",
+      "topics": [
+        "7.2-1.3.2 (7-2.1) (7-2.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That the wheels are more likely to lock when braking.",
+          "value": 0,
+          "feedback": "Incorrect: Wheel lock depends on braking technique and the braking system, not directly on the additional weight of the passenger."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That due to the increased weight, the braking distance will be greater.",
+          "value": 1,
+          "feedback": "Correct: With greater weight on board, the kinetic energy of the combined load is greater, so a longer braking distance is required to bring the motorcycle to a stop."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That the stopping distance will be shorter because the motorcycle weighs more.",
+          "value": 0,
+          "feedback": "Incorrect: Greater weight increases the stopping distance, not reduces it; the motorcycle needs more space to brake due to greater inertia."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "23",
+      "image": "src/23.png",
+      "text": "If you are carrying a minor as a passenger on your moped, they must...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>On motorcycles and mopeds</strong>, in addition to the rider and, where applicable, the sidecar occupant, <strong>a maximum of one passenger may travel provided</strong> the following conditions are met:</p><ul><li>That it is <strong>stated in the vehicle's registration document or licence</strong>.</li></ul><ul><li>That the passenger is <strong>over 12 years of age</strong> (under 12 is prohibited). <strong>Exceptionally, children over 7 years of age may travel</strong> on motorcycles or mopeds <strong>ridden by their father, mother, guardian or by adults authorised by them</strong>.</li></ul><ul><li>That they <strong>use the seat located behind the rider</strong> (placing the passenger in an intermediate position between the rider and the handlebars is prohibited).</li></ul><ul><li>That they sit <strong>astride</strong> the seat, with <strong>feet resting on the side footrests</strong>.</li></ul><p>On <strong>cycles</strong> that by design cannot accommodate more than one person, <strong>when the rider is an adult, a child of up to seven years of age may be carried in a homologated additional seat</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>  ",
+      "topics": [
+        "5-1.1.3 (5-1.1.3) (5-1.1.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "use a homologated child restraint system.",
+          "value": 0,
+          "feedback": "Incorrect: Mopeds are not fitted with homologated child restraint systems as used in motor vehicles."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "sit astride between the rider and the handlebars.",
+          "value": 0,
+          "feedback": "Incorrect: It is prohibited for the passenger to sit between the rider and the handlebars for safety reasons."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "use the designated seat behind the rider.",
+          "value": 1,
+          "feedback": "Correct: The minor passenger must be seated in the seat provided for that purpose, located behind the rider."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "24",
+      "image": "src/24.png",
+      "text": "When leaving a private area to join the traffic, must you give way?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>When entering a public road <strong>from inside a building or</strong> from a <strong>private</strong> <strong>track</strong> <strong>or from an unpaved road</strong>, drivers must travel at a <strong>speed</strong> that <strong>allows them to stop immediately</strong> in order to <strong>give way</strong> to <strong>vehicles and pedestrians</strong> approaching from both the right and the left.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.2-2 (2-2.1)</div><p></p></div>  ",
+      "topics": [
+        "2.2-2 (2-2.1) (2-2.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, to all vehicles travelling on the road being joined.",
+          "value": 1,
+          "feedback": "Correct: When leaving a private area, garage or similar to join the public road, you must give way to all vehicles travelling on it."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because you have priority over all vehicles travelling on the road being joined.",
+          "value": 0,
+          "feedback": "Incorrect: A driver leaving a private area never has priority; they must always give way to vehicles on the public road."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, but only to vehicles coming from the right.",
+          "value": 0,
+          "feedback": "Incorrect: The obligation to give way applies to all vehicles travelling on the road, regardless of the direction from which they are approaching."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "25",
+      "image": "src/25.png",
+      "text": "Of the following obligations, which one falls on the driver of a vehicle?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>The driver must <strong>ensure that the number plates</strong> of the vehicle <strong>have no</strong> obstructions that <strong>prevent or hinder</strong> their <strong>reading or identification</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>  ",
+      "topics": [
+        "1.1-2 (1-1) (1-1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Ensuring that the number plates have no obstructions preventing them from being read.",
+          "value": 1,
+          "feedback": "Correct: It is the driver's obligation to ensure that the number plates are visible and legible before driving, under the Road Safety Act."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Submitting the vehicle to the mandatory technical inspections that apply to it.",
+          "value": 0,
+          "feedback": "Incorrect: Submitting the vehicle to the MOT is an obligation of the vehicle's owner or registered keeper, not specifically of the driver."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Taking out and maintaining a valid civil liability insurance policy.",
+          "value": 0,
+          "feedback": "Incorrect: Taking out and maintaining civil liability insurance is an obligation of the vehicle's owner or registered keeper."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "26",
+      "image": "src/26.png",
+      "text": "A motorcycle rider carrying a passenger on the rear seat...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Furthermore, <strong>the use of an approved, correctly fastened protective helmet is mandatory</strong> for <strong>riders and passengers</strong> of:</p><ul><li>motorcycles with or without sidecar,</li></ul><ul><li>three-wheeled vehicles and quadricycles,</li></ul><ul><li>mopeds, and</li></ul><ul><li>special vehicles of the 'quad' type.</li></ul><p><em><strong>Responsibility for the passenger not wearing a helmet lies with the rider.</strong></em></p><p><strong>Traffic enforcement officers</strong> may <strong>immobilise the vehicle when the rider or passenger does not wear a protective helmet</strong>.</p><p>However, <strong>when these vehicles have self-protection structures, seatbelts and this is recorded in their technical inspection card</strong>, their occupants <strong>are exempt from wearing a helmet</strong>, <strong>and must wear the seatbelt</strong>.</p><p>If <strong>the helmet has no visor</strong>, it is <strong>advisable to wear protective goggles</strong> to prevent eye problems.</p><p>Riders and, where applicable, <strong>occupants of bicycles and cycles</strong> in general <strong>are required to wear a protective helmet</strong> <strong>on urban roads, interurban roads and through-roads</strong>, in the circumstances and under the <strong>conditions determined by regulation</strong>, <strong>its use being mandatory for those under sixteen years of age</strong>, <strong>and also for those riding on interurban roads</strong>.</p><p><strong>Cyclists are exempt</strong> from wearing a helmet <strong>when riding on prolonged uphill gradients or in extreme heat conditions</strong>.</p><p>The rider of a <strong>personal mobility vehicle</strong> is also <strong>required</strong> to wear a <strong>protective helmet</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>  ",
+      "topics": [
+        "5-1.1.3 (5-1.1.3) (5-1.1.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "must wear a protective helmet and advise the passenger to do the same.",
+          "value": 0,
+          "feedback": "Incorrect: The rider does not merely advise helmet use; they are legally responsible for ensuring the passenger wears a helmet."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "must wear a protective helmet and is responsible for ensuring the passenger wears one.",
+          "value": 1,
+          "feedback": "Correct: The motorcycle rider is responsible for ensuring that both they and the passenger wear an approved protective helmet, on any type of road."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "must wear a protective helmet and is responsible for ensuring the passenger wears one, but only on interurban roads.",
+          "value": 0,
+          "feedback": "Incorrect: The rider's responsibility for the passenger's helmet use applies on all types of roads, not only on interurban roads."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "27",
+      "image": "src/27.png",
+      "text": "When it does not constitute a criminal offence, driving a vehicle with the presence of drugs in the body is a...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>If the <strong>result of a breathalyser test</strong> is <strong>positive</strong>, the driver <strong>shall be penalised</strong> <strong>with a fine of 500 or 1,000 euros and the withdrawal of 4 or 6 penalty points</strong> from their driving licence. The 1,000-euro fine shall be imposed on a driver who has already been penalised in the immediately preceding year for exceeding the permitted alcohol level, as well as on a driver whose level exceeds twice the permitted limit.</p><p><strong>Driving with</strong> the <strong>presence of drugs</strong> in the body <strong>shall be penalised with a 1,000-euro</strong> fine <strong>and the withdrawal of 6 penalty points</strong> from their driving licence.</p><p>A fine of 1,000 euros shall also be imposed when a driver of a vehicle, or other road user involved in a road accident or who has committed an infringement, fails to comply with the obligation to undergo the tests established for the detection of alcohol or the presence of drugs in the body.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-8 (7-2.8)</div><p></p></div>  ",
+      "topics": [
+        "7.2-8 (7-2.8) (7-2.8)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "very serious infringement with the loss of 6 penalty points from the driving licence.",
+          "value": 1,
+          "feedback": "Correct: Driving with the presence of drugs in the body (when it does not constitute a criminal offence) is a very serious infringement entailing the loss of 6 penalty points and a fine of 1,000 €, under the Road Safety Act."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "serious infringement with the loss of 4 penalty points from the driving licence.",
+          "value": 0,
+          "feedback": "Incorrect: The infringement of driving with drugs in the body is classified as 'very serious', not 'serious', and carries a loss of 6 points, not 4."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "very serious infringement with the loss of 8 penalty points from the driving licence.",
+          "value": 0,
+          "feedback": "Incorrect: Although the infringement is very serious, the associated loss of points is 6, not 8."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "28",
+      "image": "src/28.png",
+      "text": "A two-wheeled moped is required to carry...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>The <strong>mandatory rear-view mirrors</strong> on <strong>cars</strong> (M1) and on <strong>lorries</strong> and <strong>vans</strong> with a MAM of up to 2 t are:</p><ul><li>A <strong>left exterior</strong> mirror (class III).</li><li>An <strong>interior</strong> mirror (class I) that allows the driver to see at least part of the flat, horizontal road from the horizon to 60 m behind the vehicle and across a width of 20 m.</li><li>If the interior mirror does not allow the required view of the road (when towing a trailer, using sun curtains, etc.), a right exterior mirror becomes mandatory (in all other cases it is optional).</li></ul><p>Motorcycles, with or without sidecar, shall carry rear-view mirrors (class L):</p><ul><li>At least <strong>one</strong> on the <strong>left</strong>, if the maximum speed <strong>does not exceed 100 km/h</strong>.</li><li>One on the <strong>left</strong> and one on the <strong>right</strong>, <strong>if they exceed 100 km/h</strong>.</li></ul><p><strong>Two-wheeled mopeds</strong> shall carry at least one rear-view mirror <strong>on the left</strong>.</p><p><strong>Three-wheeled mopeds, light quadricycles, three-wheeled vehicles and quadricycles</strong>, if they are <strong>fitted with bodywork</strong> fully or partially covering the driver, shall be <strong>required</strong> to carry the <strong>same</strong> mirrors as a <strong>car</strong>.</p><p><strong>Three-wheeled vehicles and quadricycles</strong> that are <strong>NOT fitted</strong> with <strong>bodywork</strong> fully or partially covering the driver <strong>shall</strong> carry both the <strong>left</strong> and the <strong>right</strong> rear-view mirror.</p><p><strong>Types of mirrors</strong></p><ul><li><strong>Convex</strong> mirrors: they provide a wider visual angle but make images appear smaller and more distant (false sense of distance).</li><li><strong>Flat</strong> mirrors: they provide a true image.</li><li><strong>Panoramic</strong> mirrors: they offer a wider image but do NOT replace the exterior rear-view mirrors.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>  ",
+      "topics": [
+        "2.1-2.1 (7-3.3.3) (7-3.3.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "only the right-hand rear-view mirror.",
+          "value": 0,
+          "feedback": "Incorrect: The mandatory mirror on a two-wheeled moped is the left-hand one (class L), not the right-hand one. The right-hand mirror is not required in this vehicle category."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "only the left-hand rear-view mirror.",
+          "value": 1,
+          "feedback": "Correct: Two-wheeled mopeds must carry at least one rear-view mirror on the left-hand side (class L). The right-hand one is not mandatory in this category, in accordance with the General Vehicle Regulations."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "two rear-view mirrors, one on each side.",
+          "value": 0,
+          "feedback": "Incorrect: Two mirrors (left and right) are mandatory on three-wheeled vehicles and quadricycles without bodywork, and on motorcycles exceeding 100 km/h. For two-wheeled mopeds, only the left-hand mirror is mandatory."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "29",
+      "image": "src/29.png",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>S-16<br><strong>EMERGENCY BRAKING ZONE</strong><br><br>Indicates the location of an escape area off the carriageway designed to allow a vehicle to be stopped in the event of brake failure.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>  ",
+      "topics": [
+        "3.7-1 (3-5.3.1) (3-5.3.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Motorway or dual carriageway exit.",
+          "value": 0,
+          "feedback": "Incorrect: The motorway or dual carriageway exit sign has different visual characteristics from those shown in the image."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Right-hand exit with rumble strips.",
+          "value": 0,
+          "feedback": "Incorrect: This sign does not indicate an exit with rumble strips; that type of sign has a different representation."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Zone for stopping a vehicle in the event of brake failure.",
+          "value": 1,
+          "feedback": "Correct: The sign indicates a runaway vehicle escape ramp or emergency zone provided to stop a vehicle in the event of brake failure."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "30",
+      "image": "src/30.png",
+      "text": "On urban roads, what is the most frequent type of injury accident involving vans?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>Type of accident and contributing factors</strong></p><p>On interurban roads, the most frequent type of van accident is...</p><ul><li>rear-end (shunt) and multi-vehicle collision;</li></ul><ul><li>followed by side and front-side collision;</li></ul><ul><li>and running off the road.</li></ul><p>On urban roads, the most frequent is...</p><ul><li>side and front-side collision;</li></ul><ul><li>followed by rear-end (shunt) and multi-vehicle collision;</li></ul><ul><li>and pedestrian knockdown.</li></ul><p>The contributing factors in accidents with casualties on interurban roads involving at least one van, in order, are:</p><ul><li>distractions;</li></ul><ul><li>failure to maintain a safe following distance;</li></ul><ul><li>failure to observe right of way;</li></ul><ul><li>and inappropriate speed.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-5 (7-1.5)</div><p></p></div>  ",
+      "topics": [
+        "7.1-5 (7-1.5) (7-1.5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Pedestrian knockdown.",
+          "value": 0,
+          "feedback": "Incorrect: Pedestrian knockdown is not the most frequent type of accident involving vans on urban roads."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Side and front-side collision.",
+          "value": 1,
+          "feedback": "Correct: On urban roads, the most frequent type of injury accident involving vans is side and front-side collision, according to DGT data."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Running off the road.",
+          "value": 0,
+          "feedback": "Incorrect: Running off the road is a more frequent type of accident on interurban roads; in urban areas, lateral collisions predominate."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.5"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "limit": 30,
+  "quota": 27,
+  "time": 30,
+  "mode": [
+    "exam",
+    "practice",
+    "training"
+  ],
+  "language": [
+    "es",
+    "en"
+  ]
+}

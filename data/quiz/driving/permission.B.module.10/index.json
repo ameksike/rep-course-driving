@@ -1,0 +1,14 @@
+{
+  "limit": 31,
+  "quota": 27,
+  "time": 30,
+  "timeless": false,
+  "mode": [
+    "exam",
+    "practice"
+  ],
+  "language": [
+    "es",
+    "en"
+  ]
+}

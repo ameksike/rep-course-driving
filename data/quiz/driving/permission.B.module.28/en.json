@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence B - Module 28",
+  "description": "Covers the obligations when completing an overtaking manoeuvre, rules at moveable bridges and level crossings, traffic officer arm signals, minimum-speed lane signs, and changing headlights when overtaking.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "When an overtaking manoeuvre is completed, the overtaken vehicle must...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>During overtaking manoeuvres</strong>, to avoid dazzling through the rear-view mirrors, <strong>the</strong> driver of the <strong>overtaking vehicle may not switch on the main beam until both vehicles are in a parallel position</strong>. At this point, the driver of the overtaken vehicle shall switch to dipped headlights.</p> <p><strong>On bends</strong>, it should be <strong>taken into account</strong> that the beam of the vehicle <strong>facing the bend to the right shines onto</strong> drivers <strong>travelling in the opposite direction</strong>, <strong>so they will be the first to change</strong> from main beam to dipped headlights. The beam of the vehicle <strong>facing the bend to the left</strong> shines onto the outside of the road, so <strong>it may delay the change of lights</strong>.</p> <p>Furthermore, <strong>to avoid dazzling, the vehicle headlights must be kept properly adjusted</strong> and the <strong>load being carried correctly positioned</strong>, as otherwise you could dazzle even with dipped headlights.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.5.1 (4-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.5.1 (4-2.5) CP:884925"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "continue travelling as before, with the main beam lights on.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "switch from main beam to dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "reduce speed, compulsorily.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.5"
+    },
+    {
+      "id": "02",
+      "text": "When approaching a movable bridge, what are drivers obliged to do?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>It is prohibited</strong> <strong> to enter</strong> a <strong>level crossing or movable bridge</strong> whose barriers or half-barriers are <strong>across or in motion</strong>, <strong>or</strong> when the indications of its <strong>traffic lights</strong> <strong>prevent</strong> passage. In these cases vehicles <strong>must stop one behind the other</strong> in the corresponding lane until they have free passage.<br><br><strong>If</strong> at a level crossing <strong>there are no barriers, half-barriers or traffic lights</strong>, no road user should <strong>enter</strong> it without first having ensured that <strong>no vehicle</strong> running on rails is approaching.<br><br><strong>The crossing</strong> of the railway track <strong>must be carried out without delay</strong> <strong>and</strong> after having ensured that, due to traffic circumstances or other causes, <strong>there is no</strong> <strong>risk</strong> <strong>of becoming immobilised within</strong> the crossing.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-3.1 (1-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-3.1 (1-5.2) CP:321625"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Always stop before crossing it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Exercise extreme caution and reduce speed below the maximum permitted.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Increase speed to cross the bridge as quickly as possible.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.2"
+    },
+    {
+      "id": "03",
+      "text": "What is this Officer indicating?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Requires</strong> <strong>all</strong> <strong>users</strong> <strong>approaching</strong> <strong>the officer to stop</strong>, <strong>except</strong> drivers who <strong>cannot</strong> do so <strong>safely</strong>.</p> <p>The stop must be made:</p> <ul> <li><strong>At the stop</strong><strong> </strong> line.</li> </ul> <ul> <li>If there is no line, <strong>before</strong> <strong>the officer</strong>.</li> </ul> <ul> <li><strong>At an intersection, before entering it</strong>&nbsp;(drivers already inside are not obliged to stop).</li> </ul> <ul> <li><strong>At the place indicated by the officer</strong> after giving the signal.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.2-1 (3-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.2-1 (3-2.1) CP:321453"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop for all users approaching the Officer from the front.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop for vehicles approaching the Officer from the front.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stop for all users approaching the Officer.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-3-2.pdf",
+      "manualSection": "3-2.1"
+    },
+    {
+      "id": "04",
+      "text": "Is it permitted to use the lane above which the minimum speed sign is located?",
+      "type": "single",
+      "explanation": "<div><div><p>R-411<br><strong>MINIMUM SPEED </strong><br><br>Obligation for vehicle drivers to travel at least at the speed indicated by the figure, in kilometres per hour, shown on the sign, from the point where it is located until another sign showing a different \"Minimum speed\", or \"End of minimum speed\" or \"Maximum speed\" of equal or lower value.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-6 (3-5.2.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-6 (3-5.2.5) CP:100121667"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, you must always keep to the right.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, when the speed is lower than indicated.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, when the speed is equal to or greater than indicated.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.5"
+    },
+    {
+      "id": "05",
+      "text": "On which roads are vehicle drivers obliged to make a complete lane change when overtaking cyclists?",
+      "type": "single",
+      "explanation": "<div><div><p>When overtaking <strong> outside built-up areas the most vulnerable users</strong> (pedestrians, animals, two-wheeled or animal-drawn vehicles), <strong>vehicles immobilised on the road or assistance vehicles when they are carrying out assistance and rescue operations,</strong>&nbsp;the manoeuvre must be carried out <strong> occupying part or all of the adjacent lane </strong> of the road, provided the necessary conditions exist to carry it out; in any case, <strong> the lateral separation must not be less than 1.50 metres. </strong></p> <p><em><strong>RDL 6/2015</strong>. (Overtaking cycles or mopeds)</em></p> <p><em>The driver of a vehicle intending to <strong>overtake (inside or outside a built-up area) a cycle or moped</strong>, or a group of them, <strong>must do so by occupying part or all of the adjacent or opposing lane</strong>, as the case may be, of the road and <strong>maintaining a safety width of at least 1.5 metres</strong>, <strong>except when the road has more than one lane per direction, in which case a complete lane change is compulsory</strong>. It is <strong>prohibited to overtake in a manner that endangers or obstructs cyclists travelling in the opposite direction</strong>, even if those cyclists are travelling on the hard shoulder.</em></p> <p><strong>Drivers</strong> of <strong> two-wheeled vehicles</strong> overtaking <strong> outside a built-up area </strong> any other vehicle shall do so in such a way that between that vehicle and the most projecting part of the vehicle being overtaken, there is a lateral <strong> separation</strong> of <strong> not less than 1.50 metres.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-3.4 (2-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-3.4 (2-4.1) CP:852113923"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On interurban roads with one lane for each direction of travel.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On all roads, regardless of the number of lanes per direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On all roads with more than one lane for the same direction of travel.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.1"
+    },
+    {
+      "id": "06",
+      "text": "Alcohol is absorbed more quickly if...",
+      "type": "single",
+      "explanation": "<div><div><p>The main <strong>factors that influence the blood alcohol</strong> <strong>level</strong> are:</p> <ul> <li><strong>The driver's weight</strong>. <ul> <li><strong>Thin people may achieve a higher blood alcohol level</strong> having consumed the same amount as a heavier person.</li> </ul> </li> </ul> <ul> <li><strong>Sex</strong>. <ul> <li>In general, alcohol <strong>affects women more</strong>, so they are likely to reach a higher blood alcohol level than men of the same weight who have drunk the same amount.</li> </ul> </li> </ul> <ul> <li><strong>Age</strong>. <ul> <li>People <strong>under 18 years</strong> of age and those <strong>over 65 are more sensitive</strong> to the effects of alcohol.</li> </ul> </li> </ul> <ul> <li><strong>Personal circumstances</strong>. <ul> <li>Fatigue, drowsiness, anxiety, stress or other illnesses can influence blood alcohol levels and their effects on the body.</li> </ul> </li> </ul> <ul> <li><strong>The amount of alcohol consumed</strong> (this is the most important factor).</li> </ul> <ul> <li><strong>The time elapsed since consumption</strong>. <ul> <li>It can be <strong>detected</strong> in the blood <strong>within 5 minutes</strong>, although <strong>its maximum level is reached between 30 and 90 minutes</strong> afterwards. It then begins to disappear very slowly until completely eliminated several hours later.</li> </ul> </li> </ul> <p><em><strong>On average, the amount of alcohol in the blood starts to fall one hour after stopping drinking.</strong></em></p> <ul> <li><strong>The speed at which one drinks</strong>. <ul> <li>If we allow considerable time between drinks, the body will have eliminated some of the alcohol before receiving the next dose.</li> </ul> </li> </ul> <ul> <li><strong>The time of day</strong>. <ul> <li>Alcohol is <strong>eliminated more slowly during</strong> <strong>sleeping</strong> hours.</li> </ul> </li> </ul> <ul> <li><strong>The type of drink</strong>. <ul> <li>The alcohol in <strong>fermented drinks</strong> (beer, wine, etc) is <strong>absorbed more slowly</strong> than that in spirits (gin, rum, whisky, etc). <strong>Carbonated or hot drinks</strong> also <strong>cause</strong> blood alcohol levels <strong>to rise more quickly</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Having an empty or full stomach</strong>. <ul> <li>Alcohol consumed with food passes into the blood more slowly than when the stomach and intestine are empty.</li> </ul> </li> </ul> <p><strong><em>Alcoholic beverages do not affect all people equally.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:321315"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "you have consumed fermented drinks, such as beer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "your stomach is empty.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "it is mixed with food.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "07",
+      "text": "When there is no livestock trail, on which roads is the passage of herds of animals permitted?",
+      "type": "single",
+      "explanation": "<div><div><p>These animals may not invade pedestrian areas.</p> <p>The <strong>circulation of animals on motorways and dual carriageways</strong>, including <strong>animal-drawn</strong> vehicles, is <strong>prohibited</strong>.</p> <p>Leaving <strong>animals unattended</strong> on or near a road is prohibited, whenever there is a possibility that they might enter it.</p> <p>Drivers of <strong>horses, livestock and animal-drawn cargo vehicles</strong> are prohibited from allowing them to <strong>run along the road in the vicinity of other animals of the same species</strong> or persons on foot, as well as from abandoning their guidance, allowing them to move freely along the road or stopping on it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-2.3 (1-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-2.3 (1-3.2) CP:100010619"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "On all roads, except motorways and dual carriageways.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "On all types of roads, both urban and interurban.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "On all interurban roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.2"
+    },
+    {
+      "id": "08",
+      "text": "If the width of the carriageway does not allow a large vehicle to be overtaken easily and safely, what must the driver of that vehicle do to let those behind pass?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When</strong> the driver of a <strong>heavy</strong> vehicle, of <strong>large dimensions</strong> or <strong>obliged to respect</strong> a <strong>specific speed limit</strong>, <strong>cannot keep fully</strong> <strong>to the right-hand edge</strong> of the carriageway but can nonetheless be overtaken safely, they <strong>must indicate this</strong> by extending their <strong>arm</strong> and moving it repeatedly from <strong>back to front</strong>, with the back of the hand facing backwards, <strong>or</strong> by activating the <strong>right indicator</strong>.<br><br><strong>In addition</strong>, they must <strong>slow down</strong> or <strong>pull over</strong> as soon as possible <strong>onto the hard shoulder</strong> if practicable, <strong>when</strong> the <strong>density</strong> of <strong>oncoming traffic</strong>, the <strong>insufficient width</strong> of the carriageway, or its <strong>profile or condition</strong> <strong>do not allow</strong> them to be <strong>overtaken</strong> easily and <strong>safely</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-4.3 (2-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.3 (2-4.2) CP:100057473"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stop the vehicle on the hard shoulder, compulsorily.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Nothing, as overtaking obligations apply only to the overtaking vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reduce speed or pull over to the hard shoulder if practicable.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.2"
+    },
+    {
+      "id": "09",
+      "text": "With regard to efficient driving techniques, what do gear skipping involve?",
+      "type": "single",
+      "explanation": "<div><div><p>Appropriate use of the vehicle's gears is one of the key aspects of saving fuel and reducing the emission of polluting gases.</p> <p>To drive efficiently, the <strong>highest possible gear</strong> (4th or 5th) should be used <strong>even in the city</strong>, making the <strong>engine</strong> run at <strong>low revs</strong>.</p> <p><strong>To achieve this you must...</strong></p> <ul> <li><strong>Use 1st gear as little as possible.</strong>&nbsp;Normally you should change to 2nd after 2 seconds or 6 metres.</li> </ul> <ul> <li><strong>Change</strong> gear <strong>as soon</strong> as possible, then accelerate smoothly and progressively.</li> </ul> <ul> <li>Avoid <strong>unnecessary gear changes. </strong>It is recommended to <strong>move up</strong> to <strong>higher gears</strong> <strong>without going through all of them</strong>, as fuel is wasted with each change (it is not necessary to change up one gear at a time).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.2 (10-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.2 (10-2.2) CP:891993"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Changing from one gear to another without going through the intermediate ones, for example changing from 2nd to 4th.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Engaging a gear and, as soon as it is engaged, jumping to the next higher or lower gear.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Changing gear before the engine reaches the minimum advisable number of revs.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "10-2.2"
+    },
+    {
+      "id": "10",
+      "text": "Which of the following vehicles may use a high-occupancy vehicle (HOV) lane even if only occupied by the driver?",
+      "type": "single",
+      "explanation": "<div><div><p>The designation or reservation of one or more lanes for HOV traffic may be <strong>permanent or temporary</strong>, with a <strong>fixed schedule</strong> or <strong>depending on traffic conditions</strong>.</p> <p><strong>HOV</strong> vehicles are <strong>motor vehicles</strong> intended exclusively for the <strong>transport of persons</strong>, whose MAM does not exceed 3,500 kg and which are <strong>occupied by the number of persons</strong> set for each section.</p> <p>The <strong>use</strong> of the HOV lane is <strong>limited to: </strong></p> <ul> <li><strong>Motorcycles.</strong></li> </ul> <ul> <li><strong>Cars.</strong></li> </ul> <ul> <li>Adaptable mixed vehicles.</li> </ul> <p>The following may also use them <strong>even if only occupied by the driver</strong>:<br>&nbsp;</p> <ul> <li>All vehicles mentioned above if they display the <strong>V-15 sign</strong> (<em>disabled person</em>).</li> </ul> <ul> <li><strong>Buses</strong> with a MAM exceeding 3,500 kg, articulated buses and taxis.</li> </ul> <ul> <li><strong>Two-wheeled motorcycles</strong> and motor tricycles (&lt;600 mm between wheels on the same axle).</li> </ul> <ul> <li>Cars with <strong>V-25 sign</strong> for environmental badge «<strong>zero emissions</strong>», «<strong>ECO</strong>», «<strong>C</strong>» or «<strong>B</strong>», only when indicated on the variable message access panels.</li> </ul> <p>Priority vehicles on urgent service and road maintenance teams may use reserved lanes.</p> <p>All other vehicles and vehicle combinations are <strong>prohibited</strong> from using it, including <strong>cars with trailers, lorries, vans,</strong> as well as <strong>pedestrians</strong>, <strong>cycles, etc</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.1 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.1 (1-2.5) CP:85209277"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Those displaying the V-15 sign.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cars towing a light trailer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Light quadricycles.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "11",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Fixed red light</strong></p> <p>Indicates that the carriageway is completely closed to traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.3-2.1 (3-3)</div><p></p></div>",
+      "topics": [
+        "TC 3.3-2.1 (3-3) CP:320614"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That one lane is closed due to roadworks.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That the carriageway is completely closed to traffic.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That parking is prohibited in the area.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-3-3.pdf",
+      "manualSection": "3-3"
+    },
+    {
+      "id": "12",
+      "text": "The engine of a vehicle equipped with the Start-Stop system is designed for greater efficiency, although the number of start-ups is also higher. What advantage does this system offer?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Start-Stop</strong></p> <p>A vehicle start system that switches off the engine when idling and restarts it when any pedal is operated, depending on the type of vehicle. When the clutch is released with the gearbox in neutral, the system warning light comes on and remains active. This system reduces CO2 emissions and produces fuel savings.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.4 (7-3.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.4 (7-3.4) CP:100087136"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "CO2 emissions are reduced and fuel savings are achieved.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "None, since undergoing continuous restarts reduces its useful life.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It increases engine power especially when the engine is stopped.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "13",
+      "text": "What penalty may be imposed on the owner of a vehicle that is driven without insurance?",
+      "type": "single",
+      "explanation": "<div><div><p>Failure to comply with the obligation to insure will result in:</p> <ul> <li>A <strong>ban from driving</strong> on national territory.</li> </ul> <ul> <li>The <strong>public or home impoundment or sealing</strong> of the vehicle, for a period of one month, which in the event of a repeat offence shall be three months and in the event of breach of impoundment shall be one year, and the owner must prove at the end of the period that they have the corresponding insurance. Likewise, the vehicle owner must pay the costs incurred as a prerequisite for its return.</li> </ul> <ul> <li>A <strong>financial penalty</strong> of between 601 and 3,005 €, graduated according to whether the vehicle was in use or not, its category, the service it provides, the seriousness of the harm caused, the duration of the lack of insurance and the repetition of the same offence.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-2.3.4 (6-2.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 6-2.3.4 (6-2.3.4) CP:100041213"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A fine and immobilisation of the vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A fine and loss of points.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A fixed fine of 300 euros.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-6.pdf",
+      "manualSection": "6-2.3.4"
+    },
+    {
+      "id": "14",
+      "text": "On a bend, what should the driver do to counteract the vehicle's tendency to leave the road due to centrifugal force?",
+      "type": "single",
+      "explanation": "<div><div><p>Before entering a bend you should <strong>assess</strong>:</p> <ul> <li>The <strong>road surface</strong> condition.</li> </ul> <ul> <li>The <strong>radius</strong> of the bend (how tight or open it is).</li> </ul> <ul> <li>The <strong>camber</strong> (road inclination).</li> </ul> <ul> <li>The degree of <strong>danger</strong> (panels).</li> </ul> <p>During the bend you should keep the <strong>vehicle</strong> as <strong>upright</strong> as possible.</p> <p>To do this you should:</p> <ul> <li><strong>Brake before entering and select the appropriate gear</strong>.</li> </ul> <ul> <li><strong>Turn</strong> the <strong>steering wheel</strong> precisely (<strong>according to speed</strong>).</li> </ul> <ul> <li>With the course under control, <strong>accelerate gently and steadily</strong>.</li> </ul> <ul> <li>Continue accelerating at the exit of the bend.</li> </ul> <ul> <li>On a motorcycle making a very tight turn at slow speed, do not apply the front brake, as the wheel could lock up and cause a fall.</li> </ul> <p>However, if the front tyres lose grip and you notice the vehicle is not turning as much as it should, you should release the accelerator and not apply the brake.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-2 (7-4.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-2 (7-4.2) CP:7454857"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Reduce speed before the bend and accelerate gently when exiting.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Apply the brake while taking the bend.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Accelerate at the entry to the bend.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.2"
+    },
+    {
+      "id": "15",
+      "text": "Are drivers obliged to cooperate in noise emission tests on their vehicles?",
+      "type": "single",
+      "explanation": "<div><div><p>Being at all times in a condition to <strong>control their vehicle or animal</strong>. When approaching other road users, they must <strong>take the necessary precautions</strong>, especially with <strong>children</strong>, the <strong>elderly</strong>, <strong>the visually impaired and persons with mobility difficulties or manifestly disabled</strong>.</p> <p><strong>Cooperate</strong> in <strong>noise</strong> emission or <strong>polluting gas</strong> detection tests on the vehicle they are driving.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:100058032"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only when undergoing periodic inspection at an MOT station.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "16",
+      "text": "What does the yellow broken road marking prohibit?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Discontinuous longitudinal no-parking marking</strong></p> <p>Indicates the prohibition of parking along its entire length on the side of the carriageway where it is located. It may indicate a temporary prohibition, in which case this will be specified by a vertical sign at the beginning of the section. It may be placed either on the kerb or on the carriageway alongside it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-2.1 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-2.1 (3-6.5) CP:320880"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stopping and parking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parking.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stopping.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "17",
+      "text": "Is it permitted to hold speed competitions on public roads?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Speed competitions</strong> on <strong>public roads</strong> are <strong>prohibited</strong>, <strong>unless</strong> the competent authority grants the corresponding <strong>authorisation</strong> <strong>and</strong> the <strong>area is prepared</strong> for the purpose.</p> <p>An event involving <strong>more than 50 cyclists</strong> is considered an <strong>organised cycling ride</strong> and requires <strong>prior authorisation</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-5 (1-4.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-5 (1-4.5) CP:33832"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, as a general rule.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, always.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if an organisation vehicle leads the race with a green flag.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.5"
+    },
+    {
+      "id": "18",
+      "text": "Can a minor travel as a passenger on a motorcycle?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>On motorcycles and mopeds</strong>, in addition to the driver and where applicable the sidecar occupant, <strong>at most one passenger may travel provided</strong> the following conditions are met:</p> <ul> <li>This is <strong>recorded in the vehicle's circulation permit or licence</strong>.</li> </ul> <ul> <li>The passenger is <strong>over 12 years of age</strong> (prohibited under 12). <strong>Exceptionally, children over 7 years of age may travel</strong> on motorcycles or mopeds <strong>ridden by their father, mother, guardian or adult persons authorised by them</strong>.</li> </ul> <ul> <li>The passenger <strong>uses the seat located behind the driver</strong> (it is prohibited to place the passenger in a position between the driver and the handlebars).</li> </ul> <ul> <li>The passenger rides <strong>astride</strong>, with their <strong>feet resting on the side footrests</strong>.</li> </ul> <p>On <strong>cycles</strong> that by design cannot be occupied by more than one person, <strong>when the driver is an adult, a child up to seven years old may be transported in an approved additional seat</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:100058398"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the driver is an adult.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if over 12 years of age or, exceptionally, over 7 years of age.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "19",
+      "text": "This sign prohibits...",
+      "type": "single",
+      "explanation": "<div><div><p>R-308<br><strong>NO PARKING </strong><br><br>Prohibition of parking on the side of the carriageway where the sign is located. Unless otherwise indicated, the prohibition begins at the vertical of the sign and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.<br><br></p> <p>R-308c</p> <p><strong>NO PARKING IN THE FIRST HALF OF THE MONTH</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, from 9 a.m. on the 1st until 9 a.m. on the 16th. Unless otherwise indicated, the prohibition begins at the vertical of the sign and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308d</p> <p><strong>NO PARKING IN THE SECOND HALF OF THE MONTH</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, from 9 a.m. on the 16th until 9 a.m. on the 1st. Unless otherwise indicated, the prohibition begins at the vertical of the sign and ends at the nearest intersection in the direction of travel. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308f</p> <p><strong>NO PARKING ON BOTH SIDES OF THE SIGN</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the nearest intersections or signs R‐308g and R‐308h on both sides of the sign. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308g</p> <p><strong>NO PARKING IN THE DIRECTION INDICATED BY THE ARROW ON THE SIGN</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the sign and the nearest intersection or sign R‐308h in the direction indicated by the arrow. It does not prohibit stopping.</p> <p>&nbsp;</p> <p>R-308h</p> <p><strong>NO PARKING IN THE DIRECTION INDICATED BY THE ARROW ON THE SIGN</strong></p> <p>&nbsp;</p> <p>Prohibition of parking on the side of the carriageway where the sign is located, in the section between the sign and the nearest intersection or sign R‐308g in the direction indicated by the arrow. It does not prohibit stopping.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:321422"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "stopping and parking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "parking from 9 a.m. on the 16th until 9 a.m. on the 1st.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "stopping on the days indicated on the sign.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "20",
+      "text": "In the traffic situation in the image, the driver of the red vehicle is using main beam headlights. Is their behaviour correct?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>During overtaking manoeuvres</strong>, to avoid dazzling through the rear-view mirrors, <strong>the</strong> driver of the <strong>overtaking vehicle may not switch on the main beam until both vehicles are in a parallel position</strong>. At this point, the driver of the overtaken vehicle shall switch to dipped headlights.</p> <p><strong>On bends</strong>, it should be <strong>taken into account</strong> that the beam of the vehicle <strong>facing the bend to the right shines onto</strong> drivers <strong>travelling in the opposite direction</strong>, <strong>so they will be the first to change</strong> from main beam to dipped headlights. The beam of the vehicle <strong>facing the bend to the left</strong> shines onto the outside of the road, so <strong>it may delay the change of lights</strong>.</p> <p>Furthermore, <strong>to avoid dazzling, the vehicle headlights must be kept properly adjusted</strong> and the <strong>load being carried correctly positioned</strong>, as otherwise you could dazzle even with dipped headlights.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.5.1 (4-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.5.1 (4-2.5) CP:100040970"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, as it may dazzle the driver of the green vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, and the driver of the green vehicle should also use it.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, this lighting can only be used on urban roads.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.5"
+    },
+    {
+      "id": "21",
+      "text": "You are approaching a roundabout and there are no priority signs. Which vehicles must you give way to?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>As an exception</strong> to the general rule, in cases where <strong>there are no signs and REGARDLESS of the side from which they approach</strong>, the following shall have right of way:</p> <ul> <li>Vehicles travelling on a <strong>paved road</strong> over those coming from an unpaved one.</li> <li>At <strong>roundabouts</strong>, those already on the circular road over those intending to enter.</li> <li>Vehicles travelling on a <strong>motorway or dual carriageway</strong> over those intending to join it.</li> <li>Those travelling on a <strong>public road</strong> over those wishing to join from a private road.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.5-2.2 (1-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-2.2 (1-5.1) CP:321618"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No one, because I am travelling on the main road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Those already circulating inside the roundabout.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Those wishing to enter the roundabout from the road on the right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.1"
+    },
+    {
+      "id": "22",
+      "text": "On this bend with no visibility on a road with one lane per direction, can you overtake the red vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>Overtaking is prohibited in places where there are:<br> &nbsp;</p> <ul> <li><strong>Vertical signs</strong> prohibiting it.</li> <li>Any <strong>road marking</strong> placed in the centre of the carriageway <strong>that is</strong> <strong>prohibited to cross</strong>, unless crossing it is not necessary for the overtaking manoeuvre.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:100058154"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because there is no vertical sign prohibiting me from overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because overtaking is prohibited on all bends.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because to overtake I need to use the oncoming lane.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "23",
+      "text": "On a motorway passing through a built-up area, is it permitted to drive a vehicle that is prohibited from using dual carriageways and motorways?",
+      "type": "single",
+      "explanation": "<div><div><p>The following are permitted to use motorways and dual carriageways:</p> <ul> <li>All motor vehicles capable of reaching 60 km/h on level ground.</li> <li>Special vehicles: <ul> <li>if they <strong>exceed</strong> the established masses and dimensions, if their <strong>special authorisation so indicates</strong>.</li> <li>if they <strong>do not exceed</strong> such masses or dimensions, if they can <strong>exceed 60 km/h on level</strong> ground.</li> </ul> </li> </ul> <p>Their use is <strong>prohibited</strong> for cycles*, mopeds and motor cycles, vehicles for persons of reduced mobility, pedestrians, animals, animal-drawn vehicles and personal mobility vehicles (PMV).</p> <p><em>* Cyclists <strong>over 14 years of age</strong> may <strong>travel</strong> on the <strong>hard shoulders</strong> of <strong>dual carriageways</strong>, <strong>unless</strong> at the entrance they encounter the <strong>prohibition sign</strong>.</em></p> <p><strong>Motorways and dual carriageways may also pass through built-up areas.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-2.2 (1-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-2.2 (1-2.2) CP:6773"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No; it is an offence that may be penalised.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, and the driver will lose 3 points from their driving licence.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, provided the motorway passes exclusively through a built-up area.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.2"
+    },
+    {
+      "id": "24",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>Location signs may be used to indicate the border between two States, the boundary between two administrative divisions of the same State, or the name of a town, river, pass, place or other analogous circumstance.</p> <p>S-500<br><strong>ENTERING A BUILT-UP AREA </strong></p> <p>Indicates the name of the town being entered, as well as the point from which the rules of traffic in built-up areas apply. The upper sub-panel reinforces the message that driving must be adapted to the presence of pedestrians, cyclists or other vulnerable road users. In addition, the maximum speed permitted on that road from that point may be included, regardless of the fact that different limits may exist on other roads within the built-up area.</p> <p>S-510</p> <p><strong>LEAVING A BUILT-UP AREA</strong></p> <p>&nbsp;</p> <p>Indicates the name of the town being left, as well as the point from which the rules of traffic in built-up areas cease to apply.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-4.4 (3-5.3.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-4.4 (3-5.3.4) CP:100010493"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The point from which the traffic rules applicable in built-up areas apply.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A place of general interest on the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The point from which the road enters the indicated municipal district.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.4"
+    },
+    {
+      "id": "25",
+      "text": "Can driving on a road in poor condition promote the appearance of fatigue symptoms?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Travelling on a road with <strong>heavy traffic</strong> (congestion and holdups).</li> </ul> <ul> <li>Travelling on roads in <strong>poor condition</strong>, for example with poorly maintained road surface.</li> </ul> <ul> <li>Driving on <strong>unfamiliar roads</strong>.</li> </ul> <ul> <li>Travelling under <strong>adverse weather conditions</strong> (such as rain, snow, fog or heat).</li> </ul> <p><br>&nbsp;</p> <p><strong><em>These situations make driving harder and require us to maintain a higher level of attention.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:895340"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, due to excessive vibration of the vehicle.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, under no circumstances, as you travel at low speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if driving at night and the driver is unfamiliar with the road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "26",
+      "text": "This sign indicates danger due to the proximity of...",
+      "type": "single",
+      "explanation": "<div><div><p>P-5<br><strong>MOVABLE BRIDGE </strong><br><br>Danger due to the proximity of a bridge that can be raised or turned, thus temporarily interrupting traffic.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:8520700"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a dock.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a movable bridge.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a speed bump or dip in the road surface.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "27",
+      "text": "If you are riding a motorcycle and cannot avoid a pothole in the road, which of the following behaviours is most appropriate?",
+      "type": "single",
+      "explanation": "<div><div><p>To prevent riding from becoming a dangerous task, the driver must be aware of the grip provided by the road surface, its layout and weather conditions.</p> <p>Many <strong>factors affect the grip</strong> of the vehicle on the road.</p> <p>The most significant are <strong>related to the vehicle</strong>&nbsp;<strong>and the type and condition of the road surface</strong> (pavement).</p> <p>For example, if we are riding a motorcycle and encounter a pothole, we will swerve to avoid it, but if we cannot avoid it, we will reduce speed and ride over the pothole keeping the motorcycle upright.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-1 (7-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-1 (7-4.1) CP:100057615"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Reduce speed and keep the motorcycle upright when riding over the pothole.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stand up on the footrests and increase speed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Increase speed and disengage the clutch when riding over the pothole.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.1"
+    },
+    {
+      "id": "28",
+      "text": "How could some serious whiplash injuries caused by traffic accidents have been prevented?",
+      "type": "single",
+      "explanation": "<div><div><p>Its purpose is to <strong>prevent whiplash</strong> that occurs as a result of an accident (especially <strong>rear-end collisions</strong>).</p> <p>For it to fulfil its function properly, it must be correctly adjusted for:</p> <ul> <li><strong>Height.</strong>&nbsp;The <strong>front part</strong> of the headrest must be <strong>at eye level</strong> and the <strong>top edge</strong> must be <strong>positioned between eye level and the top of the head</strong>.</li> </ul> <ul> <li><strong>Distance.</strong>&nbsp;The gap between the head and the headrest must be as <strong>small as possible</strong> (<strong>never more than 4 cm</strong>).</li> </ul> <p><em><strong>Whiplash usually causes, among other things, muscle pain and headaches, reduced neck mobility, vertigo or dizziness.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.6 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.6 (7-3.3.2) CP:100086783"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "By correctly adjusting the headrest.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "By avoiding the submarining effect.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "By fitting curtain airbags.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "29",
+      "text": "If you leave a vehicle parked on level ground, what should you do?",
+      "type": "single",
+      "explanation": "<div><div><p>Once the vehicle is immobilised in the appropriate place and manner, if you wish to leave the driving position, you must secure its immobilisation and switch on the appropriate lights.</p> <p><strong>Measures to take to secure immobilisation...</strong></p> <ul> <li><strong>Switch off the engine</strong> and disconnect the ignition system.</li> </ul> <ul> <li>Apply the <strong>parking brake</strong>.</li> </ul> <ul> <li>If you move away from the vehicle, <strong>prevent its unauthorised use</strong>.</li> </ul> <p>In addition, if the vehicle has been immobilised on a slope:</p> <p><strong>Select the appropriate gear...</strong></p> <ul> <li>1st gear on uphill slopes.</li> </ul> <ul> <li>Reverse gear on downhill slopes.</li> </ul> <ul> <li>The parking position (P) regardless of the type of slope, on vehicles with an automatic gearbox.</li> </ul> <p><strong>In addition</strong>, when it is a <strong>vehicle combination</strong>, a <strong>vehicle with a MAM over 3.5 t</strong>, or a <strong>bus</strong>, the driver must leave it <strong>properly chocked</strong>:</p> <ul> <li><strong>by resting one of the steering wheels against the kerb</strong>, turning them towards the centre of the carriageway on uphill slopes and outwards on downhill slopes, or,</li> </ul> <ul> <li><strong>by placing suitable chocks</strong>, without using stones or other items not intended for this purpose. The chocks must be removed before starting to move.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.4 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.4 (2-8.2) CP:100010788"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Rest the steering wheel against the kerb.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Switch off the engine and apply the parking brake.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Always leave first gear selected.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "30",
+      "text": "Can driving under the influence of drugs result in the loss of points from the driving licence?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Very serious</strong> offences:</p> <ul> <li>Driving with an <strong>alcohol level more than double the permitted limit</strong> (in exhaled air more than 0.50 mg/l, and professional drivers and licence holders with less than two years' seniority more than 0.30 mg/l).</li> </ul> <ul> <li>Driving with the <strong>presence of drugs</strong> in the body.</li> </ul> <ul> <li><strong>Failing to comply with the obligation to undergo alcohol or drug tests</strong> in the body.</li> </ul> <ul> <li><strong>Reckless driving</strong>, travelling in the opposite direction to that established or participating in unauthorised races or competitions.</li> </ul> <ul> <li><strong>Driving vehicles that have radar or speed camera inhibitors or any other mechanisms designed to interfere</strong> with the correct operation of traffic surveillance systems.</li> </ul> <ul> <li>Exceeding driving times by more than 50 per cent or reducing rest times by more than 50 per cent as established in land transport legislation.</li> </ul> <ul> <li>The participation or necessary collaboration of drivers in fitting or activating elements that alter the normal functioning of the tachograph or speed limiter.</li> </ul> <ul> <li><strong>Using</strong>, held in the hand, <strong>mobile phone devices while driving</strong>.<em> (Serious offence).</em></li> </ul> <ul> <li><strong>Throwing</strong> onto the road or its surroundings <strong>objects that could cause fires or accidents</strong>.</li> </ul> <ul> <li><strong>Overtaking in a manner that endangers or obstructs cyclists or without leaving the minimum 1.5-metre gap</strong>.<em> (Serious offence).</em></li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-3.2 (6-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 6-3.2 (6-3.2) CP:85209461"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only when driving on roads outside built-up areas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, as it is not a serious offence.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, in all cases.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-6.pdf",
+      "manualSection": "6-3.2"
+    }
+  ]
+}

@@ -1,0 +1,1057 @@
+{
+  "title": "Permiso de Conducción B - Modulo 35",
+  "description": "Examina las funciones del freno de estacionamiento, el alumbrado diurno obligatorio en motocicletas, el procedimiento de reanimación cardiopulmonar, las marcas longitudinales mixtas, las normas de estacionamiento en pendiente y los efectos de la depresión en la conducción.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "El freno de mano, ¿para qué sirve?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Pedales</strong></li> </ul> <ol> <li style='list-style-type: none;'> <ol> <li><strong>Embrague.&nbsp;</strong>Permite acoplar o desacoplar el motor de la transmisión.</li> <li><strong>Freno de servicio</strong> (freno de pie).&nbsp;Actúa sobre los frenos de las cuatro ruedas. Sirve para reducir la velocidad y detener el vehículo.</li> <li><strong>Acelerador.</strong>&nbsp;Aumenta la velocidad de giro del motor.</li> </ol> </li> </ol> <p style='padding-left: 40px;'>No es aconsejable conducir un vehículo con chanclas, porque podrían caerse y dificultar el manejo de los pedales o mandos.</p> <ul> <li><strong>Volante</strong>. Se debe coger por el exterior, con firmeza pero sin agarrotamiento y en una <strong>posición</strong> que suele oscilar <strong>entre las dos menos diez y tres menos cuarto</strong> de las agujas del reloj.</li> <li><strong>Palanca del cambio de velocidades</strong>. Permite elegir la “marcha” más adecuada para cada situación.</li> <li><strong>Freno de estacionamiento</strong> (freno de mano). Se utiliza para dejar inmovilizado el vehículo. Generalmente sólo frena las ruedas traseras, por lo que no es recomendable utilizarlo cuando se está circulando.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-2 (7-3.3.1) CP:85208777"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Para dejar inmovilizado el vehículo cuando estaciono.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Para frenar el vehículo cuando circulo cuesta abajo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Para frenar el vehículo en ciudad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "02",
+      "text": "Durante el día, las motocicletas están obligadas a llevar encendida la luz de cruce...",
+      "type": "single",
+      "explanation": "<div><div><p>Todo <strong>vehículo a&nbsp;motor y ciclomotor</strong> debe llevar encendida la luz de corto alcance o cruce, junto con la luz de posición, cuando circule...</p> <p><strong>Entre el ocaso y la salida del sol:</strong></p> <ul> <li>En todas las vías situadas dentro de poblado (vías urbanas, travesías, túneles, etc.), independientemente de su iluminación.</li> </ul> <ul> <li>En las vías situadas fuera de poblado (interurbanas) que estén suficientemente iluminadas.</li> </ul> <p><em><strong>Ante la duda encenderemos las luces.</strong></em></p> <p><strong>A cualquier hora del día:</strong></p> <ul> <li>En túneles, pasos inferiores y tramos afectados por la señal túnel, que estén suficientemente iluminados.</li> </ul> <ul> <li>Cuando existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad.</li> </ul> <ul> <li>Las motocicletas que circulen por las vías públicas.</li> </ul> <ul> <li>También es recomendable utilizarla cuando nuestro vehículo no disponga de luz diurna.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:118537"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "cuando circulen por cualquier tipo de vía.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "cuando circulen por vías interurbanas, solamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "cuando las condiciones climatológicas sean adversas, solamente.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "03",
+      "text": "Con un herido con parada respiratoria, ¿qué debe hacer?",
+      "type": "single",
+      "explanation": "<div><div><p>Si comprueba que <strong>un herido no respira</strong>, se le debe <strong>realizar</strong> inmediatamente la técnica de <strong>Resucitación Cardiopulmonar (RCP)</strong>, ya que está en parada cardiorrespiratoria.</p> <p>El objetivo de la RCP es aportar flujo sanguíneo y oxígeno al corazón y al cerebro, mediante maniobras como la respiración boca a boca y el masaje cardiaco. Estas maniobras aplicadas en los primeros minutos pueden evitar la muerte y minimizar las secuelas del herido.</p> <p>Los pasos a seguir son:</p> <p><strong>1- Realizar las compresiones torácicas</strong>. Para ello se debe:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Colocar al herido sobre un <strong>plano duro y boca arriba</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Arrodillarse a su lado a la altura del pecho.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Colocar <strong>el talón de la mano en el centro del pecho y el talón de su otra mano sobre la primera</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Entrelazar los dedos</strong> y asegurarse de que <strong>no aplica la presión</strong> sobre las costillas, abdomen o el final del esternón.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Colocar los <strong>brazos rectos</strong> (perpendicular al pecho) y <strong>dejar caer el peso del cuerpo para presionar el pecho 4-5 cm</strong> (sin doblar los brazos).</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Dejar de presionar sin perder contacto con el herido y repetir la compresión hasta alcanzar un total de <strong>30 compresiones</strong>.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>El tiempo empleado en la compresión y descompresión debe ser igual.</li> </ul> <p><strong>2- Después de las 30 compresiones debe realizar 2 insuflaciones boca a boca</strong>.</p> <p>Para ello se debe:</p> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Mantener abierta la vía aérea</strong> con la maniobra frente-mentón.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Pinzar</strong> la parte blanda de <strong>la nariz</strong> con los dedos índice y pulgar de la mano que tiene colocada en la frente.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Inspirar aire normalmente y colocar los labios alrededor de la boca abierta de la víctima asegurando que sellan correctamente.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li><strong>Expirar el aire en la boca del herido mientras observa que el pecho se eleva</strong> con una duración aproximada de un segundo; en caso contrario, debe comprobar que la maniobra frente-mentón se ha realizado correctamente y que la boca no está obstruida.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Mantener la maniobra frente-mentón, retirar su boca y observar como desciende el pecho al salir el aire.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Si la primera insuflación ha sido eficaz, se debe realizar una 2ª insuflación de la misma forma.</li> </ul> <ul> <li>&nbsp;&nbsp;&nbsp;</li> <li>Si no entra aire, repetir las 30 compresiones e intentar de nuevo las ventilaciones.</li> </ul> <p><strong>3- A continuación colocar de nuevo las manos en el centro del pecho y continuar realizando compresiones y ventilaciones a un ritmo de 30/2.</strong></p> <p><strong>Si</strong> por algún motivo <strong>no se pudieran realizar insuflaciones</strong>, <strong>realizar</strong> únicamente <strong>compresiones</strong> torácicas <strong>a una frecuencia</strong> continua <strong>de 100 por minuto</strong> (algo menos de 2 por segundo).</p> <p>Si hay más de un reanimador, deben alternarse cada 1-2 minutos para prevenir la fatiga, procurando tardar lo mínimo posible en el cambio.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 8-3.2.3 (8-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.2.3 (8-3.2) CP:320685"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Darle masaje.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Hacerle la respiración artificial.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Colocarle en posición de defensa.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-3.2"
+    },
+    {
+      "id": "04",
+      "text": "Si en una vía existe una línea longitudinal continua adosada a otra discontinua...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marcas longitudinales continuas adosadas a discontinuas</strong></p> <p>Cuando la marca consiste en una línea longitudinal continua adosada a otra discontinua, las personas conductoras deberán tener en cuenta únicamente la línea situada en el lado por el que circulan.</p> <p>Cuando la marca separe sentidos de circulación opuestos, un vehículo que haya iniciado una maniobra de adelantamiento en un tramo con este tipo de marca desde el carril contiguo a la línea discontinua, podrá atravesar la línea continua y volver a su carril tras realizar el adelantamiento o desistir de él.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:100021861"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "ningún vehículo que circule por la vía podrá atravesar ninguna de las dos líneas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "el carril que tiene más cercana la línea discontinua es reversible.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "debemos tener en cuenta solo la línea más cercana al carril por el que circulamos.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "05",
+      "text": "¿Está permitido circular marcha atrás para estacionar?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>El recorrido hacia atrás</strong>, <strong>como maniobra complementaria</strong> de la parada, el estacionamiento o la incorporación a la circulación:</p> <ul> <li><strong>no</strong> podrá ser <strong>superior a 15 metros</strong>,</li> </ul> <ul> <li><strong>ni invadir un cruce</strong> de vías.</li> </ul> <p>En las <strong>autopistas y autovías</strong> está <strong>prohibido</strong> realizar <strong>marcha atrás</strong>, ya que en estas vías no está permitido ni parar ni estacionar.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.7-2 (2-7)</div><p></p></div>",
+      "topics": [
+        "TC 2.7-2 (2-7) CP:321030"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, la distancia indispensable, aunque sobrepase los 15 metros.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, 15 metros como máximo.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-2-7.pdf",
+      "manualSection": "2-7"
+    },
+    {
+      "id": "06",
+      "text": "En esta zona cebreada, ¿pueden los conductores circular o pararse sobre ella?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cebreado</strong></p> <p>Una zona marcada por franjas oblicuas paralelas enmarcadas en una línea continua significa que ningún conductor debe entrar con su vehículo o animal en ella, excepto aquellos obligados a circular por el arcén.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.4 (3-6.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.4 (3-6.4) CP:100057101"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, no pueden circular ni pararse sobre ella.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Pararse si pueden, pero circular está prohibido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, todos los conductores pueden tanto pararse como circular sobre ella.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.4"
+    },
+    {
+      "id": "07",
+      "text": "Al estacionar un vehículo con caja de cambios manual en una pendiente descendente, ¿qué precauciones debe adoptar?",
+      "type": "single",
+      "explanation": "<div><div><p>Una vez que el vehículo se encuentra inmovilizado en el lugar y de la forma adecuada, si se quiere abandonar el puesto de conducción, deberá asegurar su inmovilización y encender las luces que correspondan.</p> <p><strong>Medidas a adoptar para asegurar su inmovilización...</strong></p> <ul> <li><strong>Parar el motor</strong> y desconectar el sistema de arranque.</li> </ul> <ul> <li>Dejar accionado el <strong>freno de estacionamiento</strong>.</li> </ul> <ul> <li>Si se aleja del vehículo, <strong>impida su uso sin autorización</strong>.</li> </ul> <p>Además, si la inmovilización se ha realizado en una pendiente se debe:</p> <p><strong>Colocar la marcha adecuada...</strong></p> <ul> <li>La 1ª en pendientes ascendentes.</li> </ul> <ul> <li>La marcha atrás en las descendentes.</li> </ul> <ul> <li>La posición de estacionamiento (P) independientemente del tipo de pendiente, en vehículos con caja de cambios automática.</li> </ul> <p><strong>Además</strong>, cuando se trate de un <strong>conjunto de vehículos</strong>, un <strong>vehículo de más de 3,5 t</strong> de MMA, o un <strong>autobús</strong>, su conductor deberá dejarlo <strong>debidamente calzado</strong>:</p> <ul> <li><strong>apoyando una de las ruedas directrices en el bordillo de la acera</strong>, inclinándolas hacia el centro de la calzada en pendientes ascendentes y hacia fuera en pendientes descendentes&nbsp;o,</li> </ul> <ul> <li><strong>colocando calzos adecuados</strong>, sin poder utilizar piedras u otros elementos no destinados a dicha función. Los calzos deben retirarse antes de iniciar la marcha.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.8-2.4 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.4 (2-8.2) CP:893877"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Parar el motor, poner el freno de estacionamiento y dejar colocada la 1ª marcha.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parar el motor, poner el freno de estacionamiento y dejar colocada la marcha atrás.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Parar el motor, poner el freno de estacionamiento y dejar puesta una marcha.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "08",
+      "text": "Cuando se padece una depresión, antes de ponerse al volante es aconsejable...",
+      "type": "single",
+      "explanation": "<div><div><p>La depresión es una enfermedad<strong> </strong> muy frecuente en nuestra sociedad, que puede ser <strong> muy peligrosa para conducir</strong> con seguridad, pudiendo provocar&nbsp;efectos como:</p> <ul> <li><strong>Aumentan las distracciones</strong>. <ul> <li>El conductor centra toda su atención en sus pensamientos y desatiende el entorno del tráfico.</li> </ul> </li> </ul> <ul> <li><strong>Se pierde información del entorno</strong>. <ul> <li>La búsqueda de información importante es menos activa, por lo que se puede tardar en detectar<strong> </strong> sucesos importantes.</li> </ul> </li> </ul> <ul> <li><strong>Se tiene más inseguridad</strong>. <ul> <li>La toma de decisiones es más incierta, por lo que puede que el conductor <strong> cometa errores o se comporte de forma inesperada</strong> para los demás.</li> </ul> </li> </ul> <ul> <li><strong>Mayor sensibilidad a la somnolencia y la fatiga</strong>. <ul> <li>Es aconsejable <strong> no conducir de noche</strong>, por entornos monótonos o durante muchas horas.</li> </ul> </li> </ul> <ul> <li><strong>Se produce más irritabilidad y ansiedad</strong>. <ul> <li>Los acontecimientos pueden alterar al conductor y desencadenar reacciones impulsivas o desproporcionadas hacia los demás.</li> </ul> </li> </ul> <p><strong><em>Cuando se padece una depresión, hay que consultar con un especialista antes de ponerse al volante.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-3.1 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.1 (7-2.3) CP:85209273"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "consultar a un especialista.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "consumir alguna bebida alcohólica para tranquilizarse.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "tomar tranquilizantes durante algunos días.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "09",
+      "text": "Al realizar un desplazamiento lateral, las luces indicadoras de dirección se deben utilizar...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Antes</strong> de realizar <strong> cualquier maniobra</strong>, el <strong> conductor</strong> debe <strong> indicar su intención </strong> de forma <strong> clara </strong> y con suficiente <strong> antelación</strong>, para facilitar al resto de usuarios su entendimiento y darles tiempo para adaptar su comportamiento.<br><br>Para cumplir con esta obligación el conductor <strong> utilizará:</strong></p> <ul> <li>Los <strong>indicadores de dirección (intermitentes)</strong> del vehículo, que&nbsp;se mantendrán encendidos todo el tiempo que dure la maniobra y se quitarán en cuanto se termine.</li> </ul> <ul> <li>En su defecto, el <strong> brazo. </strong>Para que las señales sean válidas deben hacerse correctamente y ser visibles para todos los usuarios (en los vehículos con carrocería cerrada generalmente se utilizará el brazo izquierdo).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:85209379"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "sólo para indicar la maniobra.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "sólo si el conductor lo cree necesario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "con antelación suficiente a la iniciación de la maniobra, y durante su realización.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "10",
+      "text": "En caso de accidente, ¿existe relación entre el cinturón de seguridad y el airbag de un vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>El airbag se infla a una velocidad aproximada de 300 km/h, por lo que se deben tomar estas <strong>precauciones</strong>:</p> <ul> <li><strong>No sentarse</strong> demasiado <strong>cerca del volante</strong> (se debe dejar una distancia aproximada de 25 cm).</li> </ul> <ul> <li>Abrocharse el cinturón. <strong>El airbag es un complemento</strong> del cinturón y no un sustituto.</li> </ul> <ul> <li><strong>Desconectar el airbag del acompañante si se coloca una sillita orientada hacia atrás</strong>.</li> </ul> <ul> <li><strong>No colocar objetos cerca del airbag ni poner los pies</strong> encima del salpicadero.</li> </ul> <p><em><strong>Los airbags y los reposacabezas pueden perder eficacia si no se lleva abrochado el cinturón de seguridad.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:6191"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, el airbag y el cinturón son dos sistemas de seguridad incompatibles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, la protección del airbag sustituye a la del cinturón de seguridad.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, el uso del cinturón de seguridad complementa al airbag.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "11",
+      "text": "En las motocicletas, la postura del conductor ha de ser...",
+      "type": "single",
+      "explanation": "<div><div><p>Para poder manejar el vehículo con seguridad y comodidad se debe mantener una postura adecuada en el puesto de conducción. Sólo así podrá acceder bien a los mandos del vehículo y accionarlos con la precisión que requieren, para reaccionar correctamente ante las situaciones que se le presenten. Para ello se debe:</p> <ul> <li><strong>Regular el asiento</strong> para poder <strong> pisar a fondo</strong><strong> </strong> los<strong> pedales, sin desplazar </strong> el<strong> cuerpo</strong> hacia delante y quedando las <strong> piernas ligeramente flexionadas</strong>.</li> </ul> <ul> <li><strong>Regular el respaldo</strong> <strong> y</strong> la posición del <strong> volante</strong> <strong> para</strong> que pueda <strong> llegar</strong> a su parte superior <strong> con ambas manos sin separar la espalda</strong><strong> </strong> del respaldo. Cuando lo coja en su posición normal los <strong> brazos</strong> deben quedar <strong> ligeramente flexionados</strong>.</li> </ul> <ul> <li><strong>Regular</strong> la altura del <strong> asiento</strong> <strong> y</strong> del <strong> volante</strong> para <strong> ver la vía por encima de él</strong>.</li> </ul> <p>Después de regularse asiento, respaldo y apoyacabezas, el conductor debe regular los espejos retrovisores y colocarse adecuadamente el cinturón de seguridad.</p> <p>La postura del conductor de una motocicleta, ha de ser suelta y no forzada, sin encorvar el cuerpo más de lo necesario.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-1 (7-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-1 (7-3.1) CP:85209480"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "un poco forzada, para evitar relajamientos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "suelta y no forzada, sin encorvar el cuerpo más de lo necesario.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "lo más aerodinámica posible, encorvando el cuerpo cuanto más mejor.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.1"
+    },
+    {
+      "id": "12",
+      "text": "Los conductores de motocicletas, ¿pueden utilizar cascos o auriculares conectados a un teléfono móvil mientras conducen?",
+      "type": "single",
+      "explanation": "<div><div><p>Los conductores tiene <strong>prohibido conducir utilizando cualquier tipo de casco de audio o auricular conectado a aparatos receptores o reproductores de sonido u otros dispositivos que disminuyan la atención permanente a la conducción</strong>, excepto durante la realización de las pruebas de aptitud en circuito abierto para la obtención del permiso de conducción.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:100058096"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, porque no tienen que emplear las manos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo cuando circulen en poblado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "13",
+      "text": "En un tramo con edificios de acceso inmediato a la vía, ¿qué precauciones se deben tomar?",
+      "type": "single",
+      "explanation": "<div><div><p>Se circulará a <strong> velocidad moderada y</strong> si fuera preciso se<strong> detendrá el vehículo</strong>:</p> <ol> <li>Cuando haya <strong> peatones o animales</strong> <strong> en</strong> la parte de <strong> vía</strong> que se esté utilizando o pueda preverse su invasión en ella, principalmente si se trata de niños, ancianos, invidentes u otras personas manifiestamente impedidas.</li> <li>Al <strong> acercarse a mercados</strong>, centros docentes, <strong> o</strong> a <strong> lugares </strong> que sea <strong> previsible la presencia de niños</strong>.</li> <li>Al <strong> aproximarse a un autobús en situación de parada</strong>, principalmente si se trata de un autobús de transporte escolar.</li> <li>En <strong> tramos con edificios de inmediato acceso a la vía</strong>.</li> <li>Al <strong> aproximarse a ciclos</strong> circulando en la calzada o en el arcén de cualquier vía.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-3.1 (1-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-3.1 (1-4.3) CP:320030"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Ninguna si no vienen vehículos en sentido contrario.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Moderar la velocidad y si fuera preciso, detener el vehículo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Mantener la velocidad y estar atento al cumplimiento de la señalización vertical.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.3"
+    },
+    {
+      "id": "14",
+      "text": "En una carretera convencional de un carril por sentido, ¿está permitido adelantar si por el arcén del sentido contrario circula un grupo de ciclistas?",
+      "type": "single",
+      "explanation": "<div><div><p>Los vehículos para evitar accidentes deberán...</p> <ul> <li>En los <strong>adelantamientos</strong>... <ul> <li><strong>no iniciar</strong> ni continuar un <strong>adelantamiento si vienen ciclistas</strong> que circulan <strong>en sentido&nbsp;contrario</strong>.</li> <li>dejar en todo momento una <strong>separación lateral de seguridad de al menos un metro y medio</strong>.</li> </ul> </li> </ul> <ul> <li>Extremar la <strong>precaución si llueve</strong>, <strong>hay viento o mala visibilidad</strong>, ya que tienen <strong>más probabilidad de caerse </strong>o moverse bruscamente.</li> </ul> <ul> <li><strong>Evitar las señales acústicas </strong>cerca de ellos, en caso necesario hacerlo a una distancia suficiente <strong>para no asustarlos</strong>.</li> </ul> <ul> <li><strong>Extremar la precaución en </strong>urbanizaciones, zonas de ocio y demás <strong>lugares frecuentados por ciclistas</strong>, especialmente en verano y días de fiesta, o cuando existan vehículos estacionados u obstáculos que necesiten esquivar.</li> </ul> <ul> <li><strong>Evitar las distracciones</strong>, ya que están relacionadas de forma directa con los accidentes sufridos por ellos.</li> </ul> <p>Las <strong>lesiones más graves </strong>en los <strong>ciclistas</strong>, cuando son víctimas de un <strong>atropello</strong>, se localizan en la <strong>cabeza</strong>. El uso del casco reduce considerablemente la probabilidad de sufrir este tipo de lesiones, en cualquier tipo de vía.</p> <p>Nunca se debe adelantar a un ciclista sin dejar una buena separación lateral, ya que pueden moverse lateralmente de forma involuntaria, especialmente al pedalear en una subida, y que, al adelantarlos, pueden recibir un golpe de aire que los desestabilice con facilidad.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.4 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.4 (7-1.4) CP:6648"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, siempre que el grupo de ciclistas circule por el arcén.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, aunque se deje con los ciclistas una distancia lateral inferior a 1,5 metros.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, si al adelantar se entorpece al grupo de ciclistas.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "15",
+      "text": "¿Se puede estacionar un vehículo delante del vado de un garaje correctamente señalizado?",
+      "type": "single",
+      "explanation": "<div><div><ol> <li>En zonas de estacionamiento con limitación horaria: <ul> <li>sin colocar el distintivo que lo autorice (ticket)&nbsp;o,</li> <li>cuando se mantenga estacionado el vehículo superando el tiempo máximo permitido. <ul> <li>En ambos&nbsp;casos los agentes podrán inmovilizar o retirar el vehículo estacionado.</li> </ul> </li> </ul> </li> <li>Delante de los vados señalizados correctamente.</li> <li>En doble fila (<em><strong>sin conductor</strong></em>). <ul> <li>En doble fila sólo se permite la parada cuando no haya hueco en las proximidades y no se obstaculice la circulación.</li> </ul> </li> <li>En zonas señalizadas para carga y descarga (<em><strong>durante horas de utilización</strong></em>).</li> </ol></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:90007777"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Solo si se dejan las luces de emergencia.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "16",
+      "text": "¿Qué comportamiento debe evitar como conductor para disminuir el riesgo de atropello a peatones?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li><strong>Extremar la atención y disminuir&nbsp;la velocidad</strong>, si procede: <ul> <li>Al aproximarse a un <strong> autobús parado</strong>, sobre todo si es de transporte escolar, ya que se <strong> pueden cruzar peatones ocultos</strong> por el propio autobús.</li> <li>Al acercarse a <strong> pasos para peatones</strong>, zonas escolares o <strong> aglomeraciones.</strong></li> <li>Al <strong> salir de un garaje</strong>, especialmente en las rampas.</li> <li>Cuando un <strong> vehículo se detenga delante</strong>. Los ocupantes pueden abrir la puerta y bajar sin fijarse.</li> <li>Cuando los peatones van <strong> hablando </strong> por el <strong> móvil</strong>. En ocasiones no están atentos y debemos <strong> prestarles más atención</strong>.</li> <li>Cuando se circula&nbsp;por <strong> carreteras próximas a poblaciones y lugares de ocio</strong>, <strong> especialmente en </strong> los meses de <strong> verano</strong>.</li> <li>Cuando las <strong> condiciones meteorológicas </strong> son <strong> adversas</strong>, como por ejemplo los días de <strong> lluvia</strong>. Los peatones suelen realizar <strong> mayores conductas de riesgo </strong> en esos días.</li> </ul> </li> </ul> <ul> <li><strong>No hacer&nbsp;señales para que crucen la calzada</strong>. Los demás conductores pueden no haberse dado cuenta de su presencia y el peatón, confiado, puede ser atropellado.</li> </ul> <ul> <li><strong>Tener cuidado con la marcha atrás</strong>. Muchos atropellos se producen porque el conductor no ha visto al peatón.</li> </ul> <ul> <li><strong>No aparcar encima de la acera </strong> ya que obliga al peatón a invadir la calzada.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5.3 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.3 (7-1.4) CP:852114132"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Utilizar gafas de sol, para evitar deslumbramientos al amanecer y al atardecer.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Estacionar sobre la acera.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Reducir la velocidad al adelantar a un autobús del que están bajando pasajeros.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "17",
+      "text": "Dentro de poblado, ¿se pueden utilizar los alumbrados de corto o largo alcance alternativamente a intervalos muy cortos?",
+      "type": "single",
+      "explanation": "<div><div><p>Se puede <strong>utilizar </strong>de <strong>forma intermitente</strong>, la <strong>luz</strong> de&nbsp;<strong>cruce</strong>, de <strong>carretera o ambas</strong> alternativamente, a intervalos muy cortos y de modo que se <strong>evite&nbsp;</strong>el <strong>deslumbramiento</strong>, en los mismos casos en los que se pueden utilizar las advertencias acústicas y para sustituirlas, ya que los destellos no producen contaminación.</p> <p>Está <strong>prohibido hacer destellos</strong> con fines diferentes a los comentados (<strong>avisar </strong>a otros conductores de la <strong>presencia </strong>de los <strong>agentes </strong>para eludir su control, saludar, etc).</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.1-2.2.1 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2.1 (2-1) CP:852114312"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, para evitar un posible accidente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Dentro de poblado en ningún caso; fuera de poblado sí está permitido.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "18",
+      "text": "¿Para qué sirve el sistema de suspensión?",
+      "type": "single",
+      "explanation": "<div><div><p>El sistema de suspensión tiene la <strong> misión</strong> de:</p> <ul> <li><strong>Mantener</strong> las <strong> ruedas</strong> apoyadas <strong> sobre el pavimento</strong> para conservar la adherencia, reduciendo la posibilidad de derrapar o bloquear las ruedas, contribuyendo así a prevenir los accidentes.</li> </ul> <ul> <li><strong>Evitar</strong> que las <strong> irregularidades</strong> del terreno se <strong> transmitan al vehículo</strong>, aumentando el <strong> confort</strong> <strong> y</strong> la <strong> comodidad</strong>.<br>&nbsp;</li> </ul> <p>Según la dureza de la suspensión que lleve equipada el vehículo, podemos encontrar:</p> <ul> <li><strong>Suspensiones blandas;</strong>&nbsp;el vehículo es menos estable, se inclina demasiado en las curvas, aceleraciones y frenadas, teniendo más posibilidad de perder adherencia. Se notan menos los baches (más cómodo).</li> </ul> <ul> <li><strong>Suspensiones duras;</strong>&nbsp;el vehículo es más estable y no se inclina tanto. Se notan mucho los baches (menos cómodo).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.3 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.3 (7-3.3.1) CP:90006673"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Para amortiguar las vibraciones y mantener la estabilidad del vehículo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Para mover las ruedas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Para no patinar.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "19",
+      "text": "Para auxiliar a un herido en accidente de circulación. ¿Qué debe hacer?",
+      "type": "single",
+      "explanation": "<div><div><p>Antes de socorrer a un herido debe valorar su estado. En el caso de que exista más de uno, debe valorar el estado de todos antes de comenzar a socorrer a ninguno.</p> <p>Lo primero que se debe valorar de un herido son sus funciones vitales: <strong>consciencia, respiración y circulación</strong>, ya que si alguna de ellas falla su vida corre peligro.</p> <p>Esta valoración ha de ser ordenada y breve, menos de 15 segundos.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 8-3.1 (8-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 8-3.1 (8-3.1) CP:85208815"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Pedir ayuda y controlar su respiración.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Pedir ayuda cuando sea necesaria y sentar al herido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Pedir ayuda y dar al herido una bebida para animarle.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-3.1"
+    },
+    {
+      "id": "20",
+      "text": "¿Cómo se denomina a los daños a los vehículos y a su carga, a la vía y a su entorno y al medio ambiente que se producen a consecuencia de un accidente de tráfico?",
+      "type": "single",
+      "explanation": "<div><div><p>Los accidentes de tráfico, también suponen un <strong> enorme impacto económico que</strong>, de forma directa o indirecta, <strong> acabamos asumiendo todos</strong> los ciudadanos.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:90006807"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Daños materiales.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Costes administrativos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Costes humanos.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "21",
+      "text": "Esta señalización, le indica la distancia...",
+      "type": "single",
+      "explanation": "<div><div><p>S-840 <br><strong> PRESEÑALIZACIÓN DE DETENCIÓN OBLIGATORIA </strong><strong><br></strong> <br>Colocada bajo la señal de \"Ceda el paso\", indica la distancia a que se encuentra la señal \"Detención obligatoria\" o \"Stop\" de la próxima intersección.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-5 (3-5.3.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-5 (3-5.3.5) CP:100057268"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "al lugar donde tiene que ceder el paso en la próxima intersección.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a la próxima intersección regulada por una señal de ceda el paso.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a la que se encuentra la señal de detención obligatoria de la próxima intersección.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.5"
+    },
+    {
+      "id": "22",
+      "text": "En esta calzada de sentido único y tres carriles, ¿está bien situado el vehículo para realizar un cambio de dirección a la izquierda?",
+      "type": "single",
+      "explanation": "<div><div><p>Para <strong> cambiar</strong><strong> </strong> de <strong> dirección</strong> a la <strong> IZQUIERDA</strong> en vías de <strong> sentido ÚNICO </strong> se <strong> ceñirá</strong> todo lo posible al <strong> BORDE IZQUIERDO</strong> de la calzada.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.5-2 (2-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.5-2 (2-5.1) CP:85209045"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, si no circulan otros vehículos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque debe colocarse en el carril izquierdo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, porque no hay flechas en el pavimento.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
+      "manualSection": "2-5.1"
+    },
+    {
+      "id": "23",
+      "text": "¿Puede la postura del asiento influir en la eficacia del cinturón de seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p>Para que el cinturón ofrezca la protección adecuada debe estar en perfecto estado (<strong>revise</strong> periódicamente los <strong>anclajes y cierres</strong>) y correctamente <strong>colocado</strong>:</p> <ul> <li>La <strong>cinta torácica</strong> debe pasar <strong>por la clavícula</strong> <strong>y por</strong> el <strong>centro</strong> del <strong>pecho</strong> (nunca en el hombro).</li> </ul> <ul> <li>La <strong>cinta abdominal</strong> debe estar <strong>sobre la pelvis y los huesos de la cadera</strong>, <strong>siempre</strong> por <strong>debajo</strong> del <strong>abdomen</strong>, en caso contrario, puede provocar graves lesiones internas.</li> </ul> <ul> <li>Cuando se tenga abrochado, se debe estirar hacia arriba para que quede <strong>bien ceñido al cuerpo</strong>, sin holgura (ni apretado ni flojo), ya que en caso de accidente, el cuerpo recorrería mayor distancia y podría impactar contra el volante o el parabrisas. Queda <strong>prohibido el uso de pinzas</strong> para reducir la presión. Además, se debe <strong>evitar</strong> conducir con <strong>ropa muy voluminosa</strong>, ya que reduce la eficacia del cinturón.</li> </ul> <p>El <strong>efecto submarino</strong> es uno de los mayores riesgos que produce un mal uso del cinturón o del asiento. Este efecto <strong>se produce cuando</strong> el cinturón no es capaz de retener adecuadamente al <strong>conductor</strong> durante el accidente y su cuerpo <strong>se desliza por debajo de la banda abdominal</strong>.</p> <p>Para evitarlo:</p> <ul> <li>No coloque <strong>nada sobre el asiento</strong> ya que su tela reduce el deslizamiento. Las toallas, almohadas, fundas, etc,&nbsp;pueden favorecerlo.</li> </ul> <ul> <li>Regule el asiento y el cinturón;&nbsp;<strong>no incline el asiento en exceso</strong> ni conduzca tumbado.</li> </ul> <p>Además, <strong>durante el embarazo</strong> el cinturón <strong>también es eficaz</strong>. No obstante, <strong>existen sistemas</strong> que permiten que el cinturón quede <strong>por debajo del abdomen</strong>, aumentando la seguridad tanto de la madre como del feto.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:85209339"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, no es recomendable inclinar el asiento demasiado hacia atrás.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, mientras que el cinturón esté totalmente ceñido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "24",
+      "text": "¿Le está permitido circular con un ciclomotor por una vía a cuya entrada se encuentra esta señal?",
+      "type": "single",
+      "explanation": "<div><div><p>R-104<br><strong>ENTRADA PROHIBIDA A MOTOCICLETAS </strong><br><br>Prohibición de acceso a motocicletas y a vehículos de tres ruedas asimilados a motocicletas.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-3 (3-5.2.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-3 (3-5.2.2) CP:852116076"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, prohíbe el paso a ciclos y ciclomotores.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, prohíbe el paso a todos los vehículos de dos ruedas con motor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.2"
+    },
+    {
+      "id": "25",
+      "text": "Esta carretera tiene más de 6 m de ancho. ¿Es correcto circular por encima de las líneas que separan los carriles?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marca longitudinal discontinua</strong></p> <p>Una marca longitudinal discontinua está destinada a delimitar los carriles con el fin de guiar la circulación, y significa que ningún conductor debe circular con su vehículo o animal sobre ella, salvo cuando, debido a la anchura de los carriles, sea necesario y la seguridad de la circulación lo permita. Estas marcas podrán ser atravesadas para realizar ciertas maniobras permitidas, como giros o cambios de carril, respetando en cualquier caso la prioridad del vehículo que circula por el carril que se pretende ocupar.</p> <p><br>Determinadas marcas longitudinales discontinuas pueden también tener las siguientes funciones:</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:85209527"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, porque hay dos carriles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque debo circular dentro de mi carril.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, cuando no vienen vehículos en sentido contrario.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "26",
+      "text": "Circulando por autovía, un vehículo destinado al transporte de mercancías peligrosas sufre una avería; a un turismo, ¿le está permitido remolcarlo?",
+      "type": "single",
+      "explanation": "<div><div><p>Cualquier&nbsp;<strong>operación de auxilio en vías públicas</strong>&nbsp;será desarrollada por un vehículo de auxilio en vías públicas y su operario con objeto de proceder al auxilio y rescate de un vehículo inmovilizado en la vía.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100057295"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, mientras no lo remolque más de 10 kilómetros.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Solo hasta el lugar más próximo donde no entorpezca la circulación.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "27",
+      "text": "Los carriles reversibles están delimitados por marcas longitudinales...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Marcas longitudinales discontinuas dobles</strong></p> <p>Se trata de un caso especial de marcas longitudinales discontinuas. Delimitan por ambos lados los carriles reversibles, en los que el sentido de circulación está reglamentado en uno u otro sentido mediante semáforos de carril u otros medios.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.1 (3-6.1) CP:90007268"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "dobles discontinuas a ambos lados.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "discontinuas simples a ambos lados.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "discontinuas con una separación sensiblemente más corta.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "28",
+      "text": "El ciclista de la fotografía, ¿circula correctamente?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando <strong> no exista una vía o parte</strong><strong> </strong> de ella que les esté especialmente <strong> destinada</strong>, deberán circular <strong> por el arcén de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p> <ul> <li><strong>Ciclos </strong> y <strong> ciclomotores</strong>.</li> <li>Vehículos de <strong> tracción animal</strong>.</li> <li><strong>Vehículos especiales </strong> con MMA <strong> hasta 3.500 kg</strong>.</li> <li>Vehículos para personas de <strong> movilidad reducida</strong>.</li> <li>Vehículos en <strong> seguimiento de ciclistas</strong>.<br>&nbsp;</li> </ul> <p>No obstante, en los descensos prolongados con curvas, cuando las razones de seguridad lo permitan, los conductores de bicicletas podrán abandonar el arcén y circular por la parte derecha de la calzada que necesiten.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-6 (1-2.6) CP:321473"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, pues sólo cuando le adelanta un vehículo debe circular junto al borde derecho de la calzada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, pues lo hace junto al borde derecho de la calzada.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, pues lo debería de hacer por el arcén, aunque éste no sea transitable.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "29",
+      "text": "En un estrechamiento sin señales de prioridad se encuentran un turismo que arrastra un remolque y un autobús, sin que se sepa cual entró primero, ¿qué vehículo tiene preferencia?",
+      "type": "single",
+      "explanation": "<div><div><p>En caso de <strong> duda </strong> sobre quién hubiera entrado primero, tendrá <strong> preferencia </strong> de paso el vehículo que tenga <strong> mayor dificultad de maniobra</strong>, según el orden de preferencia indicado.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-5.2 (1-5.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.5-5.2 (1-5.4) CP:85209301"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El autobús.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El turismo que arrastra el remolque.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El que tenga que dar marcha atrás más distancia.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4"
+    },
+    {
+      "id": "30",
+      "text": "¿Cuándo deben sustituirse las lámparas de un automóvil?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Las luces sirven para ver, ser vistos y señalizar</strong>. Por ello, es muy importante <strong>utilizarlas correctamente y revisar</strong> con frecuencia su regulación, funcionamiento y estado. Si tenemos un <strong>reglaje demasiado bajo tardaremos más tiempo en percibir un obstáculo</strong>, y <strong>si lo tenemos demasiado alto deslumbraremos</strong> a los demás usuarios. Y respecto al estado, en cuanto disminuya la intensidad luminosa, sustituiremos las lámparas del automóvil.</p> <p>Los avances que incorporan los vehículos en su sistema de alumbrado son:</p> <ul> <li><strong>Lámparas de xenón y bixenón.</strong>&nbsp;Emiten una potente luz azulada, más similar a la luz natural, que permite ver a mayor distancia, iluminan mejor el borde de la calzada, reducen la fatiga ocular y la probabilidad de deslumbrar.</li> </ul> <ul> <li><strong>Diodos Emisores de Luz (LED).</strong>&nbsp;La luz que emiten es mucho más clara que las lámparas de xenón, e iluminan una distancia hasta tres veces mayor.</li> </ul> <ul> <li><strong>Luces de día</strong><strong> </strong> (diurnas).&nbsp;El brillo y contraste de las luces aumenta la visibilidad del vehículo en todas las circunstancias. Se ha calculado que disponer de luces diurnas podría salvar más de <strong> 200 vidas al año</strong><strong> </strong> en España.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.1.5 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.5 (7-3.3.1) CP:884480"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Solamente en caso de rotura.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "En cuanto disminuya su intensidad luminosa.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Siempre antes de pasar la inspección técnica del vehículo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    }
+  ]
+}

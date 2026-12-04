@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence B - Module 02",
+  "description": "Covers night-time lighting and its limitations, driving on snow-covered roads, stopping and parking rules at crests, the dangers of mobile phones, and behaviour when facing traffic signs.",
+  "category": "Driving",
+  "image": "src/03.png",
+  "questions": [
+    {
+      "id": "01",
+      "image": "src/01.png",
+      "text": "At a crest, is stopping and parking prohibited?",
+      "type": "single",
+      "explanation": "<div><div><ol><li>On <strong>bends</strong> and <strong>crests with reduced visibility</strong> and in their vicinity.</li><li>In <strong>tunnels</strong>, <strong>underpasses</strong> and <strong>sections</strong> with the <strong>'Tunnel' sign.</strong></li><li>At <strong>junctions</strong> and in their vicinity, <strong>if it obstructs turning</strong> by other vehicles; or on <strong>interurban roads, if</strong> danger arises from lack of <strong>visibility</strong>.</li></ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:90007943"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, except at those with reduced visibility.",
+          "value": 1,
+          "feedback": "Correct. Stopping and parking are only prohibited at crests with reduced visibility, not at all crests."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": "Incorrect. It is not prohibited at all crests, only at those with reduced visibility."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stopping no, but parking yes.",
+          "value": 0,
+          "feedback": "Incorrect. At crests with reduced visibility, both stopping and parking are prohibited."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "02",
+      "image": "src/02.png",
+      "text": "You are driving at night on an urban road where, with normal eyesight, you cannot make out a dark-coloured vehicle at 40 metres. May you use the main beam headlights?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles fitted with them must use them when travelling at <strong>more than 40 km/h</strong>:</p><ul><li><strong>Between</strong> <strong>sunset</strong> and <strong>sunrise</strong>, on roads <strong>outside built-up areas</strong> (interurban), that are <strong>insufficiently lit</strong>.</li></ul><ul><li>At <strong>any time</strong> of day, in <strong>tunnels, underpasses and</strong> <strong>sections</strong> of road subject to the <strong>'tunnel' sign, that are insufficiently lit.</strong></li></ul><p></p><p><strong>However, dipped headlights shall be used:</strong></p><ul><li><strong>By</strong> vehicles <strong>that do not have</strong> <strong>main beam headlights</strong>.</li></ul><ul><li><strong>When</strong> travelling with main beam headlights and <strong>there is a risk of dazzling</strong> other road users.</li></ul><p><strong>When</strong> travelling at a <strong>speed not exceeding 40 km/h</strong>, either <strong>dipped headlights or main beam headlights</strong> may be used (either of the two).</p><p><strong>The use of main beam headlights is prohibited</strong> when the vehicle is <strong>stopped or parked</strong>, or when travelling on roads <strong>within a built-up area</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.2.1 (4-2.2.1)</div><p></p></div> ",
+      "topics": [
+        "TC 4-2.2.1 (4-2.2.1) CP:891991"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because the road is sufficiently lit.",
+          "value": 0,
+          "feedback": "Incorrect. Even if the road appears insufficiently lit, the use of main beam headlights is absolutely prohibited on urban roads (within a built-up area)."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Only if there is no risk of dazzling other users.",
+          "value": 0,
+          "feedback": "Incorrect. The prohibition on main beam headlights in urban areas is absolute, regardless of the risk of dazzling."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because it is an urban road.",
+          "value": 1,
+          "feedback": "Correct. The use of main beam headlights is prohibited within built-up areas, without exception."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.2.1"
+    },
+    {
+      "id": "03",
+      "image": "src/03.png",
+      "text": "What can you do to avoid the hazards caused by using a mobile phone while driving?",
+      "type": "single",
+      "explanation": "<div><div><ul><li><strong>Exercise extreme caution</strong> if you keep your <strong>mobile switched on</strong>, as <strong>the ringtone</strong>, like other noises, <strong>can startle</strong> the driver.</li></ul><ul><li>If you need to make a call, <strong>find a safe place</strong> to stop the vehicle without inconveniencing other road users.</li></ul><ul><li>If the vehicle has a <strong>hands-free</strong> device, let the other person know you are driving and <strong>avoid conversations lasting more than one minute</strong>.</li></ul><ul><li><strong>Do not call</strong> a person <strong>if you know they are driving</strong> and do not have hands-free.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:892062"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Leave the phone on the passenger seat and hang up when a call comes in.",
+          "value": 0,
+          "feedback": "Incorrect. Answering or hanging up the phone while driving is also distracting. The correct course of action is to stop in a safe place before using it."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Stop the vehicle in a safe place if you need to use the phone.",
+          "value": 1,
+          "feedback": "Correct. The only safe way to use the phone is to stop the vehicle in a permitted, safe location."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only answer calls, but not WhatsApp messages.",
+          "value": 0,
+          "feedback": "Incorrect. Any use of a mobile phone while driving is dangerous and prohibited, whether calls or messages."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "04",
+      "image": "src/04.png",
+      "text": "If the dipped headlights fail, may you drive outside a built-up area on an insufficiently lit road using the main beam headlights?",
+      "type": "single",
+      "explanation": "<div><div><p>Vehicles fitted with them must use them when travelling at <strong>more than 40 km/h</strong>:</p><ul><li><strong>Between sunset and sunrise</strong>, on roads <strong>outside built-up areas</strong> (interurban), that are <strong>insufficiently lit</strong>.</li></ul><ul><li>At <strong>any time</strong> of day, in <strong>tunnels, underpasses</strong> and <strong>sections</strong> of road subject to the <strong>'tunnel' sign, that are insufficiently lit.</strong></li></ul><p></p><p><strong>However, dipped headlights shall be used:</strong></p><ul><li><strong>By vehicles that do not have main beam headlights.</strong></li></ul><ul><li><strong>When travelling with main beam headlights and there is a risk of dazzling other road users.</strong></li></ul><p><strong>When travelling at a speed not exceeding 40 km/h</strong>, either <strong>dipped headlights or main beam headlights</strong> may be used (either of the two).</p><p><strong>The use of main beam headlights is prohibited</strong> when the vehicle is <strong>stopped or parked</strong>, or when travelling on roads <strong>within a built-up area</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.2.1 (4-2.2.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 4-2.2.1 (4-2.2.1) CP:6632"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, provided the hazard warning lights are switched on.",
+          "value": 0,
+          "feedback": "Incorrect. Hazard warning lights do not authorise the use of main beam as a substitute for dipped headlights in any circumstance."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": "Incorrect. On insufficiently lit interurban roads, main beam headlights may be used provided there is no risk of dazzling other users."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, provided no dazzling of other road users occurs.",
+          "value": 1,
+          "feedback": "Correct. Outside built-up areas on insufficiently lit roads, main beam headlights are valid provided they do not dazzle other road users."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.2.1"
+    },
+    {
+      "id": "05",
+      "image": "src/05.png",
+      "text": "When there is snow on the road, how should you move off?",
+      "type": "single",
+      "explanation": "<div><div><p>Snow is <strong>especially slippery</strong> when the <strong>first flakes fall</strong> or when it is <strong>freshly fallen and soft</strong>. When it has <strong>hardened</strong> (frozen), it is <strong>the same as ice.</strong></p><p>To <strong>prevent</strong> the <strong>vehicle</strong> from losing grip and <strong>skidding</strong>, the driver <strong>should</strong>:</p><ul><li>Use the <strong>highest possible gear</strong> (<strong>2nd or 3rd</strong>) when <strong>moving off</strong>, <strong>driving</strong>, on <strong>bends</strong> and on <strong>uphill gradients</strong>.</li></ul><ul><li>Use the <strong>lowest possible gear</strong> on <strong>downhill gradients</strong>.</li></ul><ul><li>Operate the vehicle's controls <strong>in advance and gently</strong>.</li></ul><ul><li>Drive at <strong>reduced speed and increase the</strong> safety distance.</li></ul><ul><li>Drive <strong>in the tracks</strong> left by other vehicles <strong>if there is a lot of snow</strong>.</li></ul><ul><li>Clear snow accumulated in the wheel arches.</li></ul><ul><li><strong>Use snow chains or winter tyres</strong>.</li></ul><p>Furthermore, if you are travelling to an area where snow is possible and in case you become stranded, it is advisable to keep the fuel tank full, carry warm clothing, water and food, torches, etc.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.5 (7-4.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.4-4.5 (7-4.4) CP:100111556"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Using the lowest possible gear ratio.",
+          "value": 0,
+          "feedback": "Incorrect. On snow you should use a high gear (2nd or 3rd) to move off, not a low gear which causes wheelspin."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Using the highest possible gear ratio.",
+          "value": 1,
+          "feedback": "Correct. On snow you should move off in 2nd or 3rd gear to prevent the wheels spinning on the slippery surface."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Pressing the clutch pedal before pressing the brake pedal.",
+          "value": 0,
+          "feedback": "Incorrect. This technique is not recommended for moving off on snow; the correct approach is to use a high gear to reduce wheelspin."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "06",
+      "image": "src/06.png",
+      "text": "Regarding temporary signalling and delineation, which of the following are barrier devices and therefore prohibit passage through the real or imaginary line connecting them?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cones or similar devices - Temporary edge delineators - Fixed or flashing amber lights</strong></p><p>They prohibit passage through the real or imaginary line connecting them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.3-2.1 (3-3)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.3-2.1 (3-3) CP:7454869"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cones.",
+          "value": 1,
+          "feedback": "Correct. Cones are barrier devices that prohibit crossing the real or imaginary line connecting them, as do edge delineators and amber lights."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Horizontal retroreflective road studs.",
+          "value": 0,
+          "feedback": "Incorrect. Retroreflective road studs are reflective elements that mark the carriageway, but they do not act as barriers prohibiting passage."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Vertex delineator posts.",
+          "value": 0,
+          "feedback": "Incorrect. Vertex delineator posts mark the edges of the road, but they are not barrier devices prohibiting passage."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-3.pdf",
+      "manualSection": "3-3"
+    },
+    {
+      "id": "07",
+      "image": "src/07.png",
+      "text": "Is this overtaking manoeuvre correct?",
+      "type": "single",
+      "explanation": "<div><div><p>Even when overtaking is prohibited, the <strong>part of the road reserved for oncoming traffic may be used even if the line is continuous</strong>, in order to:</p><ul><li><strong>Overtake slower and more vulnerable road users</strong> (cycles, mopeds, pedestrians, animals and animal-drawn vehicles), when their speed allows the manoeuvre to be carried out <strong>without risk</strong> to them or to traffic in general.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-6 (2-4.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 2.4-6 (2-4.4) CP:320815"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because the car occupies part of the oncoming lane and leaves more than 1.50 metres of clearance from the cyclist.",
+          "value": 1,
+          "feedback": "Correct. It is permitted to use the oncoming lane even with a continuous line to overtake vulnerable users such as cyclists, leaving at least 1.50 m of lateral clearance."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because the car is using the oncoming lane.",
+          "value": 0,
+          "feedback": "Incorrect. Using the oncoming lane is permitted to overtake slower and more vulnerable users such as cyclists, provided it is done safely."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because overtaking is prohibited on a road without a hard shoulder.",
+          "value": 0,
+          "feedback": "Incorrect. The absence of a hard shoulder does not prohibit overtaking cyclists; what matters is maintaining the required lateral clearance without risk."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.4"
+    },
+    {
+      "id": "08",
+      "image": "src/08.png",
+      "text": "To which age group do the majority of pedestrians killed in road accidents belong?",
+      "type": "single",
+      "explanation": "<div><div><p>The main <strong>problems encountered</strong> by older pedestrians on public roads are:</p><ul><li><strong>Excessive ambient noise</strong>, which may prevent them from hearing an approaching vehicle.</li></ul><ul><li>Difficulty in judging the <strong>speed</strong> of vehicles.</li></ul><ul><li>They may <strong>have difficulty distinguishing</strong> <strong>traffic light colours</strong> on very wide carriageways.</li></ul><ul><li>They generally <strong>need more time to cross</strong> a street.</li></ul><ul><li>They may have <strong>orientation</strong> problems when they are not familiar with the streets.</li></ul><ul><li>Infrastructure shortcomings: poorly lit streets, few <strong>pedestrian crossings, kerbs</strong> that are too high or awkward <strong>obstacles</strong> on pavements such as plant pots, badly parked cars, bollards, etc.</li></ul><p></p><p><strong><em>Older persons tend to have more accidents when walking alone than when accompanying children in their care.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.1 (7-1.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.1-4.5.1 (7-1.4) CP:100111526"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "75 years and over.",
+          "value": 1,
+          "feedback": "Correct. People aged 75 and over represent the largest group of pedestrians killed due to their greater vulnerability and difficulties with mobility and perception."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "6 to 14 years.",
+          "value": 0,
+          "feedback": "Incorrect. Although children are vulnerable, the largest number of pedestrians killed in road accidents are persons aged over 75."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "17 to 24 years.",
+          "value": 0,
+          "feedback": "Incorrect. This age group has a higher accident rate as drivers, but does not lead the statistics for pedestrians killed."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "09",
+      "image": "src/09.png",
+      "text": "What does the red and white striped panel on this vehicle indicate?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>V-13 Novice driver.</strong></p><p>Indicates that the vehicle is being driven by a person whose driving licence has been held for less than one year.</p><p><strong>V-14 Driving instruction.</strong></p><p>Indicates that the vehicle is being used for driving tuition or a driving test.</p><p><strong>V-15 Disabled driver.</strong></p><p>Indicates that the driver is a person with disabilities that reduce their mobility and who may benefit from the facilities available to them. A plate shall be fitted at the front and another at the rear.</p><p><strong>V-16 Hazard pre-warning device.</strong></p><p>Indicates that the vehicle has been immobilised on the carriageway or that its load has fallen onto it. (Luminous device with a 360° horizontal field of visibility).</p><p><strong>V-17 'For hire' indicator light.</strong></p><p>Indicates that taxis are available for hire.</p><p><strong>V-18 Taximeter light.</strong></p><p>Illuminates the taximeter when the flag is dropped on public service passenger cars.</p><p><strong>V-19 Periodic Technical Inspection badge.</strong></p><p>Indicates that the vehicle has passed the periodic technical inspection and shows the date by which the next inspection must be carried out.</p><p><strong>V-20 Panel for overhanging loads.</strong></p><p>Indicates that the vehicle's load overhangs at the rear.</p><p><strong>V-21 Escort warning board for a special vehicle or vehicles in special transport.</strong></p><p>Indicates that a vehicle in special transport or a special vehicle is travelling nearby.</p><ul><li><em>The <strong>V-2 sign</strong> may be incorporated into this sign to form a single unit.</em></li></ul><p><strong>V-22 Cyclist escort warning board.</strong></p><p>Indicates that cyclists are travelling nearby. Vehicles must display this sign at all times when travelling solely in the capacity of escorting cyclists.</p><ul><li><em>The <strong>V-2 sign</strong> may be incorporated into this sign to form a single unit.</em></li></ul><p><strong>V-23 Goods vehicle identification marking.</strong></p><p>Consists of reflective marking used to increase the visibility and recognition of long and heavy vehicles, as well as their trailers, both at the rear and on the side of the vehicle.</p><p><strong>V-24 Road assistance vehicle.</strong></p><p>A plate made of high-strength plastic or metal material located at the front or rear of the vehicle. Optionally, an acoustic signal through a special acoustic signal-emitting device. The sound and tone of the acoustic signal will default to a discontinuous tritonal bip-bip-bip type.</p><ul><li><em><strong>This sign must be accompanied by the V-2 sign</strong> (together with its retroreflective markings on one third of the available front, side and rear surface) and the <strong>V-23 sign.</strong></em></li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-4 (5-4)</div><p></p></div>  ",
+      "topics": [
+        "TC 5-4 (5-4) CP:100057559"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That it is carrying a load that overhangs at the rear.",
+          "value": 1,
+          "feedback": "Correct. The V-20 red and white striped panel indicates that the vehicle's load overhangs at the rear."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That its maximum permitted speed is restricted.",
+          "value": 0,
+          "feedback": "Incorrect. Speed restrictions are indicated by circular signs or specific panels, not by red and white stripes."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That it is transporting dangerous goods.",
+          "value": 0,
+          "feedback": "Incorrect. Dangerous goods are identified by orange panels with Kemler and UN numbers, not by red and white stripes."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "10",
+      "image": "src/10.png",
+      "text": "What does the application of eco-driving techniques entail?",
+      "type": "single",
+      "explanation": "<div><div><p>The use of <strong>motor vehicles</strong> has a <strong>very negative</strong> impact on the <strong>pollution</strong> of the planet (approximately <strong>40% of CO2 emissions</strong> arising from energy consumption).<br><br>Driving using eco-driving techniques <strong>considerably reduces</strong> <strong>pollutant emissions</strong>, enabling more sustainable use of the vehicle for the <strong>environment</strong> and an <strong>improvement</strong> in <strong>air quality</strong>.</p><p>In addition, eco-driving techniques provide the following <strong>benefits...</strong></p><ul><li><strong>Increased safety.</strong> Eco-driving requires the application of preventive driving techniques (anticipation, awareness and space management). These are complementary driving styles.</li></ul><ul><li><strong>Reduced operating and maintenance costs</strong> of the vehicle. Less fuel is consumed and the service life of certain vehicle systems is extended.</li></ul><ul><li><strong>Increased comfort.</strong> Eco-driving avoids sudden acceleration and hard braking, as a <strong>constant average speed</strong> must be maintained.</li></ul><ul><li><strong>Reduced noise</strong> from the vehicle, improving the quality of life in our cities and avoiding unnecessary disturbance to other road users.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2 (10-2)</div><p></p></div>  ",
+      "topics": [
+        "TC 10-2 (10-2) CP:90013041"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The driver must adopt a less comfortable seating position.",
+          "value": 0,
+          "feedback": "Incorrect. Eco-driving does not require uncomfortable postures; in fact, it increases comfort by avoiding sudden acceleration and braking."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "It reduces fuel consumption and the vehicle's pollutant emissions.",
+          "value": 1,
+          "feedback": "Correct. Eco-driving reduces fuel consumption, CO2 emissions and also increases safety and comfort."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "It increases the likelihood of an accident because more risks must be taken at the wheel.",
+          "value": 0,
+          "feedback": "Incorrect. On the contrary: eco-driving increases safety by requiring anticipation, awareness and space management."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "10-2"
+    },
+    {
+      "id": "11",
+      "image": "src/11.png",
+      "text": "May this continuous transverse marking be crossed without stopping first?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Continuous transverse marking</strong></p><p>A continuous line laid across one or more lanes is a stop line that indicates that no vehicle, animal or its load may cross it in compliance with the obligation imposed by any of the following signs or elements:</p><ul><li>a mandatory stop sign,</li><li>a STOP road marking,</li><li>a prohibition to proceed without stopping sign (R-200),</li><li>a pedestrian crossing indicated by a road marking,</li><li>traffic lights,</li><li>a stop signal given by a traffic officer, or</li><li>the presence of a level crossing or a movable bridge.</li></ul><p>If, from the point where the stop has been made, visibility is insufficient, the driver must stop again at the point from which they have visibility, without endangering any road user.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:85209385"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, never.",
+          "value": 0,
+          "feedback": "Incorrect. The continuous transverse marking only requires stopping when there is a sign or element imposing it (traffic lights, STOP, traffic officer, etc.)."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, when stopping is not mandatory.",
+          "value": 1,
+          "feedback": "Correct. The continuous transverse marking only prohibits crossing without stopping when there is a sign requiring it; in its absence it may be crossed."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, when there are pedestrians.",
+          "value": 0,
+          "feedback": "Incorrect. The presence of pedestrians does not authorise crossing without stopping if there is an obligation to stop imposed by a sign or traffic lights."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "12",
+      "image": "src/12.png",
+      "text": "If there is a square traffic light above the lane you are travelling in showing a green arrow, must you obey a stop or give way sign?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>A green light in the shape of a downward-pointing arrow</strong>: Indicates that travel on that lane is permitted. However, it does not exempt the driver from the obligation to stop at a red circular light or to obey any sign or road marking requiring stopping or giving way, or, in their absence, from complying with the general right-of-way rules.</p><p><strong>A white or yellow light in the shape of a fixed or flashing arrow pointing diagonally downward</strong> indicates the need to move safely into the lane towards which the arrow points, as the lane in which you are travelling will be closed in a short distance.</p><p><strong>A red light in the shape of a cross</strong> prohibits the use of the lane indicated. Drivers travelling in this lane must vacate it as quickly as possible.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.4-3 (3-4.3)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.4-3 (3-4.3) CP:85209383"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": "Correct. The green lane traffic light arrow only indicates that travel on that lane is permitted, but does not exempt the driver from obeying stop or give way signs."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, because the green arrow gives priority of passage.",
+          "value": 0,
+          "feedback": "Incorrect. The green arrow does not grant absolute priority; the driver is still required to comply with existing stop and give way signs."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because traffic lights take priority over vertical signs.",
+          "value": 0,
+          "feedback": "Incorrect. The lane traffic light (green arrow) does not override stop or give way signs; both elements must be obeyed."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-4.pdf",
+      "manualSection": "3-4.3"
+    },
+    {
+      "id": "13",
+      "image": "src/13.png",
+      "text": "In a tunnel, are you permitted to perform a U-turn?",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, where <strong>overtaking is prohibited</strong>, <strong>U-turns</strong> are also <strong>prohibited</strong>.</p><p>Other prohibited locations:</p><p>1. When there is <strong>insufficient visibility</strong> to perform the manoeuvre safely (bends and crests with reduced visibility, when meteorological or environmental conditions reduce visibility, etc.).</p><p>2. In <strong>tunnels</strong>, <strong>underpasses</strong> and other <strong>sections</strong> signed with the tunnel sign (S-5).</p><p>3. At <strong>level crossings</strong>.</p><p>4. At <strong>pedestrian crossings</strong>, at <strong>junctions with cycle tracks</strong> and in the vicinity of both.</p><p>5. At <strong>junctions</strong> and in their <strong>vicinity</strong>, except:</p><ul><li>At <strong>roundabouts and traffic circles</strong>.</li><li><strong>Junctions</strong> where the driver <strong>has priority</strong> and this is indicated by a sign.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.6-3 (2-6.2)</div><p></p></div>  ",
+      "topics": [
+        "TC  2.6-3 (2-6.2) CP:90007701"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, when there is more than one lane for the direction of travel.",
+          "value": 0,
+          "feedback": "Incorrect. U-turns are completely prohibited in tunnels, with no exception based on the number of available lanes."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": "Correct. U-turns are expressly prohibited in tunnels, underpasses and sections signed with the tunnel sign (S-5)."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, when there is sufficient space and it does not obstruct passage.",
+          "value": 0,
+          "feedback": "Incorrect. Available space is not relevant; U-turns in tunnels are always prohibited for safety reasons."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
+      "manualSection": "2-6.2"
+    },
+    {
+      "id": "14",
+      "image": "src/14.png",
+      "text": "At this junction, which sign must the blue vehicle obey in order to turn right?",
+      "type": "single",
+      "explanation": "<div><div><p>If there are <strong>traffic lights or vertical signs</strong> with <strong>different indications</strong> on the right and the left, the following shall be obeyed:</p><ul><li>Those <strong>on the left</strong>, only by drivers intending to <strong>continue straight on or turn left</strong>.</li></ul><ul><li>Those <strong>on their right</strong>, only by drivers intending to <strong>turn right</strong>.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-2 (3-1.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.1-2 (3-1.1) CP:85209398"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The give way sign.",
+          "value": 1,
+          "feedback": "Correct. To turn right, the driver obeys the sign on the right-hand side of the carriageway, which in this case is the give way sign."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The stop sign, because it is the most restrictive.",
+          "value": 0,
+          "feedback": "Incorrect. The most restrictive sign is not automatically applied; each driver obeys the sign on the side corresponding to their manoeuvre."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The stop sign, because it is on the left.",
+          "value": 0,
+          "feedback": "Incorrect. The sign on the left applies to those going straight on or turning left, not to those turning right."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "15",
+      "image": "src/15.png",
+      "text": "If you leave your vehicle immobilised on the hard shoulder of this road at night, which lights must you leave switched on?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Sidelights must be left switched on</strong> by vehicles that are between sunset and sunrise (<strong>at night</strong>), <strong>or</strong> under meteorological or environmental <strong>conditions that significantly reduce visibility</strong>:</p><ul><li><strong>Immobilised</strong> on the carriageway or hard shoulder of any road (including tunnels, underpasses, sections subject to the tunnel sign and enclosed areas).</li></ul><ul><li><strong>Parked:</strong><ul><li>On the <strong>non-passable hard shoulder of an interurban road</strong>.</li><li>On the <strong>carriageway or hard shoulder of an insufficiently lit through-road</strong> (<strong>may be replaced</strong> by <strong>parking lights</strong>, or by the sidelights on the carriageway side, when parking is <strong>in line</strong>).</li><li>On the <strong>carriageway or hard shoulder of an urban road</strong>, when the <strong>lighting does not allow</strong> other road users to <strong>see</strong> the vehicle from a sufficient distance.</li></ul></li></ul><p>Riders of <strong>bicycles</strong>, when lighting is mandatory, must also <strong>wear</strong> a <strong>reflective garment</strong> when riding on <strong>interurban</strong> roads.</p><p>Furthermore, <strong>sidelights must switch on</strong> automatically <strong>whenever</strong> the vehicle has the <strong>dipped headlights, main beam headlights or fog lights switched on</strong>. Therefore, all vehicles shall have them switched on between sunset and sunrise, when meteorological or environmental conditions significantly reduce visibility and when travelling through tunnels, underpasses or sections of road subject to the tunnel sign.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-1.1.1 (4-1.1.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 4-1.1.1 (4-1.1.1) CP:100058468"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Dipped headlights.",
+          "value": 0,
+          "feedback": "Incorrect. Dipped headlights are not appropriate for vehicles stopped or parked at night; they may dazzle other road users."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sidelights.",
+          "value": 1,
+          "feedback": "Correct. Vehicles immobilised at night on the carriageway or hard shoulder of any road must leave the sidelights switched on."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Parking lights.",
+          "value": 0,
+          "feedback": "Incorrect. Parking lights may only replace sidelights in specific cases of parking on through-roads, not on any hard shoulder."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-1.1.1"
+    },
+    {
+      "id": "16",
+      "image": "src/16.png",
+      "text": "With which two factors are many of the most serious accidents suffered by young drivers commonly associated?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>main causes</strong> are:</p><ul><li><strong>Excessive</strong> <strong>speed.</strong></li></ul><ul><li>Consumption of <strong>alcohol</strong> and <strong>drugs.</strong></li></ul><ul><li><strong>Failure to observe</strong> the rules of the road.</li></ul><ul><li><strong>Lack of driving <strong>experience</strong></strong>.</li></ul><ul><li><strong>Taking</strong> excessive <strong>risks</strong> while driving.</li></ul><p>Among the <strong>personal characteristics</strong> of <strong>the most accident-prone</strong> are:</p><ul><li><strong>They overestimate their driving ability,</strong> and therefore do not consider it necessary to take safety precautions.</li></ul><ul><li><strong>They perceive less risk,</strong> so they <strong>do not correctly assess</strong> situations and <strong>take too many risks</strong> while driving.</li></ul><ul><li><strong>They have an excessive need for self-assertion,</strong> which makes them more competitive and more willing to disobey the rules.</li></ul><ul><li><strong>They behave in a show-off manner in groups,</strong> which leads them to perform risky manoeuvres when accompanied.</li></ul><ul><li><strong>They are heavily influenced by advertising,</strong> particularly by those adverts that clearly encourage risk-taking.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.1 (7-1.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.1-4.1 (7-1.4) CP:33269"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Alcohol and drug use and a cautious attitude at the wheel.",
+          "value": 0,
+          "feedback": "Incorrect. A cautious attitude does not cause accidents; the risk factors are lack of experience and substance use, not caution."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Lack of driving experience and alcohol and drug use.",
+          "value": 1,
+          "feedback": "Correct. Lack of experience and alcohol and drug use are the two main factors associated with serious accidents among young drivers."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Excessive speed and adequate risk perception.",
+          "value": 0,
+          "feedback": "Incorrect. Adequate risk perception reduces accidents. Young accident-prone drivers are characterised precisely by low risk perception."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "17",
+      "image": "src/17.png",
+      "text": "What is one of the main functions of the frontal airbag in the event of an accident?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>airbag</strong> is a bag that <strong>inflates automatically</strong> in the event of a sufficiently intense <strong>instantaneous deceleration</strong> of the vehicle.</p><p>Its <strong>purpose is to prevent direct impact</strong> of the occupants against the various elements of the vehicle, reducing the likelihood of injury; to this end, frontal airbags for the driver and front passenger, side airbags, curtain airbags, knee airbags, etc. are currently used, being highly precise in determining when they should inflate.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.5 (7-3.3.2)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.3-3.2.5 (7-3.3.2) CP:6068"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "To protect the heads of front seat occupants in the event of a rollover.",
+          "value": 0,
+          "feedback": "Incorrect. Curtain or roof airbags are used for rollovers. The frontal airbag protects against impact with the steering wheel or dashboard in frontal collisions."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "To limit head movement and thereby reduce the risk of cervical injuries.",
+          "value": 1,
+          "feedback": "Correct. The frontal airbag cushions the impact of the head and torso, preventing direct contact with the interior of the vehicle and reducing cervical and cranial injuries."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "To prevent the submarining effect.",
+          "value": 0,
+          "feedback": "Incorrect. The submarining effect (sliding under the seatbelt) is prevented by the seatbelt with a pretensioner, not by the frontal airbag."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "18",
+      "image": "src/18.png",
+      "text": "What does the sign indicate on this one-way road?",
+      "type": "single",
+      "explanation": "<div><div><p>R-307<br><strong>STOPPING AND PARKING PROHIBITED</strong><br><br>Prohibition of stopping and parking on the side of the carriageway on which the sign is positioned. Unless otherwise indicated, the prohibition begins at the vertical of the sign and ends at the nearest junction in the direction of travel.</p><p>R-307a</p><p><strong>STOPPING AND PARKING PROHIBITED ON BOTH SIDES OF THE SIGN</strong></p><p>Prohibition of stopping and parking on the side of the carriageway on which the sign is positioned, in the section between the junctions or the nearest R-307b and R-307c signs on both sides of the sign.</p><p>R-307b</p><p><strong>STOPPING AND PARKING PROHIBITED IN THE DIRECTION INDICATED BY THE ARROW</strong></p><p>Prohibition of stopping and parking on the side of the carriageway on which the sign is positioned, in the section between the sign and the nearest junction or R-307c sign in the direction indicated by the arrow.</p><p>R-307c</p><p><strong>STOPPING AND PARKING PROHIBITED IN THE DIRECTION INDICATED BY THE ARROW</strong></p><p>Prohibition of stopping and parking on the side of the carriageway on which the sign is positioned, in the section between the sign and the nearest junction or R-307b sign in the direction indicated by the arrow.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:826433"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That stopping and parking are prohibited on the right-hand side of the carriageway.",
+          "value": 1,
+          "feedback": "Correct. The R-307 sign prohibits both stopping and parking on the side of the carriageway where it is positioned."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That stopping is prohibited on the right-hand side of the carriageway.",
+          "value": 0,
+          "feedback": "Incorrect. The R-307 sign prohibits both stopping and parking, not stopping alone."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That stopping and parking are prohibited on both sides of the carriageway.",
+          "value": 0,
+          "feedback": "Incorrect. The R-307 sign only applies to the side of the carriageway on which it is positioned. For both sides, the R-307a sign is used."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "19",
+      "image": "src/19.png",
+      "text": "Can a driver become distracted if travelling with children in the rear seats who are making a noise?",
+      "type": "single",
+      "explanation": "<div><div><p>Road accidents in which driver distraction appears as a contributing factor are <strong>more frequent</strong>:</p><ul><li>Among <strong>young people</strong>, aged 18–25, and among those <strong>over 70</strong>.</li></ul><ul><li>When the driver is <strong>accompanied</strong>.</li></ul><ul><li>In <strong>summer</strong>, on <strong>leisure</strong> journeys, at <strong>weekends</strong> and <strong>during the day.</strong></li></ul><ul><li>On <strong>roads</strong> (in urban areas they are less frequent), <strong>especially on <strong>motorways and dual carriageways</strong></strong>, as monotony and reduced attention <strong>tend to occur more frequently</strong> on these roads.</li></ul><p></p><p><strong><em>Children making a noise in the rear seats can cause the driver to become distracted and can influence their state and behaviour.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5 (7-2.5)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.2-5 (7-2.5) CP:893700"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as they will possibly not be concentrating on driving.",
+          "value": 1,
+          "feedback": "Correct. Children making a noise are a source of distraction that can influence the driver's state and behaviour and reduce their concentration."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, the driver is not affected by what happens in the rear seats.",
+          "value": 0,
+          "feedback": "Incorrect. The noise and movement of passengers, especially children, can significantly distract the driver."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the children are not using an appropriate restraint system.",
+          "value": 0,
+          "feedback": "Incorrect. The noise causes distraction for the driver regardless of whether the children are using an approved restraint system."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "20",
+      "image": "src/20.png",
+      "text": "May the vehicle in the image continue moving?",
+      "type": "single",
+      "explanation": "<div><div><p>1.- If there is a <strong>conflict between signs from different groups</strong>, the <strong>priority sign</strong> shall be obeyed in the order indicated.</p><p>2.- If there is a <strong>conflict and the signs belong to the same group</strong>, the <strong>most restrictive</strong> sign shall be obeyed.</p><p>3.- If there is a <strong>conflict with traffic REGULATIONS, the sign shall be obeyed</strong>, except in special circumstances that justify otherwise.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-1.1 (3-1.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 3.1-1.1 (3-1.1) CP:6415"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, because the traffic light is green.",
+          "value": 1,
+          "feedback": "Correct. When there is a conflict between signs from different hierarchical groups, the green traffic light takes precedence over the give way sign."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but only if no vehicles are nearby.",
+          "value": 0,
+          "feedback": "Incorrect. A green traffic light authorises movement without the additional condition of no nearby vehicles in this context."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because it must give way.",
+          "value": 0,
+          "feedback": "Incorrect. In this case the traffic light belongs to a group of signs with higher hierarchy; the green light allows movement to continue."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "21",
+      "image": "src/21.png",
+      "text": "Is stopping or parking permitted on a bus lane?",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>lanes or parts of the road reserved exclusively for the movement or service of certain road users.</strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>  ",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:100040961"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Stopping is prohibited, but parking is permitted.",
+          "value": 0,
+          "feedback": "Incorrect. Both stopping and parking are prohibited on a bus lane, as it is reserved exclusively for buses."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Parking is prohibited, but stopping is permitted.",
+          "value": 0,
+          "feedback": "Incorrect. Stopping is not permitted on a bus lane either; both are prohibited as it is a reserved lane."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Both stopping and parking are prohibited.",
+          "value": 1,
+          "feedback": "Correct. Lanes reserved for certain road users, such as bus lanes, expressly prohibit both stopping and parking by other vehicles."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "22",
+      "image": "src/22.png",
+      "text": "If we have a heated argument while driving, the most advisable course of action is...",
+      "type": "single",
+      "explanation": "<div><div><p>The main causes of distractions are factors related to the driver's psychophysical state and behaviour, such as:</p><ul><li><strong>Fatigue</strong> and <strong>drowsiness</strong>.</li></ul><ul><li><strong>Stress</strong>, <strong>anxiety</strong> or <strong>depression</strong>.</li></ul><ul><li><strong>Advanced age</strong>.</li></ul><ul><li>Consumption of <strong>alcohol</strong>, <strong>drugs</strong> and certain <strong>medicines</strong>.</li></ul><ul><li><strong>Personality traits</strong>.</li></ul><ul><li><strong>Behaviours that require the driver's attention</strong> for too long (interfering behaviours), such as:<ul><li>Using a <strong>mobile phone</strong> (this is the behaviour that causes the most distractions).</li><li>Looking at a map, following instructions or operating a <strong>GPS</strong> to reach a destination. However, this device is <strong>compatible with constant attention</strong> to driving.</li><li>Operating the <strong>audio system</strong>.</li><li><strong>Thinking</strong> about matters unrelated to traffic that require great concentration.</li><li>Focusing attention on a <strong>conversation or argument</strong> with a passenger.</li><li><strong>Turning the head</strong> to speak to a passenger.</li><li><strong>Playing</strong> with a child or with passengers.</li><li>Removing an <strong>insect</strong> from the vehicle.</li><li><strong>Eating, drinking or smoking</strong> while driving.</li><li><strong>Looking in the rear-view mirror</strong> or staring at an <strong>object on the roadside</strong>, such as <strong>advertising hoardings</strong>.</li><li><strong>Searching</strong> for a parking space or for information on the road, such as a hotel, a restaurant, etc.</li></ul></li></ul><p><strong><em>To drive safely, you must focus all your attention on the task of driving.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:835713"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "increase speed to reach our destination as quickly as possible.",
+          "value": 0,
+          "feedback": "Incorrect. Increasing speed under emotional stress increases the risk of an accident by reducing reaction capacity and attention."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "stop in a permitted place and not continue driving until feeling calmer.",
+          "value": 1,
+          "feedback": "Correct. Intense emotions such as anger or stress seriously impair concentration. The safest course of action is to stop until composure is regained."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "stop at a café and take a relaxant medication with a cup of tea.",
+          "value": 0,
+          "feedback": "Incorrect. Taking medication without medical prescription before driving can be dangerous and illegal; moreover, it may impair the driver's faculties."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "23",
+      "image": "src/23.png",
+      "text": "When driving at excessive speed...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Excessive or inappropriate speed</strong> is one of the determining risk factors in road collisions, as, in addition to <strong>increasing the likelihood of having an accident</strong>, it always <strong>worsens the consequences</strong>. Furthermore, the likelihood of the <strong>accident being fatal is greater</strong>.</p><p>Driving below the minimum permitted speed (abnormally low speed) may also be considered a risk factor, which is why it is also important to comply with lower speed limits, to avoid causing accidents.</p><p><strong><em>Speed is a risk factor that causes accidents. For this reason, you must always travel at an appropriate speed.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1 (7-2.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.2-1 (7-2.1) CP:851150"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the stopping distance decreases.",
+          "value": 0,
+          "feedback": "Incorrect. At higher speeds, the stopping distance increases considerably, not decreases."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the likelihood of having an accident increases.",
+          "value": 1,
+          "feedback": "Correct. Excessive speed increases both the likelihood of an accident and the severity of its consequences, including the risk of a fatal accident."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "traffic congestion decreases.",
+          "value": 0,
+          "feedback": "Incorrect. Excessive speed does not improve traffic flow; it causes more accidents that increase congestion and risk for everyone."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "24",
+      "image": "src/24.png",
+      "text": "If there is no marked crossing, how must pedestrians cross the carriageway?",
+      "type": "single",
+      "explanation": "<div><div><p>To <strong>cross</strong> the <strong>carriageway outside</strong> a <strong>pedestrian crossing</strong>, they must ensure they can <strong>do so without risk or hindrance</strong>.</p><p>When crossing the carriageway, they <strong>must walk perpendicularly to its axis</strong>, without stopping or obstructing the passage of others.</p><p><strong>Pedestrians</strong> are <strong>prohibited from crossing</strong> <strong>squares</strong> and <strong>roundabouts</strong> through their carriageway; they must go round them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.2 (1-3.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 1.3-1.2 (1-3.1) CP:100007481"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Walking perpendicularly to the axis of the carriageway.",
+          "value": 1,
+          "feedback": "Correct. Pedestrians must cross perpendicularly to the axis of the carriageway to minimise the time of exposure to traffic and without stopping."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Diagonally, to see and be seen better by drivers.",
+          "value": 0,
+          "feedback": "Incorrect. Crossing diagonally increases the time exposed to traffic. The rules require crossing perpendicularly to the axis of the carriageway."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Stopping on the lane separation lines, even when not necessary.",
+          "value": 0,
+          "feedback": "Incorrect. Pedestrians must cross without stopping or obstructing traffic. Stopping in the middle of the carriageway unnecessarily is dangerous."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "25",
+      "image": "src/25.png",
+      "text": "In the event of an accident, which drivers have the greatest likelihood of dying or sustaining serious or very serious injuries?",
+      "type": "single",
+      "explanation": "<div><div><p>Motorcycles and mopeds are modes of transport <strong>used with increasing frequency</strong>, particularly in large cities. However, it must be borne in mind that riding them tends to be more dangerous, as they are <strong>less visible</strong>, <strong>less stable and more fragile</strong> than other vehicles, which means that accidents involving this type of vehicle are <strong>readily fatal for their occupants.</strong></p><p><em><strong>The likelihood of dying or sustaining injuries is far greater on a two-wheeled vehicle than in a car or a heavy vehicle.</strong></em></p><p>One of the main causes of <strong>fatality</strong> in motorcycle and moped accidents is that their occupants <strong>do not always wear a helmet</strong>. Furthermore, it should be noted that the <strong>part of the body most affected</strong> in these accidents is <strong>the head and face</strong>, which gives an idea of how important it is to wear a helmet correctly fastened when using these vehicles.</p><p>Regarding the characteristics of motorcycle accidents, studies show that <strong>the most frequent</strong> is a <strong>head-on or front-side collision with another vehicle</strong>, the most <strong>common causes</strong> being <strong>infringements</strong> committed both by <strong>motorcycle</strong> riders and by drivers of <strong>other</strong> vehicles, as well as the <strong>passenger's lack of experience</strong>, particularly on bends.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.3 (7-1.4)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.1-4.3 (7-1.4) CP:85208791"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Drivers of heavy vehicles.",
+          "value": 0,
+          "feedback": "Incorrect. Heavy vehicles offer their occupants considerable protection in the event of an accident due to their mass and structure."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Motorcycle and bicycle riders.",
+          "value": 1,
+          "feedback": "Correct. Motorcyclists and cyclists are the most vulnerable: less visible, without a protective structure and with a greater risk of fatal injuries to the head and face."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Car drivers.",
+          "value": 0,
+          "feedback": "Incorrect. Cars offer greater protection than two-wheeled vehicles thanks to the bodywork, airbags and restraint systems."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "26",
+      "image": "src/26.png",
+      "text": "Is it mandatory to use the hazard pre-warning device to warn of the presence of a broken-down car on the carriageway?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Until the road is clear</strong>, the obstruction created <strong>must be signalled</strong>:</p><ul><li>By switching on the <strong>hazard warning lights</strong>, both during the day and at night, if fitted.</li></ul><ul><li><strong>At night or in poor visibility</strong>, with the <strong>sidelights</strong> and, where applicable, the outline marker lights.</li></ul><ul><li>By placing and activating the <strong>luminous hazard pre-warning device</strong>.<ul><li>Said <strong>luminous device</strong> shall be amber in colour and shall be <strong>placed as high as possible on the</strong> immobilised vehicle, ensuring maximum visibility. It shall have a <strong>360° horizontal field of visibility</strong> and shall be designed to remain stable on a flat surface and not move in a current of air. The device shall have an autonomous power supply (battery or rechargeable battery within the vehicle itself) that shall guarantee its use after 18 months. This device shall <strong>in all cases communicate its activation, deactivation and geopositioning to the National Access Point for Traffic and Mobility</strong> <em>(nap.dgt.es).</em> The cost of communications shall be included in the retail price and shall be guaranteed for at least 12 years. It shall also include within its casing all the elements necessary for its operation, including communications elements, <strong>without in any case depending on external elements such as mobile phone applications</strong> or similar.</li></ul></li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:85208179"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": "Incorrect. The use of the luminous hazard pre-warning device (V-16) is mandatory whenever a vehicle is immobilised on the carriageway."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": "Correct. It is mandatory to place and activate the luminous hazard pre-warning device whenever the vehicle is immobilised on the carriageway."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if visibility is insufficient.",
+          "value": 0,
+          "feedback": "Incorrect. The hazard pre-warning device is always mandatory, regardless of visibility conditions or time of day."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "27",
+      "image": "src/27.png",
+      "text": "In which case is the stopping distance greater?",
+      "type": "single",
+      "explanation": "<div><div><p>The stopping distance is the distance travelled <strong>from the moment the driver perceives a hazard until the vehicle comes to a stop</strong>. This distance varies depending on...</p><ul><li>The <strong>driver's condition</strong>: for example, driving while drowsy, fatigued or under the effects of alcohol causes an <strong>increase in reaction time</strong> and, therefore, <strong>in the reaction distance</strong>.</li></ul><ul><li>The <strong>condition of the road</strong>: for example, a wet carriageway or poor road surface <strong>increases the braking distance</strong>.</li></ul><ul><li>The <strong>condition of the vehicle</strong>: if the brakes, shock absorbers or tyres are in poor condition, the <strong>braking distance also increases</strong>.</li></ul><ul><li><strong>Speed</strong>: the higher the speed, the <strong>greater the reaction distance and braking distance</strong>.</li></ul><p></p><p>All <strong>these factors cause an increase in the stopping distance</strong>, meaning more metres will be covered before the vehicle stops.</p><p>To avoid accidents, <strong>it is necessary to travel</strong> at a speed <strong>such that the stopping distance is shorter than the distance to the obstacle</strong>.</p><p>A driver's responsiveness to the demands of traffic may be affected by their training.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.3 (7-2.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.2-1.3.3 (7-2.1) CP:7454765"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When there is a crosswind.",
+          "value": 0,
+          "feedback": "Incorrect. A crosswind affects the stability of the vehicle, but does not significantly increase the stopping distance."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When the carriageway is wet.",
+          "value": 1,
+          "feedback": "Correct. A wet carriageway reduces tyre grip, which considerably increases the braking distance and therefore the stopping distance."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When the carriageway is dry.",
+          "value": 0,
+          "feedback": "Incorrect. A dry carriageway provides greater grip, which reduces the braking distance compared with a wet carriageway."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "28",
+      "image": "src/28.png",
+      "text": "If a vehicle breaks down and becomes immobilised inside a tunnel, the driver, wherever possible, should...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>If the breakdown allows you to continue</strong>, <strong>you must exit the tunnel</strong> or underpass; <strong>if that is not possible, direct the vehicle to the nearest emergency area</strong> (lay-by); <strong>if that is also not possible, immobilise the vehicle as close as possible to the right-hand edge</strong> of the carriageway. You should also:</p><ul><li><strong>Switch off the engine</strong>, leave the <strong>sidelights switched on</strong> and <strong>switch on the hazard warning lights</strong>.</li></ul><ul><li><strong>Place</strong> and activate the <strong>luminous hazard pre-warning device</strong> correctly. <em>(Until 1 January 2026, hazard warning triangles may be used as a substitute.)</em></li></ul><ul><li><strong>Call for assistance</strong> using the nearest emergency post (SOS), if available, and follow the instructions provided through it.</li></ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.2 (2-8.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 2.8-1.2 (2-8.1) CP:100057300"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "ask another driver to tow the vehicle out of the tunnel.",
+          "value": 0,
+          "feedback": "Incorrect. You must not ask other drivers to tow the vehicle; you should use the nearest SOS emergency post to call for official assistance and follow its instructions."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "direct the vehicle to the nearest emergency area in the direction of travel.",
+          "value": 1,
+          "feedback": "Incorrect according to the regulations. The priority is to exit the tunnel if the breakdown permits it; only if exiting is not possible should the vehicle be directed to the emergency area."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "immobilise the vehicle as close as possible to the edge of the carriageway.",
+          "value": 0,
+          "feedback": "Incorrect as a first option. Immobilising near the edge is a last resort; you must first try to exit the tunnel or reach the emergency area."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    },
+    {
+      "id": "29",
+      "image": "src/29.png",
+      "text": "Is a first aid kit among the mandatory equipment for vehicles with up to nine seats?",
+      "type": "single",
+      "explanation": "<div><div><p>Although not mandatory, it is <strong>recommended</strong> to <strong>carry</strong> a <strong>first aid kit</strong> in good condition containing gloves, sterile compresses, bandages, sterile gauze and dressings, a large triangular bandage, adhesive tape, scissors, tweezers, safety pins and a disinfectant solution.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 8-7 (8-7)</div><p></p></div>  ",
+      "topics": [
+        "TC 8-7 (8-7) CP:85208774"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It is mandatory depending on the number of passengers being transported.",
+          "value": 0,
+          "feedback": "Incorrect. A first aid kit is not mandatory in any case for vehicles with up to nine seats, regardless of the number of passengers."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, a first aid kit is only recommended.",
+          "value": 1,
+          "feedback": "Correct. A first aid kit is not mandatory for cars and vehicles with up to nine seats, although it is highly recommended to carry one."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, it is mandatory.",
+          "value": 0,
+          "feedback": "Incorrect. A first aid kit is only mandatory for certain transport vehicles, not for cars or vehicles with up to nine seats."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-7"
+    },
+    {
+      "id": "30",
+      "image": "src/30.png",
+      "text": "In addition to the enormous human cost, road accidents generate...",
+      "type": "single",
+      "explanation": "<div><div><p>Road accidents also represent an <strong>enormous economic impact that</strong>, directly or indirectly, <strong>is ultimately borne by all</strong> citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>  ",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:852114641"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "material damage and healthcare costs, but not administrative costs.",
+          "value": 0,
+          "feedback": "Incorrect. Road accidents also generate administrative costs (management, investigation, legal proceedings), in addition to material damage and healthcare costs."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "material damage, healthcare costs and administrative costs.",
+          "value": 1,
+          "feedback": "Correct. Accidents generate a total economic impact that includes material damage, healthcare costs and administrative costs, borne by the whole of society."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "healthcare costs and administrative costs, but not material damage.",
+          "value": 0,
+          "feedback": "Incorrect. Material damage (vehicles, infrastructure) is one of the most obvious components of the economic impact of accidents."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    }
+  ]
+}

@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence B - Module 24",
+  "description": "Covers informational signs for dead-end roads and direction changes, the use of fog lights in dust or smoke clouds, the impact of ageing on driving abilities, tyre pressure, and age requirements for motorcycle passengers.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>S-15a</p> <p><strong>DEAD-END ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the road shown in the sign with a red box has no exit.</p> <p>&nbsp;</p> <p>S-15b</p> <p><strong>ADVANCE WARNING OF DEAD-END ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the road shown in the sign with a red box has no exit. The symmetrical figure may be used to adapt to the actual layout.</p> <p>&nbsp;</p> <p>S-15c</p> <p><strong>ADVANCE WARNING OF DEAD-END ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the road shown in the sign with a red box has no exit. The symmetrical figure may be used to adapt to the actual layout.</p> <p>&nbsp;</p> <p>S-15d</p> <p><strong>ADVANCE WARNING OF DEAD-END ROAD</strong></p> <p>&nbsp;</p> <p>Indicates that the road shown in the sign with a red box has no exit.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:826503"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Next dead-end road on the left.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Next angle parking on the left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Next service station on the left.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "02",
+      "text": "What does the sign indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>S-22<br><strong>U-TURN AT SAME LEVEL </strong><br><br>Indicates the proximity of a place where a U-turn can be made at the same level.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:826469"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "U-turn at a different level in 300 metres.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "U-turn at the same level in 300 metres.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Change of direction at the same level in 300 metres.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "03",
+      "text": "It is daytime and you are about to pass through a section with non-dense dust clouds that noticeably reduce visibility. What lighting should you use, in addition to the sidelights?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>front fog light</strong> may only <strong>be switched on</strong> when the <strong>sidelights are on</strong>. It may be <strong>used alone or simultaneously</strong> with the <strong>dipped</strong> headlights <strong>or</strong> even with <strong>full beam</strong> headlights, although the latter is not advisable as it can reflect off fog, rain, etc. and dazzle the driver.</p> <p>It should be used when there are unfavourable meteorological or environmental conditions <strong>or conditions that noticeably reduce visibility</strong>, such as:</p> <ul> <li>fog,</li> </ul> <ul> <li><strong>heavy</strong> rain,</li> </ul> <ul> <li>snowfall,</li> </ul> <ul> <li>clouds of smoke or dust.</li> </ul> <p>When travelling on <strong>narrow roads</strong> (carriageway of <strong>6.50 m or less</strong>) <strong>signposted</strong> with signs P-14a and P-14b.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.3.1 (4-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.3.1 (4-2.3) CP:100057492"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Front and rear fog lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "None, the sidelights are sufficient.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The front fog light or dipped or full beam headlights.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "04",
+      "text": "When you are not using the roof rack, is it advisable to remove it?",
+      "type": "single",
+      "explanation": "<div><div><p>Whenever possible, <strong>avoid</strong><strong>&nbsp;</strong>travelling through <strong>urban centres</strong>, roads with heavy <strong>traffic</strong><strong> </strong>or anywhere else that prevents maintaining a constant average speed.</p> <p><strong>Switch off the engine</strong><strong> </strong>during prolonged stops (for example, <strong>more than 60 seconds</strong>), to avoid fuel consumption at idle.</p> <p>If you have to use the <strong>air conditioning or climate control</strong>, set it to approximately <strong>23 °C</strong>. Remember&nbsp;that using these accessories increases fuel consumption.</p> <p>Use the vehicle's <strong>ventilation and forced air circulation</strong><strong> </strong>devices to ventilate the passenger compartment, as having <strong>windows open</strong><strong> </strong>increases aerodynamic drag and fuel consumption.</p> <p>The following are considered <strong>mistaken fuel-saving measures</strong>:</p> <ul> <li>Using <strong>petrol with a lower octane rating</strong> than recommended by the manufacturer.</li> <li><strong>Driving</strong> downhill <strong>in neutral</strong>. Furthermore, you may lose control of the vehicle.</li> </ul> <p><strong>Avoid&nbsp;</strong>carrying more <strong>weight</strong><strong> </strong>than necessary and ensure the <strong>load is correctly positioned</strong><strong> </strong>as these factors also affect fuel consumption. Furthermore, the roof rack should only be used when there is no other option as it increases consumption (even when unloaded).</p> <p>Carry out appropriate <strong>preventive maintenance</strong> of the vehicle (tyres, brakes, lighting, air filter, etc.) to avoid breakdowns, unnecessary fuel consumption and polluting emissions.</p> <p><strong>Do not modify the exterior parts</strong> of the vehicle (skirts, spoilers, motorcycle fairing, etc.), as this can increase its aerodynamic drag and therefore its consumption.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.5 (10-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.5 (10-2.5) CP:85209510"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It makes no difference, as the roof rack does not affect fuel consumption.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, because without the roof rack I save fuel.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because the roof rack increases the vehicle's stability.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "10-2.5"
+    },
+    {
+      "id": "05",
+      "text": "Can ageing affect the abilities needed to drive safely?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>As we age, changes occur in our physical and mental abilities</strong> that affect driving, such as vision, hearing, psychomotor function, etc. Furthermore, <strong>illnesses</strong> tend to appear that require <strong>medication</strong>, in many cases combined with others, which will also negatively influence the driver's ability. Due to age-related deterioration, <strong>injuries in older people in the same accident tend to be more severe</strong>.</p> <p><strong>Problems of older drivers...</strong></p> <ul> <li><strong>Vision,</strong>&nbsp;the visual field narrows and glare increases.</li> </ul> <ul> <li><strong>Hearing,</strong>&nbsp;difficulty distinguishing sounds and locating their source.</li> </ul> <ul> <li><strong>Medications,</strong>&nbsp;they alter basic abilities to drive safely.</li> </ul> <p><strong>One</strong> of the <strong>main causes of accidents among older people is the deterioration of psychomotor abilities</strong> important for driving, as it can mean a <strong>reduced capacity to maintain attention</strong>, slower processing of information, an <strong>increased reaction time</strong> and reduced dexterity in handling vehicle controls.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.2 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.2 (7-1.4) CP:884362"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, due to the physical and mental deterioration that the passage of time produces.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, in a positive way, as it improves the abilities needed for driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, ageing does not alter the abilities that affect driving.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "06",
+      "text": "Can excessive environmental noise affect an elderly pedestrian?",
+      "type": "single",
+      "explanation": "<div><div><p>The main <strong>problems that older pedestrians encounter</strong> on public roads are:<br>&nbsp;</p> <ul> <li><strong>Excessive environmental noise</strong>, which may prevent them from hearing and noticing if a vehicle is approaching.<strong> </strong></li> </ul> <ul> <li>Difficulty judging the <strong>speed </strong>of vehicles.</li> </ul> <ul> <li>They may <strong>not be able to distinguish</strong> <strong>the colours of traffic lights well</strong> on very wide roads.<strong> </strong></li> </ul> <ul> <li>They generally <strong>need more time to cross</strong> a street.</li> </ul> <ul> <li>They may have <strong>orientation </strong>problems when they are not familiar with the streets.</li> </ul> <ul> <li>Infrastructure deficiencies: poorly lit streets, few <strong>pedestrian crossings, kerbs </strong>that are too high or <strong>annoying obstacles </strong>on pavements such as plant pots, poorly parked cars, bollards, etc.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Older people tend to have more accidents when they are alone than when they are accompanying children in their care. </em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5.1 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5.1 (7-1.4) CP:320189"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Only if they walk without paying the slightest attention to their surroundings and traffic.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, it can prevent them from perceiving and hearing if a vehicle is approaching.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "07",
+      "text": "To avoid possible injuries, the abdominal strap of the seatbelt must be positioned...",
+      "type": "single",
+      "explanation": "<div><div><p>For the seatbelt to provide adequate protection it must be in perfect condition (<strong>periodically check</strong> the <strong>anchors and buckles</strong>) and correctly <strong>fitted</strong>:</p> <ul> <li>The <strong>chest strap</strong> must pass <strong>over the collarbone and across</strong> the <strong>centre</strong> of the <strong>chest</strong> (never over the shoulder).</li> </ul> <ul> <li>The <strong>abdominal strap</strong> must be <strong>across the pelvis and hip bones</strong>, <strong>always</strong> <strong>below</strong> the <strong>abdomen</strong>, otherwise it can cause serious internal injuries.</li> </ul> <ul> <li>When it is fastened, it should be pulled upward to ensure it is <strong>snugly fitted to the body</strong>, without slack (neither too tight nor too loose), as in the event of an accident, the body would travel a greater distance and could impact the steering wheel or windscreen. The <strong>use of clips to reduce pressure is prohibited</strong>. Furthermore, you should <strong>avoid</strong> driving in <strong>very bulky clothing</strong>, as it reduces the effectiveness of the seatbelt.</li> </ul> <p>The <strong>submarine effect</strong> is one of the greatest risks caused by improper use of the seatbelt or seat. This effect <strong>occurs when</strong> the seatbelt is not able to adequately restrain the <strong>driver</strong> during the accident and their body <strong>slides under the abdominal strap</strong>.</p> <p>To avoid it:</p> <ul> <li>Do not place <strong>anything on the seat</strong> as its fabric reduces sliding. Towels, pillows, covers, etc. can encourage it.</li> </ul> <ul> <li>Adjust the seat and the seatbelt;&nbsp;<strong>do not recline the seat excessively</strong> or drive in a reclined position.</li> </ul> <p>Furthermore, <strong>during pregnancy</strong> the seatbelt <strong>is also effective</strong>. However, <strong>there are systems</strong> that allow the seatbelt to sit <strong>below the abdomen</strong>, increasing safety for both the mother and the foetus.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.2.3 (7-3.3.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.2.3 (7-3.3.2) CP:90012853"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on the abdomen.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "below the abdomen.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "above the abdomen.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "08",
+      "text": "When is it compulsory to use the hazard warning lights?",
+      "type": "single",
+      "explanation": "<div><div><p>They must <strong>be used</strong>:</p> <ul> <li>When in <strong>any emergency situation, whether stopped or in motion</strong> (breakdown, accident, transporting injured persons, etc.).</li> </ul> <ul> <li><strong>When</strong> the vehicle <strong>cannot reach the required minimum speed and there is a risk of being rear-ended</strong> (abnormally reduced speed).</li> </ul> <ul> <li><strong>While passengers are boarding or alighting</strong>, during stops of <strong>school or children's transport</strong> vehicles.</li> </ul> <p><em><strong>Clarifications</strong></em>:</p> <ul> <li>The use of this light does not replace the light hazard pre-warning device.</li> </ul> <ul> <li>The hazard warning signal is not permitted to indicate that the vehicle is double-parked, as this manoeuvre is not due to an emergency.</li> </ul> <p><strong><em>Its operation must be indicated by an intermittent red indicator light located on the dashboard.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-3.2 (4-3.2)</div><p></p></div>",
+      "topics": [
+        "TC 4-3.2 (4-3.2) CP:320928"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When slowing down on the road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When double parking the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "When the vehicle is immobilised due to an emergency on the road.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-3.2"
+    },
+    {
+      "id": "09",
+      "text": "If you change your address, are you obliged to notify the Traffic Authority?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Any change to the data</strong> appearing on the driving licence or permit, as well as a change of address, <strong>must be notified by the holder</strong> to the Provincial Traffic Authority <strong>within a maximum period of 15 days from the date on which the change occurs</strong>, so that a duplicate can be issued.</p> <p>In cases of <strong>theft, loss or damage</strong> to the original driving licence or permit, you must also <strong>report it</strong> to the Provincial Traffic Authority <strong>so that the</strong> corresponding <strong>duplicate can be issued</strong>, and must return the original to the authority if it is found.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 6-1.5 (6-1.5)</div><p></p></div>",
+      "topics": [
+        "TC 6-1.5 (6-1.5) CP:114522"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, but I will notify when the validity of the driving licence expires.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, I must notify the new address within 15 days.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-6.pdf",
+      "manualSection": "6-1.5"
+    },
+    {
+      "id": "10",
+      "text": "The sign indicates...",
+      "type": "single",
+      "explanation": "<div><div><p>P-30<br><strong>LATERAL DROP </strong><br><br>Danger due to the existence of a drop along the road on the side indicated by the symbol.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:321569"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a drop along the road on the right-hand side.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a crashed vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "an area with potholes and roadworks.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "11",
+      "text": "Cyclists are exempt from wearing a helmet when they ride...",
+      "type": "single",
+      "explanation": "<div><div><p>Furthermore, the <strong>drivers and passengers</strong> of the following vehicles are <strong>required to wear</strong> a properly fastened approved protective helmet:</p> <ul> <li>motorcycles with or without sidecar,</li> </ul> <ul> <li>three-wheeled vehicles and quadricycles,</li> </ul> <ul> <li>mopeds and,</li> </ul> <ul> <li>special «quad» type vehicles.</li> </ul> <p><em><strong>The driver is responsible for ensuring the passenger wears a helmet.</strong></em></p> <p><strong>The officers</strong> responsible for traffic surveillance <strong>may immobilise the vehicle when the driver or passenger is not wearing</strong> a protective helmet.</p> <p>However, <strong>when these vehicles have self-protection structures, seatbelts and this is noted on their technical inspection card</strong>, their occupants <strong>are exempt from wearing a helmet</strong> and <strong>must use the seatbelt</strong>.</p> <p>If <strong>the helmet does not have a protective visor</strong>, it is <strong>advisable to use protective goggles</strong> to avoid eye problems.</p> <p>Drivers and, where applicable, <strong>occupants of bicycles and cycles</strong> in general <strong>are required to wear</strong> a protective helmet <strong>on urban roads, interurban roads and through roads</strong>, in the cases and under the <strong>conditions determined by regulation</strong>, its use being <strong>compulsory for those under sixteen years of age</strong>, <strong>and also for those travelling on interurban roads</strong>.</p> <p><strong>Cyclists are exempt</strong> from wearing a helmet <strong>when riding on prolonged uphill gradients or in extreme heat conditions</strong>.</p> <p>The driver of a <strong>personal mobility vehicle</strong> is also <strong>required</strong> to wear a <strong>protective helmet</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.3 (5-1.1.3) CP:90007953"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on interurban roads.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "on downhill slopes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "in extreme heat conditions.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "12",
+      "text": "This sign...",
+      "type": "single",
+      "explanation": "<div><div><p>R-309<br><strong>LIMITED PARKING ZONE </strong><br><br>Parking zone with limited duration and obligation for the driver to indicate, in the prescribed manner, the time at which parking began. The maximum authorised parking time and the hours during which the restriction applies may be included within the sign itself, on a notice board or on a supplementary panel. It may also indicate whether parking is subject to payment.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:826464"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "indicates that parking has limited duration, and the start time of parking must be indicated.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "indicates that you cannot park or stop on the side of the road where the sign is located.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "indicates that you cannot park on the side of the road where the sign is located.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "13",
+      "text": "Given the road markings on the carriageway, can you make a stop?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Zigzag marking</strong></p> <p>Indicates the place on the carriageway where parking is prohibited for vehicles in general, as it is reserved for a special use that does not involve any vehicle remaining for a long time. It is generally used in bus stop areas (not parking) or areas designated for vehicle loading or unloading. It may also be placed alongside parking markings 7.3 or 7.4, in cases where the zigzag line only applies during certain periods (which must be specified by a vertical sign).</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-2.1 (3-6.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-2.1 (3-6.5) CP:852115624"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, stopping and parking are prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, stopping is permitted, but not parking.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, stopping and parking are permitted.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.5"
+    },
+    {
+      "id": "14",
+      "text": "Is it permitted to overtake a vehicle that is already overtaking another vehicle, if the manoeuvre requires travelling in the lane reserved for the opposite direction?",
+      "type": "single",
+      "explanation": "<div><div><p>Furthermore, even if there is no sign, it is <strong>prohibited</strong> to overtake <strong>vehicles</strong> that are <strong>already overtaking</strong> another, if it is necessary to encroach on the part of the carriageway reserved for traffic in the opposite direction.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-5 (2-4.3)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-5 (2-4.3) CP:321162"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, as long as one of the vehicles being overtaken is a two-wheeled vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if a lateral distance of more than 1.5 metres can be maintained.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2-4.3"
+    },
+    {
+      "id": "15",
+      "text": "Must the driver of the white car comply with the Stop sign when reaching the junction?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Mandatory stop or STOP</strong></p> <p>Indicates the obligation to stop the vehicle at a stop line (continuous transverse marking) or, if no such line exists, immediately before the carriageway being approached, and, once the vehicle has stopped, give way to vehicles travelling on it.</p> <p>If the marking is located in a lane delimited by longitudinal markings, the obligation described applies exclusively to vehicles travelling in that lane.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.3 (3-6.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.3 (3-6.3) CP:852113893"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only if going straight ahead.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, the existing road markings must be complied with.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, because the road marking only applies to those turning left.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.3"
+    },
+    {
+      "id": "16",
+      "text": "Why is it important to respect the maximum speed set on each section of a conventional road?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>On interurban roads</strong></p> <p>Maximum speed of 120 km/h.&nbsp;</p> <p>The higher the speed at which you travel:</p> <ul> <li>It is more difficult to control the vehicle and more metres are covered before stopping it.</li> </ul> <ul> <li>The severity of injuries caused in accidents increases (above 120 km/h they tend to be fatal).</li> </ul> <p>Maximum speed of 90 km/h.&nbsp;</p> <p>Conventional roads are more dangerous than motorways and dual carriageways because:</p> <ul> <li>Both directions share the same carriageway and you may encounter vehicles travelling in the opposite direction.</li> </ul> <ul> <li>They have intersections: you may encounter vehicles that reduce speed or cross the carriageway.</li> </ul> <ul> <li>They are not fenced: you must always be alert in case a pedestrian or animal crosses the carriageway.</li> </ul> <p><strong>On urban roads</strong></p> <ul> <li>In the city, pedestrians share spaces with the same rights as vehicles.</li> </ul> <ul> <li>At 50 km/h the probability of a pedestrian who is knocked down dying is close to 85%.</li> </ul> <ul> <li>At 80 km/h virtually all pedestrians knocked down will die in the accident.</li> </ul> <ul> <li>At 30 km/h the probability of dying if knocked down is reduced to 15%.</li> </ul> <p><strong>Speed limits</strong> are not arbitrary. Behind each one there are a series of technical criteria that justify them, such as the road's design speed, the acceptable level of congestion, traffic demands, environmental and ecological impact, etc., whose <strong>objective</strong> is for vehicles to travel with the <strong>maximum guarantee of safety and flow</strong>.</p> <p>One of the most important criteria is the <strong>design speed</strong> of the road (<strong>maximum speed</strong> that can be maintained on a road section, in favourable conditions, <strong>while driving safely</strong>), which must never be exceeded, as this would counteract the safety conditions that were calculated for it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-1.3 (1-4.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-1.3 (1-4.1) CP:852117478"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Because having both directions of traffic together on the same carriageway, the risk of collision is greater.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Because the tarmac on conventional roads is of poorer quality and there are many potholes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Because having separate carriageways for each direction, the risk of head-on collision is greater.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "17",
+      "text": "For proper maintenance of the brake system, what should be done?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>Check the <strong>brake fluid level</strong> (it must be between the <strong>maximum and minimum</strong> marks on the reservoir).</li> </ul> <ul> <li>The <strong>brake hoses</strong> must be clean, free from cracks and free from leaks.</li> </ul> <ul> <li><strong>Replace</strong> the brake <strong>fluid</strong>, <strong>pads</strong>, <strong>discs</strong>, etc., <strong>according to</strong> the <strong>manufacturer's</strong> recommendations.</li> </ul> <p>Furthermore, to ensure correct system operation and avoid premature wear, they should be used avoiding excessive heating, as this could cause, among other failures:</p> <ul> <li><strong>Loss of effectiveness</strong> as its elements and the brake fluid heat up.</li> </ul> <ul> <li>Hardening of the pads or shoes (they <strong>glaze over</strong>).</li> </ul> <ul> <li><strong>Drum distortion</strong> if the parking brake is applied when the brakes are very hot.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.1.2 (7-3.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.1.2 (7-3.3.1) CP:90002041"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Grease the discs periodically.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Check the brake fluid level.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Press the brake pedal fully to check its effectiveness.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.1"
+    },
+    {
+      "id": "18",
+      "text": "Under the effects of alcohol, reaction time...",
+      "type": "single",
+      "explanation": "<div><div><p>Alcohol <strong>is a significant risk factor</strong> at the wheel, <strong>responsible for many deaths and injuries</strong> every year around the world. It <strong>seriously impairs the ability</strong> to drive safely, <strong>even when taking small amounts</strong>.</p> <p><strong>Effects and alterations it produces in the driver</strong>...</p> <p><strong>Behaviour:</strong></p> <ul> <li>They have a <strong>false sense of self-confidence</strong>, and therefore <strong>take more risks</strong>.</li> </ul> <ul> <li>They tend to be <strong>less cautious</strong> and <strong>commit</strong> more <strong>violations</strong>.</li> </ul> <ul> <li>They may respond in an <strong>impulsive, aggressive or discourteous</strong> manner towards others.</li> </ul> <p><strong>Perception of the environment:</strong></p> <ul> <li><strong>Distances and speeds</strong> at which other drivers are travelling are <strong>incorrectly assessed</strong>.</li> </ul> <ul> <li>The <strong>visual field is reduced</strong> (<strong>tunnel vision</strong>).</li> </ul> <ul> <li>They <strong>perceive signals and traffic lights or lights of other vehicles less well</strong>.</li> </ul> <ul> <li>They are <strong>more</strong> sensitive to <strong>glare</strong>.</li> </ul> <p><strong>Attention:</strong></p> <ul> <li><strong>Distractions at the wheel increase</strong>, especially in complex situations.</li> </ul> <p><strong>Psychomotor function:</strong></p> <ul> <li><strong>Precision is reduced</strong> and it is more <strong>difficult to coordinate</strong> movements <strong>correctly</strong>.</li> </ul> <p><strong>Decision-making process:</strong></p> <ul> <li><strong>Reaction time increases</strong>.</li> </ul> <ul> <li>More errors are made.</li> </ul> <p><strong><em>Drivers who regularly drive under the influence of alcohol are more likely to end up suffering or causing an accident.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100011171"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "increases.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "decreases.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "is unaffected.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "19",
+      "text": "To be able to drive in an additional lane, is it compulsory to switch on at least the dipped headlights?",
+      "type": "single",
+      "explanation": "<div><div><p>On carriageways with <strong>dual-direction</strong> traffic and <strong>hard shoulders</strong>, if the width of the platform allows it, an <strong>additional lane</strong> may be opened in one of the directions by using both hard shoulders and appropriate signs. With this lane open, there are 2 lanes in one direction and 1 in the other.</p> <p><strong>All</strong> vehicles using this road <strong>shall travel</strong>:</p> <ul> <li>With the longitudinal markings between the wheels.</li> </ul> <ul> <li>With <strong>at least</strong><strong> </strong>the <strong>dipped headlights</strong><strong> </strong>on, both day and night.</li> </ul> <ul> <li>At a <strong>maximum </strong>speed of <strong>80 km/h</strong> and a <strong>minimum </strong>of <strong>60 km/h</strong>, <strong>or lower</strong><strong> </strong>if established or specifically signposted.</li> </ul> <ul> <li><strong>Without crossing </strong>or <strong>disrupting</strong><strong> </strong>the line formed by the <strong>delineator</strong><strong> </strong>elements (cones, delineators, etc.).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-5.3 (1-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-5.3 (1-2.5) CP:321178"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only at night.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, at any time of day.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.5"
+    },
+    {
+      "id": "20",
+      "text": "In the event of rain, you should drive with caution because...",
+      "type": "single",
+      "explanation": "<div><div><p>Rain reduces visibility <strong>by depositing on</strong> the <strong>windows and mirrors</strong>, by <strong>misting</strong> <strong>them</strong>, or by depositing on the <strong>headlights</strong> and reducing their effectiveness.</p> <p>Furthermore, as it accumulates on the carriageway, <strong>road markings are less visible</strong> and <strong>lights</strong> are <strong>reflected</strong> in the water.</p> <p>To improve visibility in these circumstances you should:</p> <ul> <li>Switch on the appropriate <strong>lights</strong> to <strong>see better and be seen</strong>.</li> </ul> <ul> <li>Use the <strong>windscreen wiper</strong> and rear window wiper at the <strong>slowest</strong> possible <strong>speed</strong>.</li> </ul> <ul> <li><strong>Prevent</strong> <strong>condensation</strong> from misting the windows; the passenger compartment should be ventilated using the climate control, air conditioning, etc.</li> </ul> <p>In cases where it rains torrentially, the best option is to park in a safe, elevated place, leaving the sidelights on and, where applicable, the hazard warning lights.</p> <p><em><strong>In anticipation of rain, the condition of the tyres and windscreen wipers should be checked.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:826522"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "visibility is reduced.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "braking distance is reduced.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "tyre grip will increase.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "21",
+      "text": "This sign means a... speed interval.",
+      "type": "single",
+      "explanation": "<div><div><p>S-9<br><strong>ADVISORY SPEED INTERVAL </strong><br><br>Recommends maintaining speed between the values indicated, provided that the meteorological and environmental conditions of the road and traffic are favourable. When placed below a danger warning sign, the recommendation ends when the danger ceases.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-1 (3-5.3.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-1 (3-5.3.1) CP:320936"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "advisory speed interval, provided conditions are favourable.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "advisory speed interval, even if conditions are unfavourable.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "mandatory speed interval, provided conditions are favourable.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "22",
+      "text": "At this intersection vehicles are required to stop...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Continuous transverse marking</strong></p> <p>A continuous line placed across one or more lanes is a stop line that indicates that no vehicle, animal or its load may cross it in compliance with the obligation imposed by any of the following signs or elements:</p> <ul> <li>mandatory stop sign,</li> <li>a STOP road marking,</li> <li>a no-entry without stopping sign (R-200),</li> <li>a pedestrian crossing indicated by a road marking,</li> <li>a traffic light,</li> <li>a stop signal made by a traffic officer,&nbsp;</li> <li>or the existence of a level crossing or movable bridge.</li> </ul> <p>If there is insufficient visibility from the place where the stop has been made, the driver must stop again at the place from where they have visibility, without endangering any road user.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.8-1.2 (3-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.8-1.2 (3-6.2) CP:321672"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "on the stop line, just before the intersection.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "just before the stop sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "before the stop line, without crossing it.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.2"
+    },
+    {
+      "id": "23",
+      "text": "Pedestrians using skateboards or roller skates are in no case permitted to...",
+      "type": "single",
+      "explanation": "<div><div><p>As a general rule, <strong>pedestrians</strong> are <strong>prohibited</strong> from using motorways and dual carriageways. Only <strong>occupants</strong> or staff of <strong>emergency or special service vehicles</strong> may travel on them, when strictly indispensable and after taking the appropriate safety measures.</p> <p>The <strong>drivers</strong> travelling on motorways or dual carriageways <strong>must ignore</strong> any <strong>hitchhiking requests</strong> they receive on any section of them, including the forecourts of toll stations.</p> <p><br>Pedestrians using skateboards, roller skates or similar devices may not use the carriageway, unless it concerns zones, roads or parts thereof specifically designated for them, and may only travel at walking pace on pavements or streets that are duly signposted, and in no case is it permitted for them to be towed by other vehicles.</p> <p>No pedestrian must remain stopped on the carriageway or the hard shoulder when there are refuges, pedestrian zones or other suitable spaces, even if waiting for a vehicle or to get into it. They may only enter the carriageway when the vehicle is alongside them.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.3 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.3 (1-3.1) CP:100056933"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "be towed by other vehicles.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "use the hard shoulder of a through road.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "travel at walking pace on pavements.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "24",
+      "text": "This sign indicates the direction and sense that vehicles...",
+      "type": "single",
+      "explanation": "<div><div><p>Mandatory signs are those that indicate a compulsory traffic rule.</p> <p>R-400 b - c - a - e - d<br><strong>COMPULSORY DIRECTION </strong><br><br>The arrow <strong>indicates the direction and sense</strong> that vehicles are <strong>obliged</strong> to follow.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-6 (3-5.2.5)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-6 (3-5.2.5) CP:85209225"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "are obliged to follow.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "may optionally follow.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "are prohibited from following.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.5"
+    },
+    {
+      "id": "25",
+      "text": "On a three-lane road with dual-direction traffic, what is the central lane used for?",
+      "type": "single",
+      "explanation": "<div><div><p>If there are <strong>three lanes </strong>separated by <strong>discontinuous </strong>longitudinal <strong>markings</strong>:</p> <ul> <li>You must <strong>travel </strong>in the <strong>right-hand </strong>lane (<strong>never </strong>in the <strong>left-hand</strong> one).</li> </ul> <ul> <li>You may <strong>use </strong>the <strong>central </strong>lane <strong>only </strong>for <strong>overtaking </strong>or <strong>turning </strong><strong>left</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.2-3.1 (1-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 1.2-3.1 (1-2.3) CP:826484"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "As a lane for traffic in the opposite direction.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "For overtaking and turning left.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "For traffic in any direction.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.3"
+    },
+    {
+      "id": "26",
+      "text": "In lorries with a MAM of less than 3,500 kg, which occupants are required to wear a seatbelt?",
+      "type": "single",
+      "explanation": "<div><div><p>The driver and occupants of vehicles are obliged to wear, properly fastened, <strong>approved seatbelts</strong>, both when travelling on urban and interurban roads. It will not be required in those vehicles that do not have them fitted. <br><br><br>In vehicles of <strong>more than nine seats</strong>, the <strong>driver</strong>, guide or person in charge of the group, through audiovisual means or by means of notices or pictograms placed in visible places at each seat, <strong>shall inform</strong> passengers of the <strong>obligation</strong> to wear fastened seatbelts or other approved child restraint systems. <br><br><strong>Minors </strong>of height equal to or less than 135 cm <strong>who are three years old or older</strong>, must use <strong>approved child restraint systems </strong>properly adapted to their height and weight. <strong>When such systems are not available</strong>, they shall use the appropriate <strong>seatbelts</strong>. <br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1.1.1 (5-1.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1.1.1 (5-1.1.1) CP:320873"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The driver and passengers in the front seats.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Nobody.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The driver only.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.1"
+    },
+    {
+      "id": "27",
+      "text": "When approaching children or elderly people...",
+      "type": "single",
+      "explanation": "<div><div><p>To be at all times in conditions to <strong>control their vehicle or animal</strong>. When approaching other road users, they must <strong>take the necessary precautions</strong>, especially with <strong>children</strong>, <strong>elderly people</strong>, <strong>blind persons and people with mobility problems or who are manifestly impaired</strong>.</p> <p><strong>Cooperate</strong> in tests for <strong>detecting</strong> <strong>noise</strong> or <strong>polluting gas</strong> emissions from the vehicle they are driving.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.1-2 (1-1)</div><p></p></div>",
+      "topics": [
+        "TC 1.1-2 (1-1) CP:852115876"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the necessary precautions will be taken to avoid putting them in danger.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "they will be warned with acoustic signals.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "the vehicle will always stop to give way to them.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "28",
+      "text": "Does fatigue cause slowness and lack of precision in movements?",
+      "type": "single",
+      "explanation": "<div><div><p>If we drive for many hours without resting, sooner or later our performance will start to decline and, almost without noticing it, driving will become increasingly dangerous. It is therefore vital that we know the <strong>effects</strong> that fatigue has on the driver and that we know how to recognise the appearance of its <strong>symptoms</strong> in time.</p> <p>Among the <strong>effects of fatigue</strong>, we can highlight the following changes:</p> <ul> <li><strong>Vision</strong> can become <strong>blurred</strong> and <strong>auditory sensitivity</strong> can decrease.</li> </ul> <ul> <li>The feeling of heaviness and <strong>muscle stiffness</strong> increases, as do <strong>neck and back pain</strong>, migraines, cramps and other unpleasant sensations.</li> </ul> <ul> <li>The driver's <strong>capacity for concentration decreases</strong>, meaning they <strong>become distracted more easily</strong> and on more occasions.</li> </ul> <ul> <li>The number of <strong>trajectory corrections decreases</strong> and <strong>movements are slower and less precise</strong>, meaning manoeuvres are less effective and errors increase considerably.</li> </ul> <ul> <li>Movements indicating fatigue appear, such as <strong>frequent changes of posture to get comfortable</strong>, <strong>stretching</strong>, <strong>yawning</strong>, <strong>blinking</strong>, etc.</li> </ul> <ul> <li>Driving becomes <strong>much more passive</strong> (automated).</li> </ul> <ul> <li><strong>More risks are taken</strong> and hostile or aggressive behaviour towards other road users increases.</li> </ul> <ul> <li>The quantity and quality of information collected from the environment decreases.</li> </ul> <ul> <li>Errors in decision-making increase.</li> </ul> <ul> <li><strong>Reaction capacity decreases</strong>, meaning <strong>reaction time is longer</strong>.</li> </ul> <p><br>&nbsp;</p> <p><strong><em>Fatigue alters perception, attention, mobility, behaviour and decision-making.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-2.1 (7-2.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-2.1 (7-2.2) CP:85209611"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, which is why driving becomes more dangerous.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, fatigue only causes cramps.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "29",
+      "text": "You are riding your motorcycle on the wet carriageway shown in the image; in the event of braking, this situation will cause...",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>braking distance</strong> is the distance the vehicle travels <strong>from the moment the driver applies the brake until it comes to a complete stop</strong>. This distance is determined by:<br>&nbsp;</p> <ul> <li><strong>Speed</strong>. As speed increases, braking distance also increases, though in a greater proportion than the speed increase.</li> </ul> <ul> <li>The <strong>mass</strong> of the vehicle, the <strong>load</strong> and its <strong>positioning</strong>. The heavier the vehicle, the greater its braking distance.</li> </ul> <ul> <li>The <strong>driving technique</strong> (experience, training, etc.).</li> </ul> <ul> <li>The <strong>condition of the vehicle</strong>, especially the <strong>tyres</strong>, <strong>brakes</strong> and <strong>suspension</strong>, and the existence of electronic braking assistance devices.</li> </ul> <ul> <li>The <strong>condition of the road</strong> (wet, dry, with smooth or rough surface), and the <strong>weather conditions</strong> (rain, snow or ice).</li> </ul> <p><br>&nbsp;</p> <p><strong><em>When carrying a passenger on a motorcycle, it should be borne in mind that the braking distance will increase.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-1.3.2 (7-2.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-1.3.2 (7-2.1) CP:100087128"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a decrease in reaction distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "no increase in stopping distance.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "an increase in braking distance.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "30",
+      "text": "If due to an accident or other emergency a vehicle becomes immobilised on a dual carriageway and it is necessary to call for help, the occupants...",
+      "type": "single",
+      "explanation": "<div><div><p>On <strong>motorways and dual carriageways</strong>, you <strong>may call for help</strong> using the <strong>nearest SOS post</strong>; and if the road is not equipped with this service, help may be requested from other road users, but <strong>none of the vehicle's occupants may walk on the carriageway</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-1.1 (2-8.1)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-1.1 (2-8.1) CP:100087199"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "may walk on the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "may not walk on the carriageway.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "must remain inside the vehicle at all times.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.1"
+    }
+  ]
+}

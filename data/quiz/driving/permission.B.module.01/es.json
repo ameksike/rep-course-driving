@@ -1,0 +1,1060 @@
+{
+  "title": "Permiso de Conducción B - Modulo 01",
+  "description": "Evalúa los sistemas de seguridad activa y pasiva del vehículo, la conducción sobre pavimento mojado, los efectos de la fatiga al volante y el uso del alumbrado antiniebla y los retrovisores.",
+  "category": "Driving",
+  "image": "src/01.png",
+  "timeless": false,
+  "questions": [
+    {
+      "id": "01",
+      "image": "src/01.png",
+      "text": "Los sistemas de seguridad pasiva incluyen...",
+      "type": "multiple",
+      "explanation": "<div><div><p>Son <strong>dispositivos</strong> de los que está dotado el vehículo <strong>para minimizar</strong> en la medida de lo posible <strong>los daños</strong> a las personas justo <strong>en el momento que se ha producido el accidente</strong>, con la finalidad de disminuir sus consecuencias.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.2 (7-3.3.2)</div><p></p></div>",
+      "references": "",
+      "topics": [
+        " 7.3-3.2 (7-3.3.2) (7-3.3.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "alumbrado, neumáticos, frenos y suspensión.",
+          "value": 0,
+          "feedback": "Incorrecto: Los sistemas de seguridad pasiva no incluyen alumbrado ni suspensión."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "frenos, neumáticos, airbags y cinturones de seguridad.",
+          "value": 0,
+          "feedback": "Incorrecto: Los frenos y neumáticos pertenecen a los sistemas de seguridad activa."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "cinturones de seguridad, airbags, apoyacabezas y casco.",
+          "value": 1,
+          "feedback": "Correcto: Estos elementos forman parte de los sistemas de seguridad pasiva."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.3.2"
+    },
+    {
+      "id": "02",
+      "image": "src/02.png",
+      "text": "Qué puede ocurrir si, al atravesar un charco de agua, los frenos se mojan?",
+      "type": "single",
+      "explanation": "<div><div><p>Hay que prestar especial <strong>atención a los badenes</strong> y a las zonas en las que se pueden producir charcos, ya que, cuando se atraviesa uno, los neumáticos tienen que evacuar el agua que hay en la calzada. <strong>Si la velocidad es excesiva el agua puede frenar al vehículo</strong> y hacerte perder el control, por lo que siempre que sea posible se debe evitar atravesarlos.</p><p>No obstante, <strong>si se ve obligado</strong> a hacerlo se recomienda:</p><ul><li><strong>Reducir aún más la velocidad</strong>.</li></ul><ul><li><strong>Pisarlo con las cuatro ruedas,</strong> si sólo lo pisa con las ruedas de un lado se puede perder el control del vehículo.</li></ul><p>Además, si necesita pasar por <strong>un tramo</strong> que esté<strong> anegado</strong> de agua, deberá:</p><ul><li>Circular<strong> en primera lentamente y a una velocidad y aceleración sostenidas&nbsp;</strong>, si deja de acelerar o lo hace en exceso, puede entrar agua dentro del motor destrozándolo inmediatamente.</li></ul><ul><li><strong>Probar</strong> la <strong>eficacia</strong> de los <strong>frenos</strong> después de pasar el tramo inundado, recuerde que si se mojan debe <strong>frenar varias veces para secarlos</strong>.</li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "7.4-4.3 (7-4.4) (7-4.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que pueden perder temporalmente su eficacia.",
+          "value": 1,
+          "feedback": "Correcto: Al mojarse los frenos, estos pueden perder eficacia temporalmente, aumentando la distancia de frenado hasta que se secan."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que se estropean y deben cambiarse las zapatas o pastillas.",
+          "value": 0,
+          "feedback": "Incorrecto: Los frenos no se estropean necesariamente al mojarse; el efecto es temporal y desaparece al secarse."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que se reduce la distancia de frenado.",
+          "value": 0,
+          "feedback": "Incorrecto: Al mojarse los frenos, la distancia de frenado aumenta, no se reduce, debido a la pérdida de adherencia."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "03",
+      "image": "src/03.png",
+      "text": "De los siguientes factores, ¿cuál favorece la aparición de la fatiga al volante?",
+      "type": "single",
+      "explanation": "<div ng-if='currentTest.texts' ng-bind-html='currentTest.texts' class='ng-scope ng-binding'><ul><li>El <strong> mal estado de conservación</strong>, como los defectos en la dirección, suspensión, etc.</li></ul><ul><li>Conducir de noche con una <strong> iluminación deficiente</strong>.</li></ul><ul><li>Una <strong> mala ventilación </strong> o una <strong> temperatura elevada </strong> en el interior del vehículo (para prevenir la fatiga, mantén una temperatura <strong> entre 20 y 23 °C</strong>).</li></ul><ul><li>El <strong> mal diseño del asiento o de otros elementos</strong> interiores del vehículo (poco ergonómicos).</li></ul><p><br>&nbsp;</p><p><strong><em>Estas circunstancias pueden hacer más incómoda y difícil la conducción.</em></strong></p></div>",
+      "topics": [
+        "7.2-2.1 (7-2.2) (7-2.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Conducir un vehículo con defectos en la dirección o en la suspensión.",
+          "value": 1,
+          "feedback": "Correcto: Los defectos en la dirección o suspensión generan mayor estrés y esfuerzo físico en el conductor, favoreciendo la aparición de fatiga."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Conducir un vehículo con un cuadro de mandos bien diseñado.",
+          "value": 0,
+          "feedback": "Incorrecto: Un cuadro de mandos ergonómico reduce el esfuerzo cognitivo del conductor y, por tanto, retrasa la aparición de fatiga."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Circular a una velocidad adecuada por una vía en buen estado.",
+          "value": 0,
+          "feedback": "Incorrecto: Circular a velocidad adecuada por una vía en buen estado reduce el nivel de alerta y estrés, por lo que no favorece la fatiga."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "04",
+      "image": "src/04.png",
+      "text": "¿Cuántos espejos retrovisores debe llevar, como mínimo, un turismo?",
+      "type": "single",
+      "explanation": "<div><p>Los espejos <strong>retrovisores obligatorios</strong> en los <strong>turismos</strong> (M1) y en los <strong>camiones</strong> y <strong>furgones</strong> con una MMA de hasta 2 t son:</p><ul><li>Un espejo <strong>exterior izquierdo</strong> (clase III).</li><li>Un espejo <strong>interior</strong> (clase I) que permita ver al menos, una parte de la carretera plana y horizontal desde el horizonte hasta 60 m por detrás del vehículo y en una anchura de 20 m.</li><li>Si el espejo interior no permite la visión de la carretera indicada (al arrastrar un remolque, llevar cortinillas contra el sol, etc), será obligatorio un espejo exterior derecho (en el resto de casos será opcional).</li></ul><p>Las motocicletas, con o sin sidecar, llevarán espejos retrovisores (clase L):</p><ul><li>Al menos <strong>uno</strong> en la <strong>izquierda</strong>, si su velocidad máxima <strong>no es superior a 100 km/h</strong>.</li><li>Uno en la <strong>izquierda</strong> y otro en la <strong>derecha</strong>, <strong>si superan los 100 km/h</strong>.</li></ul><p>Los <strong>ciclomotores de dos ruedas</strong>&nbsp;llevarán al menos un espejo retrovisor <strong>en la izquierda</strong>.</p><p>Los <strong>ciclomotores de tres ruedas, cuadriciclos ligeros, vehículos de tres ruedas y cuadriciclos</strong>, si están <strong>equipados con carrocería</strong> que cubra total o parcialmente al conductor, estarán <strong>obligados</strong> a llevar los <strong>mismos</strong> espejos que si se tratara de un <strong>turismo</strong>.</p><p><strong>Vehículos de tres ruedas y cuadriciclos</strong>, sí <strong>NO</strong> están <strong>equipados</strong> de <strong>carrocería</strong> que cubra total o parcialmente al conductor <strong>deberán</strong> llevar el espejo retrovisor <strong>izquierdo</strong> y el <strong>derecho</strong>.</p><p><strong>Tipos de espejos</strong></p><ul><li>Espejos <strong>convexos;&nbsp;</strong>nos ofrecen un mayor ángulo visual pero empequeñecen la imagen y la alejan (falsa sensación de lejanía).</li><li>Espejos <strong>planos;&nbsp;</strong>nos ofrecen una imagen real.</li><li>Espejos&nbsp;<strong>panorámicos;&nbsp;</strong>ofrecen una imagen más amplia pero NO sustituyen a los espejos retrovisores exteriores.</li></ul></div> ",
+      "topics": [
+        "2.1-2.1 (7-3.3.3) (7-3.3.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "4.",
+          "value": 0,
+          "feedback": "Incorrecto: La normativa no exige 4 espejos. Un turismo necesita como mínimo uno interior y uno exterior izquierdo."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "2.",
+          "value": 1,
+          "feedback": "Correcto: Un turismo debe llevar como mínimo 2 espejos retrovisores: uno interior (clase I) y uno exterior izquierdo (clase III), según el Reglamento General de Vehículos."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "3.",
+          "value": 0,
+          "feedback": "Incorrecto: El tercer retrovisor exterior derecho solo es obligatorio cuando la visibilidad trasera es insuficiente, no como mínimo general."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "05",
+      "image": "src/05.png",
+      "text": "Una de las principales causas de accidente en personas jóvenes es...",
+      "type": "single",
+      "explanation": "<div><p>Las <strong>principales causas</strong> que los originan son:</p><ul><li>El <strong>exceso</strong> de <strong>velocidad.</strong></li></ul><ul><li>El consumo de <strong>alcohol</strong> y <strong>drogas.</strong></li></ul><ul><li><strong>No respetar</strong> las normas de circulación.</li></ul><ul><li>La <strong>falta de <strong>experiencia</strong></strong> al volante.</li></ul><ul><li><strong>Asumir</strong> muchos <strong>riesgos</strong> conduciendo.</li></ul><p>Entre las <strong>características personales</strong> de <strong>los más propensos</strong> se encuentran:</p><ul><li><strong>Sobrevaloran su capacidad de conducción,</strong> por lo que no consideran necesario tomar medidas de seguridad.</li></ul><ul><li><strong>Perciben menos riesgo,</strong> por lo que <strong>no evalúan correctamente</strong> las situaciones y <strong>asumen mucho riesgo</strong> al conducir.</li></ul><ul><li><strong>Tienen una excesiva necesidad de autoafirmación,</strong> lo que los hace más competitivos y más dispuestos a desobedecer las normas.</li></ul><ul><li><strong>Se comportan de forma exhibicionista en grupo,</strong> lo que les lleva a realizar maniobras de riesgo cuando van acompañados.</li></ul><ul><li><strong>Están muy influenciados por la publicidad,</strong> principalmente por aquellos anuncios que incitan claramente al riesgo.</li></ul></div> ",
+      "topics": [
+        "7.1-4.1 (7-1.4) (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "la falta de reflejos.",
+          "value": 0,
+          "feedback": "Incorrecto: Los jóvenes suelen tener buenos reflejos. La falta de reflejos no es la causa principal de sus accidentes."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "el exceso de velocidad.",
+          "value": 1,
+          "feedback": "Correcto: El exceso de velocidad es una de las principales causas de accidente entre jóvenes, según datos de la DGT."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "la falta de confianza en su capacidad de conducción.",
+          "value": 0,
+          "feedback": "Incorrecto: Los jóvenes suelen pecar de exceso de confianza, no de falta de confianza."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "06",
+      "image": "src/06.png",
+      "text": "El enorme impacto económico de los accidentes de tráfico, que supone un 2% del Producto Interior Bruto...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Los accidentes de tráfico, también suponen un <strong>enorme impacto económico que</strong>, de forma directa o indirecta, <strong>acabamos asumiendo todos</strong> los ciudadanos.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-1 (7-1.1)</div><p></p></div>  ",
+      "topics": [
+        "7.1-1 (7-1.1) (7-1.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "afecta a toda la sociedad.",
+          "value": 1,
+          "feedback": "Correcto: El coste económico de los accidentes (gastos sanitarios, pérdida de productividad, seguros, etc.) recae sobre toda la sociedad, no solo sobre los directamente implicados."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "afecta sólo a las víctimas de los accidentes.",
+          "value": 0,
+          "feedback": "Incorrecto: El impacto económico afecta a toda la sociedad a través del sistema sanitario, seguros y pérdida de productividad."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "afecta sólo a los conductores.",
+          "value": 0,
+          "feedback": "Incorrecto: El impacto económico no afecta solo a los conductores; repercute en el conjunto de la sociedad."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "07",
+      "image": "src/07.png",
+      "text": "En caso de niebla espesa, ¿qué alumbrado es obligatorio llevar encendido para poder circular con un turismo?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>La luz antiniebla trasera, <strong>solo podrá encenderse cuando esté encendida</strong> la luz de <strong>cruce, carretera o antiniebla delantera</strong>.</p><p>Se utilizará cuando existan <strong>condiciones</strong> <strong>meteorológicas</strong> o ambientales <strong>especialmente desfavorables</strong>, como:</p><ul><li>niebla <strong>espesa</strong>,</li></ul><ul><li>lluvia <strong>muy intensa</strong>,</li></ul><ul><li>nevada <strong>fuerte</strong> o</li></ul><ul><li>nubes <strong>densas</strong> de polvo o humo.</li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.3.2 (4-2.3)</div><p></p></div>  ",
+      "topics": [
+        "4-2.3.2 (4-2.3) (4-2.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La luz de posición, la de corto alcance y la antiniebla trasera.",
+          "value": 1,
+          "feedback": "Correcto: En caso de niebla espesa es obligatorio llevar encendidas las luces de posición, las de corto alcance (cruce) y la luz antiniebla trasera. La antiniebla delantera es opcional."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La luz de posición, la de corto alcance y la antiniebla delantera.",
+          "value": 0,
+          "feedback": "Incorrecto: La antiniebla delantera no es obligatoria en niebla espesa; la obligatoria es la antiniebla trasera."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La luz de posición, la de corto alcance y la antiniebla tanto la delantera como la trasera.",
+          "value": 0,
+          "feedback": "Incorrecto: Solo la antiniebla trasera es obligatoria en caso de niebla espesa; la delantera es de uso facultativo."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.3"
+    },
+    {
+      "id": "08",
+      "image": "src/08.png",
+      "text": "La mejor estrategia para combatir la fatiga es...",
+      "type": "single",
+      "topics": [
+        "7.2-2.3 (7-2.2) (7-2.2)"
+      ],
+      "explanation": "<div style='display: block;'><div><ul><li>Presta mucha atención a los signos y <strong>síntomas del sueño y de la fatiga</strong>.</li></ul><ul><li>Si te encuentras cansado o tienes sueño, lo mejor es <strong>parar a descansar</strong> en un lugar adecuado y <strong>dormir</strong> <strong>el tiempo que necesites</strong> (20-30 minutos suelen ser suficientes). Una buena forma de recuperarse de la fatiga es parar y dar un pequeño paseo para tomar aire y estirar las piernas.</li></ul><ul><li>Descansa al menos <strong>20-30 minutos cada 2 horas o cada 200 kilómetros</strong> como máximo. No obstante, debes descansar con <strong>más frecuencia</strong> si te encuentras en alguna de las <strong>circunstancias que favorecen la aparición</strong> de estos factores de riesgo.</li></ul><p></p><p><strong><em>Antes de iniciar un viaje, es aconsejable planificar los descansos que se van a realizar.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-2.3 (7-2.2)</div><p></p></div>  ",
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "circular con todas las ventanillas del vehículo abiertas.",
+          "value": 0,
+          "feedback": "Incorrecto: Abrir las ventanillas puede aliviar momentáneamente la fatiga, pero no es una estrategia eficaz ni segura."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "parar el vehículo, descansar y, si es preciso, dormir un rato.",
+          "value": 1,
+          "feedback": "Correcto: La única estrategia eficaz para combatir la fatiga es detener el vehículo en un lugar seguro y descansar, durmiendo si fuera necesario."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "conducir con la nuca apoyada en el reposacabezas.",
+          "value": 0,
+          "feedback": "Incorrecto: El reposacabezas es un elemento de seguridad pasiva para colisiones traseras, no un remedio contra la fatiga."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.2"
+    },
+    {
+      "id": "09",
+      "image": "src/09.png",
+      "text": "Referente a los sistemas avanzados de ayuda a la conducción o ADAS, ¿cómo funciona el sistema LDW o \"side assist\"?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>LDW - Sistema de advertencia de abandono de carril.</strong></p><p>Un sistema que controla la posición del vehículo en el carril y advierte al conductor por medios visuales, acústicos o táctiles (vibración) si detecta que lo ha abandonado involuntariamente sin haber utilizado antes el intermitente. Si el sistema está defectuoso, el conductor recibirá un aviso de que la cámara no puede realizar su función correctamente.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.4 (7-3.4)</div><p></p></div>  ",
+      "topics": [
+        "7.3-3.4 (7-3.4) (7-3.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Mantiene automáticamente una distancia constante con el vehículo que circula por delante.",
+          "value": 0,
+          "feedback": "Incorrecto: Esa función corresponde al ACC (Control de Crucero Adaptativo), no al sistema LDW."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Alerta e incluso corrige la trayectoria al detectar un cambio de carril motivado por una distracción.",
+          "value": 1,
+          "feedback": "Correcto: El sistema LDW (Lane Departure Warning) detecta cambios de carril involuntarios y alerta al conductor, pudiendo en versiones avanzadas corregir la trayectoria."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Analiza los objetos de delante y, si existe posibilidad de atropello, frena.",
+          "value": 0,
+          "feedback": "Incorrecto: Esa función corresponde al AEB (Frenado de Emergencia Autónomo), no al sistema LDW."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "10",
+      "image": "src/10.png",
+      "text": "¿Le está permitido circular con un turismo si por sus ventanillas laterales sobresale la carga que lleve en el interior del vehículo, como una escalera?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>En vehículos <strong>NO</strong> destinados exclusivamente al transporte de <strong>mercancías</strong> (turismos, autocaravanas, mixtos), la carga podrá <strong>sobresalir</strong> por la parte <strong>posterior</strong>:</p><ul><li><strong>Hasta</strong> un <strong>10 %</strong> de la longitud del vehículo, si la carga es <strong>divisible</strong>.</li></ul><ul><li><strong>Hasta</strong> un <strong>15 %</strong> de la longitud del vehículo, si es <strong>indivisible</strong>.</li></ul><p>En estos vehículos, la carga podrá sobresalir por la parte superior siempre que cumplan con las normas indicadas en el apartado de <em>dimensiones</em>, quedando <strong>prohibido que sobresalga por delante y los laterales</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-2.4 (5-2.4)</div><p></p></div>  ",
+      "topics": [
+        "5-2.4 (5-2.4) (5-2.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, señalizando debidamente la carga.",
+          "value": 0,
+          "feedback": "Incorrecto: No está permitido que la carga sobresalga por las ventanillas laterales de un turismo, aunque esté señalizada."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo si la carga no sobresale más de 30 centímetros.",
+          "value": 0,
+          "feedback": "Incorrecto: No existe ninguna excepción en cuanto a centímetros que permita la sobresalida de carga por las ventanillas laterales de un turismo."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": "Correcto: Está prohibido que la carga transportada en el interior de un turismo sobresalga por las ventanillas laterales bajo ningún concepto."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-2.4"
+    },
+    {
+      "id": "11",
+      "image": "src/11.png",
+      "text": "Esta señal prohíbe el paso de vehículos cuya masa soportada por alguno de sus ejes sea...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>R-202<br><strong>LIMITACIÓN DE MASA POR EJE</strong><br><br><strong>Prohibición de paso</strong> a los vehículos cuya <strong>masa por eje</strong> transmitida por la totalidad de las ruedas acopladas a algún eje supere la indicada en la señal.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-4 (3-5.2.3)</div><p></p></div> ",
+      "topics": [
+        "3.6-4 (3-5.2.3) (3-5.2.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "inferior a la indicada en la señal.",
+          "value": 0,
+          "feedback": "Incorrecto: La señal de limitación de masa por eje prohíbe el paso a los vehículos cuya carga por eje sea SUPERIOR a la cifra indicada."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "superior a la indicada en la señal.",
+          "value": 1,
+          "feedback": "Correcto: Esta señal prohibitoria impide el paso a vehículos cuya masa soportada por alguno de sus ejes supere la cifra indicada en la señal."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "igual a la indicada en la señal.",
+          "value": 0,
+          "feedback": "Incorrecto: La señal prohíbe el paso solo cuando la masa por eje es SUPERIOR a la indicada; si es igual, el vehículo puede pasar."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.3"
+    },
+    {
+      "id": "12",
+      "image": "src/12.png",
+      "text": "Si el sistema de navegación GPS es portátil, ¿qué debe hacer el conductor?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Los navegadores pueden ser una gran ayuda para el conductor, pero también <strong>pueden suponer una importante causa de distracción</strong>, si no se hace un buen uso de ellos. Siguiendo las recomendaciones que se detallan a continuación, se reduce la posibilidad de tener un accidente debido a su utilización...</p><ul><li><strong>Programa el navegador GPS antes de iniciar el viaje</strong> (ruta, limitaciones de velocidad, etc.). Manejar un GPS mientras se conduce, es muy peligroso, ya que nos distrae de la conducción.</li></ul><p><strong><em>Aunque el sistema de navegación puede ayudarnos a controlar la velocidad, la principal fuente de información debe ser siempre el velocímetro.</em></strong></p><ul><li><strong>Escucha las instrucciones de voz y evita mirar la pantalla.</strong></li></ul><ul><li><strong>Fíjate en la señalización, el estado de la carretera y del tráfico</strong>. Aunque el navegador suele aconsejar el camino más adecuado en cada momento, <strong>el criterio del conductor debe prevalecer en todo momento.</strong></li></ul><ul><li>Si el navegador es<strong> portátil</strong>:<ul><li>Utiliza el <strong>soporte adecuado</strong> al dispositivo.</li><li>Colocarlo a una <strong>altura correcta</strong>, <strong>sin que entorpezca la visión</strong> de la carretera, y en un lugar que permita consultarlo <strong>sin tener que apartar la vista</strong> de la conducción. El GPS no debe estar <strong>nunca cerca de un airbag</strong>, ya que puede dificultar su apertura y poner en peligro a los ocupantes del vehículo.</li><li>Distribuye <strong>los cables</strong> de manera que <strong>no entorpezcan</strong> la conducción, especialmente al manejo del volante y de la palanca del cambio de velocidades.</li></ul></li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-5.1 (7-2.5)</div><p></p></div>  ",
+      "topics": [
+        "7.2-5.1 (7-2.5) (7-2.5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Circular por el carril derecho a velocidad reducida para introducir los datos del destino.",
+          "value": 0,
+          "feedback": "Incorrecto: Manipular el GPS en marcha es peligroso y está prohibido; los datos deben introducirse con el vehículo detenido."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Colocarlo a una altura correcta y sin que entorpezca la visión de la carretera.",
+          "value": 1,
+          "feedback": "Correcto: El GPS portátil debe instalarse de forma que no obstaculice el campo visual del conductor y esté situado a una altura adecuada."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Seguir siempre sus instrucciones, aunque estén en contradicción con la señalización.",
+          "value": 0,
+          "feedback": "Incorrecto: La señalización vial siempre tiene prioridad sobre las instrucciones del GPS. El conductor debe obedecer las señales de tráfico."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "13",
+      "image": "src/13.png",
+      "text": "En el ámbito del tráfico, ¿a qué se le llama grupos vulnerables?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Existen determinados <strong>grupos de población</strong> que por sus características son más propensos a sufrir un accidente o que son más sensibles a sus consecuencias negativas y, por ello, se denominan grupos vulnerables.</p><p>Los principales son <strong>los niños, los jóvenes y las personas mayores</strong> como conductores y como peatones, aunque también debemos considerar a <strong>los ciclistas</strong> y a los conductores de <strong>motocicletas y ciclomotores</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4 (7-1.4)</div><p></p></div>  ",
+      "topics": [
+        "7.1-4 (7-1.4) (7-1.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A las personas que fallecen en accidente de tráfico sin ser conductores.",
+          "value": 0,
+          "feedback": "Incorrecto: Esa descripción corresponde a víctimas mortales no conductoras, no a la definición de grupos vulnerables."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A los grupos de personas con mayor probabilidad de sufrir un accidente.",
+          "value": 1,
+          "feedback": "Correcto: Los grupos vulnerables son los colectivos con mayor probabilidad de sufrir un accidente de tráfico o de padecer consecuencias más graves, como peatones, ciclistas, motoristas y personas mayores."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A los menores de edad que sufren heridas graves en un accidente de tráfico.",
+          "value": 0,
+          "feedback": "Incorrecto: Los menores heridos son víctimas de accidente, pero los grupos vulnerables se definen por su mayor probabilidad de sufrir un accidente, no por haber sufrido uno ya."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "14",
+      "image": "src/14.png",
+      "text": "En esta carretera convencional con arcén transitable, ¿por dónde debe circular un ciclomotor?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Cuando <strong>no exista una vía o parte</strong> de ella que les esté especialmente <strong>destinada</strong>, deberán circular <strong>por el arcén de la derecha</strong>, si es transitable y suficiente, y si no lo es, utilizando la parte imprescindible de la calzada, los conductores de:</p><ul><li><strong>Ciclos</strong> y <strong>ciclomotores</strong>.</li><li>Vehículos de <strong>tracción animal</strong>.</li><li><strong>Vehículos especiales</strong> con MMA <strong>hasta 3.500 kg</strong>.</li><li>Vehículos para personas de <strong>movilidad reducida</strong>.</li><li>Vehículos en <strong>seguimiento de ciclistas</strong>.</li></ul><p>No obstante, en los descensos prolongados con curvas, cuando las razones de seguridad lo permitan, los conductores de bicicletas podrán abandonar el arcén y circular por la parte derecha de la calzada que necesiten.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.2-6 (1-2.6)</div><p></p></div>  ",
+      "topics": [
+        "1.2-6 (1-2.6) (1-2.6)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Por el centro de la calzada o por el arcén de la derecha.",
+          "value": 0,
+          "feedback": "Incorrecto: Cuando existe arcén transitable, el ciclomotor está obligado a usarlo; no puede optar por circular por el centro de la calzada."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Por la calzada, lo más cerca posible del borde derecho.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta norma aplica cuando no hay arcén transitable; si el arcén es practicable, el ciclomotor debe usarlo obligatoriamente."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Por el arcén de la derecha.",
+          "value": 1,
+          "feedback": "Correcto: En una carretera convencional con arcén transitable, el ciclomotor debe circular obligatoriamente por el arcén derecho, según el RGC."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-2.pdf",
+      "manualSection": "1-2.6"
+    },
+    {
+      "id": "15",
+      "image": "src/15.png",
+      "text": "Durante los adelantamientos, los conductores de turismos, ¿pueden superar la velocidad máxima permitida en el tramo de vía por el que circulen?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Ejemplo</p><p>¿Puede aumentar su velocidad para adelantar a otro vehículo?</p><p>No, por la existencia de limitación de la velocidad máxima.</p><p>No obstante, sí <strong>se puede adelantar sin superar la velocidad indicada</strong> por la señal. En el caso de que no exista señal, se tendrá en cuenta la velocidad máxima permitida de la vía, según el vehículo con el que se circule.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-1.1 (1-4.1)</div><p></p></div>  ",
+      "topics": [
+        "1.4-1.1 (1-4.1) (1-4.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, cuando circulen por carretera convencional fuera de poblado.",
+          "value": 0,
+          "feedback": "Incorrecto: Superar la velocidad máxima para adelantar está prohibido en cualquier tipo de vía, incluidas las carreteras convencionales fuera de poblado."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, está prohibido.",
+          "value": 1,
+          "feedback": "Correcto: Está totalmente prohibido superar la velocidad máxima permitida en un tramo durante un adelantamiento, independientemente del tipo de vía."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, siempre que tengan que circular por el carril de sentido contrario.",
+          "value": 0,
+          "feedback": "Incorrecto: Circular por el carril contrario durante un adelantamiento no autoriza en ningún caso a superar la velocidad máxima permitida."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.1"
+    },
+    {
+      "id": "16",
+      "image": "src/16.png",
+      "text": "Un ciclomotor y un turismo llegan al mismo tiempo a un estrechamiento en el que no está señalizada la prioridad de paso. ¿Qué vehículo pasará primero?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>En caso de <strong>duda</strong> sobre quién hubiera entrado primero, tendrá <strong>preferencia</strong> de paso el vehículo que tenga <strong>mayor dificultad de maniobra</strong>, según el orden de preferencia indicado.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.5-5.2 (1-5.4)</div><p></p></div>  ",
+      "topics": [
+        "1.5-5.2 (1-5.4) (1-5.4)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El ciclomotor.",
+          "value": 0,
+          "feedback": "Incorrecto: En terreno llano y sin señalización, ante un estrechamiento simétrico, tiene preferencia el vehículo de mayor longitud, que en este caso es el turismo."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El que tenga una menor masa máxima autorizada.",
+          "value": 0,
+          "feedback": "Incorrecto: La preferencia en estrechamientos no se determina por la menor masa, sino por la señalización o, en su ausencia, por la mayor longitud del vehículo."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El turismo.",
+          "value": 1,
+          "feedback": "Correcto: En un estrechamiento sin señalizar y en terreno llano, el vehículo de mayor longitud (turismo) tiene preferencia de paso; el ciclomotor, al ser más corto y maniobrable, debe ceder el paso."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-5.pdf",
+      "manualSection": "1-5.4"
+    },
+    {
+      "id": "17",
+      "image": "src/17.png",
+      "text": "En la medida de lo posible, todo usuario de la vía implicado en un accidente de circulación deberá...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Las <strong>personas obligadas</strong> a <strong>prestar su ayuda</strong>, deben <strong>comunicar su identidad</strong> y la del <strong>vehículo</strong> (matrícula, seguro, etc) a las <strong>personas implicadas que lo pidan</strong>.</p><p>Si sólo se causan pequeños daños materiales, lo más acertado es llegar a un acuerdo entre implicados y comunicarlo a las compañías aseguradoras en el plazo más breve posible.</p><p>Cuando sólo se hubieran ocasionado daños materiales y alguna parte afectada no estuviera presente, el causante debe tomar medidas adecuadas para proporcionarle cuanto antes, su nombre y dirección, bien directamente o en su defecto, por medio de los Agentes de la Autoridad.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 8-5 (8-5)</div><p></p></div>  ",
+      "topics": [
+        "8-5 (8-5) (8-5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "trasladar a los heridos en su vehículo antes de la llegada de la ayuda sanitaria.",
+          "value": 0,
+          "feedback": "Incorrecto: Mover a los heridos puede agravar sus lesiones; solo se hará si existe peligro inminente para su integridad."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "cambiar de sitio los objetos que ayuden a determinar la responsabilidad.",
+          "value": 0,
+          "feedback": "Incorrecto: Mover objetos del lugar del accidente puede dificultar la investigación y alterar la determinación de responsabilidades."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "comunicar su identidad a las personas implicadas en el accidente que se lo pidan.",
+          "value": 1,
+          "feedback": "Correcto: Todo implicado en un accidente de tráfico tiene la obligación legal de identificarse ante cualquier otra persona implicada que lo solicite."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-8.pdf",
+      "manualSection": "8-5"
+    },
+    {
+      "id": "18",
+      "image": "src/18.png",
+      "text": "Si no existe espacio reservado para peatones, las personas que van en silla de ruedas, ¿podrán desplazarse por el arcén?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Cuando la zona peatonal <strong>no</strong> sea <strong>transitable</strong> <strong>o no exista</strong>, los peatones podrán circular por el <strong>arcén</strong> <strong>o</strong>, si no existe, por la <strong>calzada</strong>. En estos casos circularán con precaución, aproximándose al borde exterior y sin entorpecer innecesariamente la circulación.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.3-1.1.2 (1-3.1)</div><p></p></div> ",
+      "topics": [
+        "1.3-1.1.2 (1-3.1) (1-3.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí.",
+          "value": 1,
+          "feedback": "Correcto: Según el Reglamento General de Circulación, las personas en silla de ruedas pueden desplazarse por el arcén cuando no existe espacio reservado para peatones."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo en vías urbanas.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta norma no se limita a vías urbanas; las personas en silla de ruedas pueden usar el arcén en cualquier tipo de vía cuando no hay espacio reservado para peatones."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": "Incorrecto: Las personas en silla de ruedas sí pueden circular por el arcén cuando no existe espacio reservado para peatones, según el RGC."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "19",
+      "image": "src/19.png",
+      "text": "En una calzada con los dos sentidos separados por una línea continua, ¿está permitido girar a la izquierda?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Cuando existan <strong>marcas viales</strong> que lo impidan.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.5-4 (2-5.2)</div><p></p></div>  ",
+      "topics": [
+        "2.5-4 (2-5.2) (2-5.2)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, cuando no se comprometa la seguridad de ningún usuario de la vía.",
+          "value": 0,
+          "feedback": "Incorrecto: La línea continua no puede cruzarse ni invadirse bajo ningún concepto, independientemente de las condiciones de tráfico."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Solo dentro de poblado.",
+          "value": 0,
+          "feedback": "Incorrecto: La línea continua prohíbe cruzarla tanto dentro como fuera de poblado."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": "Correcto: Una línea continua en el eje de la calzada prohíbe cruzarla o invadirla, por lo que está prohibido girar a la izquierda."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-5.pdf",
+      "manualSection": "2-5.2"
+    },
+    {
+      "id": "20",
+      "image": "src/20.png",
+      "text": "El conductor de una motocicleta que va a girar a la izquierda, ¿cómo debe señalizar la maniobra, si para ello emplea el brazo izquierdo?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>El <strong>desplazamiento lateral</strong> <strong>y</strong> el <strong>cambio</strong> de <strong>dirección,</strong> ambos hacia la <strong>izquierda</strong>, se señaliza con:</p><ul><li>el <strong>intermitente izquierdo</strong> o,</li></ul><ul><li>el <strong>brazo izquierdo</strong> en posición <strong>horizontal</strong> con la <strong>palma</strong> de la mano hacia <strong>abajo</strong>.</li></ul><p>También se deben realizar estas señales para realizar la maniobra de cambio de sentido de la marcha.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.1-2.2 (2-1)</div><p></p></div>  ",
+      "topics": [
+        "2.1-2.2 (2-1) (2-1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Con el brazo extendido horizontalmente y la palma de la mano hacia arriba.",
+          "value": 0,
+          "feedback": "Incorrecto: El brazo horizontal con palma hacia arriba no es la señal normalizada para indicar un giro a la izquierda."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Con el brazo extendido horizontalmente y la palma de la mano hacia atrás.",
+          "value": 0,
+          "feedback": "Incorrecto: El brazo horizontal con palma hacia atrás no corresponde a la señal establecida para indicar un giro a la izquierda."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Con el brazo extendido horizontalmente y la palma de la mano hacia abajo.",
+          "value": 1,
+          "feedback": "Correcto: Para señalizar un giro a la izquierda con el brazo izquierdo, se extiende el brazo horizontalmente con la palma de la mano orientada hacia abajo."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    },
+    {
+      "id": "21",
+      "image": "src/21.png",
+      "text": "Una línea discontinua con trazos muy juntos, ¿qué indica?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>Marca longitudinal discontinua</strong></p><p>Una marca longitudinal discontinua está destinada a delimitar los carriles con el fin de guiar la circulación, y significa que ningún conductor debe circular con su vehículo o animal sobre ella, salvo cuando, debido a la anchura de los carriles, sea necesario y la seguridad de la circulación lo permita. Estas marcas podrán ser atravesadas para realizar ciertas maniobras permitidas, como giros o cambios de carril, respetando en cualquier caso la prioridad del vehículo que circula por el carril que se pretende ocupar.</p><p>Determinadas marcas longitudinales discontinuas pueden también tener las siguientes funciones:</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.8-1.1 (3-6.1)</div><p></p></div>  ",
+      "topics": [
+        "2.5-3 (2-5.1) (2-5.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La proximidad de un carril para tráfico lento.",
+          "value": 0,
+          "feedback": "Incorrecto: Los trazos muy juntos no indican la proximidad de un carril para tráfico lento."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La proximidad de un tramo peligroso.",
+          "value": 1,
+          "feedback": "Correcto: Una línea discontinua con trazos muy juntos (línea de advertencia) indica la proximidad de un tramo peligroso o de una zona donde está prohibido adelantar."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Un carril especial.",
+          "value": 0,
+          "feedback": "Incorrecto: Los trazos muy juntos no señalizan un carril especial; esa función corresponde a otro tipo de marcas viales."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-8.pdf",
+      "manualSection": "3-6.1"
+    },
+    {
+      "id": "22",
+      "image": "src/22.png",
+      "text": "¿Qué debe tener en cuenta si conduce una motocicleta llevando a un pasajero?",
+      "type": "single",
+      "explanation": "<div style='margin-top: 50px;'><div style='display: block;'><div><p>La <strong>distancia de frenado</strong> es la que recorre el vehículo <strong>desde que el conductor pisa el freno hasta que se detiene</strong> totalmente. Esta distancia viene determinada por:</p><ul><li>La <strong>velocidad</strong>. Al aumentar la velocidad, la distancia de frenado también aumenta, aunque lo hace en mayor proporción que el aumento de velocidad.</li></ul><ul><li>La <strong>masa</strong> del vehículo, la <strong>carga</strong> y su <strong>colocación</strong>. Cuanto mayor es el peso del vehículo, mayor es su distancia de frenado.</li></ul><ul><li>La <strong>técnica</strong> de conducción (experiencia, formación, etc.).</li></ul><ul><li>El <strong>estado del vehículo</strong>, especialmente de los <strong>neumáticos</strong>, los <strong>frenos</strong> y la <strong>suspensión</strong>, y por la existencia de dispositivos electrónicos de asistencia a la frenada.</li></ul><ul><li>El <strong>estado de la vía</strong> (húmeda, seca, con firme liso o rugoso), y las <strong>condiciones meteorológicas</strong> (lluvia, nieve o hielo).</li></ul><p></p><p><strong><em>Llevando a un pasajero en una motocicleta, se debe tener en cuenta que la distancia de frenado aumentará.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-1.3.2 (7-2.1)</div><p></p></div><div style='text-align: center; display: none;'><iframe id='vimeovideo' src='' style='height: 460.8px; width: 819.2px;'></iframe></div><div style='display:none; text-align: center; width: 100%;'><iframe id='chat-frame' src='' style='width: 100%; border-width: medium; border-style: none; border-color: currentcolor; border-image: initial; display: none;'></iframe></div></div>  ",
+      "topics": [
+        "7.2-1.3.2 (7-2.1) (7-2.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que es más fácil que se bloqueen las ruedas al frenar.",
+          "value": 0,
+          "feedback": "Incorrecto: El bloqueo de ruedas depende de la técnica de frenado y del sistema de frenos, no directamente del peso adicional del pasajero."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que debido al aumento de peso la distancia de frenado será mayor.",
+          "value": 1,
+          "feedback": "Correcto: Con mayor peso a bordo, la energía cinética del conjunto es mayor, por lo que se necesita una distancia de frenado más larga para detener la motocicleta."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que la distancia de detención será menor porque la motocicleta pesa más.",
+          "value": 0,
+          "feedback": "Incorrecto: Un mayor peso aumenta la distancia de detención, no la reduce; la motocicleta necesita más espacio para frenar por la mayor inercia."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.1"
+    },
+    {
+      "id": "23",
+      "image": "src/23.png",
+      "text": "Si en su ciclomotor lleva como pasajero a un menor de edad, este debe...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>En las motocicletas y ciclomotores</strong>, además del conductor y en su caso el ocupante del sidecar, <strong>pueden viajar como máximo un pasajero siempre que</strong> se cumplan las condiciones siguientes:</p><ul><li>Que así <strong>conste en el permiso o licencia de circulación</strong> del vehículo.</li></ul><ul><li>Que <strong>sea mayor de 12 años</strong> (prohibido menos de 12). <strong>Excepcionalmente, los mayores de 7 años podrán viajar</strong> en motocicletas o ciclomotores <strong>conducidos por su padre, madre, tutor o por personas mayores de edad autorizadas por ellos</strong>.</li></ul><ul><li>Que <strong>utilice el asiento situado detrás del conductor</strong> (prohibido situar al pasajero en un lugar intermedio entre el conductor y el manillar).</li></ul><ul><li>Que vaya <strong>a horcajadas</strong>, con los <strong>pies apoyados en los reposapiés laterales</strong>.</li></ul><p>En los <strong>ciclos</strong> que por construcción no puedan ser ocupados por más de una persona, <strong>podrán transportar cuando el conductor sea mayor de edad, un menor de hasta siete años en asiento adicional</strong> homologado.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>  ",
+      "topics": [
+        "5-1.1.3 (5-1.1.3) (5-1.1.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "utilizar un sistema de retención infantil homologado.",
+          "value": 0,
+          "feedback": "Incorrecto: Los ciclomotores no disponen de sistemas de retención infantil homologados como los que se usan en automóviles."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "ir sentado a horcajadas entre el conductor y el manillar.",
+          "value": 0,
+          "feedback": "Incorrecto: Está prohibido que el pasajero vaya sentado entre el conductor y el manillar por razones de seguridad."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "utilizar el asiento correspondiente detrás del conductor.",
+          "value": 1,
+          "feedback": "Correcto: El pasajero menor de edad debe ir sentado en el asiento habilitado para ello, ubicado detrás del conductor."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "24",
+      "image": "src/24.png",
+      "text": "Al salir de una zona privada para incorporarse a la circulación, ¿se debe ceder el paso?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Cuando se salga a una vía pública <strong>desde el interior de un inmueble o</strong> desde un <strong>camino</strong> exclusivamente <strong>privado</strong> <strong>o desde una vía sin pavimentar</strong>, los conductores deberán circular a una <strong>velocidad</strong> que les <strong>permita detenerse en el acto</strong> para <strong>ceder el paso</strong> a los <strong>vehículos y a los peatones</strong> que se aproximen tanto por la derecha como por la izquierda.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.2-2 (2-2.1)</div><p></p></div>  ",
+      "topics": [
+        "2.2-2 (2-2.1) (2-2.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, a todos los vehículos que circulen por la vía a la que se accede.",
+          "value": 1,
+          "feedback": "Correcto: Al salir de una zona privada, garaje o similar para incorporarse a la vía pública, se debe ceder el paso a todos los vehículos que circulen por ella."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, porque tiene prioridad sobre todos los vehículos que circulen por la vía a la que se accede.",
+          "value": 0,
+          "feedback": "Incorrecto: El conductor que sale de una zona privada nunca tiene prioridad; siempre debe ceder el paso a los vehículos de la vía pública."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, pero solo a los vehículos que vengan por la derecha.",
+          "value": 0,
+          "feedback": "Incorrecto: La obligación de ceder el paso aplica a todos los vehículos que circulen por la vía, independientemente de su dirección de procedencia."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-2.pdf",
+      "manualSection": "2-2.1"
+    },
+    {
+      "id": "25",
+      "image": "src/25.png",
+      "text": "De las siguientes obligaciones, ¿cuál corresponde al conductor de un vehículo?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>El conductor deberá <strong>verificar que las placas de matrícula</strong> del vehículo <strong>no</strong> presentan obstáculos que <strong>impidan o dificulten</strong> su <strong>lectura e identificación</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.1-2 (1-1)</div><p></p></div>  ",
+      "topics": [
+        "1.1-2 (1-1) (1-1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Asegurarse que las placas de matrícula no presentan obstáculos que impidan su lectura.",
+          "value": 1,
+          "feedback": "Correcto: Es obligación del conductor verificar que las placas de matrícula estén visibles y legibles antes de circular, según la Ley de Seguridad Vial."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Someter el vehículo a las inspecciones técnicas obligatorias que le correspondan.",
+          "value": 0,
+          "feedback": "Incorrecto: Someter el vehículo a la ITV es una obligación del propietario o titular del vehículo, no específicamente del conductor."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Contratar y mantener en vigor un seguro de responsabilidad civil.",
+          "value": 0,
+          "feedback": "Incorrecto: La contratación y mantenimiento del seguro de responsabilidad civil es una obligación del propietario o titular del vehículo."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-1-1.pdf",
+      "manualSection": "1-1"
+    },
+    {
+      "id": "26",
+      "image": "src/26.png",
+      "text": "El conductor de una motocicleta, que lleva una persona en el asiento trasero...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Además, <strong>utilizarán obligatoriamente el casco</strong> de protección homologado correctamente abrochado, los <strong>conductores y pasajeros</strong> de:</p><ul><li>motocicletas con o sin sidecar,</li></ul><ul><li>vehículos de tres ruedas y cuadriciclos,</li></ul><ul><li>ciclomotores y,</li></ul><ul><li>vehículos especiales tipo «quad».</li></ul><p><em><strong>La responsabilidad de que el pasajero no use el casco será del conductor.</strong></em></p><p><strong>Los agentes</strong> encargados de la vigilancia del tráfico, <strong>podrán inmovilizar el vehículo cuando el conductor o pasajero no haga uso del casco</strong> de protección.</p><p>No obstante, <strong>cuando estos vehículos tengan estructuras de autoprotección, cinturones de seguridad y así conste en su tarjeta de inspección técnica</strong>, sus ocupantes <strong>quedarán exentos de utilizar el casco</strong>, <strong>debiendo utilizar el cinturón</strong> de seguridad.</p><p>Si <strong>el casco no tiene visera</strong> de protección, es <strong>aconsejable utilizar gafas</strong> de protección para evitar problemas oculares.</p><p>Los conductores y, en su caso, <strong>los ocupantes de bicicletas y ciclos</strong> en general <strong>estarán obligados a utilizar el casco</strong> de protección <strong>en las vías urbanas, interurbanas y travesías</strong>, en los supuestos y con las <strong>condiciones que reglamentariamente</strong> se determine <strong>siendo obligatorio su uso por los menores de dieciséis años</strong>, <strong>y también por quienes circulen en vías interurbanas</strong>.</p><p><strong>Los ciclistas están exentos</strong> de llevar casco <strong>cuando circulen por rampas ascendentes prolongadas o en condiciones extremas de calor</strong>.</p><p>El conductor de un <strong>vehículo de movilidad personal</strong> también estará <strong>obligado</strong> a utilizar <strong>casco de protección</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-1.1.3 (5-1.1.3)</div><p></p></div>  ",
+      "topics": [
+        "5-1.1.3 (5-1.1.3) (5-1.1.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "debe utilizar el casco protector y aconsejar al acompañante que lo utilice.",
+          "value": 0,
+          "feedback": "Incorrecto: El conductor no solo debe aconsejar el uso del casco; es legalmente responsable de que el acompañante lleve el casco puesto."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "debe utilizar el casco protector y será responsable de que lo utilice el acompañante.",
+          "value": 1,
+          "feedback": "Correcto: El conductor de la motocicleta es responsable de que tanto él como el acompañante utilicen el casco protector homologado, en cualquier tipo de vía."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "debe utilizar el casco protector y será responsable de que lo utilice el acompañante, pero sólo en vías interurbanas.",
+          "value": 0,
+          "feedback": "Incorrecto: La responsabilidad del conductor sobre el uso del casco del acompañante aplica en todo tipo de vías, no solo en vías interurbanas."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1.1.3"
+    },
+    {
+      "id": "27",
+      "image": "src/27.png",
+      "text": "Cuando no sea delito, conducir un vehículo con presencia de drogas en el organismo es una infracción...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Si el <strong>resultado de la prueba</strong> de alcoholemia <strong>es positivo</strong>, <strong>se sancionará</strong> al conductor <strong>con una multa de 500 o 1.000 euros y la retirada de 4 o 6 puntos</strong> de su permiso o licencia de conducción. La sanción de 1.000 euros se impondrá al conductor que ya hubiera sido sancionado en el año inmediatamente anterior por exceder la tasa de alcohol permitida, así como al que circule con una tasa que supere el doble de la permitida.</p><p><strong>La</strong> conducción con <strong>presencia de drogas</strong> en el organismo <strong>será sancionada con 1.000 euros</strong> de multa <strong>y la retirada de 6 puntos</strong> de su permiso o licencia de conducción.</p><p>También se sancionará con multa de 1.000 euros, cuando se incumpla la obligación de todos los conductores de vehículos, y de los demás usuarios de la vía cuando se hallen implicados en algún accidente de tráfico o hayan cometido una infracción, de someterse a las pruebas que se establezcan para la detección de alcohol o de la presencia de drogas en el organismo.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-8 (7-2.8)</div><p></p></div>  ",
+      "topics": [
+        "7.2-8 (7-2.8) (7-2.8)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "muy grave con pérdida de 6 puntos del permiso de conducción.",
+          "value": 1,
+          "feedback": "Correcto: Conducir con presencia de drogas en el organismo (cuando no es constitutivo de delito) es una infracción muy grave que conlleva la pérdida de 6 puntos del permiso y multa de 1.000 €, según la Ley de Seguridad Vial."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "grave con pérdida de 4 puntos del permiso de conducción.",
+          "value": 0,
+          "feedback": "Incorrecto: La infracción por conducir con drogas en el organismo es 'muy grave', no 'grave', y conlleva 6 puntos de pérdida, no 4."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "muy grave con pérdida de 8 puntos del permiso de conducción.",
+          "value": 0,
+          "feedback": "Incorrecto: Si bien la infracción es muy grave, la pérdida de puntos asociada es de 6 puntos, no de 8."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.8"
+    },
+    {
+      "id": "28",
+      "image": "src/28.png",
+      "text": "Un ciclomotor de dos ruedas está obligado a llevar...",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>Los espejos <strong>retrovisores obligatorios</strong> en los <strong>turismos</strong> (M1) y en los <strong>camiones</strong> y <strong>furgones</strong> con una MMA de hasta 2 t son:</p><ul><li>Un espejo <strong>exterior izquierdo</strong> (clase III).</li><li>Un espejo <strong>interior</strong> (clase I) que permita ver al menos, una parte de la carretera plana y horizontal desde el horizonte hasta 60 m por detrás del vehículo y en una anchura de 20 m.</li><li>Si el espejo interior no permite la visión de la carretera indicada (al arrastrar un remolque, llevar cortinillas contra el sol, etc), será obligatorio un espejo exterior derecho (en el resto de casos será opcional).</li></ul><p>Las motocicletas, con o sin sidecar, llevarán espejos retrovisores (clase L):</p><ul><li>Al menos <strong>uno</strong> en la <strong>izquierda</strong>, si su velocidad máxima <strong>no es superior a 100 km/h</strong>.</li><li>Uno en la <strong>izquierda</strong> y otro en la <strong>derecha</strong>, <strong>si superan los 100 km/h</strong>.</li></ul><p>Los <strong>ciclomotores de dos ruedas</strong> llevarán al menos un espejo retrovisor <strong>en la izquierda</strong>.</p><p>Los <strong>ciclomotores de tres ruedas, cuadriciclos ligeros, vehículos de tres ruedas y cuadriciclos</strong>, si están <strong>equipados con carrocería</strong> que cubra total o parcialmente al conductor, estarán <strong>obligados</strong> a llevar los <strong>mismos</strong> espejos que si se tratara de un <strong>turismo</strong>.</p><p><strong>Vehículos de tres ruedas y cuadriciclos</strong>, si <strong>NO</strong> están <strong>equipados</strong> de <strong>carrocería</strong> que cubra total o parcialmente al conductor, <strong>deberán</strong> llevar el espejo retrovisor <strong>izquierdo</strong> y el <strong>derecho</strong>.</p><p><strong>Tipos de espejos</strong></p><ul><li>Espejos <strong>convexos;</strong> nos ofrecen un mayor ángulo visual pero empequeñecen la imagen y la alejan (falsa sensación de lejanía).</li><li>Espejos <strong>planos;</strong> nos ofrecen una imagen real.</li><li>Espejos <strong>panorámicos;</strong> ofrecen una imagen más amplia pero NO sustituyen a los espejos retrovisores exteriores.</li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.1-2.1 (7-3.3.3)</div><p></p></div>  ",
+      "topics": [
+        "2.1-2.1 (7-3.3.3) (7-3.3.3)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "sólo el espejo retrovisor derecho.",
+          "value": 0,
+          "feedback": "Incorrecto: El espejo obligatorio en un ciclomotor de dos ruedas es el izquierdo (clase L), no el derecho. El retrovisor derecho no es exigible en esta categoría de vehículo."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "sólo el espejo retrovisor izquierdo.",
+          "value": 1,
+          "feedback": "Correcto: Los ciclomotores de dos ruedas deben llevar al menos un espejo retrovisor en el lado izquierdo (clase L). El derecho no es obligatorio en esta categoría, según el Reglamento General de Vehículos."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "dos espejos retrovisores, uno en cada lado.",
+          "value": 0,
+          "feedback": "Incorrecto: Dos retrovisores (izquierdo y derecho) son obligatorios en vehículos de tres ruedas y cuadriciclos sin carrocería, y en motocicletas que superen los 100 km/h. Para ciclomotores de dos ruedas solo es obligatorio el izquierdo."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "7-3.3.3"
+    },
+    {
+      "id": "29",
+      "image": "src/29.png",
+      "text": "¿Qué indica la señal?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p>S-16<br><strong>ZONA DE FRENADO DE EMERGENCIA</strong><br><br>Indica la situación de una zona de escape de la calzada acondicionada para que un vehículo pueda ser detenido en caso de fallo de su sistema de frenado.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-1 (3-5.3.1)</div><p></p></div>  ",
+      "topics": [
+        "3.7-1 (3-5.3.1) (3-5.3.1)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Salida de la autopista o autovía.",
+          "value": 0,
+          "feedback": "Incorrecto: La señal de salida de autopista o autovía tiene características visuales distintas a la representada en la imagen."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Salida a la derecha con bandas sonoras.",
+          "value": 0,
+          "feedback": "Incorrecto: Esta señal no indica una salida con bandas sonoras; ese tipo de señal tiene una representación diferente."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Zona para detener un vehículo en caso de fallo de los frenos.",
+          "value": 1,
+          "feedback": "Correcto: La señal indica una rampa o zona de emergencia habilitada para detener el vehículo en caso de fallo de los frenos."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.1"
+    },
+    {
+      "id": "30",
+      "image": "src/30.png",
+      "text": "En vías urbanas, ¿cuál es el tipo de accidente con víctimas más frecuente en el que se ven implicadas las furgonetas?",
+      "type": "single",
+      "explanation": "<div style='display: block;'><div><p><strong>Tipo de accidente y factores concurrentes</strong></p><p>En vías interurbanas, el tipo de accidente más frecuente de furgoneta es...</p><ul><li>la colisión trasera (alcance) y múltiple;</li></ul><ul><li>seguido de la colisión lateral y frontolateral;</li></ul><ul><li>y de la salida de vía.</li></ul><p>En vías urbanas, el más frecuente es...</p><ul><li>la colisión lateral y frontolateral;</li></ul><ul><li>seguido de la colisión trasera (alcance) y múltiple;</li></ul><ul><li>y del atropello a peatón.</li></ul><p>Los factores concurrentes en accidentes con víctimas en vías interurbanas con al menos una furgoneta implicada son en este orden:</p><ul><li>las distracciones;</li></ul><ul><li>no respetar la distancia de seguridad;</li></ul><ul><li>incumplimiento de la prioridad;</li></ul><ul><li>y la velocidad inadecuada.</li></ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-5 (7-1.5)</div><p></p></div>  ",
+      "topics": [
+        "7.1-5 (7-1.5) (7-1.5)"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Atropello a peatones.",
+          "value": 0,
+          "feedback": "Incorrecto: El atropello a peatones no es el tipo de accidente más frecuente en el que se ven implicadas las furgonetas en vías urbanas."
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Colisión lateral y frontolateral.",
+          "value": 1,
+          "feedback": "Correcto: En vías urbanas, el tipo de accidente con víctimas más frecuente en el que se ven implicadas las furgonetas es la colisión lateral y frontolateral, según datos de la DGT."
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Salida de la vía.",
+          "value": 0,
+          "feedback": "Incorrecto: La salida de vía es un tipo de accidente más frecuente en vías interurbanas; en zonas urbanas predominan las colisiones laterales."
+        }
+      ],
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.5"
+    }
+  ]
+}

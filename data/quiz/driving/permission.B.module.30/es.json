@@ -1,0 +1,1058 @@
+{
+  "title": "Permiso de Conducción B - Modulo 30",
+  "description": "Examina las señales de prohibición de giro a la izquierda, la tasa de alcoholemia más segura para conducir, las precauciones ante lluvia torrencial, las señales informativas de servicios en carretera y el equipamiento reflectante obligatorio en el vehículo.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "Esta señal indica que está prohibido...",
+      "type": "single",
+      "explanation": "<div><div><p>R-303<br><strong>GIRO A LA IZQUIERDA PROHIBIDO </strong><br><br>Prohibición de girar a la izquierda. <strong>Incluye</strong>, también, <strong>la prohibición del cambio de sentido</strong> de marcha.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:33500"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "girar a la izquierda y cambiar el sentido.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "girar a la izquierda, solamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "girar a la izquierda y a la derecha.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "02",
+      "text": "¿Qué tasa de alcoholemia es la más segura para conducir?",
+      "type": "single",
+      "explanation": "<div><div><p>La <strong>tasa de alcoholemia es la cantidad de alcohol que existe en la sangre</strong>, se mide por la:</p> <ul> <li>Cantidad de <strong>gramos</strong> de alcohol que hay en un litro de <strong>sangre</strong> <strong> (g/l).</strong></li> </ul> <ul> <li>Cantidad de <strong>miligramos</strong> de alcohol que hay en un litro de <strong>aire espirado</strong> <strong> (mg/l).</strong></li> </ul> <p><br>Por debajo de las tasas permitidas, también es posible tener un accidente debido a los efectos del alcohol.</p> <p><em><strong>La única tasa realmente segura es 0,0 g/l.</strong></em></p> <p>Los <strong>efectos del alcohol son mayores en los conductores con poca experiencia</strong> al volante. Por eso, a los conductores noveles se les aplica una tasa de alcoholemia menor.</p> <p>La tasa máxima de alcoholemia según el tipo de conductor es la siguiente:</p> <ul> <li><strong>Menor de edad:</strong> 0 mg/l en aire espirado y 0 g/l en sangre.<br>&nbsp;</li> <li><strong>Novel </strong><em>(durante los 2 años siguientes a la obtención del primer permiso o licencia de conducción)</em><strong> y Profesional </strong><em>(transporte de mercancías en camiones y furgones de MMA mayor de 3,5 t, viajeros en autobús de más de 9 plazas,&nbsp;o servicio público, transporte escolar y de menores, mercancías peligrosas, transportes especiales o servicio de urgencia)</em><strong>:</strong> 0,15 mg/l en aire espirado y 0,3 g/l en sangre.</li> </ul> <ul> <li><strong>Resto de conductores, incluidos los de Bicicletas y Vehículos de Movilidad Personal:</strong> 0,25 mg/l en aire espirado y 0,5 g/l en sangre.</li> </ul> <p>Solo se contará la antigüedad de la licencia de conducción cuando se conduzca algún vehículo de los que autoriza a conducir dicha licencia.</p> <p><strong>A partir de julio de 2022, los autobuses</strong> de más de 9 plazas incluido el conductor con <strong>interface para alcoholímetros antiarranque</strong> deberán disponer de ellos y <strong>su uso será obligatorio</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:321222"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Inferior a 0,5 gramos por litro en sangre.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "0,15 miligramos por litro en aire espirado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "0,0 miligramos por litro de alcohol en aire espirado.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "03",
+      "text": "Si conduciendo le sorprende una lluvia torrencial...",
+      "type": "single",
+      "explanation": "<div><div><p>La lluvia reduce la visibilidad <strong> al depositarse en</strong> los <strong> cristales y espejos</strong>, al <strong> empañarlos</strong> <strong> o</strong>, al depositarse en los <strong> faros</strong> y reducir su eficacia.</p> <p>Además, al almacenarse en la calzada <strong> se ven peor las marcas viales</strong> y las <strong> luces</strong> se <strong> reflejan</strong> en el agua.</p> <p>Para mejorar la visibilidad en estas circunstancias se deberá:</p> <ul> <li>Encender las <strong> luces</strong> que correspondan para <strong> ver</strong> mejor <strong> y que le vean</strong>.</li> </ul> <ul> <li>Utilizar el <strong> limpiaparabrisas</strong> - limpialuneta con la <strong> velocidad</strong> más <strong> lenta</strong> posible.</li> </ul> <ul> <li><strong>Evitar</strong> que el <strong>vaho</strong> empañe los cristales, se debe mantener ventilado el habitáculo con el climatizador, aire acondicionado, etc.</li> </ul> <p>En los casos en los que llueva de forma torrencial, lo mejor es estacionar en un lugar seguro y alto, dejando encendida la luz de posición y en su caso las de emergencia.</p> <p><em><strong>Con previsión de lluvia, se debe revisar el estado de los neumáticos y los limpiaparabrisas.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:90006716"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "debe estacionar en un lugar permitido y seguro, manteniendo encendidas las luces de posición.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "debe parar en todo caso, aunque sea en la calzada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "debe acelerar para pasar la tormenta.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "04",
+      "text": "¿Qué indica esta señal?",
+      "type": "single",
+      "explanation": "<div><div>S-102 <br> <b> SERVICIO DE INSPECCIÓN TÉCNICA DE VEHÍCULOS </b><b><br> </b> <br> Indica la situación de una estación de inspección técnica de vehículos (ITV). <br></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.7-3 (3-5.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-3 (3-5.3.3) CP:852114414"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "La situación de una estación de inspección técnica de vehículos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "La situación de un taller de reparación de automóviles.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "La situación de un surtidor o estación de servicio de carburante.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.3"
+    },
+    {
+      "id": "05",
+      "text": "En un turismo, ¿es obligatorio llevar dos chalecos reflectantes, uno para el conductor del vehículo y otro para su acompañante?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Los vehículos a&nbsp;motor y los conjuntos de vehículos en circulación deben llevar los siguientes accesorios, repuestos y herramientas</strong></p> <p>Los <strong> turismos</strong>, vehículos <strong> mixtos y</strong> los <strong> automóviles</strong> destinados al <strong> transporte de mercancías</strong>, estos dos últimos con una <strong> MMA no superior a 3.500 kg</strong>, excepto los vehículos de tres ruedas y cuatriciclos, llevarán la siguiente dotación:</p> <ul> <li><strong>El dispositivo&nbsp;luminoso de preseñalización de peligro</strong>. <ul> <li><em><strong>Características</strong>: campo&nbsp;de visibilidad horizontal de 360 grados y en vertical un mínimo de ± 8 grados hacia arriba y hacia abajo; <strong>Intensidad luminosa: </strong>en el grado 0, entre 40 y 700 candelas efectivas, y en los grados ±8 entre 25 y 600 candelas. En ambos casos, dicha intensidad se mantendrá durante al menos 30 minutos; <strong>Grado de protección IP: </strong>al menos será IP54; <strong>Frecuencia de destello: </strong>entre 0,8 y 2 Hz; <strong>Alimentación autónoma</strong> a través de pila o batería recargable en el propio vehículo, que garantice su uso al cabo de 18 meses; Deberá comunicar, en todo caso, su activación, desactivación y geoposicionamiento, al punto de acceso nacional en materia de tráfico y movilidad cada 100 segundos.&nbsp;</em></li> </ul> </li> </ul> <ul> <li><strong>Un chaleco reflectante</strong> de alta visibilidad.</li> </ul> <ul> <li>Una <strong> rueda</strong> completa <strong> de repuesto</strong> o una rueda de uso temporal, <strong> con</strong> las <strong> herramientas necesarias</strong> para el cambio de ruedas, <strong> o</strong> un <strong> sistema alternativo</strong> al cambio de las mismas que ofrezca suficientes garantías para la movilidad del vehículo. En estos casos se circulará respetando las limitaciones propias de cada alternativa (generalmente las ruedas de emergencia tienen limitada la velocidad a 80 km/h y la distancia entre 50 y 200 km).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:85209294"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Solo es obligatorio en motocicletas, pero no en turismos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, se debe llevar un chaleco por cada plaza del vehículo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "06",
+      "text": "Mirar un cartel publicitario situado en el entorno de la vía, ¿puede distraer al conductor de un vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>La principal causa de distracciones son los factores relacionados con el estado psicofísico y el&nbsp;comportamiento del conductor, como:</p> <ul> <li>La<strong> fatiga </strong> y la<strong> somnolencia</strong>.</li> </ul> <ul> <li>El<strong> estrés</strong>, la<strong> ansiedad </strong> o la<strong> depresión</strong>.</li> </ul> <ul> <li>La <strong> edad avanzada</strong>.</li> </ul> <ul> <li>El consumo de<strong> alcohol</strong>,<strong> drogas</strong> y algunos <strong> fármacos</strong>.</li> </ul> <ul> <li><strong>Características de su personalidad</strong>.</li> </ul> <ul> <li><strong>Comportamientos que requieren la atención</strong> del conductor<strong> </strong> durante demasiado tiempo (conductas interferentes), como por ejemplo: <ul> <li>Usar el <strong> teléfono móvil </strong> (es la conducta que produce más distracciones).</li> <li>Mirar un mapa, seguir indicaciones o manipular un<strong>&nbsp;GPS</strong>&nbsp;para llegar a un destino. No obtante, este dispositivo es <strong>compatible con la atención permanente</strong>&nbsp;a la conducción.</li> <li>Manipular el <strong> aparato de música.</strong></li> <li><strong>Pensar </strong> en cosas ajenas al tráfico que requieran mucha concentración.</li> <li>Concentrar la atención en una <strong> conversación o discutir</strong> con un acompañante.</li> <li><strong>Girar la cabeza </strong> para hablar con un pasajero.</li> <li><strong>Jugar </strong> con un niño o con los acompañantes.</li> <li>Expulsar a un <strong> insecto </strong> del vehículo.</li> <li><strong>Comer, beber o fumar </strong> conduciendo.</li> <li><strong>Mirarse en el espejo</strong> retrovisor o quedarse mirando a algún <strong> objeto del entorno de la vía</strong>,<strong> </strong> como por ejemplo, los <strong> carteles publicitarios</strong>.</li> <li><strong>Buscar </strong> un lugar para estacionar o<strong> </strong> informaciones en la vía, como un hotel, un restaurante, etc.</li> </ul> </li> </ul> <p><br><strong><em>Para conducir de forma segura, debe centrar toda su atención en la tarea de la conducción.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:85209230"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Solo si se circula de noche y el cartel está iluminado.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "07",
+      "text": "El conductor, ¿está obligado a cuidar que el resto de pasajeros mantengan una posición adecuada en el vehículo?",
+      "type": "single",
+      "explanation": "<div><div><p>Además de la obligación que tiene <strong>el conductor</strong> de estar en todo momento en condiciones de controlar su vehículo, también está <strong>obligado a mantener la posición adecuada, cuidar que la mantengan el resto de los pasajeros y colocar adecuadamente los objetos y animales transportados</strong>, para que no haya interferencia entre el conductor y cualquiera de ellos.</p> <p><strong>El número de personas</strong> transportadas <strong>no debe ser superior al número de plazas</strong> (cada persona ocupa una plaza independientemente de su edad).</p> <p><strong>Tampoco</strong> se puede <strong>superar la masa máxima autorizada</strong> del vehículo (MMA), por lo que se deberá tener en cuenta el peso de las personas transportadas y su equipaje.</p> <p>En un turismo, tanto <strong>el número de plazas</strong> (o asientos), <strong>como la MMA</strong>, se encuentran <strong>anotados</strong> tanto <strong>en la tarjeta de inspección técnica como en el permiso de circulación</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 5-1 (5-1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1 (5-1) CP:100058169"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Solo si el vehículo es de transporte colectivo de personas.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1"
+    },
+    {
+      "id": "08",
+      "text": "De los siguientes, ¿qué grupos tienen una mayor probabilidad de sufrir un accidente de tráfico como peatones?",
+      "type": "single",
+      "explanation": "<div><div><p>Los peatones <strong> son especialmente vulnerables </strong> a los peligros del tráfico, por lo que es necesario que los conductores les presten una <strong> atención especial</strong>, principalmente a <strong> los niños y los mayores</strong>, que son los grupos de peatones que tienen <strong> más riesgo </strong> de sufrir un accidente de graves consecuencias.</p> <p>Al año suelen ocurrir diez mil accidentes con víctimas&nbsp;de atropello, en los cuales fallecen trescientos&nbsp;peatones. En la siguiente tabla podemos observar&nbsp;una comparativa entre cantidad de accidentes&nbsp;y fallecidos por tipo de vía, así como la proporción&nbsp;de fallecidos por número de accidentes:<br><br></p> <table style='border-collapse: collapse; width: 48.7828%; height: 124.815px; border-width: 1px; border-color: #f1c40f;' border='1'><colgroup><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'></colgroup> <tbody> <tr style='height: 58.871px;'> <td style='text-align: center; border-color: #f1c40f;'>TIPO DE VÍA</td> <td style='text-align: center; border-color: #f1c40f;'>ACCIDENTES&nbsp;(ATROPELLO)</td> <td style='text-align: center; border-color: #f1c40f;'>PEATONES&nbsp;FALLECIDOS</td> <td style='text-align: center; border-color: #f1c40f;'>PROPORCIÓN</td> </tr> <tr style='height: 36.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Urbana</td> <td style='text-align: center; border-color: #f1c40f;'>9.400</td> <td style='text-align: center; border-color: #f1c40f;'>180</td> <td style='text-align: center; border-color: #f1c40f;'>1,92%</td> </tr> <tr style='height: 29.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Interurbana</td> <td style='text-align: center; border-color: #f1c40f;'>600</td> <td style='text-align: center; border-color: #f1c40f;'>120</td> <td style='text-align: center; border-color: #f1c40f;'>20%</td> </tr> </tbody> </table> <p>De estos datos podemos apreciar que&nbsp;<strong>en vía urbana ocurren más atropellos y mueren&nbsp;más peatones que en vía interurbana</strong>, no obstante, <strong>proporcionalmente fallecen&nbsp;más peatones por accidente de tráfico en vías interurbanas</strong> que en urbanas debido&nbsp;a la mayor velocidad de circulación de los vehículos. Es decir, <strong>a mayor velocidad&nbsp;la posibilidad de fallecimiento del peatón es mayor</strong>, por ello, los accidentes más&nbsp;graves se producen en vías convencionales.</p> <p><br>En función de la luminosidad, uno de los escenarios más frecuentes sucede de día&nbsp;y con buen tiempo en autopistas y autovías, con el peatón reparando un vehículo&nbsp;averiado o trabajando como servicio de auxilio en carretera o de obras y haciendo uso&nbsp;del chaleco reflectante. Entre los factores concurrentes, predomina la distracción del&nbsp;conductor.</p> <p><br>Atendiendo al tipo de vehículo, la mayor parte de fallecidos peatones se producen&nbsp;por atropellos de turismos, y en segundo lugar por atropellos de camiones de más&nbsp;de 3500kg.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:85209280"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Los niños y los adolescentes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Los niños y los mayores.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Los adolescentes y los mayores.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "09",
+      "text": "La señal que se observa en la fotografía obliga a mantener esa velocidad máxima en todo el poblado...",
+      "type": "single",
+      "explanation": "<div><div><p>A partir de la <strong> sección transversal</strong> donde estén colocadas (a la altura de la señal), <strong> salvo</strong> que se indique la <strong> distancia</strong> <strong> con</strong> un <strong> panel complementario</strong>.</p> <p>Si están <strong>colocadas al lado o en la vertical de una señal</strong> que indique el nombre <strong>de</strong> un <strong> poblado</strong>, <strong> se aplicarán a todo el poblado</strong>, <strong>excepto si dentro</strong> de la población <strong>se indicara otra reglamentación distinta</strong> con otras señales.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-1 (3-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-1 (3-5.2) CP:90006552"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "pudiendo rebasarla en 20 km/h para adelantar.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "excepto donde se indique otra velocidad.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "independientemente de otras señales de velocidad que encuentre dentro de él.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2"
+    },
+    {
+      "id": "10",
+      "text": "¿Está permitido estacionar a partir de esta señal?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>En el lado de la calzada en el que esté la señal de PROHIBIDO ESTACIONAR (no prohíben la parada).</li> </ul> <ul> <li>En las zonas de estancia y juego (S-28) y en las zonas de coexistencia&nbsp;(S-47), salvo en lugares designados por señales o por marcas.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:320944"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, está siempre prohibido.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, donde no se estorbe a los peatones.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, excepto en los lugares señalizados.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "11",
+      "text": "En general, son más sensibles a los efectos del alcohol...",
+      "type": "single",
+      "explanation": "<div><div><p>Los principales <strong> factores que influyen en la tasa</strong> <strong> de alcoholemia</strong> son:</p> <ul> <li><strong>El peso del conductor</strong>. <ul> <li>Las personas <strong>delgadas pueden obtener una mayor tasa</strong> de alcoholemia habiendo ingerido lo mismo que una persona más gruesa.</li> </ul> </li> </ul> <ul> <li><strong>El sexo</strong>. <ul> <li>En general, el alcohol <strong>afecta más a las mujeres</strong>, por lo que es probable que obtengan una tasa de alcoholemia más elevada que los hombres del mismo peso y que haya bebido lo mismo.</li> </ul> </li> </ul> <ul> <li><strong>La edad</strong>. <ul> <li>Las personas <strong> menores de 18 años </strong> y los <strong> mayores de 65 son más sensibles</strong> a los efectos del alcohol.</li> </ul> </li> </ul> <ul> <li><strong>Las circunstancias personales</strong>. <ul> <li>La fatiga, la somnolencia, la ansiedad, el estrés u otras enfermedades, pueden influir en la alcoholemia y sus efectos sobre el organismo.</li> </ul> </li> </ul> <ul> <li><strong>La cantidad de alcohol que se ha bebido</strong> (es el factor más importante).</li> </ul> <ul> <li><strong>El tiempo que haya pasado desde el consumo</strong>. <ul> <li>Se puede <strong>detectar</strong> en la sangre <strong>a los 5 minutos</strong>, aunque <strong>su máximo nivel se alcanza entre los 30-90 minutos</strong> siguientes. Después, comienza a desaparecer muy lentamente hasta su completa eliminación varias horas después.</li> </ul> </li> </ul> <p><em><strong>Como término medio, podemos decir que la cantidad de alcohol en sangre, empieza a bajar una hora después de dejar de beber.</strong></em></p> <ul> <li><strong>La rapidez con la que se beba</strong>. <ul> <li>Si dejamos pasar bastante tiempo entre las bebidas que tomamos, el cuerpo habrá eliminado una parte del alcohol antes de recibir la siguiente dosis.</li> </ul> </li> </ul> <ul> <li><strong>La hora del día</strong>. <ul> <li>El alcohol <strong>se elimina más despacio</strong> <strong>durante</strong> las horas de <strong>sueño</strong>.</li> </ul> </li> </ul> <ul> <li><strong>El tipo de bebida</strong>. <ul> <li>El alcohol de las <strong>bebidas fermentadas</strong> (cerveza, vino, etc) <strong>se absorben más lentamente</strong> que el de las destiladas (ginebra, ron, whisky, etc). Las <strong>bebidas gaseosas o calientes</strong>, también <strong>hacen que</strong> la alcoholemia <strong>aparezca más rapidamente</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Tener el estómago vacío o lleno</strong>. <ul> <li>El alcohol tomado junto con la comida, pasa a la sangre más lentamente que cuando el estómago y el intestino están vacíos.</li> </ul> </li> </ul> <p><strong><em>Las bebidas alcohólicas no afectan a todas las personas por igual.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:90008436"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "las personas menores de 18 años y los mayores de 65 años.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "las personas menores de 18 años y las mayores de 45 años.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "las personas de entre 18 y 30 años.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "12",
+      "text": "Las señales de obras...",
+      "type": "single",
+      "explanation": "<div><div><p>Las obras que dificulten la circulación, deben estar señalizadas tanto de día como de noche y balizadas luminosamente durante las horas nocturnas o cuando las condiciones meteorológicas o ambientales lo exijan.</p> <p>En los tramos donde se estén realizando <strong>obras</strong>, serán <strong>de color amarillo las marcas viales y el fondo de algunas señales</strong> de advertencia de peligro, de reglamentación <strong>y todas las señales de carriles y de orientación</strong> (su <strong>significado será el mismo</strong> que las que se utilizan cuando no hay obras).</p> <p>En las obras de reparación, los vehículos, caballerías y el ganado, marcharán por el lugar señalado. Además, los vehículos que encuentren a otro esperando en su sentido, deberán colocarse detrás de él, arrimados al borde derecho y esperar a que avance.</p> <p>La realización en la vía de obras sin autorización correspondiente, así como los supuestos de retirada, ocultación, alteración o deterioro de la señalización permanente u ocasional tendrán la consideración de infracciones muy graves.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.1-4 (3-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-4 (3-1.2) CP:90006581"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "tienen el mismo significado que las usadas en tramos sin obras.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "establecen para los tramos de obras una reducción de la velocidad máxima en 10 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "tienen distinto símbolo y tamaño que las usadas en tramos sin obras.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.2"
+    },
+    {
+      "id": "13",
+      "text": "Los accidentes de tráfico, ¿pueden ocasionar costes administrativos?",
+      "type": "single",
+      "explanation": "<div><div><p>Los accidentes de tráfico, también suponen un <strong> enorme impacto económico que</strong>, de forma directa o indirecta, <strong> acabamos asumiendo todos</strong> los ciudadanos.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:100007942"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, como los costes de policía y bomberos.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, solo causan costes humanos y únicamente si hay víctimas mortales.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; solo causan costes materiales, como daños en los vehículos.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "14",
+      "text": "El conductor está obligado a advertir mediante señales ópticas...",
+      "type": "single",
+      "explanation": "<div><div><p>Salvo en caso de inminente peligro, el conductor que quiera reducir<strong> </strong> considerablemente la velocidad de su vehículo, deberá <strong> observar </strong> por el<strong> espejo interior, la distancia y velocidad </strong> a la que se acercan los<strong> vehículos</strong> que <strong> circulan detrás</strong> del suyo.</p> <p>Deberá<strong> advertirlo</strong>&nbsp;siempre que sea posible, mediante el empleo reiterado de las <strong> luces de frenado,&nbsp;o</strong> moviendo el <strong> brazo</strong> alternativamente de arriba abajo con movimientos cortos y rápidos.</p> <p>A continuación se debe&nbsp;<strong>reducir la velocidad sin brusquedades</strong>, para que no produzca riesgo de colisión con los vehículos que circulan detrás del suyo.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.4-4 (1-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-4 (1-4.4) CP:90003073"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "solo las maniobras que no impliquen un desplazamiento lateral.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "el propósito de inmovilizar su vehículo o frenar su marcha de modo considerable.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "únicamente el propósito de frenar su vehículo.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.4"
+    },
+    {
+      "id": "15",
+      "text": "Si circula de noche por una vía urbana insuficientemente iluminada, ¿qué alumbrado deberá llevar encendido?",
+      "type": "single",
+      "explanation": "<div><div><p>Todo <strong>vehículo a&nbsp;motor y ciclomotor</strong> debe llevar encendida la luz de corto alcance o cruce, junto con la luz de posición, cuando circule...</p> <p><strong>Entre el ocaso y la salida del sol:</strong></p> <ul> <li>En todas las vías situadas dentro de poblado (vías urbanas, travesías, túneles, etc.), independientemente de su iluminación.</li> </ul> <ul> <li>En las vías situadas fuera de poblado (interurbanas) que estén suficientemente iluminadas.</li> </ul> <p><em><strong>Ante la duda encenderemos las luces.</strong></em></p> <p><strong>A cualquier hora del día:</strong></p> <ul> <li>En túneles, pasos inferiores y tramos afectados por la señal túnel, que estén suficientemente iluminados.</li> </ul> <ul> <li>Cuando existan condiciones meteorológicas o ambientales que disminuyan sensiblemente la visibilidad.</li> </ul> <ul> <li>Las motocicletas que circulen por las vías públicas.</li> </ul> <ul> <li>También es recomendable utilizarla cuando nuestro vehículo no disponga de luz diurna.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:100058390"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Las luces de posición y las de carretera.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Las luces de posición solamente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Las luces de posición y las de cruce.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "16",
+      "text": "Respecto a la conducción eficiente y el uso de la caja de cambios, ¿cómo se conoce la técnica que consiste en pasar, por ejemplo de 2ª a 4ª marcha o, al reducir, de 5ª a 3ª?",
+      "type": "single",
+      "explanation": "<div><div><p>Cuando se circula con una marcha engranada a más de 20 km/h y se <strong> deja de acelerar</strong>, el <strong> consumo</strong> de carburante <strong> es</strong> <strong> nulo</strong>. Por ello, para reducir la velocidad o detener el vehículo se recomienda:<br>&nbsp;</p> <ul> <li>Levantar el pie del acelerador y <strong> dejar rodar al vehículo</strong> sin cambiar de marcha, ya que hay que utilizar al máximo el <strong> freno motor</strong>.</li> </ul> <ul> <li>Frenar de forma suave y progresiva.</li> </ul> <ul> <li>Si lo necesita, <strong> reduzca</strong> de marcha pero <strong> lo más tarde posible</strong><strong>. </strong> Recuerde que <strong> los cambios</strong> de marcha <strong> aumentan el consumo</strong> de combustible, por lo que <strong> no es necesario pasar por todas</strong> las marchas para detenerse.<strong> </strong></li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 10-2.3 (10-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.3 (10-2.3) CP:85209245"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Saltarse marchas.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Conducción autónoma.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Conducción guiada.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "10-2.3"
+    },
+    {
+      "id": "17",
+      "text": "¿Cuál es el orden correcto de los factores a partir de los cuales se explican los accidentes de tráfico, clasificados de mayor a menor presencia en la accidentalidad?",
+      "type": "single",
+      "explanation": "<div><div><p>Los <strong> principales factores</strong> que intervienen en un accidente son el factor <strong>humano</strong>, el factor <strong>vía y su entorno</strong> y el factor <strong>vehículo</strong>. No obstante, no todos tienen la misma relevancia como causa de un accidente, ya que <strong>la mayoría</strong> se deben al <strong>factor humano</strong> y, los menos frecuentes los debidos solamente al factor vehículo:&nbsp;<br>&nbsp;</p> <ul> <li>El <strong>factor humano</strong> es <strong>el principal responsable de</strong> que se produzcan <strong>entre el 70% y el 90% </strong>de los accidentes. Esto significa que <strong>la mayoría</strong> de accidentes se producen <strong>por comportamientos inadecuados</strong> del conductor.</li> </ul> <ul> <li>El <strong>factor vía</strong> y su <strong>entorno </strong>aparecen como factores implicados <strong>entre el 10 y el 35% </strong>de los accidentes.</li> </ul> <ul> <li>El <strong>factor vehículo </strong>está implicado entre el <strong>4 y el 13%</strong> de los accidentes. Aparece en un grado menor a los otros dos factores debido a las importantes mejoras técnicas introducidas en su diseño y construcción.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90006619"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Factor vía y su entorno, factor humano, factor vehículo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Factor humano, factor vía y su entorno, factor vehículo.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Factor vehículo, factor humano, factor vía y su entorno.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "18",
+      "text": "Esta señal indica...",
+      "type": "single",
+      "explanation": "<div><div><p>R-309<br><strong>ZONA DE ESTACIONAMIENTO LIMITADO </strong><br><br>Zona de estacionamiento de duración limitada y obligación para el conductor de indicar, de forma reglamentaria, la hora del comienzo del estacionamiento. Se podrá incluir, dentro de la propia señal, en un cartel o en un panel complementario, el tiempo máximo autorizado de estacionamiento y el horario de vigencia de la limitación. También se podrá incluir si el estacionamiento está sujeto a pago.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:320754"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "la situación de un vado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "que está prohibido estacionar en el lado de la calzada en el que está situada.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "una zona de estacionamiento limitado.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "19",
+      "text": "Beber mucha agua o fumar, ¿reduce la tasa de alcoholemia?",
+      "type": "single",
+      "explanation": "<div><div><p>La tasa de alcoholemia depende de muchos factores, por lo que no se puede calcular únicamente teniendo en cuenta la cantidad y el tipo de alcohol ingerido.</p> <p>Además, en contra de lo que algunos creen, <strong> ninguna </strong> de las siguientes actividades ha demostrado ser <strong> eficaz para reducir la tasa</strong> de alcoholemia:</p> <ul> <li>hacer ejercicio,</li> </ul> <ul> <li>tomar chicles o caramelos,</li> </ul> <ul> <li>tomar o masticar café,</li> </ul> <ul> <li>tomar té,</li> </ul> <ul> <li>beber aceite,</li> </ul> <ul> <li>fumar,</li> </ul> <ul> <li>consumir cocaína,</li> </ul> <ul> <li>usar determinados sprays bucales,</li> </ul> <ul> <li>beber mucha agua o tomar clara de huevo.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100086828"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Solo si el agua es mineral o el tabaco es de liar.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "20",
+      "text": "Los peatones que circulen por el arcén en vías fuera de poblado, ¿cuándo deberán utilizar un elemento luminoso o reflectante homologado?",
+      "type": "single",
+      "explanation": "<div><div><p>Los <strong>peatones </strong>que <strong>circulen </strong>por la <strong>calzada o arcén</strong> de una vía situada<strong> fuera de poblado</strong>, entre el ocaso y la salida del sol o en condiciones meteorológicas o ambientales que <strong>disminuyan sensiblemente la visibilidad</strong>, <strong>deberán llevar</strong> un <strong>elemento luminoso o retrorreflectante</strong> homologado que sea <strong>visible a </strong>una distancia mínima de <strong>150 metros</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 1.3-1.4 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.4 (1-3.1) CP:100058455"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Cuando existan condiciones meteorológicas que disminuyan sensiblemente la visibilidad.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Cuando el arcén tenga una anchura inferior a 1,5 metros, tanto de día como de noche.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Siempre que circulen por el arcén, tanto de día como de noche.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "21",
+      "text": "Si el camión no puede ceñirse al borde derecho de la calzada, ¿de qué manera indicara su conductor que puede ser adelantado con seguridad?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Cuando&nbsp;</strong>el conductor de un <strong> vehículo</strong> <strong> pesado</strong>, de <strong> grandes dimensiones</strong> <strong> u</strong> <strong> obligado a respetar</strong> un <strong> límite</strong> <strong> específico de velocidad</strong>, <strong> no pueda&nbsp;ceñirse</strong> por completo <strong> al borde derecho</strong> de la calzada y, sin embargo, se le pueda&nbsp;adelantar con seguridad, <strong>deberá&nbsp;indicarlo</strong>&nbsp;extendiendo el <strong> brazo</strong>&nbsp;y moviéndolo repetidas veces de <strong> atrás hacia adelante</strong>, con el dorso de la mano hacia atrás, <strong> o</strong>&nbsp;poniendo el<strong> intermitente derecho.</strong><br><br><strong>Además</strong>, deberá&nbsp;<strong>aminorar</strong> la marcha <strong> o apartarse</strong> cuanto antes <strong> al arcén</strong>&nbsp;si es practicable, <strong>cuando</strong> la <strong> densidad</strong> de la <strong> circulación</strong> en sentido contrario, la <strong> anchura</strong> insuficiente de la calzada, su <strong> perfil o estado</strong> <strong> no permita</strong> <strong> adelantarlos </strong> con facilidad y<strong> sin peligro</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.4-4.3 (2.4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.3 (2.4.2) CP:100041801"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Encendiendo el intermitente izquierdo.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Mediante el empleo reiterado de las luces de frenado.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Moviendo el brazo extendido de atrás hacia delante.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2.4.2"
+    },
+    {
+      "id": "22",
+      "text": "Esta señal indica peligro por la proximidad de...",
+      "type": "single",
+      "explanation": "<div><div><p>P-13 a <br><strong> CURVA PELIGROSA HACIA LA DERECHA </strong><strong><br><br></strong> Peligro por la proximidad de una curva peligrosa hacia la derecha. <br>�</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:90006636"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "una curva peligrosa hacia la derecha.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "un tramo de vía con fuerte pendiente descendente.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "una zona de estrechamiento de calzada.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "23",
+      "text": "¿Qué indican estas señales?",
+      "type": "single",
+      "explanation": "<div><div><p>R-301<br><strong>VELOCIDAD MÁXIMA </strong><br><br>Prohibición de circular a velocidad superior, expresada en kilómetros por hora, a la indicada en la señal.</p> <p>Obliga desde el lugar en que esté situada hasta la próxima señal «Fin de limitación de velocidad», de «Fin de prohibiciones» u otra de «Velocidad máxima», salvo que esté colocada en el mismo poste que una señal de advertencia de peligro o en el mismo panel que esta, en cuyo caso la prohibición finaliza cuando termine el peligro señalado.</p> <p>Situada en una vía sin prioridad, deja de tener vigencia al salir de una intersección con una vía con prioridad.</p> <p>Si el límite indicado por la señal coincide con la velocidad máxima permitida para el tipo de vía, recuerda de forma genérica la prohibición de superarla.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:100007870"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Que está prohibido circular a más de 60 km/h hasta pasar la intersección.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Que es obligatorio circular a 60 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Que está prohibido circular a más de 60 km/h en toda la vía.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "24",
+      "text": "A la vista de la fotografía debe...",
+      "type": "single",
+      "explanation": "<div><div><p>Existen <strong> 5 grupos de señales</strong>. Por orden de preferencia son:</p> <ol> <li>Señales y órdenes de los <strong>A</strong><strong>gentes</strong> de la autoridad encargados de la vigilancia&nbsp;del tráfico en el ejercicio de las funciones que tengan encomendadas.</li> <li>Señalización y balizamiento<strong> circunstancial</strong> que modifique el régimen normal de utilización de la vía, dispositivos delimitadores&nbsp;y señales de balizamiento.</li> <li><strong>Semáforos</strong>.</li> <li>Señales<strong> </strong><strong> verticales</strong>&nbsp;de circulación.</li> <li><strong>Marcas viales</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.1-1 (3-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-1 (3-1.1) CP:100058330"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "respetar la señal de stop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "respetar la señal del agente.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "pasar, porque el semáforo permite el paso con prioridad.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "25",
+      "text": "En una autopista, ¿está permitido utilizar los pasos que hay en la mediana para hacer un cambio de sentido de la marcha?",
+      "type": "single",
+      "explanation": "<div><div><p>Se <strong> prohíbe cambiar</strong> el <strong> sentido</strong> de la marcha en <strong> autopistas y autovías</strong>, <strong>salvo</strong><strong>&nbsp;en los lugares habilitados para hacerlo a distinto nivel</strong>&nbsp;(por arriba: paso superior; por abajo: paso inferior). No se pueden atravesar los pasos abiertos de la mediana.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.6-3 (2-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-3 (2-6.2) CP:320648"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, porque está prohibido.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, cuando estén abiertos.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Sí, salvo que esté expresamente prohibido por una señal.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
+      "manualSection": "2-6.2"
+    },
+    {
+      "id": "26",
+      "text": "¿A qué vehículos de transporte de mercancías prohíbe pasar esta señal?",
+      "type": "single",
+      "explanation": "<div><div><p>R-107 <br><strong> ENTRADA PROHIBIDA A VEHÍCULOS DESTINADOS AL TRANSPORTE DE MERCANCÍAS CON MAYOR MASA AUTORIZADA QUE LA INDICADA </strong><strong><br></strong> <br>Prohibición de acceso a toda clase de vehículos destinados al&nbsp;transporte de mercancías si su masa máxima autorizada es&nbsp;superior a la indicada en la señal, entendiéndose como tales los&nbsp;camiones, tractocamiones y furgones o furgonetas con mayor&nbsp;masa autorizada que la indicada en la señal. Prohíbe el acceso&nbsp;aunque circulen vacíos.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 3.6-3 (3-5.2.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-3 (3-5.2.2) CP:100121666"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "A los de más de 5.500 kg de MMA sólo cuando llevan carga.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "A los de menos de 5.500 kg de MMA.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "A los de más de 5.500 kg de MMA con carga o sin carga.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.2"
+    },
+    {
+      "id": "27",
+      "text": "Situado en un vehículo, ¿qué identifica la señal V-25 distintivo ambiental?",
+      "type": "single",
+      "explanation": "<div><div><p>Para diferenciar esta clasificación, la DGT envía al titular del vehículo, un <strong>distintivo</strong><strong> </strong>que contiene los siguientes datos:</p> <p><strong>1</strong> Nivel de emisiones EURO del vehículo.</p> <ul> <li>En gasolina Euro 4, 5 y 6.</li> <li>En Diésel Euro 6.</li> </ul> <p><strong>2</strong> Código QR con la siguiente información.</p> <ul> <li>Año de matriculación.</li> <li>Marca y modelo del vehículo.</li> <li>Combustible.</li> <li>Categoría y autonomía eléctrica.</li> <li>Nivel de emisiones EURO.</li> <li>Potencia fiscal.</li> </ul> <p><strong>3</strong> Número de etiqueta y código de barras.<br> &nbsp;</p> <p><strong>4 </strong>Número de matrícula y combustible utilizado.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 10-3.2 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 10-3.2 (5-4) CP:883249"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Su clasificación ambiental en función de su nivel de emisiones y combustible empleado.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El tipo de combustible empleado y su nivel de radiación atmosférica.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Su clasificación ambiental en función de su nivel de contaminación acústica.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "28",
+      "text": "¿Qué sistema de ayuda a la conducción controla la velocidad de circulación del vehículo y la limita en función de la señalización existente?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>ISA. Asistente de velocidad inteligente</strong></p> <p>Sistema que controla&nbsp;la velocidad del vehículo y la limita en función de la señalización&nbsp;existente. También ayuda al conductor a mantener la velocidad&nbsp;mediante información específica y adecuada.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.3-3.4 (7-3.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.4 (7-3.4) CP:6021"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "El sistema de frenada de emergencia autónoma o AEB.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "El sistema de alerta de tráfico cruzado o RCTA.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "El asistente de velocidad inteligente o ISA.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "29",
+      "text": "Los fármacos, ¿producen los mismos efectos secundarios en todas las personas?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Precauciones</strong>:</p> <ul> <li><strong>Conducir automedicado</strong> puede ser <strong>muy peligroso por los efectos secundarios</strong> de algunos medicamentos.</li> </ul> <ul> <li><strong>Consultar al médico</strong> o al farmacéutico y <strong>leer el prospecto</strong> por si afectan a la conducción.</li> </ul> <ul> <li><strong>Seguir la pauta</strong> marcada por el médico, en cuanto a horas de toma y dosis.</li> </ul> <ul> <li><strong>No mezclar medicamentos</strong>, si no lo ha indicado el médico.</li> </ul> <ul> <li><strong>Al inicio</strong> de cualquier tratamiento hay que <strong>ser muy prudente</strong> y conducir solo cuando sea necesario. No obstante, debemos evitarlo bajo tratamientos con algunos psicofármacos u otros medicamentos que produzcan sueño.</li> </ul> <ul> <li><strong>No mezclar medicamentos con alcohol</strong>. Se pueden potenciar muchos de sus efectos secundarios, como la somnolencia.</li> </ul> <ul> <li>Cuidado con el café u otras sustancias, pueden alterar los efectos de los medicamentos.</li> </ul> <p>Además, es importante saber que<strong> todas las personas no reaccionan igual ante los tratamientos</strong> farmacológicos.</p> <p>Existen <strong> circunstancias individuales</strong>, como la edad, el hábito de consumo, el estado físico, la fatiga o estar en ayunas, que <strong> pueden variar el efecto de los fármacos</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 7.2-3.2 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.2 (7-2.3) CP:100111428"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Sí, pero solo los fármacos cuyos efectos pueden afectar a la conducción.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Sí, los efectos secundarios de los fármacos son iguales para todas las personas.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, diversos factores pueden influir o potenciar sus efectos.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "30",
+      "text": "El conductor de este vehículo está indicando que va a...",
+      "type": "single",
+      "explanation": "<div><div><p>El <strong> desplazamiento lateral</strong> <strong> y </strong> el <strong> cambio</strong><strong> </strong> de<strong> dirección,</strong> ambos hacia la <strong> derecha</strong>, se señaliza con:</p> <ul> <li>el <strong> intermitente derecho</strong> o,</li> </ul> <ul> <li>el <strong> brazo izquierdo doblado</strong> y la <strong> palma</strong> de la mano extendida <strong> hacia</strong> <strong> delante</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Referencia del Libro:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:320372"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "desplazarse a la izquierda.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "desplazarse a la derecha.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "frenar.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    }
+  ]
+}

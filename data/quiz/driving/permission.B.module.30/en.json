@@ -1,0 +1,1058 @@
+{
+  "title": "Driving Licence B - Module 30",
+  "description": "Covers no-left-turn prohibition signs, the safest blood alcohol level for driving, precautions in torrential rain, roadside service station signs, and the mandatory reflective equipment that must be carried in the vehicle.",
+  "category": "Driving",
+  "image": "rsc/01.png",
+  "questions": [
+    {
+      "id": "01",
+      "text": "This sign indicates that it is prohibited to...",
+      "type": "single",
+      "explanation": "<div><div><p>R-303<br><strong>LEFT TURN PROHIBITED </strong><br><br>Prohibition of turning left. <strong>It also includes</strong> the <strong>prohibition of making a U-turn</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:33500"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "turn left and make a U-turn.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "turn left only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "turn left and right.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/01.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "02",
+      "text": "What blood alcohol level is the safest for driving?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>blood alcohol level is the amount of alcohol present in the blood</strong>, and it is measured by:</p> <ul> <li>The amount of <strong>grams</strong> of alcohol per litre of <strong>blood</strong> <strong> (g/l).</strong></li> </ul> <ul> <li>The amount of <strong>milligrams</strong> of alcohol per litre of <strong>exhaled air</strong> <strong> (mg/l).</strong></li> </ul> <p><br>Below the permitted levels, it is still possible to have an accident due to the effects of alcohol.</p> <p><em><strong>The only truly safe level is 0.0 g/l.</strong></em></p> <p>The <strong>effects of alcohol are greater in drivers with little experience</strong> behind the wheel. For this reason, novice drivers are subject to a lower blood alcohol limit.</p> <p>The maximum blood alcohol level depending on the type of driver is as follows:</p> <ul> <li><strong>Under age:</strong> 0 mg/l in exhaled air and 0 g/l in blood.<br>&nbsp;</li> <li><strong>Novice </strong><em>(during the 2 years following the obtaining of the first driving licence or permit)</em><strong> and Professional </strong><em>(transport of goods in trucks and vans with a GVM greater than 3,500 kg, passengers on buses with more than 9 seats, or public service, school and minors transport, hazardous goods, special transport or emergency services)</em><strong>:</strong> 0.15 mg/l in exhaled air and 0.3 g/l in blood.</li> </ul> <ul> <li><strong>All other drivers, including cyclists and Personal Mobility Vehicle users:</strong> 0.25 mg/l in exhaled air and 0.5 g/l in blood.</li> </ul> <p>Only the seniority of the driving licence will be counted when driving a vehicle authorised by that licence.</p> <p><strong>From July 2022, buses</strong> with more than 9 seats including the driver with <strong>alcohol ignition interlock interfaces</strong> must be equipped with them and <strong>their use will be mandatory</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:321222"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Less than 0.5 grams per litre in blood.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "0.15 milligrams per litre in exhaled air.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "0.0 milligrams per litre of alcohol in exhaled air.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/02.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "03",
+      "text": "If you are surprised by torrential rain while driving...",
+      "type": "single",
+      "explanation": "<div><div><p>Rain reduces visibility <strong> by settling on</strong> the <strong> windows and mirrors</strong>, by <strong> fogging them up</strong> <strong> or</strong>, by settling on the <strong> headlights</strong> and reducing their effectiveness.</p> <p>Additionally, when it accumulates on the road surface, <strong>road markings are harder to see</strong> and <strong>lights</strong> <strong>reflect</strong> in the water.</p> <p>To improve visibility in these circumstances you should:</p> <ul> <li>Turn on the <strong>appropriate lights</strong> to <strong>see</strong> better <strong>and to be seen</strong>.</li> </ul> <ul> <li>Use the <strong>windscreen wiper</strong> - rear window wiper at the <strong>slowest possible</strong> <strong>speed</strong>.</li> </ul> <ul> <li><strong>Prevent</strong> <strong>condensation</strong> from fogging the windows by keeping the passenger compartment ventilated using the air conditioning, climate control, etc.</li> </ul> <p>In cases of torrential rain, it is best to park in a safe, elevated location, leaving the position lights on and, if necessary, the hazard lights.</p> <p><em><strong>In anticipation of rain, you should check the condition of the tyres and windscreen wipers.</strong></em></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.4-4.3 (7-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.4-4.3 (7-4.4) CP:90006716"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "you should park in a permitted and safe location, keeping the position lights on.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "you must stop in any case, even on the carriageway.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "you should accelerate to get through the storm.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/03.png",
+      "manual": "pack:permission-b-manuals/tc-7-4.pdf",
+      "manualSection": "7-4.4"
+    },
+    {
+      "id": "04",
+      "text": "What does this sign indicate?",
+      "type": "single",
+      "explanation": "<div><div>S-102 <br> <b> VEHICLE TECHNICAL INSPECTION SERVICE </b><b><br> </b> <br> Indicates the location of a vehicle technical inspection station (ITV). <br></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.7-3 (3-5.3.3)</div><p></p></div>",
+      "topics": [
+        "TC 3.7-3 (3-5.3.3) CP:852114414"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The location of a vehicle technical inspection station.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The location of a car repair workshop.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The location of a fuel pump or service station.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/04.png",
+      "manual": "pack:permission-b-manuals/tc-3-7.pdf",
+      "manualSection": "3-5.3.3"
+    },
+    {
+      "id": "05",
+      "text": "In a passenger car, is it compulsory to carry two reflective vests, one for the driver and one for the passenger?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Motor vehicles and vehicle combinations in circulation must carry the following accessories, spare parts and tools</strong></p> <p><strong>Passenger cars</strong>, <strong>mixed vehicles</strong> and <strong>motor vehicles</strong> for <strong>goods transport</strong>, the latter two with a <strong>GVM not exceeding 3,500 kg</strong>, except three-wheeled vehicles and quadricycles, shall carry the following equipment:</p> <ul> <li><strong>The pre-warning luminous device</strong>. <ul> <li><em><strong>Characteristics</strong>: horizontal field of vision of 360 degrees and vertical field of at least ± 8 degrees upward and downward; <strong>Luminous intensity: </strong>at grade 0, between 40 and 700 effective candelas, and at grades ±8 between 25 and 600 candelas. In both cases, this intensity shall be maintained for at least 30 minutes; <strong>IP protection grade: </strong>at least IP54; <strong>Flash frequency: </strong>between 0.8 and 2 Hz; <strong>Autonomous power supply</strong> via battery or rechargeable battery in the vehicle itself, guaranteeing use after 18 months; It must, in all cases, communicate its activation, deactivation and geopositioning, to the national access point for traffic and mobility every 100 seconds.&nbsp;</em></li> </ul> </li> </ul> <ul> <li><strong>One high-visibility reflective vest</strong>.</li> </ul> <ul> <li>A <strong>complete spare wheel</strong> or a temporary use wheel, <strong>with</strong> the <strong>necessary tools</strong> for changing wheels, <strong>or</strong> an <strong>alternative system</strong> to wheel replacement that offers sufficient guarantees for vehicle mobility. In these cases, travel shall comply with the specific limitations of each alternative (generally emergency wheels have a speed limit of 80 km/h and a distance limit between 50 and 200 km).</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 9-5 (9-5)</div><p></p></div>",
+      "topics": [
+        "TC 9-5 (9-5) CP:85209294"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "It is only compulsory for motorcycles, not for passenger cars.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, one vest must be carried per seat in the vehicle.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/05.png",
+      "manual": "pack:permission-b-manuals/tc-9.pdf",
+      "manualSection": "9-5"
+    },
+    {
+      "id": "06",
+      "text": "Can looking at an advertising sign in the road environment distract a vehicle driver?",
+      "type": "single",
+      "explanation": "<div><div><p>The main causes of distraction are factors related to the psychophysical state and behaviour of the driver, such as:</p> <ul> <li><strong>Fatigue</strong> and <strong>drowsiness</strong>.</li> </ul> <ul> <li><strong>Stress</strong>, <strong>anxiety</strong> or <strong>depression</strong>.</li> </ul> <ul> <li><strong>Advanced age</strong>.</li> </ul> <ul> <li>Consumption of <strong>alcohol</strong>, <strong>drugs</strong> and some <strong>medications</strong>.</li> </ul> <ul> <li><strong>Personality traits</strong>.</li> </ul> <ul> <li><strong>Behaviours that require the driver's attention</strong> for too long (interfering behaviours), such as: <ul> <li>Using a <strong>mobile phone</strong> (the behaviour that causes the most distractions).</li> <li>Reading a map, following directions or operating a <strong>GPS</strong> to reach a destination. However, this device is <strong>compatible with permanent attention</strong> to driving.</li> <li>Operating the <strong>audio system.</strong></li> <li><strong>Thinking</strong> about things unrelated to traffic that require a lot of concentration.</li> <li>Focusing on a <strong>conversation or arguing</strong> with a passenger.</li> <li><strong>Turning one's head</strong> to talk to a passenger.</li> <li><strong>Playing</strong> with a child or with passengers.</li> <li>Removing an <strong>insect</strong> from the vehicle.</li> <li><strong>Eating, drinking or smoking</strong> while driving.</li> <li><strong>Looking in the rear-view mirror</strong> or staring at an <strong>object in the road environment</strong>, such as <strong>advertising signs</strong>.</li> <li><strong>Looking for</strong> a parking space or information on the road, such as a hotel, a restaurant, etc.</li> </ul> </li> </ul> <p><br><strong><em>To drive safely, you must focus all your attention on the driving task.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-5.1 (7-2.5)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-5.1 (7-2.5) CP:85209230"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only when driving at night and the sign is illuminated.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/06.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.5"
+    },
+    {
+      "id": "07",
+      "text": "Is the driver obliged to ensure that the other passengers maintain a proper position in the vehicle?",
+      "type": "single",
+      "explanation": "<div><div><p>In addition to the obligation of <strong>the driver</strong> to be in a position to control their vehicle at all times, they are also <strong>obliged to maintain a proper position, to ensure that the other passengers maintain it, and to properly secure transported objects and animals</strong>, so that there is no interference between the driver and any of them.</p> <p><strong>The number of people</strong> transported <strong>must not exceed the number of seats</strong> (each person occupies one seat regardless of age).</p> <p><strong>Also</strong>, the <strong>maximum authorised mass</strong> of the vehicle (GVM) <strong>must not be exceeded</strong>, so the weight of the transported persons and their luggage must be taken into account.</p> <p>In a passenger car, both <strong>the number of seats</strong> and <strong>the GVM</strong> are <strong>recorded</strong> in both <strong>the technical inspection card and the vehicle registration document</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 5-1 (5-1)</div><p></p></div>",
+      "topics": [
+        "TC 5-1 (5-1) CP:100058169"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the vehicle is for collective passenger transport.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/07.png",
+      "manual": "pack:permission-b-manuals/tc-5.pdf",
+      "manualSection": "5-1"
+    },
+    {
+      "id": "08",
+      "text": "Of the following, which groups are most likely to be involved in a traffic accident as pedestrians?",
+      "type": "single",
+      "explanation": "<div><div><p>Pedestrians <strong>are particularly vulnerable</strong> to traffic hazards, so it is necessary for drivers to pay them <strong>special attention</strong>, particularly to <strong>children and the elderly</strong>, who are the groups of pedestrians that are at the <strong>greatest risk</strong> of being involved in a serious accident.</p> <p>Each year approximately ten thousand accidents involving pedestrian victims occur, in which three hundred pedestrians die. The following table shows a comparison between the number of accidents and fatalities by type of road, as well as the proportion of fatalities per number of accidents:<br><br></p> <table style='border-collapse: collapse; width: 48.7828%; height: 124.815px; border-width: 1px; border-color: #f1c40f;' border='1'><colgroup><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'><col style='width: 25.0073%;'></colgroup> <tbody> <tr style='height: 58.871px;'> <td style='text-align: center; border-color: #f1c40f;'>TYPE OF ROAD</td> <td style='text-align: center; border-color: #f1c40f;'>ACCIDENTS&nbsp;(RUN OVER)</td> <td style='text-align: center; border-color: #f1c40f;'>PEDESTRIANS&nbsp;KILLED</td> <td style='text-align: center; border-color: #f1c40f;'>PROPORTION</td> </tr> <tr style='height: 36.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Urban</td> <td style='text-align: center; border-color: #f1c40f;'>9,400</td> <td style='text-align: center; border-color: #f1c40f;'>180</td> <td style='text-align: center; border-color: #f1c40f;'>1.92%</td> </tr> <tr style='height: 29.4718px;'> <td style='text-align: center; border-color: #f1c40f;'>Interurban</td> <td style='text-align: center; border-color: #f1c40f;'>600</td> <td style='text-align: center; border-color: #f1c40f;'>120</td> <td style='text-align: center; border-color: #f1c40f;'>20%</td> </tr> </tbody> </table> <p>From this data we can see that <strong>more pedestrian accidents occur on urban roads and more pedestrians die there than on interurban roads</strong>; however, <strong>proportionally more pedestrians die per traffic accident on interurban roads</strong> than on urban roads due to the higher speed of vehicles. That is, <strong>the higher the speed, the greater the probability of a pedestrian fatality</strong>; therefore, the most serious accidents occur on conventional roads.</p> <p><br>In terms of lighting conditions, one of the most frequent scenarios occurs during the day in good weather on motorways and dual carriageways, with a pedestrian repairing a broken-down vehicle or working as a roadside assistance or road works service and wearing a reflective vest. Among contributing factors, driver distraction predominates.</p> <p><br>Regarding the type of vehicle, the majority of pedestrian fatalities are caused by passenger cars, followed by trucks over 3,500 kg.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-4.5 (7-1.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-4.5 (7-1.4) CP:85209280"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Children and teenagers.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Children and the elderly.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Teenagers and the elderly.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/08.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.4"
+    },
+    {
+      "id": "09",
+      "text": "The sign seen in the photograph requires maintaining that maximum speed throughout the built-up area...",
+      "type": "single",
+      "explanation": "<div><div><p>From the <strong>cross-section</strong> where they are placed (at the level of the sign), <strong>unless</strong> a <strong>distance</strong> is indicated <strong>with</strong> a <strong>supplementary panel</strong>.</p> <p>If they are <strong>placed alongside or directly above a sign</strong> indicating the name <strong>of</strong> a <strong>built-up area</strong>, <strong>they shall apply to the entire built-up area</strong>, <strong>except if within</strong> the built-up area <strong>different regulations are indicated</strong> by other signs.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-1 (3-5.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-1 (3-5.2) CP:90006552"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "being able to exceed it by 20 km/h when overtaking.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "except where another speed is indicated.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "regardless of other speed signs found within it.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/09.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2"
+    },
+    {
+      "id": "10",
+      "text": "Is parking permitted from this sign?",
+      "type": "single",
+      "explanation": "<div><div><ul> <li>On the side of the carriageway where the NO PARKING sign is placed (they do not prohibit stopping).</li> </ul> <ul> <li>In residential play zones (S-28) and coexistence zones (S-47), except in places designated by signs or markings.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.8-2.3 (2-8.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.8-2.3 (2-8.2) CP:320944"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, it is always prohibited.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, where pedestrians are not obstructed.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, except in signposted locations.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/10.png",
+      "manual": "pack:permission-b-manuals/tc-2-8.pdf",
+      "manualSection": "2-8.2"
+    },
+    {
+      "id": "11",
+      "text": "In general, those who are more sensitive to the effects of alcohol are...",
+      "type": "single",
+      "explanation": "<div><div><p>The main <strong>factors that influence the blood alcohol level</strong> are:</p> <ul> <li><strong>The driver's weight</strong>. <ul> <li><strong>Thin people may have a higher</strong> blood alcohol level having consumed the same amount as a heavier person.</li> </ul> </li> </ul> <ul> <li><strong>Sex</strong>. <ul> <li>In general, <strong>alcohol affects women more</strong>, so they are likely to have a higher blood alcohol level than men of the same weight who have drunk the same amount.</li> </ul> </li> </ul> <ul> <li><strong>Age</strong>. <ul> <li>People <strong>under 18</strong> and those <strong>over 65 are more sensitive</strong> to the effects of alcohol.</li> </ul> </li> </ul> <ul> <li><strong>Personal circumstances</strong>. <ul> <li>Fatigue, drowsiness, anxiety, stress or other illnesses can influence blood alcohol levels and their effects on the body.</li> </ul> </li> </ul> <ul> <li><strong>The amount of alcohol consumed</strong> (the most important factor).</li> </ul> <ul> <li><strong>The time elapsed since consumption</strong>. <ul> <li>It can be <strong>detected</strong> in the blood <strong>within 5 minutes</strong>, although <strong>its peak level is reached between 30 and 90 minutes</strong> later. Afterwards, it begins to disappear very slowly until it is completely eliminated several hours later.</li> </ul> </li> </ul> <p><em><strong>On average, we can say that the amount of alcohol in the blood begins to drop one hour after stopping drinking.</strong></em></p> <ul> <li><strong>The speed at which one drinks</strong>. <ul> <li>If considerable time is left between drinks, the body will have eliminated some of the alcohol before receiving the next dose.</li> </ul> </li> </ul> <ul> <li><strong>The time of day</strong>. <ul> <li>Alcohol is <strong>eliminated more slowly</strong> <strong>during</strong> <strong>sleeping</strong> hours.</li> </ul> </li> </ul> <ul> <li><strong>The type of drink</strong>. <ul> <li>The alcohol in <strong>fermented beverages</strong> (beer, wine, etc.) is <strong>absorbed more slowly</strong> than that in distilled drinks (gin, rum, whisky, etc.). <strong>Carbonated or warm drinks</strong> also <strong>cause</strong> blood alcohol levels to <strong>rise more quickly</strong>.</li> </ul> </li> </ul> <ul> <li><strong>Having an empty or full stomach</strong>. <ul> <li>Alcohol taken with food passes into the bloodstream more slowly than when the stomach and intestines are empty.</li> </ul> </li> </ul> <p><strong><em>Alcoholic beverages do not affect all people in the same way.</em></strong></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:90008436"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "people under 18 and those over 65.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "people under 18 and those over 45.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "people between 18 and 30 years old.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/11.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "12",
+      "text": "Roadworks signs...",
+      "type": "single",
+      "explanation": "<div><div><p>Roadworks that impede traffic must be signposted both day and night, and illuminated with beacons during night-time hours or when weather or environmental conditions require it.</p> <p>In sections where <strong>roadworks</strong> are being carried out, <strong>road markings and the background of some signs</strong> of danger warnings, of regulations <strong>and all lane and orientation signs</strong> will be <strong>yellow</strong> (their <strong>meaning will be the same</strong> as those used when there are no roadworks).</p> <p>On repair works, vehicles, horses and livestock shall proceed via the designated route. Additionally, vehicles that encounter another waiting in their direction must position themselves behind it, keeping to the right edge and wait for it to advance.</p> <p>Carrying out works on the road without the corresponding authorisation, as well as cases of removal, concealment, alteration or deterioration of permanent or temporary signage will be considered very serious offences.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-4 (3-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-4 (3-1.2) CP:90006581"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "have the same meaning as those used in sections without roadworks.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "establish a reduction of the maximum speed by 10 km/h for roadworks sections.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "have a different symbol and size from those used in sections without roadworks.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/12.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.2"
+    },
+    {
+      "id": "13",
+      "text": "Can traffic accidents incur administrative costs?",
+      "type": "single",
+      "explanation": "<div><div><p>Traffic accidents also represent an <strong>enormous economic impact that</strong>, directly or indirectly, <strong>we all end up bearing</strong> as citizens.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-1 (7-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-1 (7-1.1) CP:100007942"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, such as police and fire brigade costs.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No, they only cause human costs and only when there are fatalities.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No; they only cause material costs, such as vehicle damage.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/13.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.1"
+    },
+    {
+      "id": "14",
+      "text": "The driver is obliged to warn using optical signals...",
+      "type": "single",
+      "explanation": "<div><div><p>Except in cases of imminent danger, a driver who intends to considerably reduce the speed of their vehicle must <strong>observe</strong> in the <strong>interior mirror the distance and speed</strong> at which <strong>vehicles</strong> following <strong>behind</strong> are approaching.</p> <p>They must <strong>warn</strong> whenever possible, by repeated use of the <strong>brake lights, or</strong> by moving the <strong>arm</strong> alternately up and down with short, quick movements.</p> <p>They should then <strong>reduce speed gradually</strong>, so as not to create a risk of collision with vehicles travelling behind.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.4-4 (1-4.4)</div><p></p></div>",
+      "topics": [
+        "TC 1.4-4 (1-4.4) CP:90003073"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "only manoeuvres that do not involve a lateral movement.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "the intention to stop their vehicle or to slow down considerably.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "only the intention to slow their vehicle down.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/14.png",
+      "manual": "pack:permission-b-manuals/tc-1-4.pdf",
+      "manualSection": "1-4.4"
+    },
+    {
+      "id": "15",
+      "text": "If driving at night on an insufficiently lit urban road, what lighting must you have switched on?",
+      "type": "single",
+      "explanation": "<div><div><p>Every <strong>motor vehicle and moped</strong> must have the dipped headlights or low beam on, together with the position lights, when travelling...</p> <p><strong>Between sunset and sunrise:</strong></p> <ul> <li>On all roads within built-up areas (urban roads, through roads, tunnels, etc.), regardless of their lighting.</li> </ul> <ul> <li>On roads outside built-up areas (interurban) that are sufficiently lit.</li> </ul> <p><em><strong>When in doubt, switch on the lights.</strong></em></p> <p><strong>At any time of day:</strong></p> <ul> <li>In tunnels, underpasses and sections affected by the tunnel sign, which are sufficiently lit.</li> </ul> <ul> <li>When weather or environmental conditions significantly reduce visibility.</li> </ul> <ul> <li>Motorcycles travelling on public roads.</li> </ul> <ul> <li>It is also recommended to use it when the vehicle is not fitted with daytime running lights.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 4-2.1.1 (4-2.1.1)</div><p></p></div>",
+      "topics": [
+        "TC 4-2.1.1 (4-2.1.1) CP:100058390"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Position lights and main beam headlights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Position lights only.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Position lights and dipped headlights.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/15.png",
+      "manual": "pack:permission-b-manuals/tc-4.pdf",
+      "manualSection": "4-2.1.1"
+    },
+    {
+      "id": "16",
+      "text": "Regarding efficient driving and use of the gearbox, what is the technique called that involves skipping gears, for example going from 2nd to 4th, or when downshifting, from 5th to 3rd?",
+      "type": "single",
+      "explanation": "<div><div><p>When travelling in an engaged gear above 20 km/h and <strong>releasing the accelerator</strong>, <strong>fuel consumption</strong> is <strong>zero</strong>. For this reason, to reduce speed or stop the vehicle it is recommended to:<br>&nbsp;</p> <ul> <li>Lift your foot off the accelerator and <strong>let the vehicle roll</strong> without changing gear, making maximum use of <strong>engine braking</strong>.</li> </ul> <ul> <li>Brake gently and progressively.</li> </ul> <ul> <li>If necessary, <strong>downshift</strong> but <strong>as late as possible</strong>. Remember that <strong>gear changes</strong> <strong>increase fuel consumption</strong>, so it is <strong>not necessary to go through all</strong> the gears to stop.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-2.3 (10-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 10-2.3 (10-2.3) CP:85209245"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Skipping gears.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Autonomous driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Guided driving.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/16.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "10-2.3"
+    },
+    {
+      "id": "17",
+      "text": "What is the correct order of the factors used to explain traffic accidents, ranked from most to least prevalent in accident causation?",
+      "type": "single",
+      "explanation": "<div><div><p>The <strong>main factors</strong> involved in an accident are the <strong>human</strong> factor, the <strong>road and environment</strong> factor and the <strong>vehicle</strong> factor. However, not all of them have the same relevance as a cause of an accident, since <strong>the majority</strong> are due to the <strong>human factor</strong>, and those least frequently caused solely by the vehicle factor:&nbsp;<br>&nbsp;</p> <ul> <li>The <strong>human factor</strong> is <strong>the main cause</strong> of <strong>between 70% and 90%</strong> of accidents. This means that <strong>most</strong> accidents are caused by <strong>inappropriate behaviour</strong> by the driver.</li> </ul> <ul> <li>The <strong>road</strong> and <strong>environment factor</strong> appear as contributing factors in <strong>between 10 and 35%</strong> of accidents.</li> </ul> <ul> <li>The <strong>vehicle factor</strong> is involved in <strong>between 4 and 13%</strong> of accidents. It appears to a lesser degree than the other two factors due to the significant technical improvements introduced in vehicle design and construction.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.1-2 (7-1.2)</div><p></p></div>",
+      "topics": [
+        "TC 7.1-2 (7-1.2) CP:90006619"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Road and environment factor, human factor, vehicle factor.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Human factor, road and environment factor, vehicle factor.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Vehicle factor, human factor, road and environment factor.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/17.png",
+      "manual": "pack:permission-b-manuals/tc-7-1.pdf",
+      "manualSection": "7-1.2"
+    },
+    {
+      "id": "18",
+      "text": "This sign indicates...",
+      "type": "single",
+      "explanation": "<div><div><p>R-309<br><strong>LIMITED PARKING ZONE </strong><br><br>A parking zone with a time limit and an obligation for the driver to indicate, in the prescribed manner, the time of the start of parking. The maximum authorised parking time and the hours during which the restriction applies may be included within the sign itself, on a board or on a supplementary panel. It may also indicate whether parking is subject to payment.<br><br></p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:320754"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "the location of a vehicle access.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "that parking is prohibited on the side of the carriageway where it is located.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a limited parking zone.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/18.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "19",
+      "text": "Does drinking a lot of water or smoking reduce the blood alcohol level?",
+      "type": "single",
+      "explanation": "<div><div><p>The blood alcohol level depends on many factors, so it cannot be calculated solely on the basis of the amount and type of alcohol consumed.</p> <p>Furthermore, contrary to what some believe, <strong>none</strong> of the following activities has been shown to be <strong>effective in reducing the</strong> blood alcohol <strong>level</strong>:</p> <ul> <li>exercising,</li> </ul> <ul> <li>eating chewing gum or sweets,</li> </ul> <ul> <li>drinking or chewing coffee,</li> </ul> <ul> <li>drinking tea,</li> </ul> <ul> <li>drinking oil,</li> </ul> <ul> <li>smoking,</li> </ul> <ul> <li>taking cocaine,</li> </ul> <ul> <li>using certain mouth sprays,</li> </ul> <ul> <li>drinking a lot of water or eating egg white.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-6 (7-2.6)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-6 (7-2.6) CP:100086828"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "No.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Only if the water is mineral water or the tobacco is roll-your-own.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/19.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.6"
+    },
+    {
+      "id": "20",
+      "text": "When must pedestrians walking along the hard shoulder on roads outside built-up areas use an approved luminous or reflective element?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Pedestrians</strong> who <strong>walk</strong> along the <strong>carriageway or hard shoulder</strong> of a road <strong>outside a built-up area</strong>, between sunset and sunrise or in weather or environmental conditions that <strong>significantly reduce visibility</strong>, <strong>must carry</strong> an approved <strong>luminous or retroreflective element</strong> that is <strong>visible at</strong> a minimum distance of <strong>150 metres</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 1.3-1.4 (1-3.1)</div><p></p></div>",
+      "topics": [
+        "TC 1.3-1.4 (1-3.1) CP:100058455"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "When weather conditions significantly reduce visibility.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "When the hard shoulder is less than 1.5 metres wide, both day and night.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Whenever walking on the hard shoulder, both day and night.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/20.png",
+      "manual": "pack:permission-b-manuals/tc-1-3.pdf",
+      "manualSection": "1-3.1"
+    },
+    {
+      "id": "21",
+      "text": "If the truck cannot keep to the right edge of the carriageway, how will the driver indicate that it can be overtaken safely?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>When</strong> the driver of a <strong>heavy vehicle</strong>, one of <strong>large dimensions</strong> or one <strong>obliged to comply with</strong> a <strong>specific speed limit</strong> <strong>cannot</strong> fully <strong>keep to the right edge</strong> of the carriageway, but it can be safely overtaken, they <strong>must indicate this</strong> by extending the <strong>arm</strong> and moving it repeatedly <strong>from back to front</strong>, with the back of the hand facing backwards, <strong>or</strong> by activating the <strong>right indicator.</strong><br><br><strong>Additionally</strong>, they must <strong>slow down</strong> or <strong>move to the hard shoulder</strong> as soon as possible, <strong>when</strong> the <strong>volume</strong> of <strong>oncoming traffic</strong>, the <strong>insufficient width</strong> of the carriageway, its <strong>profile or condition</strong> <strong>do not allow</strong> <strong>overtaking</strong> them easily and <strong>without danger</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.4-4.3 (2.4.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.4-4.3 (2.4.2) CP:100041801"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "By activating the left indicator.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "By repeated use of the brake lights.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "By moving the extended arm from back to front.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/21.png",
+      "manual": "pack:permission-b-manuals/tc-2-4.pdf",
+      "manualSection": "2.4.2"
+    },
+    {
+      "id": "22",
+      "text": "This sign indicates danger due to the proximity of...",
+      "type": "single",
+      "explanation": "<div><div><p>P-13 a <br><strong> DANGEROUS BEND TO THE RIGHT </strong><strong><br><br></strong> Danger due to the proximity of a dangerous bend to the right. <br>�</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.5-3 (3-5.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.5-3 (3-5.1) CP:90006636"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "a dangerous bend to the right.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "a section of road with a steep downhill gradient.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "a road narrowing zone.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/22.png",
+      "manual": "pack:permission-b-manuals/tc-3-5.pdf",
+      "manualSection": "3-5.1"
+    },
+    {
+      "id": "23",
+      "text": "What do these signs indicate?",
+      "type": "single",
+      "explanation": "<div><div><p>R-301<br><strong>MAXIMUM SPEED </strong><br><br>Prohibition on travelling at a speed greater than that indicated in the sign, expressed in kilometres per hour.</p> <p>It is binding from the point where it is situated until the next 'End of speed limit', 'End of prohibitions' or another 'Maximum speed' sign, unless it is placed on the same post as a danger warning sign or on the same panel as one, in which case the prohibition ends when the indicated hazard ends.</p> <p>Placed on a road without priority, it ceases to be effective upon leaving an intersection with a priority road.</p> <p>If the limit indicated by the sign coincides with the maximum speed permitted for the type of road, it generally serves as a reminder of the prohibition on exceeding it.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-5 (3-5.2.4)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-5 (3-5.2.4) CP:100007870"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "That it is prohibited to travel faster than 60 km/h until passing the intersection.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "That it is compulsory to travel at 60 km/h.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "That it is prohibited to travel faster than 60 km/h on the entire road.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/23.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.4"
+    },
+    {
+      "id": "24",
+      "text": "Looking at the photograph, you must...",
+      "type": "single",
+      "explanation": "<div><div><p>There are <strong>5 groups of signs</strong>. In order of precedence they are:</p> <ol> <li>Signals and orders from <strong>Traffic</strong> <strong>Officers</strong> in the exercise of the functions assigned to them.</li> <li>Temporary <strong>circumstantial</strong> signage and beaconing modifying the normal use of the road, delimiting devices and beaconing signs.</li> <li><strong>Traffic lights</strong>.</li> <li><strong>Vertical</strong> road <strong>signs</strong>.</li> <li><strong>Road markings</strong>.</li> </ol></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.1-1 (3-1.1)</div><p></p></div>",
+      "topics": [
+        "TC 3.1-1 (3-1.1) CP:100058330"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "comply with the stop sign.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "comply with the officer's signal.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "proceed, because the traffic light gives priority to pass.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/24.png",
+      "manual": "pack:permission-b-manuals/tc-3-1.pdf",
+      "manualSection": "3-1.1"
+    },
+    {
+      "id": "25",
+      "text": "On a motorway, is it permitted to use the gaps in the central reservation to make a U-turn?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Changing direction</strong> is <strong>prohibited on motorways and dual carriageways</strong>, <strong>except</strong>&nbsp;<strong>at locations specifically designed for doing so at a different level</strong>&nbsp;(above: overpass; below: underpass). The open gaps in the central reservation cannot be crossed.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.6-3 (2-6.2)</div><p></p></div>",
+      "topics": [
+        "TC 2.6-3 (2-6.2) CP:320648"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "No, because it is prohibited.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, when they are open.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Yes, unless it is expressly prohibited by a sign.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/25.png",
+      "manual": "pack:permission-b-manuals/tc-2-6.pdf",
+      "manualSection": "2-6.2"
+    },
+    {
+      "id": "26",
+      "text": "Which goods transport vehicles does this sign prohibit from entering?",
+      "type": "single",
+      "explanation": "<div><div><p>R-107 <br><strong> ENTRY PROHIBITED TO VEHICLES INTENDED FOR GOODS TRANSPORT WITH A MAXIMUM AUTHORISED MASS GREATER THAN INDICATED </strong><strong><br></strong> <br>Prohibition of access to all types of vehicles intended for goods transport if their maximum authorised mass exceeds that indicated on the sign, understood as such trucks, articulated lorries and vans or minivans with a maximum authorised mass greater than that indicated on the sign. It prohibits access even when travelling empty.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 3.6-3 (3-5.2.2)</div><p></p></div>",
+      "topics": [
+        "TC 3.6-3 (3-5.2.2) CP:100121666"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Those with a GVM over 5,500 kg only when carrying a load.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Those with a GVM under 5,500 kg.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Those with a GVM over 5,500 kg, loaded or unloaded.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/26.png",
+      "manual": "pack:permission-b-manuals/tc-3-6.pdf",
+      "manualSection": "3-5.2.2"
+    },
+    {
+      "id": "27",
+      "text": "When displayed on a vehicle, what does the V-25 environmental sticker identify?",
+      "type": "single",
+      "explanation": "<div><div><p>To differentiate this classification, the DGT sends the vehicle owner a <strong>sticker</strong> containing the following information:</p> <p><strong>1</strong> EURO emissions level of the vehicle.</p> <ul> <li>Petrol Euro 4, 5 and 6.</li> <li>Diesel Euro 6.</li> </ul> <p><strong>2</strong> QR code with the following information.</p> <ul> <li>Year of registration.</li> <li>Vehicle make and model.</li> <li>Fuel type.</li> <li>Category and electric range.</li> <li>EURO emissions level.</li> <li>Taxable horsepower.</li> </ul> <p><strong>3</strong> Sticker number and barcode.<br> &nbsp;</p> <p><strong>4 </strong>Registration plate number and fuel used.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 10-3.2 (5-4)</div><p></p></div>",
+      "topics": [
+        "TC 10-3.2 (5-4) CP:883249"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Its environmental classification based on its emissions level and fuel used.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The type of fuel used and its level of atmospheric radiation.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "Its environmental classification based on its level of noise pollution.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/27.png",
+      "manual": "pack:permission-b-manuals/tc-10.pdf",
+      "manualSection": "5-4"
+    },
+    {
+      "id": "28",
+      "text": "What driving assistance system controls the vehicle's travelling speed and limits it based on existing signage?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>ISA. Intelligent Speed Assistance</strong></p> <p>A system that controls the vehicle's speed and limits it based on existing signage. It also helps the driver maintain speed through specific and appropriate information.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.3-3.4 (7-3.4)</div><p></p></div>",
+      "topics": [
+        "TC 7.3-3.4 (7-3.4) CP:6021"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "The autonomous emergency braking system or AEB.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "The rear cross traffic alert system or RCTA.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "The intelligent speed assistance system or ISA.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/28.png",
+      "manual": "pack:permission-b-manuals/tc-7-3.pdf",
+      "manualSection": "7-3.4"
+    },
+    {
+      "id": "29",
+      "text": "Do medications produce the same side effects in all people?",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Precautions</strong>:</p> <ul> <li><strong>Driving self-medicated</strong> can be <strong>very dangerous due to the side effects</strong> of some medications.</li> </ul> <ul> <li><strong>Consult a doctor</strong> or pharmacist and <strong>read the leaflet</strong> to check if they affect driving.</li> </ul> <ul> <li><strong>Follow the treatment plan</strong> prescribed by the doctor, regarding dosing times and amounts.</li> </ul> <ul> <li><strong>Do not mix medications</strong> unless the doctor has indicated otherwise.</li> </ul> <ul> <li><strong>At the start</strong> of any treatment, you should <strong>be very cautious</strong> and only drive when necessary. However, we should avoid it when under treatment with some psychotropic drugs or other medications that cause drowsiness.</li> </ul> <ul> <li><strong>Do not mix medications with alcohol</strong>. This can potentiate many of their side effects, such as drowsiness.</li> </ul> <ul> <li>Be careful with coffee or other substances, as they can alter the effects of medications.</li> </ul> <p>It is also important to know that <strong>not all people react the same way to pharmacological treatments</strong>.</p> <p>There are <strong>individual circumstances</strong>, such as age, consumption habits, physical condition, fatigue or fasting, that <strong>can alter the effect of medications</strong>.</p></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 7.2-3.2 (7-2.3)</div><p></p></div>",
+      "topics": [
+        "TC 7.2-3.2 (7-2.3) CP:100111428"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "Yes, but only medications whose effects may affect driving.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "Yes, the side effects of medications are the same for all people.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "No, various factors can influence or potentiate their effects.",
+          "value": 1,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/29.png",
+      "manual": "pack:permission-b-manuals/tc-7-2.pdf",
+      "manualSection": "7-2.3"
+    },
+    {
+      "id": "30",
+      "text": "The driver of this vehicle is indicating that they are going to...",
+      "type": "single",
+      "explanation": "<div><div><p><strong>Lateral displacement</strong> and <strong>change</strong> of <strong>direction</strong>, both to the <strong>right</strong>, are signalled with:</p> <ul> <li>the <strong>right indicator</strong>, or</li> </ul> <ul> <li>the <strong>left arm bent</strong> with the <strong>palm</strong> of the hand extended <strong>forward</strong>.</li> </ul></div><p></p><div style='font-size:0.9rem;'>Book Reference:TC 2.1-2.2 (2-1)</div><p></p></div>",
+      "topics": [
+        "TC 2.1-2.2 (2-1) CP:320372"
+      ],
+      "answers": [
+        {
+          "id": "a",
+          "type": "text",
+          "content": "move to the left.",
+          "value": 0,
+          "feedback": ""
+        },
+        {
+          "id": "b",
+          "type": "text",
+          "content": "move to the right.",
+          "value": 1,
+          "feedback": ""
+        },
+        {
+          "id": "c",
+          "type": "text",
+          "content": "brake.",
+          "value": 0,
+          "feedback": ""
+        }
+      ],
+      "image": "rsc/30.png",
+      "manual": "pack:permission-b-manuals/tc-2-1.pdf",
+      "manualSection": "2-1"
+    }
+  ]
+}
